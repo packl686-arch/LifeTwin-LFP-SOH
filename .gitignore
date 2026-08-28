@@ -43,6 +43,10 @@ data/interim/*
 .codex_tmp/
 ~$*
 
+# .NET build artifacts under scripts/dotnet
+scripts/dotnet/**/obj/
+scripts/dotnet/**/bin/
+
 # Local editor and OS files
 .idea/
 .vscode/
