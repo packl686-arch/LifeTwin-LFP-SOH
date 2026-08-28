@@ -16,6 +16,7 @@ dependencies = [
   "scipy>=1.14",
   "scikit-learn>=1.5",
   "jsonschema>=4.25",
+  "ijson>=3.5,<4",
 ]
 
 [project.scripts]
@@ -29,6 +30,9 @@ dev = [
 showcase = [
   "matplotlib>=3.9",
 ]
+survival = [
+  "scikit-survival>=0.28,<0.29",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -41,3 +45,43 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 88
 target-version = "py311"
+
+# Historical A-number transition runners are byte-bound by immutable result
+# receipts and therefore are not rewritten during the S3 release closure.  The
+# exclusions below are explicit, narrow and documented; all current S3 replay
+# code and tests remain lint-clean.  This preserves historical provenance while
+# making the full `ruff check src scripts tests` command deterministic.
+[tool.ruff.lint.per-file-ignores]
+"scripts/activate_farasis_a40_construct_overlay.py" = ["E702"]
+"scripts/activate_nasa_a43r1_preexecution.py" = ["F541"]
+"scripts/bind_a40_overlay_current_source.py" = ["E702"]
+"scripts/commit_a72r2_current_state.py" = ["F841"]
+"scripts/finalize_a73_rwth_cell_cluster_bootstrap.py" = ["F401"]
+"scripts/mark_nasa_a43r1_running.py" = ["F541"]
+"scripts/normalize_farasis_a39_a40_current_source.py" = ["E702"]
+"scripts/refresh_source_pointer_after_a40_field_fix.py" = ["E702"]
+"scripts/simulate_source_transport_estimands_v2.py" = ["F401"]
+"scripts/start_farasis_a40_construct_state.py" = ["E702"]
+"scripts/transition_farasis_a37r2_structure_complete.py" = ["E702", "F541"]
+"scripts/transition_farasis_a38_pilot_complete.py" = ["E701", "E702", "F541"]
+"scripts/transition_farasis_a39_coordinate_complete.py" = ["E702"]
+"scripts/transition_farasis_a40_construct_complete.py" = ["E702"]
+"scripts/transition_isu_a2r1_complete.py" = ["E702"]
+"scripts/transition_isu_a2r1_running.py" = ["E702"]
+"scripts/transition_isu_a35r1_a1_failed.py" = ["E702"]
+"scripts/transition_isu_a35r1_current_state.py" = ["E702"]
+"scripts/transition_matr_a1_reference_inconsistent.py" = ["E702"]
+"scripts/transition_matr_a2_complete.py" = ["E702"]
+"scripts/transition_matr_a2_running.py" = ["E702"]
+"src/lifetwin/data/isu_p100_recertification_a35r1_a2_candidate.py" = ["F401", "F405"]
+"src/lifetwin/data/matr_p100_recertification_a35r1_nominal_a2_candidate.py" = ["F401"]
+"src/lifetwin/data/nasa_ames_aging_qualification_v2.py" = ["F401"]
+"src/lifetwin/experiments/farasis_a40_construct_lock.py" = ["E702"]
+"src/lifetwin/experiments/farasis_a40_construct_runner.py" = ["E702"]
+"src/lifetwin/experiments/isu_a2r1_source_lock.py" = ["E702"]
+"src/lifetwin/experiments/isu_a35r1_a2_source_lock.py" = ["E702", "F401"]
+"src/lifetwin/experiments/isu_p100_recertification_a35r1_a2_candidate_run.py" = ["E702", "F841"]
+"src/lifetwin/experiments/isu_p100_recertification_a35r1_candidate_run.py" = ["F841"]
+"src/lifetwin/experiments/matr_a35r1_nominal_a2_source_lock.py" = ["E702"]
+"src/lifetwin/experiments/matr_p100_recertification_a35r1_nominal_a2_candidate_run.py" = ["E702"]
+"tests/test_q1_protocol_v2_a4.py" = ["F401"]

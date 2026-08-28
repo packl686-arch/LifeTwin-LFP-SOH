@@ -18,6 +18,16 @@ tmp/
 .pytest-v014-*/
 pytest-cache-files-*/
 
+# Root-level test/build scratch produced by the research audit workflow.  Keep
+# these patterns narrow: scientific *.inprogress-* directories are deliberately
+# not ignored because they are part of the execution ledger.
+.tmp_pytest_*/
+.pytest_*/
+.review_tmp_*/
+.tmp_submission_builder_*/
+.tmp_v*_supervisor_review/
+.tmp_uv_cache_*/
+
 # Raw or large datasets are never committed. The allowlisted interim table is a
 # normalized derivative of the CC BY 4.0 Naumann calendar-aging dataset. The
 # separately documented 2.7 KB Geisbauer CSV under data/external is also CC BY 4.0.
@@ -26,6 +36,12 @@ data/processed/
 data/interim/*
 !data/interim/README.md
 !data/interim/naumann_calendar_observations.csv
+
+# Hyphenated variants of the same research-audit scratch (older runs used
+# `.tmp-pytest-*`), Codex session scratch, and Office document lock files.
+.tmp-pytest-*/
+.codex_tmp/
+~$*
 
 # Local editor and OS files
 .idea/
