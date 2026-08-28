@@ -1,0 +1,3 @@
+source_family_id,field,old_value,new_value,role_change,source_gate_change,reason
+NASA_AMES_18650,numeric_outcomes_seen_before_freeze,false,partial_four_cell_third_party_csv_outcomes_and_post_outcome_diagnostics_seen,false,false,"Four B0005/B0006/B0007/B0018 CSV trajectories and post-outcome V3 diagnostics predate V2; the larger 34+28 MAT numeric set remained unopened at amendment time"
+

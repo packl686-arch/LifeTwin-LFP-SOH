@@ -1,0 +1,14 @@
+{
+  "pointer_id": "FORMAL_ROBUSTNESS_REPLAY_FAILURE_CURRENT_POINTER",
+  "current_failure_interpretation": {
+    "json_path": "research/early_cycle_shift/reproducibility/FORMAL_ROBUSTNESS_REPLAY_FAILURE_R2_20260826.json",
+    "json_sha256": "0237597bd61611905bb2efbc6de08bbad0733f1aa05af161ed54f1bb79d071fb",
+    "markdown_path": "research/early_cycle_shift/reproducibility/FORMAL_ROBUSTNESS_REPLAY_FAILURE_R2_20260826.md",
+    "markdown_sha256": "65eec1450de0b1a668ddf73cfe7c098080d5689881716e10e30caf1f222499e2"
+  },
+  "historical_formal_result": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1",
+  "terminal_status": "failed_closed_reproduction",
+  "scientific_result": false,
+  "sealed_holdout_opened": false,
+  "interpretation": "The pointer resolves only to the append-only failed replay receipt; the 2026-08-23 formal robustness payload remains immutable historical evidence."
+}

@@ -1,0 +1,55 @@
+{
+  "details": {
+    "computation_status": "failed_closed",
+    "current_state_unchanged": true,
+    "scientific_evidence_increment": 0,
+    "tongji_prefix_accessed": false,
+    "tongji_truth_accessed": false
+  },
+  "event": "FAILED",
+  "finalized_at_local": "2026-08-27T20:04:24.937314+08:00",
+  "finalized_at_utc": "2026-08-27T12:04:24.937314Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 1,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "aa08a3f5e63afa90044f64a666a2e5fc6a3a6cb1049a878a57e22335d5c4ca29",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a61_interval_pairwise_lodo_a1.reservation",
+    "reservation_id": "30c4670dc17f42d2ac4f86048525a3b3",
+    "run_started": {
+      "argv": [
+        "scripts/run_a61_interval_pairwise_lodo.py"
+      ],
+      "command": "scripts/run_a61_interval_pairwise_lodo.py",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a61_interval_pairwise_lodo_a1",
+      "implementation_sha256": "407b7992f882f5def9371d23ac7329f8c3d7880f018fda872641d3c53885a171",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a61_interval_pairwise_lodo_a1.inprogress-30c4670dc17f42d2ac4f86048525a3b3",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 52024,
+      "protocol_sha256": "fcbba4bd989738bcadd3cd5562b9bf095a0d5519946c5df14d540b2040d4f2dc",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a61_interval_pairwise_lodo_a1.reservation",
+      "reservation_id": "30c4670dc17f42d2ac4f86048525a3b3",
+      "run_basename": "a61_interval_pairwise_lodo_a1",
+      "run_id": "A61_INTERVAL_PAIRWISE_LODO_A1_20260827",
+      "schema_version": 1,
+      "started_at_local": "2026-08-27T20:04:24.677441+08:00",
+      "started_at_utc": "2026-08-27T12:04:24.677441Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a61_stderr.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a61_stdout.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a61_interval_pairwise_lodo_a1.reservation\\RUN_STARTED.json",
+    "sha256": "5a7c615d5a695d3a76213d4f9b4fb2cc3e5edf3cb214bba2c7dab10d3ad4c5c7"
+  },
+  "reservation_id": "30c4670dc17f42d2ac4f86048525a3b3",
+  "reservation_integrity_verified": true,
+  "run_basename": "a61_interval_pairwise_lodo_a1",
+  "run_id": "A61_INTERVAL_PAIRWISE_LODO_A1_20260827",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

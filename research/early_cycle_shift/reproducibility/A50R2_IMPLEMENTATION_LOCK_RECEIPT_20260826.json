@@ -1,0 +1,30 @@
+{
+  "receipt_id": "A50R2_IMPLEMENTATION_LOCK_RECEIPT_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A50R2_STANFORD_CAPACITY_ONLY_20260826",
+  "protocol_sha256": "c245ff0f10aa9a4f2dbeb754b3b6f72913156daf0bb39df26fb76f212b3e161e",
+  "run_id": "STANFORD_NUMERIC_CAPACITY_ONLY_V2_1_A50R2_A1",
+  "implementation_sha256": {
+    "scripts/audit_stanford_numeric_interval_a50r2.py": "f0100e071c5adef85aecf9a99d7cb545069c23b2df58e85c49e053dcf1ac3ed0",
+    "src/lifetwin/data/stanford_numeric_interval_a50r2.py": "2ee96636c23aee5cda33a44dd2be2357f036521a5edb196ba364bd51cd85d3c2",
+    "tests/test_stanford_numeric_interval_a50r2.py": "e5bac8cc8c72d8d851570c20ee555ccbcf8c2179a2f6f3560d9af5e89ad84e91",
+    "uv.lock": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+  },
+  "static_prerequisite": {
+    "A26_manifest_sha256": "40429eb7cb4097b5ab1a0018dcaabc02b04db9463b55007e2f4222c7d62d69c4",
+    "A26_audit_sha256": "f55de41202cf0c14330ec89febd40075b42989673e718009f78441cdf78ac066",
+    "A26_complete_sha256": "9f56a595745f715f390b8322b327a2b8466eb4d970d652b772cb1be45b13c3a4"
+  },
+  "test_evidence": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q --basetemp .tmp_pytest_a50r2_unit tests/test_stanford_numeric_interval_a50r2.py",
+    "result": "5 passed",
+    "tests_equal_scientific_support": false
+  },
+  "execution": {
+    "execution_authorized": true,
+    "numeric_execution_started": false,
+    "current_pointer_updated": false,
+    "training_or_model_selection": false,
+    "holdout_or_Tongji_access": false,
+    "source_or_model_ready_increment": 0
+  }
+}

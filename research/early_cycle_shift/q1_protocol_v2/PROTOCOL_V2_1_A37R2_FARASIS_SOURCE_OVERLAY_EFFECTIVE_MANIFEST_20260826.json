@@ -1,0 +1,19 @@
+{
+  "effective_at": "2026-08-26T02:10:09.238869+08:00",
+  "effective_overlay_id": "LIFETWIN_Q1_V2_1_A37R2_FARASIS_SOURCE_OVERLAY_20260826",
+  "global_current_protocol_unchanged": true,
+  "numeric_access_boundary": {
+    "endpoint_qualification_allowed": false,
+    "row_values_allowed": false,
+    "support_or_model_count_increment": 0,
+    "training_authorized": false
+  },
+  "parent_failure_path": "research/early_cycle_shift/q1_v2_outputs/farasis37r1a1/FAILED.json",
+  "parent_failure_sha256": "040fac72055e5551c563da54b7dae2e6eaa9b62f9f543319845d173e5aed9030",
+  "parent_protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A37R2_FARASIS_FILENAME_CONTRACT_20260826.json",
+  "parent_protocol_sha256": "f27f0a369c833bb05099cb63c6e8869544d392056597a10507bf5b0a227bae88",
+  "schema_version": "lifetwin.q1_protocol_v2_1.a37r2_farasis_source_overlay_effective_manifest.v0.1",
+  "scientific_evidence_increased_by_activation": false,
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "status": "effective_source_specific_development_overlay_no_training_no_model_ready_increment"
+}

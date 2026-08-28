@@ -1,0 +1,19 @@
+{
+  "amendment_a11_bundle_sha256": "14ebbe0d2dff082a563c79b6be7d985b1c86617fd46e7163ae1b10f728fd6450",
+  "assertions": {
+    "A10_failed_run_preserved": true,
+    "ZIP64_parser_rule_frozen_before_implementation": true,
+    "holdout_scoring_authorized": false,
+    "member_access_authorized": false,
+    "post_failure_timing_disclosed": true,
+    "training_authorized": false
+  },
+  "decision": "implement_and_hash_lock_ZIP64_sentinel_correction_before_new_container_run_all_scientific_actions_no_go",
+  "effective_protocol_chain_sha256": "af8cbe0de26200651fd2a448ae586572fe7f739acae76be172594e5f37b91c20",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A11_RWTH_ZIP64_FORWARD_CORRECTION_20260824.json": "a55e418af7553078ba9cc86c7b7813c8af0e80cb60291cc5abb0ef85ab9b5ec3",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A11_RWTH_ZIP64_FORWARD_CORRECTION_20260824.md": "a80848ad715150888d9213d699bf25c6e53b5dc453732cce931fe629bb9c2dad"
+  },
+  "parent_effective_protocol_chain_sha256": "317d8d55bf0b1be3383f0af69e4e3b84a11b9c89bc49df3166705c73aefb6f90",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A11_20260824"
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "lifetwin.snl_header_probe.v0.1",
+  "snapshot_id": "SNL_PREGER_LFP_LOCAL_30PAIRS_60CSV_20260823",
+  "campaign_id": "SNL_PREGER_MULTI_CHEM_2020",
+  "source_family_id": "SNL_COMMERCIAL_18650",
+  "physical_cell_count": 30,
+  "file_count": 60,
+  "header_variants": [
+    {
+      "file_kind": "cycle_data",
+      "columns": [
+        "Cycle_Index",
+        "Start_Time",
+        "End_Time",
+        "Test_Time (s)",
+        "Min_Current (A)",
+        "Max_Current (A)",
+        "Min_Voltage (V)",
+        "Max_Voltage (V)",
+        "Charge_Capacity (Ah)",
+        "Discharge_Capacity (Ah)",
+        "Charge_Energy (Wh)",
+        "Discharge_Energy (Wh)"
+      ],
+      "file_count": 30
+    },
+    {
+      "file_kind": "timeseries",
+      "columns": [
+        "Date_Time",
+        "Test_Time (s)",
+        "Cycle_Index",
+        "Current (A)",
+        "Voltage (V)",
+        "Charge_Capacity (Ah)",
+        "Discharge_Capacity (Ah)",
+        "Charge_Energy (Wh)",
+        "Discharge_Energy (Wh)",
+        "Environment_Temperature (C)",
+        "Cell_Temperature (C)"
+      ],
+      "file_count": 30
+    }
+  ],
+  "assertions": {
+    "snapshot_verified_before_header_probe": true,
+    "only_first_csv_record_returned": true,
+    "csv_data_row_parse_count": 0,
+    "numeric_value_parse_count": 0,
+    "individual_outcomes_materialized": false,
+    "confirmation_eligible": false,
+    "training_authorized": false
+  },
+  "probe_content_sha256": "bbf2cb681f5c30a0cc84ee9e0538d87cf182d0f55133c093d81c6706634ac86d"
+}

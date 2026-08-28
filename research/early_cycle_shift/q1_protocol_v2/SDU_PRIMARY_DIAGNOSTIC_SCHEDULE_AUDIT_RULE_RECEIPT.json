@@ -1,0 +1,24 @@
+{
+  "assertions": {
+    "A8_preserved": true,
+    "A9_not_created": true,
+    "aggregate_only": true,
+    "holdout_scoring_authorized": false,
+    "official_scope_guarded": true,
+    "post_result_timing_disclosed": true,
+    "training_authorized": false
+  },
+  "decision": "one_aggregate_schedule_audit_may_run_no_A8_or_A9_endpoint_change",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/SDU_OFFICIAL_MEASUREMENT_EVIDENCE_SNAPSHOT_20260824.json": "6181a90c9a483cb314ed90b3db7f8709cd0a0309acd2d7f37d2d6c6b6548a495",
+    "research/early_cycle_shift/q1_protocol_v2/SDU_OFFICIAL_MEASUREMENT_EVIDENCE_SNAPSHOT_20260824.md": "f7724b227803e0093502efe758ed0254aa58bf0dd99d4e7180316319306861be",
+    "research/early_cycle_shift/q1_protocol_v2/SDU_PRIMARY_DIAGNOSTIC_SCHEDULE_AUDIT_RULE_20260824.json": "d7ddc3e6a1bf5df33f197c1778f63828371147037ca9a4436a66b749ae34bcaa",
+    "research/early_cycle_shift/q1_protocol_v2/SDU_PRIMARY_DIAGNOSTIC_SCHEDULE_AUDIT_RULE_20260824.md": "6e1dad8173d1308b601fde0b5307ed3794fb6aa8e8f89108ea6a696faa10106c",
+    "scripts/audit_sdu_primary_diagnostic_schedule.py": "bfca42fab6def010d1bb3318ca1317358de6425a39e0eaf975bf781bfd4d6886",
+    "src/lifetwin/data/sdu_primary_diagnostic_schedule_audit.py": "e49917f8640b22b0a7ef948f22381d8b92b8864bfac99b056707417533ae254c",
+    "tests/test_sdu_primary_diagnostic_schedule_audit.py": "10159b58f555c04cd727c003806f9fced34865c023ff8007ef325522be772b4b"
+  },
+  "rule_bundle_sha256": "df6abfbcf463a74f48d50b1a6591073a0a8d16e25b4f945f4bead031c8278440",
+  "rule_id": "SDU_PRIMARY_DIAGNOSTIC_SCHEDULE_AUDIT_RULE_20260824",
+  "run_id": "SDU_PRIMARY_DIAGNOSTIC_SCHEDULE_AUDIT_20260824"
+}

@@ -1,0 +1,21 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T17:45:45.815379+08:00",
+  "finalized_at_utc": "2026-08-27T09:45:45.815379Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "layout_inventory_aggregate.json",
+      "sha256": "1bf1d9807b1005364be3b83eb70dd5889773f3818c45002cbb294354ea1bb4ec",
+      "size_bytes": 11782
+    }
+  ],
+  "payload_file_count": 1,
+  "payload_total_size_bytes": 11782,
+  "relative_path_encoding": "posix",
+  "reservation_id": "dce89f8994f54a58a1b035574e3cb100",
+  "run_basename": "farasis_a56r3_rpt_layout_inventory_a1",
+  "run_id": "FARASIS_A56R3_RPT_LAYOUT_INVENTORY_A1_20260827",
+  "schema_version": 1
+}

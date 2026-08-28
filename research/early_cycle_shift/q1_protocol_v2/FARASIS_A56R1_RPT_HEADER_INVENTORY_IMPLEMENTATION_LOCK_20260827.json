@@ -1,0 +1,57 @@
+{
+  "bound_files": [
+    {
+      "key": "protocol",
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A56R1_FARASIS_RPT_HEADER_INVENTORY_20260827.json",
+      "sha256": "49bd294a46da5cb1188a656f66dd7425883ce6c744c535b49ad2d05960ac7e9c",
+      "size_bytes": 2192
+    },
+    {
+      "key": "data_module",
+      "path": "src/lifetwin/data/farasis_rpt_header_a56r1.py",
+      "sha256": "892b7b2a491302373f12afe5462ea279664597dca08b457175d9978e129d6609",
+      "size_bytes": 4579
+    },
+    {
+      "key": "runner",
+      "path": "scripts/audit_farasis_rpt_header_a56r1.py",
+      "sha256": "d2784c9aad9c0d59b4c12f8e361755fd5234af2805c24ecffbb4f18a4c220c30",
+      "size_bytes": 4339
+    },
+    {
+      "key": "freezer",
+      "path": "scripts/freeze_farasis_a56r1_header_implementation.py",
+      "sha256": "984a3410f82655b5c0f1c9ebca802ef6ea4045a7751efbecbb94048a6ca72091",
+      "size_bytes": 3495
+    },
+    {
+      "key": "test",
+      "path": "tests/test_farasis_rpt_header_a56r1.py",
+      "sha256": "d5b5f708e3bd421b80b7a9eb65f1dc15f65ef2481d119e2db56040eedd6d2c39",
+      "size_bytes": 1905
+    },
+    {
+      "key": "environment",
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    {
+      "key": "archive",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "size_bytes": 1728551
+    }
+  ],
+  "engineering_verification": {
+    "targeted_tests_passed": 2,
+    "tests_are_scientific_evidence": false,
+    "verification_time": "2026-08-27T17:38:58.2115795+08:00"
+  },
+  "implementation_bundle_sha256": "5094644d6fbe4c9892059676ef65f13c26f8788d69e3d88a721e7da2b126ffa9",
+  "protocol_sha256": "49bd294a46da5cb1188a656f66dd7425883ce6c744c535b49ad2d05960ac7e9c",
+  "run_basename": "farasis_a56r1_rpt_header_inventory_a1",
+  "run_id": "FARASIS_A56R1_RPT_HEADER_INVENTORY_A1_20260827",
+  "schema_version": "lifetwin.farasis_a56r1.header_inventory.lock.v1",
+  "status": "locked_pre_header_access"
+}

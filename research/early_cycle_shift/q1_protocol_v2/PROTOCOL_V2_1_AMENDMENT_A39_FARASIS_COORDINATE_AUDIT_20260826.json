@@ -1,0 +1,59 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a39_farasis_coordinate_audit.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A39_FARASIS_COORDINATE_AUDIT_20260826",
+  "status": "candidate_only_pre_coordinate_audit",
+  "amendment_timing": "post_result_forward_amendment_after_A38_semantics_pilot",
+  "parent_protocol": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A38_FARASIS_RAW_SEMANTICS_PILOT_20260826.json",
+  "parent_run_id": "FARASIS_A38_RAW_SEMANTICS_PILOT_V2_1_A1",
+  "parent_result_seen": true,
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "source_role": "development_only_candidate_cannot_be_holdout",
+  "selection_rule": {
+    "representatives": "reuse the eight lexicographically first member paths selected by A38, one per cell_type",
+    "representative_count": 8,
+    "selection_uses_outcome_or_lifetime": false,
+    "selection_uses_coordinate_values": false
+  },
+  "allowed_row_access": {
+    "archive": "raw_data.zip direct Parquet members",
+    "columns": [
+      "current (A)",
+      "voltage (V)",
+      "step_no",
+      "rpt",
+      "soc",
+      "time_stamp",
+      "temp",
+      "net_thrgh_ah",
+      "del_time"
+    ],
+    "row_scope": "all rows of the same eight A38 representatives only",
+    "number_relationship_xlsx_allowed": false,
+    "imported_cycle_life_or_efc_labels_allowed": false
+  },
+  "frozen_coordinate_audit": {
+    "candidate_coordinates": ["net_thrgh_ah", "step_no", "time_stamp"],
+    "ordering": "report two independent views: raw Parquet scan order for acquisition-order reversals, and a stable diagnostic sort by time_stamp then step_no then raw row number for duplicates/gaps; neither is declared physical cycle order",
+    "coordinate_policy": "report finite/nonfinite, missingness, range, distinctness, duplicate and monotonicity diagnostics in both raw-order and stable-sorted views",
+    "noninterpolation": true,
+    "p100_or_l80_decision": false,
+    "physical_cycle_equivalence_claim": false,
+    "qualification_requires_new_protocol": true
+  },
+  "outputs_allowed": {
+    "aggregate_schema_and_coordinate_diagnostics": true,
+    "individual_rows_or_raw_values": false,
+    "endpoint_events_or_l80": false,
+    "reference_capacity_or_risk_set": false,
+    "support_or_model_count_increment": 0,
+    "training_authorized": false
+  },
+  "stop_rules": {
+    "missing_or_nonfinite_coordinate": "diagnostic_blocked",
+    "coordinate_decrease_or_time_reversal": "diagnostic_blocked",
+    "unknown_member_or_schema": "fail_closed",
+    "result_driven_rule_relaxation": "forbidden"
+  },
+  "scientific_boundary": "A39 can describe whether the selected raw representatives expose an auditable noninterpolated coordinate; it cannot establish p100 eligibility, L80 comparability, support qualification, model readiness, or general Farasis validity.",
+  "scientific_evidence_increased_by_candidate_creation": false
+}

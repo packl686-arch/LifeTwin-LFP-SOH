@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-26T02:10:32.168855+08:00",
+  "finalized_at_utc": "2026-08-25T18:10:32.168855Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "fee2def690b54417a19dd886fa88c877",
+  "reservation_sha256": "b10ed9f4e19c95c0f78674ffede839d83f23c10546b1f0d63b92f92dbaf92340",
+  "run_basename": "farasis37r2a1",
+  "run_id": "FARASIS_A37R2_STRUCTURE_AUDIT_V2_1_A1",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

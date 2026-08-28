@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T17:45:45.808595+08:00",
+  "finalized_at_utc": "2026-08-27T09:45:45.808595Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "dce89f8994f54a58a1b035574e3cb100",
+  "reservation_sha256": "54f61bb040758325c68c8beef2ca52d91e159a82bbd281cb356d7d990684d4c8",
+  "run_basename": "farasis_a56r3_rpt_layout_inventory_a1",
+  "run_id": "FARASIS_A56R3_RPT_LAYOUT_INVENTORY_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

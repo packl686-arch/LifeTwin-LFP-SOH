@@ -1,0 +1,21 @@
+{
+  "amendment_a18_bundle_sha256": "1d1be453322788d2024946c8739cc00592443f23be7126b9de0a983b98875be0",
+  "assertions": {
+    "Stanford_family_count": 1,
+    "exact_landing_URL_only": true,
+    "link_follow_authorized": false,
+    "outer_unit_is_source_family": true,
+    "payload_or_numeric_access_authorized": false,
+    "source_count_increment": 0,
+    "third_party_split_provenance_only": true,
+    "training_authorized": false
+  },
+  "decision": "split_firewall_effective_and_exact_first_party_landing_discovery_may_run_once",
+  "effective_protocol_chain_sha256": "66ffc0df45f8934306bf9ac4926bac16cd78779b62544830bacf85754d4570d8",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A18_STANFORD_SPLIT_FIREWALL_AND_FIRST_PARTY_DISCOVERY_20260824.json": "54cd21c462d523cdd42285ca6167735f18d78640916bdb5779c18e64b9f6e3ee",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A18_STANFORD_SPLIT_FIREWALL_AND_FIRST_PARTY_DISCOVERY_20260824.md": "961a72af1746f6aaa5d209692c32fb4d473735447125f445e6d9623f9e3776a7"
+  },
+  "parent_effective_protocol_chain_sha256": "d9663c1eda7c139d63b59b6a2f0e9a9c19c126e6a7a7bb66e428cc2942488d97",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A18_20260824"
+}

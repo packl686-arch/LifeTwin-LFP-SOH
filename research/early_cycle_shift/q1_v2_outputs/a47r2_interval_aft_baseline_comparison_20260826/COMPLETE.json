@@ -1,0 +1,12 @@
+{
+  "schema_version": "lifetwin.a47r2.complete.v0.1",
+  "run_id": "A47R2_INTERVAL_AFT_BASELINE_COMPARISON_20260826",
+  "terminal_status": "completed_source_within_family_row_level_oof_diagnostic",
+  "aggregate_sha256": "15e27188e793f4711f307321ba645f770f1aafe9edeb9ab0815a5a6f3c0b6627",
+  "payload_manifest_sha256": "f24623955553c7b9a40020efe92554f68497d90f5ce9569bed485e08c2802d57",
+  "scientific_evidence_increment": 0,
+  "source_gate_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "tongji_accessed": false
+}

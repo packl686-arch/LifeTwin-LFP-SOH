@@ -1,0 +1,18 @@
+{
+  "A74_result_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+  "RWTH_log_loss_and_Brier_disadvantages_present": true,
+  "backup_journal": "Energy and AI",
+  "central_claim_locked": true,
+  "claim_lock_path": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/q1_protocol_v2/LIFETWIN_CORRECTION4_MANUSCRIPT_CLAIM_LOCK_A74R1_20260828.json",
+  "claim_lock_sha256": "b8bae0a33d617318ad40ca651c6ec18b46940d04aa4fc53d8458cbdde8fc1d81",
+  "direct_pos5_fair_baseline_present": true,
+  "full_manuscript_writing_started": false,
+  "model_superiority_claim_present": false,
+  "primary_journal": "Journal of Energy Storage",
+  "schema_version": "lifetwin.correction4.manuscript_skeleton_validation.v1",
+  "skeleton_path": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/manuscript/LIFETWIN_JES_SUBMISSION_SKELETON_A74R1_20260828.md",
+  "skeleton_sha256": "6c781bb0346aaeb1b8e874a82b2d3938ed4be574628325f0b58450805d988825",
+  "source_reversal_table_complete": true,
+  "validated_at_utc": "2026-08-28T05:52:55.652978+00:00",
+  "validation_status": "passed"
+}

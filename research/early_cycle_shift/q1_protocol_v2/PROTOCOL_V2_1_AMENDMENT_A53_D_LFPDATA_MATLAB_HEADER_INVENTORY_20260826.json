@@ -1,0 +1,35 @@
+{
+  "protocol_id": "LIFETWIN_Q1_V2_1_A53_D_LFPDATA_MATLAB_HEADER_INVENTORY_20260826",
+  "run_id": "A53_D_LFPDATA_MATLAB_HEADER_INVENTORY_A1_20260826",
+  "parent_run_id": "A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_A1_20260826",
+  "supersedes": null,
+  "status": "preexecution_metadata_only",
+  "role": "candidate_screening_not_scientific_qualification",
+  "scope": "D:/LFPData MATLAB v7.3 or scipy-unsupported candidates; MATLAB whos-file headers only",
+  "matlab_executable": "D:/LeStoreDownload/bin/matlab.exe",
+  "matlab_executable_sha256": "dd43c89ee7f2cb8515d4265624cccaadb9663b0c94e6e9dc432fd86f2ad05996",
+  "per_file_timeout_seconds": 120,
+  "candidates": [
+    {"path": "D:/LFPData/2018-02-20_batchdata_updated_struct_errorcorrect.mat", "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845"},
+    {"path": "D:/LFPData/2018-04-03_varcharge_batchdata_updated_struct_errorcorrect.mat", "sha256": "348626d881c273847405f6cf87de4f3a998f181322d8aae2b62c3c38f0d76995"}
+  ],
+  "allowed_reads": ["candidate byte identity", "MATLAB whos-file header metadata", "variable name, shape, class and byte metadata"],
+  "forbidden_reads": ["MATLAB array values", "cell identities", "capacity/lifetime/L80/censoring outcomes", "labels or model features"],
+  "error_policy": "MATLAB nonzero exit, timeout or OS failure is recorded per file as failed_header_read; no values are read",
+  "outputs": {
+    "aggregate_structure_json_only": true,
+    "individual_rows_exported": false,
+    "payload_values_read": false,
+    "source_family_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false,
+    "scientific_evidence_increment": 0
+  },
+  "implementation_binding": {
+    "runner_path": "src/lifetwin/experiments/matlab_mat_header_inventory_a53.py",
+    "runner_sha256": "659533c77b35bf12d5148a51af7d0475df07149552c9c7187b4f85d507c850e4",
+    "test_path": "tests/test_matlab_mat_header_inventory_a53.py",
+    "test_sha256": "8b43e69a64a42cba5af75f5c1ce9688799a6867161793311e8dc82778a9fab9d"
+  }
+}

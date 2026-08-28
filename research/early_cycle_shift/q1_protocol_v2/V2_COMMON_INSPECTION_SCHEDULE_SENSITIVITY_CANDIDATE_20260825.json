@@ -1,0 +1,50 @@
+{
+  "schema_version": "lifetwin.v2.common_inspection_schedule_sensitivity_candidate.v0.1",
+  "candidate_id": "LIFETWIN_V2_COMMON_INSPECTION_SCHEDULE_SENSITIVITY_20260825",
+  "created_at": "2026-08-25T02:33:12+08:00",
+  "status": "candidate_locked_before_A35R1_source_recertification_results_not_effective",
+  "classification": "pre_result_observation_process_sensitivity_contract_not_primary_endpoint_model_or_scientific_result",
+  "timing_and_access_boundary": {
+    "Michigan_MATR_or_ISU_A35R1_result_seen_before_freeze": false,
+    "development_or_holdout_endpoint_rows_read_by_candidate": false,
+    "holdout_input_truth_or_score_accessed": false,
+    "training_or_model_selection_authorized": false
+  },
+  "common_schedule_contract": {
+    "time_origin": "remaining_observation_coordinate_after_p100",
+    "coordinate_support_minimum": 1,
+    "coordinate_support_maximum": 10000,
+    "window_width": 50,
+    "frozen_offsets": [0, 25],
+    "selection_within_each_window": "last_recorded_eligible_inspection_by_coordinate_only",
+    "capacity_or_threshold_value_used_to_choose_retained_row": false,
+    "interpolation_extrapolation_smoothing_or_backward_fill": false,
+    "missing_window_action": "record_missing_visit_without_imputation",
+    "coordinate_above_support_action": "sensitivity_fail_closed_not_primary_result_failure"
+  },
+  "entry_and_endpoint_rederivation": {
+    "endpoint_variant_rederived_on_each_retained_schedule": true,
+    "p100_landmark_risk_set_rederived": true,
+    "sparse_right_confirmation_entry_rederived": true,
+    "delayed_entry_conditioning_retained": true,
+    "interval_event_likelihood": "(S(L)-S(R))/S(E)",
+    "right_censor_likelihood": "S(C)/S(E)",
+    "post_p100_schedule_information_used_as_prefix_feature": false
+  },
+  "inspection_process_claim_boundary": {
+    "planned_schedule_provenance_established_by_this_candidate": false,
+    "missing_planned_visit_vs_early_termination_identified_by_this_candidate": false,
+    "common_schedule_sensitivity_proves_CAR": false,
+    "stable_direction_required_before_general_cross_source_claim": true,
+    "unstable_or_infeasible_action": "retain_measurement_schedule_specific_interpretation_and_model_ready_zero",
+    "support_pass_equals_measurement_comparability": false
+  },
+  "current_evidence_boundary": {
+    "source_support_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_increment": 0,
+    "scientific_evidence_increased": false,
+    "JCR_Q1_readiness_reached": false
+  }
+}

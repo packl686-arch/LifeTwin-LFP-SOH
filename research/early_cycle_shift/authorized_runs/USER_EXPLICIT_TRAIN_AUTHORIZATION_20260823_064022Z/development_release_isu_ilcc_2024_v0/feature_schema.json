@@ -1,0 +1,25 @@
+{
+  "schema_version": "lifetwin-isu-ilcc-development-features-v0.1",
+  "capacity_unit": "Ah",
+  "soh_definition": "cycling discharge capacity / 0.25 Ah",
+  "source_boundary": "selected raw cycling and RPT JSON fields",
+  "outcome_fields_present": false,
+  "columns": [
+    "source_family_id",
+    "campaign_id",
+    "snapshot_id",
+    "physical_cell_id",
+    "cycle_index",
+    "prefix_p",
+    "discharge_capacity_ah",
+    "charge_capacity_ah",
+    "discharge_start",
+    "discharge_stop",
+    "q_ref_ah",
+    "q_ref_rule_id",
+    "soh_discharge",
+    "capacity_rule_id",
+    "cycle_index_rule_id",
+    "upstream_snapshot_id"
+  ]
+}

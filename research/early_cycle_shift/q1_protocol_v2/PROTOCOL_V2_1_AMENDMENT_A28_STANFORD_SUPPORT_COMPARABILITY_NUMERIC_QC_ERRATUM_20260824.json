@@ -1,0 +1,229 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A28_STANFORD_SUPPORT_COMPARABILITY_NUMERIC_QC_ERRATUM_20260824",
+  "freeze_time": "2026-08-24T12:08:30+08:00",
+  "timing_class": "during_A26_execution_after_member70_progress_pre_A26_final_pre_A27_implementation_pre_any_Stanford_numeric_access",
+  "classification": "forward_pre_numeric_erratum_after_independent_protocol_review_superseding_A27_comparability_increment_reference_completeness_and_numeric_QC_gaps",
+  "parent_effective_protocol_chain_sha256": "f23d0c8b5e4b626aca1c9ee912e80288a5267397789a1f1e696d969e363fe74d",
+  "known_at_freeze": {
+    "A26_execution_running": true,
+    "A26_last_seen_completed_member_ordinal": 70,
+    "A26_expected_member_count": 181,
+    "A26_final_aggregate_seen": false,
+    "A26_completion_marker_seen": false,
+    "A27_protocol_effective": true,
+    "A27_implementation_lock_exists": false,
+    "A27_numeric_access_started": false,
+    "Stanford_numeric_values_or_endpoint_counts_seen": false,
+    "A27_support_pass_and_comparable_increment_conflict_identified": true,
+    "generic_p100_left_truncation_defect_identified": true,
+    "Michigan_primary80_read_only_pre_p100_crossing_count": 0,
+    "Michigan_primary80_read_only_denominator": 40,
+    "Michigan_hashed_variant_recertification_complete": false,
+    "MATR_hashed_variant_recertification_complete": false,
+    "ISU_hashed_variant_recertification_complete": false,
+    "current_A8_R2_support_qualified_development_count": 4,
+    "current_A8_R2_analysis_eligible_comparable_count": 3,
+    "current_A28_corrected_endpoint_model_ready_count": 0,
+    "effective_holdout_count": 0,
+    "V2_interval_model_or_strong_baseline_result_seen": false
+  },
+  "pre_numeric_public_evidence_lock": {
+    "BatteryLife_repository_commit": "3b17bb53202e10711deae0448c91f84144bb3dd9",
+    "data_structure_description": {
+      "path": "assets/Data_structure_description.md",
+      "sha256": "bca6f9e06da4140f2d23b4f706580f646c110662a6911018c807cd0bab37e770",
+      "relevant_scope": "field_units_and_optional_fields_only"
+    },
+    "capacity_recording_description": {
+      "path": "assets/Further_details_of_processed_charge_and_discharge_capacity_data.md",
+      "sha256": "e99e48d0d58e7a0967e0f31c8faf24aeb6cddba0b56aecf5421229859b9b73be",
+      "relevant_scope": "Stanford_Format2_charge_first_then_discharge_capacity_columns_start_zero_and_increase_positive"
+    },
+    "version11_update_description": {
+      "path": "assets/Version11_Update_Details.md",
+      "sha256": "3d451b98765d405475de3f2824e5fe6d2bca2bc8a436f82e547ab03ef0d261e1",
+      "relevant_scope": "v11_change_log_does_not_supply_a_Stanford_specific_physical_capacity_upper_bound"
+    },
+    "Stanford_first_party_landing_page": "https://data.matr.io/8/",
+    "first_party_landing_scope": "raw_formation_plus_BEEP_structured_aging_and_0p24_Ah_public_experiment_metadata_known_before_numeric_access",
+    "hard_capacity_upper_bound_proven_from_these_sources": false,
+    "documentation_warning_preserved": "processed_capacity_users_must_check_recording_standard_and_may_need_task_specific_preprocessing"
+  },
+  "A27_forward_corrections": {
+    "A27_analysis_eligible_comparable_development_count_increment_if_pass_is_superseded": true,
+    "A27_minimum_valid_reference_observations_5_is_superseded_for_primary": true,
+    "A27_other_numeric_endpoint_and_firewall_rules_remain_in_force_unless_explicitly_changed_here": true,
+    "A27_files_receipt_and_effective_manifest_remain_immutable": true,
+    "A27_was_not_executed": true
+  },
+  "support_vs_comparability_contract": {
+    "A28_support_pass_definition": "semantic_QC_and_coordinate_support_gates_pass_plus_primary_p100_at_risk_at_least_25_plus_primary_interval_events_at_least_25",
+    "support_qualified_provisional_development_increment_if_pass": 1,
+    "analysis_eligible_comparable_development_increment_under_A28": 0,
+    "support_pass_alone_establishes_common_cross_source_estimand": false,
+    "support_pass_alone_authorizes_pooled_or_LODO_modeling": false,
+    "Stanford_post_A28_role_if_support_passes": "numeric_and_endpoint_support_qualified_provisional_development_family_pending_measurement_construct_harmonization",
+    "measurement_construct_harmonization_required_before_comparable_increment": true,
+    "harmonization_dimensions": [
+      "capacity_measurement_type_and_inspection_cadence",
+      "canonical_coordinate_and_cycle_or_EFC_mapping",
+      "reference_capacity_and_threshold_construction",
+      "chemistry_and_cell_format",
+      "temperature",
+      "charge_and_discharge_rate",
+      "depth_of_discharge_and_SOC_window",
+      "throughput_or_energy_exposure",
+      "observation_and_censoring_mechanism",
+      "followup_and_interval_width_distribution"
+    ],
+    "acceptable_harmonization_outcomes": [
+      "common_observation_defined_estimand_with_documented_measurement_equivalence",
+      "source_specific_observation_model_with_hierarchical_estimand_and_source_family_equal_weighting",
+      "not_comparable_and_excluded_from_pooled_or_LODO_primary_analysis"
+    ],
+    "future_comparable_count_update_requires_new_pre_model_protocol": true,
+    "leave_one_measurement_class_and_leave_Stanford_out_required_if_future_comparable_gate_passes": true
+  },
+  "current_endpoint_recertification_contract": {
+    "historical_frozen_outputs_overwritten": false,
+    "historical_A5_A6_A7_endpoint_tables_current_model_ready": false,
+    "current_A8_R2_three_comparable_families_reclassified": "measurement_comparable_provisional_but_current_endpoint_tables_pending_A28_left_truncation_recertification",
+    "corrected_endpoint_model_ready_family_count_at_freeze": 0,
+    "sources_requiring_hashed_recertification": [
+      "Michigan",
+      "MATR",
+      "ISU-ILCC",
+      "Stanford"
+    ],
+    "variants_required_where_source_contract_supports_them": [
+      "primary80",
+      "persistence80",
+      "threshold79",
+      "threshold81",
+      "nominal_or_source_reference_sensitivity"
+    ],
+    "per_source_per_variant_flow_fields": [
+      "total_physical_cells",
+      "reference_complete",
+      "exact_p100_present",
+      "pre_p100_variant_event_excluded",
+      "p100_not_above_variant_threshold",
+      "no_post_p100_followup",
+      "at_risk",
+      "interval_event",
+      "right_censored"
+    ],
+    "flow_conservation_required": true,
+    "Michigan_zero_of_40_finding_requires_hashed_reproduction": true,
+    "new_model_input_manifest_may_reference_historical_uncorrected_endpoint_tables": false,
+    "direction_or_magnitude_of_recertification_change_may_select_endpoint_or_model": false
+  },
+  "numeric_QC_contract": {
+    "required_cycle_arrays": [
+      "current_in_A",
+      "voltage_in_V",
+      "charge_capacity_in_Ah",
+      "discharge_capacity_in_Ah",
+      "time_in_s"
+    ],
+    "all_required_arrays_exact_lists": true,
+    "minimum_samples_per_cycle_record": 2,
+    "all_required_arrays_equal_length_within_cycle": true,
+    "all_required_values_real_finite_non_boolean": true,
+    "time_in_s_non_decreasing_within_cycle": true,
+    "time_in_s_must_have_positive_span_within_cycle": true,
+    "time_decrease_zero_span_or_length_one_action": "semantic_QC_gate_blocked_no_endpoint_support_increment",
+    "charge_capacity_all_values_nonnegative": true,
+    "discharge_capacity_all_values_nonnegative": true,
+    "per_cycle_discharge_capacity_maximum_must_be_positive": true,
+    "negative_nonfinite_boolean_or_empty_capacity_action": "semantic_QC_gate_blocked_max_does_not_ignore_bad_value",
+    "per_cycle_capacity_definition": "maximum_of_all_validated_discharge_capacity_in_Ah_values_after_full_array_QC",
+    "stored_nominal_capacity_Ah": 0.24,
+    "stored_nominal_absolute_tolerance_Ah": 1e-12,
+    "capacity_unit": "Ah",
+    "source_backed_hard_physical_upper_bound_available": false,
+    "predeclared_max_capacity_over_nominal_ratio_bins": [
+      "[0,0.5)",
+      "[0.5,1.25]",
+      "(1.25,2.0]",
+      "(2.0,infinity)"
+    ],
+    "ratio_above_2_action": "unit_scale_alarm_and_measurement_semantic_gate_blocked_without_selective_cell_removal",
+    "ratio_between_1p25_and_2_action": "aggregate_flag_for_pre_model_construct_review_no_individual_or_outcome_export",
+    "unit_scale_alarm_may_be_cleared_from_same_run_after_result": false,
+    "cycle_number_type": "exact_non_boolean_integer",
+    "cycle_number_duplicate_decrease_and_forward_gap_counts_required": true,
+    "stored_cycle_number_used_to_sort_fill_renumber_or_interpolate": false,
+    "cycle_number_non_integer_action": "semantic_QC_gate_blocked",
+    "cycle_number_duplicate_or_decrease_action": "coordinate_semantics_gate_blocked_support_counts_diagnostic_only_comparable_increment_zero",
+    "optional_temperature_array_rule": "absent_or_null_or_exact_equal_length_finite_real_non_boolean_list",
+    "optional_internal_resistance_array_rule": "absent_or_null_or_exact_equal_length_finite_nonnegative_real_non_boolean_list"
+  },
+  "reference_window_contract": {
+    "primary_reference_required_positions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "primary_reference_valid_observations_required": 10,
+    "primary_reference_statistic": "median_of_all_10_validated_per_cycle_capacities",
+    "five_to_nine_valid_reference_observations_role": "predeclared_reference_incomplete_sensitivity_only",
+    "five_to_nine_reference_cells_count_toward_primary_support": false,
+    "fewer_than_five_reference_observations_role": "reference_failure",
+    "reference_window_missing_or_invalid_value_action": "exclude_from_primary_risk_set_with_explicit_conserved_reason_not_silent_imputation",
+    "reference_sensitivity_may_change_primary_model_selection": false
+  },
+  "algorithm_and_firewall_test_lock": {
+    "required_exact_endpoint_fixtures": [
+      "pre_p100_first_crossing_then_recovery",
+      "first_crossing_exactly_at_p100",
+      "first_crossing_at_p101",
+      "multi_coordinate_gap_interval_L_R",
+      "never_crossed_right_censor",
+      "single_crossing_then_recovery_vs_persistence_confirmed_crossing",
+      "independent_79_80_81_variant_risk_sets",
+      "nominal_reference_sensitivity"
+    ],
+    "required_QC_attack_fixtures": [
+      "array_length_one",
+      "time_decrease",
+      "time_zero_span",
+      "negative_capacity_anywhere_before_max",
+      "boolean_numeric_value",
+      "nonfinite_value",
+      "unit_magnification_ratio_above_2",
+      "cycle_number_non_integer",
+      "cycle_number_duplicate",
+      "cycle_number_decrease",
+      "five_of_ten_reference_only"
+    ],
+    "every_endpoint_fixture_must_assert": [
+      "risk_set_status",
+      "left_bound",
+      "right_bound",
+      "event_observed",
+      "right_censor_bound",
+      "exclusion_reason"
+    ],
+    "prefix_output_forbidden_fields": [
+      "followup_length",
+      "event_observed",
+      "left_bound",
+      "right_bound",
+      "right_censor_bound",
+      "endpoint_variant",
+      "future_capacity_summary"
+    ],
+    "prefix_endpoint_join_key": "protocol_salted_anonymous_cell_hash_only",
+    "raw_or_third_party_cell_identity_in_either_release": false,
+    "tests_passed_equal_scientific_gate_passed": false
+  },
+  "execution_and_authorization_boundary": {
+    "A26_atomic_pass_required_before_A28_implementation_lock": true,
+    "A27_run_id_may_be_executed": false,
+    "A28_requires_new_run_id": true,
+    "A28_numeric_execution_authorized_after_implementation_and_test_lock": true,
+    "training_authorized": false,
+    "pooled_or_LODO_modeling_authorized": false,
+    "RWTH_numeric_qualification_authorized": false,
+    "Tongji_individual_truth_or_scoring_authorized": false,
+    "holdout_prediction_commitment_authorized": false,
+    "holdout_scoring_authorized": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "amendment_a1_bundle_sha256": "01c2a689271290ef507e5b978448999257c88673881f8c1f4e9ed86425a56c02",
+  "amendment_a2_bundle_sha256": "ce861259d2840c32e364d84595135bf4b31a7320fa09276dde0ef95355ef705f",
+  "amendment_id": "LIFETWIN_Q1_V2_0_A2_20260823",
+  "assertions": {
+    "endpoint_and_gates_unchanged": true,
+    "imported_life_labels_forbidden": true,
+    "michigan_two_campaigns_one_family": true,
+    "nasa_failed_gate_preserved": true,
+    "new_source_outcomes_unopened": true,
+    "post_qualification_timing_disclosed": true,
+    "tongji_boundary_unchanged": true,
+    "training_still_no_go": true
+  },
+  "base_protocol_bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+  "decision": "a2_valid_new_source_qualification_may_continue_training_and_holdout_scoring_no_go",
+  "files": {
+    "PROTOCOL_V2_0_AMENDMENT_A2_20260823.json": "341737c63ca27557e298b26c6295a5ece33ad3eebffd7f4d85e2ccd3e532233f",
+    "PROTOCOL_V2_0_AMENDMENT_A2_SOURCE_EXPANSION_20260823.md": "36c788ec8c60c405ed2ebb6bd6fecdeeec4d4e6438922ff22e92dee96a5f22d0",
+    "SOURCE_ROLE_LOCK_V2_0A2_OVERLAY_20260823.csv": "cba945be4455e8cc8db260f17fd57bfeba31acdbce239b1e0f8899e81973212f"
+  }
+}

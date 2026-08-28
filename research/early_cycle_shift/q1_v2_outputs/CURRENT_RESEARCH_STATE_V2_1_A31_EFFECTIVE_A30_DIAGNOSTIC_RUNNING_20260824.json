@@ -1,0 +1,47 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a31.effective.a30.diagnostic_running",
+  "status_time": "2026-08-24T13:21:30+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A31_20260824",
+    "effective_protocol_chain_sha256": "101598b623e406e22f7cc72135f7fe7b674508796fdb8f26ab6b51aeb4a848dc",
+    "protocol_pointer_sha256": "b4fddd56b965d7285c127df04ea4efaee39442619da436e65bb8d9458ff59deb",
+    "receipt_sha256": "c806f0a20d7c3faccc6a55326df75489c6c711ed3a9be91e75ee3a6bb3f19a5c",
+    "effective_manifest_sha256": "7e9fb42e015b9629e1fa6fcaf0b045ea14fb3c6f0ca0dcebc3f8809b5b387674",
+    "implementation_status": "not_started",
+    "numeric_access_started_under_A31": false
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "execution_status": "completed_181_of_181",
+    "evidence_role": "completed_static_edge_path_schema_pass_only"
+  },
+  "in_flight_execution": {
+    "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+    "start_time": "2026-08-24T13:12:21+08:00",
+    "status": "running_to_natural_atomic_close_diagnostic_only",
+    "last_public_progress_ordinal_at_status_write": 20,
+    "expected_member_count": 181,
+    "intermediate_directory_is_scientific_result": false,
+    "final_aggregate_seen": false,
+    "completion_marker_seen": false,
+    "individual_identity_capacity_or_endpoint_exported_to_console": false,
+    "prefix_release_is_model_eligible": false
+  },
+  "scientific_source_gate": {
+    "historical_support_qualified_development_families": 4,
+    "historical_measurement_comparable_provisional_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "evidence_boundaries": {
+    "A30_intermediate_progress_or_completion_equal_scientific_support": false,
+    "A30_prefix_may_enter_training": false,
+    "A31_suffix_invariance_implementation_exists": false,
+    "Stanford_endpoint_support_or_measurement_comparability_evaluated": false,
+    "V2_interval_model_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

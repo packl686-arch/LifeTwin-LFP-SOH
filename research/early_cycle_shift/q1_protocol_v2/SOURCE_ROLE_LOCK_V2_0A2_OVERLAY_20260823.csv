@@ -1,0 +1,5 @@
+source_family_id,campaign_ids,role,counts_toward_primary_gate_now,numeric_outcomes_opened_before_a2,requires_joint_family_holdout,imported_life_labels_allowed,change_class,notes
+NASA_AMES_18650,NASA_AMES_AGING;NASA_AMES_RANDOM_WALK,development_diagnostic_failed_gate,false,true,true,false,status_after_qualification,"7 p100 at risk and 3 events; gate remains failed"
+MICHIGAN_BATTERY_LAB_NMC,MICH_STRESS_EXPANSION_31;MICH_FORMATION_PROTOCOL_40,prospective_development_candidate,false,false,true,false,new_source_family,"both Michigan studies are one family and one outer fold"
+SDU_MULTI_STAGE_NMC,SDU_MULTI_STAGE_2025,prospective_development_reserve,false,false,true,false,new_source_family,"metadata only; must pass snapshot rights identity and 25-event gates"
+FARASIS_COMMERCIAL_NMC,FARASIS_COMMERCIAL_AGING_2026,prospective_development_reserve,false,false,true,false,new_source_family,"metadata only; must pass snapshot rights identity and 25-event gates"

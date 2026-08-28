@@ -1,0 +1,128 @@
+{
+  "schema_version": "lifetwin.tongji_qualification_audit.v0.1",
+  "generated_at_utc": "2026-08-22T23:06:00.702Z",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "qualification_rule_file_sha256": "6ad3ac6d7ffdc5cb7e57f51d3ac7c85547b1b64fda594e7cce1c21a291418636",
+  "run_plan_file_sha256": "1ba0968d18dc643f064323d15de01015d24193d852783ae31c495f5b40ce7284",
+  "archive_inventory_content_sha256": "48d4cb0a0b1275fd445162fffbb5a920ef1fe2a407121dc44c463c47e377d652",
+  "execution": {
+    "full_snapshot_hash_verification_passes": 2,
+    "independent_landmark_archive_rereads": 2,
+    "landmark_passes": [
+      {
+        "landmark_cycle": 50,
+        "physical_cells_total": 130,
+        "prefix_complete_count": 118,
+        "prefix_incomplete_count": 12,
+        "at_risk_count": 100,
+        "not_at_risk_count": 18,
+        "observed_l80_count": 85,
+        "right_censored_count": 15,
+        "outcome_missing_count": 0,
+        "other_excluded_after_prefix_count": 0,
+        "exclusion_reason_counts": {
+          "missing_valid_capacity_in_required_raw_cycle_1_to_p": 12,
+          "observed_l80_at_or_before_landmark": 18
+        },
+        "individual_identities_exported": false,
+        "individual_outcomes_exported": false,
+        "individual_prefix_package_written": false,
+        "stream_audit": {
+          "member_count": 130,
+          "member_count_by_archive": {
+            "Dataset_1_NCA_battery.zip": 66,
+            "Dataset_2_NCM_battery.zip": 55,
+            "Dataset_3_NCM_NCA_battery.zip": 9
+          },
+          "uncompressed_member_bytes_by_archive": {
+            "Dataset_1_NCA_battery.zip": 1923069298,
+            "Dataset_2_NCM_battery.zip": 2405394399,
+            "Dataset_3_NCM_NCA_battery.zip": 1280816591
+          },
+          "total_uncompressed_member_bytes": 5609280288,
+          "members_drained_to_eof": 130,
+          "all_members_drained_to_eof": true,
+          "total_raw_data_rows": 56075702,
+          "total_blank_rows": 0,
+          "total_wrong_width_rows": 0,
+          "total_invalid_cycle_number_rows": 0,
+          "total_nonpositive_cycle_number_rows": 0,
+          "total_invalid_capacity_rows": 37932982,
+          "total_observed_positive_cycle_gaps": 1,
+          "only_cycle_number_and_discharge_capacity_parsed_as_numeric": true
+        }
+      },
+      {
+        "landmark_cycle": 100,
+        "physical_cells_total": 130,
+        "prefix_complete_count": 117,
+        "prefix_incomplete_count": 13,
+        "at_risk_count": 78,
+        "not_at_risk_count": 39,
+        "observed_l80_count": 63,
+        "right_censored_count": 15,
+        "outcome_missing_count": 0,
+        "other_excluded_after_prefix_count": 0,
+        "exclusion_reason_counts": {
+          "missing_valid_capacity_in_required_raw_cycle_1_to_p": 13,
+          "observed_l80_at_or_before_landmark": 39
+        },
+        "individual_identities_exported": false,
+        "individual_outcomes_exported": false,
+        "individual_prefix_package_written": false,
+        "stream_audit": {
+          "member_count": 130,
+          "member_count_by_archive": {
+            "Dataset_1_NCA_battery.zip": 66,
+            "Dataset_2_NCM_battery.zip": 55,
+            "Dataset_3_NCM_NCA_battery.zip": 9
+          },
+          "uncompressed_member_bytes_by_archive": {
+            "Dataset_1_NCA_battery.zip": 1923069298,
+            "Dataset_2_NCM_battery.zip": 2405394399,
+            "Dataset_3_NCM_NCA_battery.zip": 1280816591
+          },
+          "total_uncompressed_member_bytes": 5609280288,
+          "members_drained_to_eof": 130,
+          "all_members_drained_to_eof": true,
+          "total_raw_data_rows": 56075702,
+          "total_blank_rows": 0,
+          "total_wrong_width_rows": 0,
+          "total_invalid_cycle_number_rows": 0,
+          "total_nonpositive_cycle_number_rows": 0,
+          "total_invalid_capacity_rows": 37932982,
+          "total_observed_positive_cycle_gaps": 1,
+          "only_cycle_number_and_discharge_capacity_parsed_as_numeric": true
+        }
+      }
+    ],
+    "common_p50_p100_observed_l80_count": 63,
+    "minimum_scoreable_cells": 25,
+    "count_gate_pass": true
+  },
+  "outputs": {
+    "summary_file_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+    "validation_file_sha256": "5f6e0e43d33f4d857c872cd56aa97aecd9b4eb5197954997525b6507ec76406d",
+    "p50_checkpoint_file_sha256": "992b108d22e191abb7a952054b7ba07c1481fe7b13b0fa7e7f374708ccb3dc72",
+    "individual_prefix_package_written": false,
+    "individual_identity_or_outcome_file_written": false
+  },
+  "access_assertions": {
+    "all_130_csv_members_opened_per_landmark": true,
+    "all_opened_members_drained_to_eof": true,
+    "only_cycle_number_and_q_discharge_parsed_as_numeric": true,
+    "interpolation_or_extrapolation_performed": false,
+    "precomputed_or_wrapper_life_label_opened": false,
+    "downloaded_code_executed": false,
+    "individual_l80_materialized_inside_guardian": true,
+    "individual_l80_or_followup_exported": false,
+    "individual_identity_exported": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "status": "count_gate_passed_pending_project_training_policy",
+  "training_authorized": false,
+  "audit_content_sha256": "833efa5641b17a7b4aa4ddf3747ff4c9e84f5dcf584da1b483fdc8c870b7e03a"
+}

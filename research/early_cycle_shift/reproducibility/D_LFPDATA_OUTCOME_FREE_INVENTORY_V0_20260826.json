@@ -1,0 +1,524 @@
+{
+  "entries": [
+    {
+      "byte_count": 1196790062,
+      "extension_counts": {
+        ".html": 7,
+        ".m": 7,
+        ".mat": 28,
+        ".rda": 28,
+        ".rmd": 7
+      },
+      "file_count": 77,
+      "latest_mtime": "2026-08-06T16:27:04.744037+08:00",
+      "name": "11. Randomized Battery Usage Data Set",
+      "nested_directory_count": 35,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 2022599329,
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-05T12:03:18.077861+08:00",
+      "name": "2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "root_file_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 89125795,
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-05T12:07:23.383497+08:00",
+      "name": "2018-04-03_varcharge_batchdata_updated_struct_errorcorrect.mat",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "root_file_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 209671599,
+      "extension_counts": {
+        ".mat": 38,
+        ".txt": 10
+      },
+      "file_count": 48,
+      "latest_mtime": "2026-08-06T16:27:13.006815+08:00",
+      "name": "5. Battery Data Set",
+      "nested_directory_count": 6,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 20966585551,
+      "extension_counts": {
+        ".bin": 2,
+        ".csv": 1,
+        ".json": 10,
+        ".jsonl": 1,
+        ".zip": 3
+      },
+      "file_count": 17,
+      "latest_mtime": "2026-08-24T05:40:24.731974+08:00",
+      "name": "_lifetwin_custody",
+      "nested_directory_count": 5,
+      "payload_bytes_opened": false,
+      "role": "project_scratch_or_custody",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 35365584,
+      "extension_counts": {
+        ".docx": 8,
+        ".pdf": 2,
+        ".png": 86,
+        ".txt": 8
+      },
+      "file_count": 104,
+      "latest_mtime": "2026-08-24T21:27:42.085400+08:00",
+      "name": "_lifetwin_docqa",
+      "nested_directory_count": 13,
+      "payload_bytes_opened": false,
+      "role": "project_scratch_or_custody",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 40996892,
+      "extension_counts": {
+        ".png": 254,
+        ".txt": 1
+      },
+      "file_count": 255,
+      "latest_mtime": "2026-08-24T14:50:34.923558+08:00",
+      "name": "_lifetwin_docx_qa",
+      "nested_directory_count": 4,
+      "payload_bytes_opened": false,
+      "role": "project_scratch_or_custody",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 30156,
+      "extension_counts": {
+        ".docx": 2
+      },
+      "file_count": 2,
+      "latest_mtime": "2026-08-24T15:12:04.396313+08:00",
+      "name": "_lifetwin_docx_work",
+      "nested_directory_count": 1,
+      "payload_bytes_opened": false,
+      "role": "project_scratch_or_custody",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 185030301,
+      "extension_counts": {
+        ".csv": 628,
+        ".json": 9749,
+        ".jsonl": 300,
+        ".lock": 61,
+        ".md": 942,
+        ".partial": 8,
+        ".py": 3758,
+        ".sample": 238,
+        ".sha256": 309,
+        ".txt": 440,
+        ".zip": 929,
+        "<none>": 294
+      },
+      "file_count": 17656,
+      "latest_mtime": "2026-08-26T01:21:15.957182+08:00",
+      "name": "_lifetwin_pytest",
+      "nested_directory_count": 12005,
+      "payload_bytes_opened": false,
+      "role": "project_scratch_or_custody",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 60139,
+      "extension_counts": {
+        ".csv": 2,
+        ".json": 2
+      },
+      "file_count": 4,
+      "latest_mtime": "2026-08-23T23:21:13.105426+08:00",
+      "name": "_lifetwin_verification",
+      "nested_directory_count": 1,
+      "payload_bytes_opened": false,
+      "role": "project_scratch_or_custody",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 75127629,
+      "extension_counts": {
+        ".idx": 4,
+        ".ipynb": 11,
+        ".jpg": 2,
+        ".json": 3,
+        ".md": 12,
+        ".pack": 4,
+        ".pkl": 1,
+        ".png": 2,
+        ".promisor": 4,
+        ".py": 37,
+        ".rev": 4,
+        ".sample": 14,
+        ".txt": 1,
+        ".worktree": 1,
+        "<none>": 15
+      },
+      "file_count": 115,
+      "latest_mtime": "2026-08-24T21:54:01.263226+08:00",
+      "name": "BatteryLife_code_3b17bb5",
+      "nested_directory_count": 25,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 127508758,
+      "extension_counts": {
+        ".part": 1,
+        ".zip": 2
+      },
+      "file_count": 3,
+      "latest_mtime": "2026-08-23T22:46:36.487152+08:00",
+      "name": "BatteryLife_v11_Michigan_processed",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 5890048,
+      "extension_counts": {
+        ".part": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-23T23:29:21.510593+08:00",
+      "name": "BatteryLife_v11_Stanford2_processed",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 1353123197,
+      "extension_counts": {
+        ".zip": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-23T23:26:50.755971+08:00",
+      "name": "BatteryLife_v11_Stanford_processed",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 396945778,
+      "extension_counts": {
+        ".zip": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-23T23:11:03.256614+08:00",
+      "name": "BatteryLife_v11_XJTU_processed",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 268683400,
+      "extension_counts": {
+        ".xls": 2,
+        ".xlsx": 37
+      },
+      "file_count": 39,
+      "latest_mtime": "2026-08-06T02:09:16.626266+08:00",
+      "name": "CALCE_A123",
+      "nested_directory_count": 18,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 11210402,
+      "extension_counts": {
+        ".pdf": 1,
+        ".py": 1,
+        ".txt": 1,
+        ".xlsx": 1,
+        ".zip": 1
+      },
+      "file_count": 5,
+      "latest_mtime": "2026-08-23T23:05:39.738992+08:00",
+      "name": "Farasis_Discovery_Learning_Zenodo_17654407_v1",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 27946112408,
+      "extension_counts": {
+        ".json": 140
+      },
+      "file_count": 140,
+      "latest_mtime": "2026-08-05T12:10:52.827530+08:00",
+      "name": "FastCharge",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 74727,
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-05T12:07:46.616934+08:00",
+      "name": "finaldata_4.mat",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "root_file_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 150568,
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-05T12:07:54.843743+08:00",
+      "name": "finaldata_6and8.mat",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "root_file_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 1454647343,
+      "extension_counts": {
+        ".part1": 1,
+        ".part2": 1,
+        ".part3": 1,
+        ".part4": 1,
+        ".txt": 4,
+        ".zip": 1
+      },
+      "file_count": 9,
+      "latest_mtime": "2026-08-23T01:00:30.115838+08:00",
+      "name": "HUST_Mendeley_v2_original",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 12611247,
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-05T10:48:23.886469+08:00",
+      "name": "initialdata_all.mat",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "root_file_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 660108,
+      "extension_counts": {
+        ".csv": 1,
+        ".json": 1,
+        ".pdf": 1,
+        ".py": 1
+      },
+      "file_count": 4,
+      "latest_mtime": "2026-08-23T02:25:59.030716+08:00",
+      "name": "ISU_ILCC_Figshare_v2_metadata",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 11137495369,
+      "extension_counts": {
+        ".zip": 2
+      },
+      "file_count": 2,
+      "latest_mtime": "2026-08-23T03:18:20.746404+08:00",
+      "name": "ISU_ILCC_Figshare_v2_raw",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 15743,
+      "extension_counts": {
+        ".bin": 1,
+        ".csv": 1,
+        ".json": 1
+      },
+      "file_count": 3,
+      "latest_mtime": "2026-08-23T08:18:36.919604+08:00",
+      "name": "LifeTwin_process_custody",
+      "nested_directory_count": 1,
+      "payload_bytes_opened": false,
+      "role": "project_scratch_or_custody",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 266242526,
+      "extension_counts": {
+        ".mat": 2,
+        ".txt": 1
+      },
+      "file_count": 3,
+      "latest_mtime": "2026-08-06T02:20:54.284570+08:00",
+      "name": "Oxford",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 2694002794,
+      "extension_counts": {
+        ".zip": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-24T00:00:30.747792+08:00",
+      "name": "SDU_Zenodo_14859405_V1",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 1157422326,
+      "extension_counts": {
+        ".csv": 60
+      },
+      "file_count": 60,
+      "latest_mtime": "2026-08-05T12:08:20.620514+08:00",
+      "name": "SNL LFP",
+      "nested_directory_count": 1,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 13996,
+      "extension_counts": {
+        ".xlsx": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-05T12:00:12.758346+08:00",
+      "name": "SNL Metadata.xlsx",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "root_file_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 18079744,
+      "extension_counts": {
+        ".part": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-23T22:42:04.182021+08:00",
+      "name": "Stanford_Formation_original_20240731",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 6901,
+      "extension_counts": {
+        ".json": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-23T02:51:39.021702+08:00",
+      "name": "TONGJI_Zenodo_6405084_metadata",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 1672743341,
+      "extension_counts": {
+        ".zip": 3
+      },
+      "file_count": 3,
+      "latest_mtime": "2026-08-23T06:16:53.759207+08:00",
+      "name": "TONGJI_Zenodo_6405084_raw",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 4426380,
+      "extension_counts": {
+        ".idx": 1,
+        ".ipynb": 3,
+        ".md": 1,
+        ".pack": 1,
+        ".png": 1,
+        ".py": 6,
+        ".rev": 1,
+        ".sample": 14,
+        "<none>": 12
+      },
+      "file_count": 40,
+      "latest_mtime": "2026-08-23T23:12:28.538562+08:00",
+      "name": "XJTU_preprocess_official",
+      "nested_directory_count": 16,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    },
+    {
+      "byte_count": 2438769934,
+      "extension_counts": {
+        ".zip": 1
+      },
+      "file_count": 1,
+      "latest_mtime": "2026-08-23T23:59:40.274291+08:00",
+      "name": "XJTU_Zenodo_10963339_V1",
+      "nested_directory_count": 0,
+      "payload_bytes_opened": false,
+      "role": "source_candidate_unassessed",
+      "scientific_qualification_evaluated": false
+    }
+  ],
+  "generated_at": "2026-08-26T01:45:16.462256+08:00",
+  "next_step": "freeze a dated source-specific protocol only after identity, measurement construct, endpoint and license audits",
+  "root": "D:/LFPData",
+  "scan_contract": {
+    "capacity_or_lifetime_values_read": false,
+    "directory_names_read": true,
+    "file_stat_metadata_read": true,
+    "individual_labels_read": false,
+    "model_training_performed": false,
+    "payload_bytes_opened": false,
+    "source_family_qualification_performed": false
+  },
+  "schema_version": "lifetwin.d_lfpdata.outcome_free_inventory.v0.1",
+  "status": "metadata_only_inventory_not_scientific_result"
+}

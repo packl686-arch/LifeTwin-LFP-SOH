@@ -1,0 +1,13 @@
+{
+  "activated_at": "2026-08-26T02:01:21.489382+08:00",
+  "candidate_protocol_sha256": "882e5dc476bc967628788afacd5d69cc67bfa508a073c07944146b334be0958b",
+  "effective_overlay_id": "LIFETWIN_Q1_V2_1_A37_FARASIS_SOURCE_OVERLAY_20260826",
+  "global_current_protocol_unchanged": true,
+  "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A37_FARASIS_SOURCE_OVERLAY_EFFECTIVE_MANIFEST_20260826.json",
+  "manifest_sha256": "b2028adbcd3de6119630a6cece98fad8d6eab0dfa031be1d3658eb4ba059ed90",
+  "raw_archive_member_payloads_read": false,
+  "schema_version": "lifetwin.q1_protocol_v2_1.a37_farasis_source_overlay_effective_receipt.v0.1",
+  "scientific_evidence_increased_by_activation": false,
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "status": "effective_overlay_activated_no_numeric_access"
+}

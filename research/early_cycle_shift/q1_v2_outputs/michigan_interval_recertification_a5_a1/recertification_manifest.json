@@ -1,0 +1,28 @@
+{
+  "computation_status": "completed",
+  "execution_status": "completed",
+  "files": {
+    "aggregate_recertification.json": {
+      "sha256": "3cda023f85b90007fcbec7f7cc35aac54805fc05f92fc311a6cdc48ccaf3d46f",
+      "size_bytes": 2245
+    },
+    "cell_interval_endpoints_development_only.jsonl": {
+      "sha256": "70b0b1ebed5eb9bc345b33d8e76be00bc001e79cacb5741f956584736b6c55bd",
+      "size_bytes": 105320
+    },
+    "recertification_report.md": {
+      "sha256": "d1aec2016f312f358b1241f8239a568df425661ecaf8212d7c6985d38408001e",
+      "size_bytes": 342
+    }
+  },
+  "input_sha256": {
+    "capacity": "016c2f813f276dfbb2d11b121a24cf324d66d1b10ee63338feba9f89e946bebe",
+    "cells": "e27bbc1886b7397f0f81fc17760cf84bcebf0dce057f4d7f5cc7d73a4f4b994c"
+  },
+  "post_result_mechanical_recertification": true,
+  "run_id": "MICHIGAN_INTERVAL_RECERTIFICATION_A5_A1",
+  "scientific_gate_status": "passed_support_gate",
+  "source_rule_bundle_sha256": "61fae1a8c7e9719a2337a3430fa559149c63a5f45cb4a04e72e96c15f29f85e2",
+  "support_status": "sufficient_25_25",
+  "training_authorized": false
+}

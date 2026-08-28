@@ -1,0 +1,56 @@
+{
+  "lock_id": "LIFETWIN_Q1_V2_1_A4_INTERVAL_SURVIVAL_LOCK_20260824",
+  "freeze_time": "2026-08-24T00:00:51+08:00",
+  "effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "status": "primary_interval_score_implementation_locked_before_source_numeric_recertification_or_v2_prediction",
+  "timing_disclosure": {
+    "v1_results_seen": true,
+    "nasa_and_michigan_legacy_qualification_seen": true,
+    "stanford_41_representation_failure_seen": true,
+    "xjtu_archive_bytes_downloaded_and_hash_verified": true,
+    "sdu_archive_bytes_downloaded_and_hash_verified": true,
+    "xjtu_archive_member_or_numeric_content_opened": false,
+    "sdu_archive_member_or_numeric_content_opened": false,
+    "v2_model_predictions_seen": false,
+    "tongji_individual_truth_accessible_to_modeling_path": false,
+    "claim": "mechanical_post_a4_lock_not_full_preregistration"
+  },
+  "score": {
+    "interval_event_probability": "S(left_bound)-S(right_bound)",
+    "right_censor_probability": "S(left_bound)",
+    "interval_definition": "left_is_last_observed_above_80_percent_right_is_first_observed_at_or_below_80_percent",
+    "right_censor_definition": "left_is_last_observed_above_80_percent_right_is_null",
+    "probability_clip_epsilon": 1e-12,
+    "increasing_survival_across_interval": "hard_failure",
+    "missing_interval_right_bound": "hard_failure",
+    "right_censor_with_right_bound": "hard_failure",
+    "zero_probability_mass": "clip_and_count",
+    "family_aggregation": "unweighted_mean_per_eligible_cell",
+    "source_aggregation": "unweighted_mean_of_family_contrasts"
+  },
+  "mandatory_diagnostics": [
+    "interval_event_count",
+    "right_censored_count",
+    "clipped_likelihood_count",
+    "minimum_unclipped_likelihood",
+    "mean_event_interval_width",
+    "median_event_interval_width",
+    "q90_event_interval_width",
+    "maximum_event_interval_width"
+  ],
+  "implementation_sha256": {
+    "src/lifetwin/evaluation/interval_survival.py": "3ccf20ef9e8cd717ff646d1c94f73cf6c1da2095c8fa044fa0bccc366c4de7d0",
+    "tests/test_interval_survival_evaluation_v2_a4.py": "60ce6272e61e2a01ad1e4ffd29a54b2a739429d86f50247ca009879dc5e52b0d"
+  },
+  "legacy_relationship": {
+    "exact_first_recorded_lock_bundle_sha256": "5d0ca8bb088be2619dc33c5c152ffabaf35ebac24e17e3885ce574551436f27b",
+    "exact_first_recorded_role": "secondary_operational_sensitivity_only",
+    "historical_lock_overwritten": false
+  },
+  "execution_gate": {
+    "targeted_interval_tests_required": 5,
+    "source_interval_recertification_may_begin": true,
+    "training_authorized": false,
+    "holdout_prediction_or_scoring_authorized": false
+  }
+}

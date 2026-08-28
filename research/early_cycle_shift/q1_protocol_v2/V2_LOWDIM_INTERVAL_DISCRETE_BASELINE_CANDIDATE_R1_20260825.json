@@ -1,0 +1,76 @@
+{
+  "schema_version": "lifetwin.v2.lowdim_interval_discrete_candidate_r1.v0.2",
+  "candidate_id": "LIFETWIN_V2_LOWDIM_INTERVAL_DISCRETE_BASELINE_CANDIDATE_R1_20260825",
+  "created_at": "2026-08-25T02:54:00+08:00",
+  "status": "forward_candidate_r1_synthetic_validation_only_not_effective",
+  "v0_1_disposition": {
+    "candidate_path": "research/early_cycle_shift/q1_protocol_v2/V2_LOWDIM_INTERVAL_DISCRETE_BASELINE_CANDIDATE_20260825.json",
+    "decision": "rejected_for_identifiable_baseline",
+    "preserved_not_rewritten": true,
+    "authenticated_sha256": {
+      "research/early_cycle_shift/q1_protocol_v2/V2_LOWDIM_INTERVAL_DISCRETE_BASELINE_CANDIDATE_20260825.json": "8c5e9404b14b8a75a6193a6828ab6c658c130892d65edb242fd30e1e3e0003d0",
+      "research/early_cycle_shift/q1_protocol_v2/V2_LOWDIM_INTERVAL_DISCRETE_BASELINE_CANDIDATE_20260825.md": "848ab18a5ae55a1728ca626eae9052491f23b0c87fea5ca4f0e45377e95b46a0",
+      "src/lifetwin/models/interval_discrete_time_lowdim_candidate.py": "e6f377a190f8282d1dd00c82adcb84ec426bc96b7740d78eb16c9a7c2ef23073",
+      "tests/test_interval_discrete_time_lowdim_candidate.py": "ecb78714c7f1e9e6ce6958ba126d30440b2bf9181fd61f227acd537c59bf8614"
+    }
+  },
+  "scientific_role": {
+    "discrete_candidate_role": "engineering_sensitivity_only",
+    "primary_models_remain": [
+      "interval_weibull_aft",
+      "interval_lognormal_aft"
+    ],
+    "real_endpoint_fit_or_score_authorized": false,
+    "training_holdout_or_count_changes_authorized": false
+  },
+  "hard_gate": {
+    "evidence_role_exact_type_and_value": "synthetic_validation_only",
+    "minimum_source_family_count": 2,
+    "minimum_weighted_feature_variance": 1e-08,
+    "maximum_weighted_feature_condition_number": 100000000.0,
+    "weighted_feature_design_must_be_full_column_rank": true,
+    "minimum_segment_at_risk_row_count": 1,
+    "minimum_segment_exposure_units": 1.0,
+    "minimum_segment_event_interval_overlap_count": 1,
+    "all_eight_segments_must_be_empirically_supported": true,
+    "unpenalized_information_rank_must_equal_total_parameters": true,
+    "penalized_hessian_and_multistart_gate_also_required": true,
+    "gate_failure_publishes_fitted_or_predictable_state": false,
+    "prediction_beyond_estimable_training_support": "fail_closed"
+  },
+  "fixed_basis": {
+    "lowdim_basis_sha256": "69aff4db8244fbe321e5763d0f3cc5dbed12721eca1aa952a265056d9559e0ec",
+    "segment_end_coordinates": [
+      50,
+      100,
+      200,
+      400,
+      800,
+      1600,
+      3200,
+      10000
+    ],
+    "baseline_parameter_count": 8,
+    "maximum_feature_count": 4,
+    "maximum_total_parameter_count": 12,
+    "basis_uses_outer_or_holdout_endpoints": false
+  },
+  "synthetic_validation": {
+    "sample_sizes_with_recovery_checks": [
+      40,
+      135
+    ],
+    "constant_and_collinear_feature_negative_tests_required": true,
+    "unsupported_tail_negative_test_required": true,
+    "delayed_entry_likelihood_retained": "(S(L)-S(R))/S(E)",
+    "source_family_equal_weighting_retained": true,
+    "real_endpoint_rows_read": false
+  },
+  "claim_boundary": {
+    "candidate_is_effective": false,
+    "candidate_is_battery_science_or_strong_baseline_result": false,
+    "current_corrected_model_ready_development_family_count": 0,
+    "current_interval_holdout_family_count": 0,
+    "JCR_Q1_readiness_reached": false
+  }
+}

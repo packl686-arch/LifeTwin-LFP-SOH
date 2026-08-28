@@ -1,0 +1,94 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a45.source_specific_observation_model",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A45_20260826",
+  "status": "post_result_source_specific_observation_model_protocol_candidate_frozen_preexecution",
+  "parent_current_state": "A44R2_current_comparable_semantics_erratum_complete",
+  "purpose": "Define an auditable source-specific observation model before any pooled, LODO, model-performance, or holdout claim.",
+  "scientific_role": "planning_and_preexecution_lock_only",
+  "training_authorized": false,
+  "prediction_commitment_authorized": false,
+  "holdout_numeric_access_or_scoring_authorized": false,
+  "current_comparable_family_count_remains": 0,
+  "historical_candidate_family_count_remains": 3,
+  "source_estimands": {
+    "MATR_A123_FASTCHARGE": {
+      "measurement_construct": "BEEP summary discharge capacity per recorded observation",
+      "coordinate_class": "observation-order coordinate pending proof of equivalence to physical cycle",
+      "time_origin": "observation-defined landmark position 100 only; not physical cycle 100",
+      "reference_rule": "nominal 1.1 Ah",
+      "entry_mode": "exact_landmark_or_predeclared_delayed_entry_only",
+      "endpoint": "first recorded capacity-threshold crossing interval after the frozen landmark, with right censoring",
+      "pooling_status": "source_specific_only_until_measurement_and_inspection_gate_passes"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "measurement_construct": "raw sparse RPT C/5 discharge capacity",
+      "coordinate_class": "documented raw cycling position mapped from sparse RPT timestamps",
+      "time_origin": "p100 target with delayed entry at the first post-landmark RPT that confirms survival",
+      "reference_rule": "source-frozen pre-landmark reference observations only",
+      "entry_mode": "delayed_entry_with_entry_absolute_and_entry_remaining",
+      "endpoint": "interval crossing or right censoring conditional on survival through entry; likelihood contains S(L)-S(R) over S(E)",
+      "pooling_status": "source_specific_only_until_inspection_process_sensitivity_passes"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "measurement_construct": "processed capacity rows; shared standardized measurement class not declared in source artifact",
+      "coordinate_class": "dense processed observation coordinate with dense_exact_p100 landmark mode",
+      "time_origin": "source-defined exact landmark only; do not infer cross-source physical equivalence",
+      "reference_rule": "source-frozen pre-landmark reference rule from A35R1 artifact",
+      "entry_mode": "exact_landmark",
+      "endpoint": "observation-defined threshold crossing interval or right censoring",
+      "pooling_status": "source_specific_only; current comparable increment remains 0"
+    }
+  },
+  "likelihood_contract": {
+    "interval_event_term": "(S(L)-S(R))/S(E) when delayed entry E is present; S(L)-S(R) when E=0",
+    "right_censor_term": "S(C)/S(E) when delayed entry E is present; S(C) when E=0",
+    "left_truncation_rule": "exclude or explicitly model any crossing before landmark; never silently treat it as ordinary p100 risk",
+    "time_origin_rule": "all L/R/C/E are expressed in the source-specific frozen coordinate and carry coordinate_class metadata",
+    "off_grid_rule": "a shared bin grid cannot use held-out endpoint maxima; off-grid values fail closed or use a predeclared overflow bin"
+  },
+  "inspection_process_sensitivity": {
+    "primary": "observed inspection process, reported source-specifically",
+    "common_schedule_coarsening": "predeclared source-specific coarsening grid; no post-result selection",
+    "schedule_shift": "synthetic shift of inspection timing under fixed latent crossing to test observation-process sensitivity",
+    "entry_shift": "synthetic delayed-entry perturbation for sparse RPT sources",
+    "informative_inspection": "if CAR/noninformative inspection is not supported, conclusions are measurement-schedule-specific and no pooled claim is allowed",
+    "required_reason_taxonomy": ["planned_or_recorded_visit", "missing_visit", "early_termination", "capacity_qc_failure", "charge_or_rest_non_endpoint", "unknown"]
+  },
+  "baseline_contract": {
+    "required": ["Weibull_AFT", "log_normal_AFT", "Cox_or_discrete_time_survival_if_endpoint_supports_it", "naive_complete_case_reference"],
+    "same_split_and_budget": true,
+    "source_family_equal_aggregation": true,
+    "no_baseline_result_before_current_model_lock": true
+  },
+  "evaluation_contract": {
+    "primary": ["delayed_entry_interval_log_likelihood", "right_censoring_aware_calibration", "source_family_level_summary"],
+    "secondary": ["integrated_brier_when_supports_are_valid", "time_dependent_discrimination_when_supports_are_valid", "risk_coverage_and_rejection_cost_after_model_ready_gate"],
+    "required_sensitivity": ["leave_one_measurement_class", "common_schedule_coarsening", "entry_shift", "threshold_79_80_81", "persistence_confirmation"],
+    "multiple_comparison_policy": "freeze primary endpoint and secondary hierarchy before any model selection"
+  },
+  "prefix_firewall": {
+    "feature_positions": "identity and positions 1..100 only",
+    "post_landmark_features_forbidden": true,
+    "endpoint_or_censoring_fields_in_features_forbidden": true,
+    "suffix_invariance_required": true
+  },
+  "gate_rules": {
+    "source_specific_fit_may_run_only_after": ["endpoint_QC_complete", "coordinate_and_time_origin_declared", "entry_and_interval_likelihood_tested", "inspection_reason_taxonomy_complete"],
+    "comparable_increment_requires": ["shared_estimand_or_explicit_transport_map", "measurement_construct_audit_pass", "inspection_process_sensitivity_pass", "source_family_independent_role"],
+    "pooled_or_LODO_requires": ["current_analysis_eligible_comparable_family_count_at_least_4", "one_development_family_not_used_for_model_selection", "all_primary_metrics_and_baselines_locked"],
+    "holdout_requires": ["prediction_commitment_before_any_individual_truth_release", "custodian_visibility_log", "process_sealed_role_unchanged"]
+  },
+  "required_synthetic_tests": [
+    "pre_landmark_first_crossing_excluded",
+    "exact_landmark_crossing",
+    "delayed_entry_interval_likelihood_contains_S_E",
+    "right_censoring_with_delayed_entry",
+    "wide_interval_vs_dense_interval_sensitivity",
+    "schedule_shift_under_fixed_latent_crossing",
+    "entry_shift_under_fixed_latent_crossing",
+    "prefix_suffix_invariance",
+    "off_grid_and_overflow_rule",
+    "measurement_class_swap_blocked"
+  ],
+  "interpretation_boundary": "A45 is a statistical protocol lock candidate, not a model result. It does not increase source counts, establish comparability, authorize training, or open Tongji/RWTH holdout truth."
+}

@@ -1,0 +1,10 @@
+{
+  "PDF_supplement_payload_access": false,
+  "computation_status": "failed",
+  "exception_message": "landing page does not contain exactly one DOI link",
+  "exception_type": "StanfordPublicationLineageA19Error",
+  "local_payload_or_numeric_access": false,
+  "run_id": "STANFORD_FIRST_PARTY_DOI_LINEAGE_V2_1_A19_A1",
+  "source_count_increment": 0,
+  "training_authorized": false
+}

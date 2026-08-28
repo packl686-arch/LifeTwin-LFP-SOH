@@ -1,0 +1,46 @@
+{
+  "effective_protocol_chain_sha256": "dbe91ed6dcc683d387860abd90bf0c8b1b251f83828cf3ec303f3c8468276472",
+  "implementation_sha256": {
+    "scripts/recertify_isu_interval_a7.py": "bdb00cfbd8ee5e3311d7b897329013ad86c78e3642d0389f03b2bedcc73effc5",
+    "src/lifetwin/data/isu_a6_postclose_landmark_audit.py": "4aa589101837bbfdf936b6e48d1d7f17ad633d4a87d3cce0b54d7317e2bfeeca",
+    "src/lifetwin/data/isu_interval_recertification_a7.py": "e0bc16b89446c607a6c5f0462d56e3fc419e0532f5d5eafe43df3714c3e8e07b",
+    "tests/test_isu_interval_recertification_a7.py": "97cf36a87c27fdcf63e641fbd8218ad684bd7ee46f770bcd09fdd96c4210e3e8"
+  },
+  "input": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/isu_interval_recertification_a6_a1/cell_interval_endpoints_development_only.jsonl",
+    "raw_archives_reopened": false,
+    "record_count": 251,
+    "sha256": "90ebd51f9d858c5ae627eecb505b4e9a1d061002c0fcd1d5b22e2aa9c88f6425"
+  },
+  "post_result_forward_correction": true,
+  "required_invariants": {
+    "all_251_records_conserved": true,
+    "four_endpoint_variants": true,
+    "future_observations_in_p100_features": false,
+    "retained_crossing_landmark_interval_count": 0
+  },
+  "risk_classes_excluded": [
+    "crossing_landmark_ambiguous",
+    "no_post_landmark_followup",
+    "prefix_incomplete",
+    "not_at_risk_or_no_anchor",
+    "unresolved_missing_left_bound",
+    "unresolved_pre_p100_left_bound"
+  ],
+  "risk_classes_retained": [
+    "exact_p100_above_confirmed",
+    "post_p100_above_confirmed"
+  ],
+  "role": "development_only",
+  "rule_id": "ISU_INTERVAL_RECERTIFICATION_RULE_A7_20260824",
+  "run_id": "ISU_INTERVAL_RECERTIFICATION_A7_A1",
+  "same_run_id_retry_allowed": false,
+  "scientific_gate": {
+    "both_required": true,
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "threshold_reduction_allowed": false
+  },
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "training_authorized": false
+}

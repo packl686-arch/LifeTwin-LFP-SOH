@@ -1,0 +1,18 @@
+{
+  "custody_manifest_sha256": "b830d7821fa306e52c2b25e993e14a9377164e8018d1950f8d98d614394b0711",
+  "individual_truth_exported_to_workspace": false,
+  "opaque_map_sha256": "1c4d67e84903fbebe211368d630c8d8477e62d950c044e1b4d0958078940e8e0",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A64_TONGJI_CUSTODY_PAIRWISE_SCORE_20260827",
+  "raw_identity_exported_to_workspace": false,
+  "restricted_truth_file_sha256": "333b5e2a587295ac4c9956ce97802e2da1fa5d24e4b1e32623e7a75c8752a520",
+  "restricted_truth_manifest_sha256": "7c4a011117d93115630adaa361a98ca4572c5afb7eaa1076789e1a2aed6d76c8",
+  "run_id": "A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827",
+  "schema_version": 1,
+  "truth_access_occurred_after_RUN_STARTED": true,
+  "truth_feedback_to_modeling_path": false,
+  "verified_raw_archive_sha256": {
+    "Dataset_1_NCA_battery.zip": "0d58f6f09f4ada76c2c3ab038ce98926ebdba7d18aaa31a9d7bebdccc9a834ac",
+    "Dataset_2_NCM_battery.zip": "942e1dc6cdaf900be350dd36dcb2b310cc49872775f1650e7b3306667e439d0f",
+    "Dataset_3_NCM_NCA_battery.zip": "a82e33ada100f91ab6cf99a654bb9f0572ce48ee7edbc5dad9d0665e7eccfe3a"
+  }
+}

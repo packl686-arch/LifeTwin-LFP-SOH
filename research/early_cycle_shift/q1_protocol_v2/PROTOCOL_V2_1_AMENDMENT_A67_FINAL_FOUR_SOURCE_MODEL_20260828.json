@@ -1,0 +1,94 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a67.final_four_source_model",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A67_FINAL_FOUR_SOURCE_MODEL_20260828",
+  "status": "post_a66_positive_development_gate_final_model_preexecution_pre_RWTH_member_access",
+  "frozen_at": "2026-08-28T09:30:24.9157355+08:00",
+  "scientific_scope": {
+    "development_training_authorized": true,
+    "current_pointer_effect": "non_current until prospective RWTH score exists",
+    "scientific_evidence_increment": 0,
+    "tongji_any_access": false,
+    "rwth_member_listing_authorized": false,
+    "rwth_payload_or_numeric_access_authorized": false,
+    "rwth_qualification_authorized": false,
+    "rwth_truth_access_authorized": false,
+    "rwth_scoring_authorized": false
+  },
+  "parent_A66": {
+    "result_directory": "research/early_cycle_shift/q1_v2_outputs/a66_pooled_confidence_selector_a1",
+    "COMPLETE_sha256": "2f9e77cd185044cca632646eeb868b4f4ba1c775e5039a8eec1ab8e8bf3dd245",
+    "PAYLOAD_MANIFEST_sha256": "120104a154bcdec7e2e9418fd4541d0117e9aa66015b68c55ec408c6cd2f492c",
+    "aggregate_sha256": "9081eee465640a17eb1b0058bfda8711bf761b0a9b83a7a77aa07ceff4bde954",
+    "implementation_lock_path": "research/early_cycle_shift/q1_protocol_v2/A66_POOLED_CONFIDENCE_SELECTOR_IMPLEMENTATION_LOCK_20260828.json",
+    "implementation_lock_sha256": "072ee41c576829c8e57d40d01377baf5626a0fe10ee9c70aefe10beebd563d4f",
+    "advance_gate_passed": true,
+    "known_positive_development_result": "fixed margin 0.10 issued Farasis, MATR, and ISU and rejected Michigan; issued-family macro accuracy 0.8723 and AUC 0.8782",
+    "independence_boundary": "A66 is exposed result-informed development evidence, not an independent test"
+  },
+  "final_primary_model": {
+    "model_id": "A67_FINAL_FAMILY_EQUAL_POOLED_LOGISTIC_FIRST5",
+    "features": "the exact A65 nine-dimensional unit-invariant first-five capacity representation",
+    "scaling": "mean and population SD fitted on cells from all four development families only",
+    "pair_training": "all interval/right-censor identifiable within-source pairs from all four development families",
+    "family_weighting": "each source family contributes equal total pair weight",
+    "formula": "no-intercept L2 logistic on standardized first-minus-second feature difference",
+    "C": 0.001,
+    "C_selection_basis": "0.001 was selected independently in every A65 outer fold by the locked inner family-macro log-loss rule",
+    "probability": "finite stable sigmoid; first-cell-later orientation",
+    "acceptance_margin": 0.1,
+    "acceptance_rule": "abs(probability-0.5)>=0.10",
+    "post_lock_change_allowed": false
+  },
+  "committed_holdout_comparators": [
+    {
+      "model_id": "A67_FINAL_FAMILY_EQUAL_RANDOM_FOREST_FIRST5",
+      "parameters": "500 trees; max_depth=4; min_samples_leaf=5; max_features=sqrt; random_state=20260828; family-equal pair weights",
+      "serialization": "joblib bytes locked by SHA-256 before RWTH member access"
+    },
+    {
+      "model_id": "DIRECT_NORMALIZED_POS5_CAPACITY_RANK",
+      "parameters": "feature index 4 divided by the all-development-cell population SD, then sigmoid"
+    }
+  ],
+  "required_outputs_before_any_RWTH_member_access": [
+    "canonical logistic scaler, coefficients, C, margin, feature schema, training family IDs, and model digest",
+    "joblib random-forest/scaler bundle and SHA-256",
+    "direct baseline scale",
+    "training row/pair counts by family and label balance",
+    "payload manifest and COMPLETE written last"
+  ],
+  "exact_development_inputs": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "FARASIS_COMMERCIAL_NMC": {
+      "archive_path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "archive_sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "archive_size_bytes": 1728551
+    }
+  },
+  "next_sequence_if_complete": [
+    "freeze an outcome-free RWTH member/schema/prefix-only protocol",
+    "write RUN_STARTED before listing member names or reading payload bytes",
+    "extract only identity and first five valid 2-A RPT capacities needed for the committed feature schema",
+    "generate committed predictions for all technically extractable declared RWTH cells before endpoint qualification or truth release",
+    "freeze the prediction commitment hash",
+    "only then permit a separate custody qualification/scoring protocol"
+  ],
+  "interpretation_boundary": "A67 freezes the final development model but creates no RWTH evidence. No RWTH member name, payload byte, prefix value, endpoint, qualification count, or truth may be accessed during A67."
+}

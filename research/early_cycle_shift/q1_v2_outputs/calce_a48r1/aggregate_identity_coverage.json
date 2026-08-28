@@ -1,0 +1,377 @@
+{
+  "schema_version": "lifetwin.a48r1.calce.identity_coverage.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A48R1_CALCE_20260826",
+  "run_id": "A48R1_CALCE_IDENTITY_COVERAGE_AUDIT_20260826",
+  "root": "D:\\LFPData\\CALCE_A123",
+  "payload_access": {
+    "directory_names": true,
+    "file_names": true,
+    "file_sizes": true,
+    "payload_bytes_opened": false,
+    "numeric_values_opened": false,
+    "individual_truth_opened": false
+  },
+  "ignored_temporary_lock_files": [
+    "Dynamic_Profile/DST-US06-FUDS-0/~$A1-007-DST-US06-FUDS-0-20120813.xlsx",
+    "Dynamic_Profile/DST-US06-FUDS-40/~$A1-008-DST-US06-FUDS-40-20120822.xlsx",
+    "OCV/OCV30-20120625/~$A1-007-OCV30-20120625.xlsx"
+  ],
+  "unique_physical_cell_count": 2,
+  "physical_cells": [
+    {
+      "cell_key": "A1-007",
+      "file_count": 18,
+      "byte_count": 133839075,
+      "modes": {
+        "Dynamic_Profile": 10,
+        "OCV": 8
+      },
+      "conditions": {
+        "DST-US06-FUDS-0": 1,
+        "DST-US06-FUDS-10": 1,
+        "DST-US06-FUDS-20": 3,
+        "DST-US06-FUDS-25": 1,
+        "DST-US06-FUDS-30": 1,
+        "DST-US06-FUDS-40": 1,
+        "DST-US06-FUDS-50": 1,
+        "DST-US06-FUDS-N10": 1,
+        "OCV-10-20120629": 1,
+        "OCV0-20120618": 1,
+        "OCV10-20120611": 1,
+        "OCV20-20120614": 1,
+        "OCV25-20120905": 1,
+        "OCV30-20120625": 1,
+        "OCV40-20120627": 1,
+        "OCV50-20120702": 1
+      }
+    },
+    {
+      "cell_key": "A1-008",
+      "file_count": 18,
+      "byte_count": 134843830,
+      "modes": {
+        "Dynamic_Profile": 10,
+        "OCV": 8
+      },
+      "conditions": {
+        "DST-US06-FUDS-0": 1,
+        "DST-US06-FUDS-10": 1,
+        "DST-US06-FUDS-20": 3,
+        "DST-US06-FUDS-25": 1,
+        "DST-US06-FUDS-30": 1,
+        "DST-US06-FUDS-40": 1,
+        "DST-US06-FUDS-50": 1,
+        "DST-US06-FUDS-N10": 1,
+        "OCV-10-20120629": 1,
+        "OCV0-20120618": 1,
+        "OCV10-20120611": 1,
+        "OCV20-20120614": 1,
+        "OCV25-20120905": 1,
+        "OCV30-20120625": 1,
+        "OCV40-20120627": 1,
+        "OCV50-20120702": 1
+      }
+    }
+  ],
+  "file_count": 36,
+  "extension_counts": {
+    ".xls": 2,
+    ".xlsx": 34
+  },
+  "relative_file_metadata": [
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-0/A1-007-DST-US06-FUDS-0-20120813.xlsx",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-0",
+      "size_bytes": 6930849,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-0/A1-008-DST-US06-FUDS-0-20120813.xlsx",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-0",
+      "size_bytes": 6888636,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-10/A1-007-DST-US06-FUDS-10-20120815.xlsx",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-10",
+      "size_bytes": 7060935,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-10/A1-008-DST-US06-FUDS-10-20120815.xlsx",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-10",
+      "size_bytes": 7154634,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-20/A1-007-DST-US06-FUDS-20-20120809.xls",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-20",
+      "size_bytes": 9618432,
+      "extension": ".xls"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-20/A1-007-DST-US06-FUDS-20-20120817-newprofile.xlsx",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-20",
+      "size_bytes": 5394772,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-20/A1-007-DST-US06-FUDS-20-20120817.xlsx",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-20",
+      "size_bytes": 7134435,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-20/A1-008-DST-US06-FUDS-20-20120809.xls",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-20",
+      "size_bytes": 9797120,
+      "extension": ".xls"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-20/A1-008-DST-US06-FUDS-20-20120817-newprofile.xlsx",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-20",
+      "size_bytes": 5550791,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-20/A1-008-DST-US06-FUDS-20-20120817.xlsx",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-20",
+      "size_bytes": 7343031,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-25/A1-007-DST-US06-FUDS-25-20120827.xlsx",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-25",
+      "size_bytes": 7209207,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-25/A1-008-DST-US06-FUDS-25-20120827.xlsx",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-25",
+      "size_bytes": 7382985,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-30/A1-007-DST-US06-FUDS-30-20120820.xlsx",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-30",
+      "size_bytes": 7238003,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-30/A1-008-DST-US06-FUDS-30-20120820.xlsx",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-30",
+      "size_bytes": 7392401,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-40/A1-007-DST-US06-FUDS-40-20120822.xlsx",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-40",
+      "size_bytes": 7293873,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-40/A1-008-DST-US06-FUDS-40-20120822.xlsx",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-40",
+      "size_bytes": 7461602,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-50/A1-007-DST-US06-FUDS-50-20120824.xlsx",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-50",
+      "size_bytes": 7319093,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-50/A1-008-DST-US06-FUDS-50-20120824.xlsx",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-50",
+      "size_bytes": 7491832,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-N10/A1-007-DST-US06-FUDS-N10-20120829.xlsx",
+      "cell_key": "A1-007",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-N10",
+      "size_bytes": 5869593,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "Dynamic_Profile/DST-US06-FUDS-N10/A1-008-DST-US06-FUDS-N10-20120829.xlsx",
+      "cell_key": "A1-008",
+      "mode": "Dynamic_Profile",
+      "condition": "DST-US06-FUDS-N10",
+      "size_bytes": 3890975,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV-10-20120629/A1-007-OCV-10-20120629.xlsx",
+      "cell_key": "A1-007",
+      "mode": "OCV",
+      "condition": "OCV-10-20120629",
+      "size_bytes": 7485802,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV-10-20120629/A1-008-OCV-10-20120629.xlsx",
+      "cell_key": "A1-008",
+      "mode": "OCV",
+      "condition": "OCV-10-20120629",
+      "size_bytes": 7515866,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV0-20120618/A1-007-OCV0-20120618.xlsx",
+      "cell_key": "A1-007",
+      "mode": "OCV",
+      "condition": "OCV0-20120618",
+      "size_bytes": 7555207,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV0-20120618/A1-008-OCV0-20120618.xlsx",
+      "cell_key": "A1-008",
+      "mode": "OCV",
+      "condition": "OCV0-20120618",
+      "size_bytes": 7717566,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV10-20120611/A1-007-OCV10-20120611.xlsx",
+      "cell_key": "A1-007",
+      "mode": "OCV",
+      "condition": "OCV10-20120611",
+      "size_bytes": 8298690,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV10-20120611/A1-008-OCV10-20120611.xlsx",
+      "cell_key": "A1-008",
+      "mode": "OCV",
+      "condition": "OCV10-20120611",
+      "size_bytes": 8497818,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV20-20120614/A1-007-OCV20-20120614.xlsx",
+      "cell_key": "A1-007",
+      "mode": "OCV",
+      "condition": "OCV20-20120614",
+      "size_bytes": 8275016,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV20-20120614/A1-008-OCV20-20120614.xlsx",
+      "cell_key": "A1-008",
+      "mode": "OCV",
+      "condition": "OCV20-20120614",
+      "size_bytes": 9077224,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV25-20120905/A1-007-OCV-25-20120905.xlsx",
+      "cell_key": "A1-007",
+      "mode": "OCV",
+      "condition": "OCV25-20120905",
+      "size_bytes": 7139689,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV25-20120905/A1-008-OCV-25-20120905.xlsx",
+      "cell_key": "A1-008",
+      "mode": "OCV",
+      "condition": "OCV25-20120905",
+      "size_bytes": 7276549,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV30-20120625/A1-007-OCV30-20120625.xlsx",
+      "cell_key": "A1-007",
+      "mode": "OCV",
+      "condition": "OCV30-20120625",
+      "size_bytes": 7884383,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV30-20120625/A1-008-OCV30-20120625.xlsx",
+      "cell_key": "A1-008",
+      "mode": "OCV",
+      "condition": "OCV30-20120625",
+      "size_bytes": 8030631,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV40-20120627/A1-007-OCV40-20120627.xlsx",
+      "cell_key": "A1-007",
+      "mode": "OCV",
+      "condition": "OCV40-20120627",
+      "size_bytes": 7814791,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV40-20120627/A1-008-OCV40-20120627.xlsx",
+      "cell_key": "A1-008",
+      "mode": "OCV",
+      "condition": "OCV40-20120627",
+      "size_bytes": 7951589,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV50-20120702/A1-007-OCV50-20120702.xlsx",
+      "cell_key": "A1-007",
+      "mode": "OCV",
+      "condition": "OCV50-20120702",
+      "size_bytes": 8316305,
+      "extension": ".xlsx"
+    },
+    {
+      "relative_path": "OCV/OCV50-20120702/A1-008-OCV50-20120702.xlsx",
+      "cell_key": "A1-008",
+      "mode": "OCV",
+      "condition": "OCV50-20120702",
+      "size_bytes": 8422580,
+      "extension": ".xlsx"
+    }
+  ],
+  "scientific_evidence_increment": 0,
+  "support_increment": 0,
+  "analysis_eligible_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_increment": 0,
+  "interpretation": "outcome-free identity/coverage screening only; repeated condition files are not independent cells; no endpoint or model conclusion"
+}

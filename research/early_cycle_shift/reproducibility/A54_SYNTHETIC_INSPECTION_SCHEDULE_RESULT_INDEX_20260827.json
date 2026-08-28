@@ -1,0 +1,53 @@
+{
+  "index_id": "A54_SYNTHETIC_INSPECTION_SCHEDULE_RESULT_INDEX_20260827",
+  "indexed_at": "2026-08-27T16:39:00+08:00",
+  "status": "completed_synthetic_mechanism_diagnostic",
+  "run_id": "A54_SYNTHETIC_INSPECTION_SCHEDULE_SENSITIVITY_A1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A54_SYNTHETIC_INSPECTION_SCHEDULE_20260827",
+  "protocol": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A54_SYNTHETIC_INSPECTION_SCHEDULE_20260827.json",
+    "sha256": "49b8e50affec3f9882a35a55a9ce5d0511d267022e37216e7ec14d24b04794f9"
+  },
+  "payload": {
+    "directory": "research/early_cycle_shift/q1_v2_outputs/a54_synthetic_inspection_schedule_sensitivity_a1",
+    "run_started_sha256": "b78d76fce43c5e90fe8f60c2427bdd74884e1a92004e73f732c21ef31f0082e3",
+    "aggregate_sha256": "8ded8b41e9618c225be116d6d006c9589754d4df886b6ca51eafacccf28fd934",
+    "report_sha256": "834124a0c20a0dc6df4efb216716d2e304a00a2dd7c481509c833e2d6f05695f",
+    "manifest_sha256": "93f06de60f14f03557129991db91ebed4e367cbaa6d7a936f610c6e910197334",
+    "complete_sha256": "f0cb53728fd20271a1a4114c28bdb5bb7483331c337ad1297ce09c2d5fd39737"
+  },
+  "read_only_semantic_validator": {
+    "path": "scripts/validate_a54_synthetic_schedule_result.py",
+    "sha256": "2902246b5f82594667af806f9e1c473b913194f2557359b8c3eb80f32e076ef3",
+    "test_path": "tests/test_validate_a54_synthetic_schedule_result.py",
+    "test_sha256": "5e05ab516fbbe08fc5602f0ab21c08c2bbda7dde5f764f7b6601c409f032c022",
+    "validation_status": "passed",
+    "negative_tamper_tests_passed": 3
+  },
+  "result": {
+    "latent_cohort_count": 1000,
+    "dense_event_count": 950,
+    "dense_right_censor_count": 50,
+    "common_event_count": 950,
+    "common_right_censor_count": 50,
+    "dense_mean_true_model_interval_nll": 6.468923484548353,
+    "common_mean_true_model_interval_nll": 2.097514332174104,
+    "raw_common_minus_dense_nll": -4.371409152374248,
+    "coarsened_dense_matches_direct_common": true,
+    "coarsened_dense_nll_minus_direct_common_nll": 0.0
+  },
+  "interpretation": "Under the same known latent survival law, sparse inspections mechanically assign more probability mass to each event interval and lower raw interval NLL. Dense labels coarsened to the same frozen schedule reproduce the directly sparse labels and NLL exactly.",
+  "scientific_boundary": {
+    "project_data_read": false,
+    "tongji_accessed": false,
+    "real_source_CAR_established": false,
+    "real_source_measurement_comparability_established": false,
+    "model_performance_result": false,
+    "source_gate_increment": 0,
+    "current_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "scientific_evidence_increment": 0,
+    "current_scientific_state": "A44R2"
+  }
+}

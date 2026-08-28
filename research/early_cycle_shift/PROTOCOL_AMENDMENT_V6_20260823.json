@@ -1,0 +1,78 @@
+{
+  "schema_version": "lifetwin.early_cycle_protocol_amendment.v0.6",
+  "amendment_id": "H1_ALL_PRIMARY_UNITS_NONIDENTIFIABLE_ACTION_V6_20260823",
+  "generated_at_utc": "2026-08-23T11:25:49.217Z",
+  "status": "conservative_nonrescue_action_after_h1_nonidentifiability_exposure",
+  "upstream_protocol_amendment_v5_file": "PROTOCOL_AMENDMENT_V5_20260823.json",
+  "upstream_protocol_amendment_v5_file_sha256": "89b3b50f3d8d24c5cba3002846ca33675f373dd8a425db7f3f084c65141751ed",
+  "upstream_protocol_amendment_v5_content_sha256": "4bd87a7809886d04f70eac02895258a3ce859a41bbc0506394d14d4c1ce477cf",
+  "trigger_attempt_file": "FORMAL_H1_H2_ATTEMPT_20260823_A2.json",
+  "trigger_attempt_file_sha256": "e35c3e7e149cfe0e73631a9d6e3dc4eab408436db65e5fd135f78a8bf67a1313",
+  "trigger_attempt_content_sha256": "ed921ada203f8d5e9d97ebfd231429cff7f35f487cd1daa95fde91cd22f6d7df",
+  "result_exposure_state": {
+    "formal_lodo_completed": true,
+    "truth_free_h1_h2_scores_produced": true,
+    "all_twenty_h1_primary_units_known_nonidentifiable": true,
+    "formal_h1_report_produced": false,
+    "formal_h2_report_produced": false,
+    "robustness_result_produced": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "identified_scientific_result": {
+    "p50_primary_units": 10,
+    "p50_identifiable_spearman_units": 0,
+    "p100_primary_units": 10,
+    "p100_identifiable_spearman_units": 0,
+    "unique_joint_risk_values_per_primary_unit": 1,
+    "interpretation": "the frozen cross-family risk ranking saturates and H1 forecastability is not estimable on either development target family at either primary landmark"
+  },
+  "frozen_conservative_action": {
+    "h1_status": "not_estimable_constant_joint_risk_in_all_primary_units",
+    "h1_supported_for_at_least_one_primary_landmark": false,
+    "supported_primary_landmarks": [],
+    "undefined_spearman_coerced_to_zero": false,
+    "undefined_primary_units_dropped": false,
+    "bootstrap_performed_for_undefined_units": false,
+    "risk_score_changed": false,
+    "support_quantile_changed": false,
+    "model_or_hyperparameter_changed": false,
+    "weights_or_thresholds_changed": false,
+    "random_seed_changed": false,
+    "h1_retuning_allowed": false,
+    "h1_core_forecastability_contribution_must_be_removed": true,
+    "h2_may_continue_as_independent_frozen_question": true
+  },
+  "implementation_boundary": {
+    "analysis_module_early_cycle_h1_changed": false,
+    "analysis_code_supplement_lock_v2_remains_byte_valid": true,
+    "authorized_orchestration_adds_exact_a2_recovery_only": true,
+    "recovery_requires_exact_error_text": "H1 Spearman is not identifiable in a primary unit",
+    "recovery_requires_every_primary_unit_nonidentifiable": true,
+    "recovery_requires_exact_total_primary_units": 20,
+    "recovery_requires_exact_units_per_prefix": 10,
+    "any_identifiable_primary_unit_fails_closed": true,
+    "new_output_directory_required": "analysis_v3"
+  },
+  "implementation": {
+    "authorized_run_code": "src/lifetwin/experiments/early_cycle_authorized_run.py",
+    "authorized_run_code_sha256": "32befe668b917ba3783d7ee3122ee8f6a2dd369e44c1d8d25a54c7e1b8720c18",
+    "authorized_run_tests": "tests/test_early_cycle_authorized_run.py",
+    "authorized_run_tests_sha256": "ddb8b0ab59b0fba0bf81e20ce8d146285b0c1338e15e8a8d45dc020f192c59e0",
+    "targeted_tests_passed": 14,
+    "targeted_tests_failed": 0,
+    "ruff_status": "passed",
+    "model_fit_during_validation": false,
+    "lodo_rerun_during_validation": false
+  },
+  "next_execution_boundary": {
+    "new_execution_supplement_lock_required": true,
+    "analysis_v2_may_be_promoted": false,
+    "analysis_v3_may_recompute_truth_free_scores_from_frozen_lodo": true,
+    "formal_lodo_may_be_rerun": false,
+    "tongji_input_may_open": false,
+    "tongji_truth_or_scoring_may_open": false
+  },
+  "amendment_content_sha256": "94ca27d018c0fdfb91a7cc63c5115c6da133051c19083352e1ec186d7ad485f1"
+}

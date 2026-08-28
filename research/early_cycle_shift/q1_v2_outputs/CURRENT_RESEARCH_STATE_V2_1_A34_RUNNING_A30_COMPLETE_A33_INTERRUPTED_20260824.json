@@ -1,0 +1,61 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a34.running.a30.complete.a33.interrupted",
+  "status_time": "2026-08-24T20:59:00+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824",
+    "effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+    "implementation_status": "locked_engineering_validation_passed_105_tests_ruff_module_smoke",
+    "real_archive_access_started": true
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+    "status": "completed_diagnostic_scientific_support_failed",
+    "complete_sha256": "fdf82627a40cff8c9d7a0dc07cd614f89a451c761b4e2ed688f894e2e74859f0",
+    "manifest_sha256": "73c89e9d10ccdc7df1dfd25d059a3b65aaf41dfe4b15fa14493831310cce3e3a",
+    "result_sha256": "f6d37f5778645609d0f94b25c8e66b5763199ef1ba3107f119bdc45968d60e3a"
+  },
+  "latest_terminal_attempt": {
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A33_A1",
+    "status": "interrupted_scientific_gate_not_evaluated",
+    "failure_sha256": "83d031b6f98a677ab4eb912ceb2b12fd80a398e8cdb02ba968ec7ad0dcec5cd1",
+    "closure_sha256": "f184ec5e2424b9459fc1bd24d33a7b07c3df9b743302fef613ecb83aae5f3c5e"
+  },
+  "in_flight_execution": {
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+    "start_time": "2026-08-24T20:57:46.534655+08:00",
+    "status": "running_to_natural_atomic_close",
+    "last_public_progress_ordinal_at_status_write": 0,
+    "final_aggregate_seen": false,
+    "completion_marker_seen": false
+  },
+  "A30_diagnostic_result": {
+    "processed_members": 181,
+    "semantic_QC_pass_members": 0,
+    "semantic_QC_failure_members": 181,
+    "prefix_rows": 0,
+    "endpoint_rows": 181,
+    "support_increment": 0,
+    "interpretation": "representation_and_semantic_QC_failure_not_battery_event_absence"
+  },
+  "scientific_source_gate": {
+    "historical_support_qualified_development_families": 4,
+    "historical_measurement_comparable_provisional_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "evidence_boundaries": {
+    "A34_intermediate_progress_equal_scientific_support": false,
+    "A33_interruption_equal_scientific_failure": false,
+    "A30_prefix_may_enter_training": false,
+    "V2_interval_model_results_exist": false,
+    "strong_baseline_results_under_current_protocol_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  },
+  "current_deliverable": {
+    "version": "V5R1_20260824",
+    "status": "historical_boundary_safe_A33_start_snapshot_A34_current_state_is_authoritative_here"
+  }
+}

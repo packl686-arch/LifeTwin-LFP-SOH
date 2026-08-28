@@ -1,0 +1,36 @@
+{
+  "A4_A1_closure": {
+    "a4_a1_closure_file": "research/early_cycle_shift/q1_v2_outputs/xjtu_interval_qualification_v2_1_a4_a1/aggregate_qualification.json",
+    "a4_a1_closure_sha256": "c49b9bf0b7df7c24f0c5492739cca05c885a65bd292a76a98682aec11f556ce7",
+    "a4_a1_values_used_to_change_A5_rule": false
+  },
+  "computation_status": "completed",
+  "execution_status": "completed",
+  "holdout_scoring_authorized": false,
+  "individual_truth_in_repository_output": false,
+  "repository_files": {
+    "aggregate_qualification.json": {
+      "sha256": "f16518cd8eeaaa5627e43b1191aac4afb740aaacfa3b50e73b58af65847bbc6e",
+      "size_bytes": 4901
+    },
+    "qualification_report.md": {
+      "sha256": "386e42eb2941959848d88550743b5a8d6eee283f993776cd4d04cf37095c7afe",
+      "size_bytes": 621
+    }
+  },
+  "restricted_custody_files": {
+    "opaque_id_salt.bin": {
+      "sha256": "375f05a2c2b41dd697ba0bac6c32e253c222caf51d88e2ebc2f021eed3641d61",
+      "size_bytes": 32
+    },
+    "restricted_interval_truth_vault.jsonl": {
+      "sha256": "b8ed59e94946472fd11d487bd6ec702fcf749401e9ea8b0600f2735dd2065213",
+      "size_bytes": 135516
+    }
+  },
+  "run_id": "XJTU_INTERVAL_QUALIFICATION_V2_1_A5_A2",
+  "scientific_gate_status": "failed_support_gate",
+  "source_rule_bundle_sha256": "4049934097eace533854e236736a6578bc1269e2038722a11f1d591cdbd278b6",
+  "support_status": "insufficient_25_25",
+  "training_authorized": false
+}

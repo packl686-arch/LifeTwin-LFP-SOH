@@ -1,0 +1,15 @@
+{
+  "schema_version": "lifetwin.a55r1.prestart_failed_manifest.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A55R1_SOURCE_SPECIFIC_ENDPOINT_COARSENING_20260827",
+  "run_id": "A55R1_SOURCE_SPECIFIC_ENDPOINT_COARSENING_A1",
+  "terminal_status": "failed_before_run_started",
+  "protocol_sha256": "7d74fb39d9cbd3d556f3d34d2c1d49009989a45107c10b3c8ed86f87570d78cd",
+  "payloads": {
+    "PRESTART_FAILURE.json": {
+      "bytes": 933,
+      "sha256": "77152dda6292ab70d93ca8e163a8c86e30dee46aaf1b0761d17bf2abb4fd4390"
+    }
+  },
+  "released_endpoint_semantic_read": false,
+  "scientific_evidence_increment": 0
+}

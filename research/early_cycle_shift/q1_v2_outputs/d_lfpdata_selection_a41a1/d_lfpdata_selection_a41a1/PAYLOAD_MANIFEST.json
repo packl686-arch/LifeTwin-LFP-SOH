@@ -1,0 +1,26 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-26T02:55:13.442931+08:00",
+  "finalized_at_utc": "2026-08-25T18:55:13.442931Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "source_selection_aggregate.json",
+      "sha256": "3144a83b524c7eef9cb7097073ee9d5b94e68892914a3e86d97a9447e9aebbd2",
+      "size_bytes": 2277
+    },
+    {
+      "relative_path": "source_selection_report.md",
+      "sha256": "fc581d32bd5d8e4a67d4dd12051cd9450be6e2d200195d89c72404445df9ce06",
+      "size_bytes": 534
+    }
+  ],
+  "payload_file_count": 2,
+  "payload_total_size_bytes": 2811,
+  "relative_path_encoding": "posix",
+  "reservation_id": "c33e06420c264854b4f46374661c4820",
+  "run_basename": "d_lfpdata_selection_a41a1",
+  "run_id": "D_LFPDATA_SOURCE_SELECTION_V2_1_A1",
+  "schema_version": 1
+}

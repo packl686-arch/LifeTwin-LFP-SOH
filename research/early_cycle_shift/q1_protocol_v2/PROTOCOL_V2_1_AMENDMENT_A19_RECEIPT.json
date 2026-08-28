@@ -1,0 +1,19 @@
+{
+  "amendment_a19_bundle_sha256": "46a0b4d680d890d40f9575085ce492c83a1c5ec5d04a85518fb93fe8c8803cc0",
+  "assertions": {
+    "PDF_or_supplement_access_authorized": false,
+    "exact_one_DOI_link": true,
+    "payload_or_numeric_access_authorized": false,
+    "source_count_increment": 0,
+    "third_party_split_firewall_persists": true,
+    "training_authorized": false
+  },
+  "decision": "exact_DOI_lineage_audit_may_run_once_without_PDF_supplement_payload_or_numeric_access",
+  "effective_protocol_chain_sha256": "e87e82005dced664afb8302dbf020fd5095cf00c645f3afbe86a5206b76a84fb",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A19_STANFORD_FIRST_PARTY_DOI_LINEAGE_20260824.json": "4e49a099ab035c6b540177762a69a3cc67211ffe77960ad5061f57470ed98e42",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A19_STANFORD_FIRST_PARTY_DOI_LINEAGE_20260824.md": "d57d6284e63e54efa4e0ac61058009772453b601f3df069817f67c25f9020266"
+  },
+  "parent_effective_protocol_chain_sha256": "66ffc0df45f8934306bf9ac4926bac16cd78779b62544830bacf85754d4570d8",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A19_20260824"
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "lifetwin.d_lfpdata.usage_boundary.v7",
+  "boundary_id": "D_LFPDATA_USAGE_BOUNDARY_CURRENT_R7_20260828",
+  "status": "current_usage_boundary_after_a72r2",
+  "generated_date": "2026-08-28",
+  "supersedes": "D_LFPDATA_USAGE_BOUNDARY_CURRENT_R6_20260827",
+  "scientific_target": "positive SCI/JCR-Q1 efficacy paper",
+  "historical_v1_training": [
+    {
+      "object": "D:/LFPData/FastCharge",
+      "bytes": 27946112408,
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "role": "historical_V1_complete_case_training_and_LODO",
+      "current_v2_role": "also represented in A67 source-specific development model",
+      "note": "historical V1 and current V2 are separate protocol generations"
+    },
+    {
+      "object": "D:/LFPData/ISU_ILCC_Figshare_v2_raw",
+      "bytes": 11137495369,
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "role": "historical_V1_complete_case_training_and_LODO",
+      "current_v2_role": "also represented in A67 source-specific development model",
+      "note": "historical V1 and current V2 are separate protocol generations"
+    }
+  ],
+  "current_v2_training": {
+    "run_id": "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260828",
+    "model_digest": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+    "model_type": "family_equal_pooled_pairwise_logistic_plus_fixed_random_forest_comparator",
+    "source_families": [
+      "FARASIS_COMMERCIAL_NMC",
+      "MATR_A123_FASTCHARGE",
+      "MICHIGAN_BATTERY_LAB_NMC",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "training_pair_count": 25943,
+    "source_specific_pairwise_model": true,
+    "absolute_l80_cross_source_model_ready": false,
+    "tongji_used": false,
+    "rwth_used": false
+  },
+  "prospective_holdout": {
+    "source_family_id": "RWTH_NMC",
+    "object": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "bytes": 5444154862,
+    "role": "prospective_process_sealed_internal_holdout",
+    "run_id": "A72R2_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_A1_20260828",
+    "flow": "48 total -> 48 at risk -> 48 interval events + 0 right-censored; 603/818 identifiable pairs",
+    "primary_accuracy": 0.9535655058043118,
+    "primary_auc": 0.9871619685716175,
+    "external_or_blinded": false,
+    "physical_cycle_coordinate": false,
+    "training_use": false
+  },
+  "diagnostic_or_not_current": [
+    {"source_family_id": "STANFORD_PROCESSED_SELECTED_181", "role": "capacity_only_post_result_sensitivity", "current_training": false},
+    {"source_family_id": "NASA_AMES_18650", "role": "observation_sequence_coordinate_diagnostic", "current_training": false},
+    {"source_family_id": "FARASIS_COMMERCIAL_NMC", "role": "raw_coordinate_and_measurement_diagnostics alongside A67 source-specific use", "current_absolute_l80_training": false},
+    {"source_family_id": "CALCE_A123", "role": "metadata_only_or_support_failed", "current_training": false},
+    {"source_family_id": "SNL_COMMERCIAL_18650", "role": "frozen support failure", "current_training": false},
+    {"source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS", "role": "frozen support failure", "current_training": false},
+    {"source_family_id": "TONGJI_COMMERCIAL_18650", "role": "consumed prior failed holdout; never training", "current_training": false}
+  ],
+  "deduplication_rules": {
+    "custody_and_wrapper_bytes_are_not_new_families": true,
+    "third_party_split_labels_are_provenance_only": true,
+    "source_family_counts_are_set_semantics": true,
+    "one_shot_40gb_training": false
+  },
+  "current_counts": {
+    "unique_support_qualified_families": 4,
+    "historical_comparable_families": 3,
+    "current_absolute_l80_comparable_families": 0,
+    "current_absolute_l80_model_ready_families": 0,
+    "prospective_process_sealed_internal_holdouts": 1,
+    "external_or_blinded_holdouts": 0
+  }
+}

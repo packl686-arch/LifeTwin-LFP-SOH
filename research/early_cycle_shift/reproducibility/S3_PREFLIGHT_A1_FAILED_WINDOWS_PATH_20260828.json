@@ -1,0 +1,24 @@
+{
+  "schema_version": "lifetwin.s3.preflight_failure.v1",
+  "run_id": "S3_RELEASE_PREFLIGHT_A1_20260828",
+  "status": "failed_engineering_preflight_preserved",
+  "observed_recorded_at_utc": "2026-08-28T08:31:57.209355+00:00",
+  "command": ".venv/Scripts/python.exe -m pytest -q tests/test_lifetwin_s3_release.py --basetemp .pytest_tmp/s3_targeted",
+  "exit_code": 1,
+  "test_summary": {
+    "passed": 3,
+    "failed": 3,
+    "failed_tests": [
+      "test_clean_extract_replays_a74_and_s2",
+      "test_payload_tampering_fails_closed",
+      "test_missing_failure_marker_fails_closed"
+    ]
+  },
+  "failure_stage": "test_fixture_zip_extract_before_replay_validator",
+  "exception_type": "FileNotFoundError",
+  "mechanical_interpretation": "The workspace-relative pytest temporary root made extracted evidence paths exceed the usable Windows path length. The archive was built, but the three fixtures failed while opening a long destination path during ZipFile.extractall.",
+  "formal_clean_extract_replay_started": false,
+  "scientific_result_or_failure": false,
+  "scientific_evidence_increment": 0,
+  "preservation_rule": "This failed preflight is append-only. A short-root engineering correction may be tested as a distinct preflight; the first formal clean-extract run remains unstarted and may not be silently retried if it fails."
+}

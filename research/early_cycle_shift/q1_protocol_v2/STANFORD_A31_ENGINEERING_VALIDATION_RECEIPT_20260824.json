@@ -1,0 +1,72 @@
+{
+  "engineering_validation_passed": true,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "pytest_version": "9.1.1",
+    "python_executable": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+    "python_version": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+    "ruff_version": "0.12.12"
+  },
+  "implementation_lock_sha256": "06abab37e992cdbf6b5507f28ed484d5c54938c071b3f3b47f54074fcb19d357",
+  "locked_file_sha256": {
+    "scripts/audit_stanford_prefix_suffix_firewall_a31.py": "e761723f8ae93d632b86ce1e0b8db8c3b737e0ec5f3a691d4700313806e9d3cf",
+    "scripts/freeze_stanford_a31_implementation.py": "ba16ae874111a93f72da26e62f6f4f978e65ea6881725eaffaf25728290f404b",
+    "scripts/validate_stanford_a31_engineering.py": "f237d7ccda75d7c00d97b41962810926bb935ae9e67730f8cf528ee838fecdaf",
+    "src/lifetwin/data/interval_endpoint_left_truncation_a30.py": "6648efbdda4efc488c77cd058eeaadf6cbec9dd4b06064f05ddf8d14f877e01d",
+    "src/lifetwin/data/stanford_numeric_interval_a30.py": "38186510778f1f2f5a41f688ac8bea98e7d3bb5759a9571d57465016b1c58b49",
+    "src/lifetwin/data/stanford_prefix_suffix_firewall_a31.py": "90aaf84b63d9503608cf25c9c85c67def698e93c8d82bb2dfa9a3eb88ebaf4ac",
+    "src/lifetwin/experiments/q1_protocol_v2_a31.py": "4a8a72478db18f88e7da65f725c1cba2b7d046ffbfa2c0f092db61eae7b2ffe4",
+    "tests/test_audit_stanford_prefix_suffix_firewall_a31.py": "c601f1241a1a3e6585310c704b339d5bcf161ddadd170d2e1d742dbff76a2160",
+    "tests/test_interval_endpoint_left_truncation_a30.py": "554657f97e7c952875dec8f4d142cca071a581b3ebb5b6f65fa703bd910cf4d6",
+    "tests/test_q1_protocol_v2_a31.py": "c860e7358244305c97f63d5e8f43319f48352a49e66771fdc1d96e332ad56d11",
+    "tests/test_stanford_numeric_interval_a30.py": "e9b1f472919f940cbf4678564dcc271dc8d2d1cdb745351641a766549d85410e",
+    "tests/test_stanford_prefix_suffix_firewall_a31.py": "b53acfd85fbeee02a0c52e0d8b0867b4bafc2b5f13a262e467ecff148e7cc55a"
+  },
+  "protocol_effective_sha256": "101598b623e406e22f7cc72135f7fe7b674508796fdb8f26ab6b51aeb4a848dc",
+  "pytest": {
+    "argv": [
+      "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "tests/test_q1_protocol_v2_a31.py",
+      "tests/test_interval_endpoint_left_truncation_a30.py",
+      "tests/test_stanford_numeric_interval_a30.py",
+      "tests/test_stanford_prefix_suffix_firewall_a31.py",
+      "tests/test_audit_stanford_prefix_suffix_firewall_a31.py",
+      "--basetemp",
+      "D:/LFPData/_lifetwin_pytest/a31_engineering_receipt",
+      "-q"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "..............................................................           [100%]\n62 passed in 1.03s\n"
+  },
+  "real_archive_member_or_numeric_access_performed_by_validation": false,
+  "receipt_id": "STANFORD_A31_ENGINEERING_VALIDATION_20260824",
+  "ruff": {
+    "argv": [
+      "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "src/lifetwin/experiments/q1_protocol_v2_a31.py",
+      "src/lifetwin/data/interval_endpoint_left_truncation_a30.py",
+      "src/lifetwin/data/stanford_numeric_interval_a30.py",
+      "src/lifetwin/data/stanford_prefix_suffix_firewall_a31.py",
+      "scripts/audit_stanford_prefix_suffix_firewall_a31.py",
+      "scripts/freeze_stanford_a31_implementation.py",
+      "scripts/validate_stanford_a31_engineering.py",
+      "tests/test_q1_protocol_v2_a31.py",
+      "tests/test_interval_endpoint_left_truncation_a30.py",
+      "tests/test_stanford_numeric_interval_a30.py",
+      "tests/test_stanford_prefix_suffix_firewall_a31.py",
+      "tests/test_audit_stanford_prefix_suffix_firewall_a31.py"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "All checks passed!\n"
+  },
+  "suffix_invariance_is_engineering_evidence_not_scientific_support": true,
+  "training_or_holdout_access_performed": false,
+  "validation_time": "2026-08-24T13:33:49+08:00"
+}

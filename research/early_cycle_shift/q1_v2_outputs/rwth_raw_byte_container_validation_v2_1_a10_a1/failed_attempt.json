@@ -1,0 +1,10 @@
+{
+  "computation_status": "failed",
+  "exception_message": "multi-disk ZIP is unsupported",
+  "exception_type": "ZipContainerIntegrityError",
+  "formal_holdout_count_increment": 0,
+  "member_names_exported": false,
+  "member_payloads_read": false,
+  "run_id": "RWTH_RAW_BYTE_AND_CONTAINER_VALIDATION_V2_1_A10_A1",
+  "training_authorized": false
+}

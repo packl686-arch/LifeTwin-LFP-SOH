@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.a47r9.complete.v0.1",
+  "run_id": "A47R13_SOURCE_WITHIN_CENSOR_AWARE_DIAGNOSTIC_A1_20260826",
+  "terminal_status": "completed_source_within_censor_aware_diagnostic",
+  "aggregate_sha256": "6cb2b16f0c350f33b13ca29096a54ae9ddb4a72fec54e12b52824213112604af",
+  "payload_manifest_sha256": "33c119a74d2dbce960053bc3e963fd92a6ebbb37be90ccd46d67c1e19d12f607",
+  "scientific_evidence_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "tongji_accessed": false
+}

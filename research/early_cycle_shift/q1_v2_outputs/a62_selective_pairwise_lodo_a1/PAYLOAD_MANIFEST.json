@@ -1,0 +1,36 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T20:23:06.115390+08:00",
+  "finalized_at_utc": "2026-08-27T12:23:06.115390Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_selective_pairwise_lodo.json",
+      "sha256": "2e34dc95523b74ff42d0b69d13f01ec6818bc0d8e86ed8b412f580f7ed302267",
+      "size_bytes": 17762
+    },
+    {
+      "relative_path": "feature_records.jsonl",
+      "sha256": "24991bb120c4e9b194a9c77ae2a840a9cd2e5f4c245c59c223a3e23c9987a74d",
+      "size_bytes": 337136
+    },
+    {
+      "relative_path": "selective_pair_predictions.jsonl",
+      "sha256": "83b120021c5db8469bf4a06d98dd6abd7093faec2f43bee3c480bda836e30300",
+      "size_bytes": 14445925
+    },
+    {
+      "relative_path": "selective_pairwise_lodo_report.md",
+      "sha256": "b226618108609b765d00863db5824e558980576544b0d8c77526ffe3433bdb50",
+      "size_bytes": 2773
+    }
+  ],
+  "payload_file_count": 4,
+  "payload_total_size_bytes": 14803596,
+  "relative_path_encoding": "posix",
+  "reservation_id": "8e9ae9a8f8764b71b2d016fa91c1f84c",
+  "run_basename": "a62_selective_pairwise_lodo_a1",
+  "run_id": "A62_SELECTIVE_PAIRWISE_LODO_A1_20260827",
+  "schema_version": 1
+}

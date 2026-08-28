@@ -1,0 +1,71 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a68.rwth_member_schema_inventory",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A68_RWTH_MEMBER_SCHEMA_INVENTORY_20260828",
+  "status": "post_A67_model_lock_outcome_free_RWTH_member_schema_preexecution",
+  "frozen_at": "2026-08-28T09:36:02.3971661+08:00",
+  "source_role": {
+    "source_family_id": "RWTH_NMC",
+    "declared_physical_cells": 48,
+    "role": "irreversible_process_sealed_internal_holdout_candidate",
+    "role_change_to_development_allowed": false,
+    "may_be_called_external_blinded_or_independent_external_validation": false
+  },
+  "parent_model_commitment": {
+    "directory": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1",
+    "COMPLETE_sha256": "7eb2d04a9fd055934fbf423f5c3a37fda903438badac5671e438c5777c8aac54",
+    "PAYLOAD_MANIFEST_sha256": "a02539eef58f82b95f13cd2a3dcfb6edaf78d5a8b286ac58fc36ec9824158191",
+    "final_model_commitment_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+    "logistic_model_digest": "c996e42f11c15f1e69d98c0ed5f297ed4680e31c6c2bcbc56353704dc5f6ddeb",
+    "random_forest_joblib_sha256": "e143bf9dc62e64b5dcc741f746aa054c6442a75bda9109ea76fc489b50a269c6",
+    "model_completed_before_any_RWTH_member_name_or_payload_access": true
+  },
+  "archive_binding": {
+    "path": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "size_bytes": 5444154862,
+    "sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+    "A11_container_metadata_result": "research/early_cycle_shift/q1_v2_outputs/rwth_raw_byte_zip64_container_validation_v2_1_a11_a2/rwth_byte_and_zip64_container_validation.json",
+    "A11_scope": "ZIP64 trailer and central-directory fixed metadata internally consistent; payload CRC and local-header consistency not yet established"
+  },
+  "execution_scope": {
+    "standing_user_authorization": true,
+    "execution_authorized": true,
+    "RUN_STARTED_required_before_archive_open": true,
+    "member_listing_authorized": true,
+    "member_name_decode_and_export_authorized": true,
+    "central_directory_metadata_authorized": true,
+    "one_text_header_line_per_text_member_authorized": true,
+    "first_16_magic_bytes_per_nontext_member_authorized": true,
+    "capacity_or_current_numeric_row_access_authorized": false,
+    "endpoint_or_lifetime_access_authorized": false,
+    "qualification_counts_authorized": false,
+    "prediction_generation_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "reader_contract": {
+    "safe_paths": "reject absolute, empty, traversal, and duplicate member names",
+    "text_suffixes": [".csv", ".txt", ".tsv"],
+    "text_read": "exactly one bounded logical first line, maximum 65536 bytes, decoded UTF-8-sig/UTF-8/Latin-1",
+    "nontext_read": "exactly first 16 uncompressed bytes for magic identification",
+    "required_member_fields": [
+      "member_name and SHA-256",
+      "basename and suffix",
+      "directory flag",
+      "compressed and uncompressed sizes",
+      "compression method, central-directory CRC32, header offset, and flag bits",
+      "bounded header or magic and exact exposed-byte count"
+    ],
+    "forbidden": [
+      "read a second text row",
+      "parse or return numeric values",
+      "infer physical cell count from file count",
+      "compute reference capacity, L80, events, censors, or support counts",
+      "train, tune, or alter A67 model bytes",
+      "open Tongji"
+    ]
+  },
+  "success_condition": "all central-directory members have safe unique names and their single permitted header/magic probe completes; success is structure feasibility only",
+  "failure_action": "write immutable FAILED and do not proceed to prefix extraction; never reinterpret failure as scientific ineligibility",
+  "next_step_if_complete": "freeze an exact RWTH identity and first-five 2-A RPT prefix extractor matched to the observed schema; generate predictions before endpoint qualification",
+  "scientific_evidence_increment": 0,
+  "interpretation_boundary": "A68 may reveal member identities and field names only because the final model is already sealed. It cannot qualify RWTH, count cells/events, create predictions, or score truth."
+}

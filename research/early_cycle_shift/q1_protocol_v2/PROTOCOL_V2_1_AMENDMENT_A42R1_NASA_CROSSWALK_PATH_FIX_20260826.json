@@ -1,0 +1,24 @@
+{
+  "schema_version": "lifetwin.protocol.v2.1.a42r1.nasa.crosswalk.path_fix.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A42R1_NASA_CROSSWALK_PATH_FIX_20260826",
+  "status": "frozen_for_single_metadata_crosswalk_after_preaccess_path_failure",
+  "parent_candidate_protocol_id": "LIFETWIN_Q1_V2_1_A42_NASA_RANDOM_WALK_CROSSWALK_ENDPOINT_CANDIDATE_20260826",
+  "parent_run_id": "NASA_AMES_RANDOM_WALK_COORDINATE_ENDPOINT_A42_V2_1_A1",
+  "run_id": "NASA_AMES_RANDOM_WALK_COORDINATE_ENDPOINT_A42R1_V2_1_A1",
+  "run_basename": "nasa_a42r1a1",
+  "source_family_id": "NASA_AMES_18650",
+  "role": "prior_exposed_development_only_metadata_crosswalk",
+  "parent_failure": {
+    "failure_path": "research/early_cycle_shift/q1_v2_outputs/nasa_a42a1",
+    "failure_reason": "output_root_contract_rejected_before_run_reservation_and_before_D_LFPData_access",
+    "scientific_gate_status": "not_evaluable_execution_path_failure",
+    "numeric_values_opened": false
+  },
+  "campaigns": [
+    {"campaign_id": "NASA_AMES_RANDOM_WALK", "path": "D:/LFPData/11. Randomized Battery Usage Data Set", "chemistry_status": "unknown_li_ion_not_lfp_confirmed", "coordinate_status": "reference_benchmark_schedule_not_physical_cycle_100_proven"},
+    {"campaign_id": "NASA_AMES_ORDINARY_AGEING", "path": "D:/LFPData/5. Battery Data Set", "chemistry_status": "unknown_li_ion_not_lfp_confirmed", "coordinate_status": "stored_cycle_operation_coordinate_requires_numeric_adapter_audit"}
+  ],
+  "allowed_before_numeric_access": {"directory_and_filename_metadata": true, "workspace_audit_documents": true, "raw_payload_bytes": false, "matlab_or_r_deserialization": false, "numeric_rows_capacity_or_life_labels": false, "individual_endpoint_or_event_rows": false},
+  "reference_rule": {"post_landmark_reference_forbidden": true, "reference_coordinate_must_be_pre_landmark": true},
+  "scientific_gate": {"support_gate_status": "not_evaluated", "measurement_comparability_status": "blocked_until_campaign_crosswalk_and_coordinate_audit", "support_or_model_count_increment": 0, "analysis_eligible_comparable_family_increment": 0, "model_ready_family_increment": 0, "holdout_family_increment": 0, "training_authorized": false, "prediction_commitment_authorized": false, "holdout_scoring_authorized": false}
+}

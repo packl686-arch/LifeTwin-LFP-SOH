@@ -1,0 +1,9 @@
+{
+  "implementation_bundle_sha256": "96381455e521d1bcf2a6ce4ca76a168070dc66173a8564c594c796fc994e615e",
+  "row_values_read_before_run": false,
+  "run_id": "FARASIS_A39_COORDINATE_AUDIT_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a39.coordinate_audit_lock_receipt.v0.1",
+  "source_implementation_lock_sha256": "1ed02a6d1151fed7729908e6bd2005ac586e2eb1a23d3b4b075164e9cc0f49f7",
+  "status": "coordinate_audit_lock_ready",
+  "support_or_model_count_increment": 0
+}

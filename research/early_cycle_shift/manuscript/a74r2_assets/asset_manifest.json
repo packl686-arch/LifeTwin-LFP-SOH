@@ -1,0 +1,85 @@
+{
+  "difficulty_record_count": 38,
+  "margin_record_count": 40,
+  "new_model_fit_or_statistical_test": false,
+  "outputs": [
+    {
+      "bytes": 10132,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/table_s1_all_margin_records.csv",
+      "sha256": "a0c0000948e2dafda9072bd783eb661f6a307b2c830ae4a9b6da6bd606522f44"
+    },
+    {
+      "bytes": 10181,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/table_s2_all_difficulty_records.csv",
+      "sha256": "2d2048bccc670dabb3c56076d32d2611e6d906f026e9bd8bfb1e89c00968dcfb"
+    },
+    {
+      "bytes": 159028,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig1_data_flow.png",
+      "sha256": "c266fff809b4665c7c45b4be55bffdcd57a9dd1060a74048cf8532d21ce9bde1"
+    },
+    {
+      "bytes": 27196,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig1_data_flow.pdf",
+      "sha256": "8078d7cb0a9a4e2b4cf6b886cc62cb97a5139a8fc4f19ea06034cc8112b827e3"
+    },
+    {
+      "bytes": 63532,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig1_data_flow.svg",
+      "sha256": "2c2bfb6bb2d34f966c67cf376d564d0bccc4aef4f0c06a220c5e6e4dd84b0a18"
+    },
+    {
+      "bytes": 294737,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig2_source_reversal.png",
+      "sha256": "b5774d1d86d4a71abf085a0daa7f11cc13bf71b09ee4b59cb7204c89e2397093"
+    },
+    {
+      "bytes": 31485,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig2_source_reversal.pdf",
+      "sha256": "479c1a58a380e8ae3258e76256c46046781caefe169689dde2b228441554fa6b"
+    },
+    {
+      "bytes": 110020,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig2_source_reversal.svg",
+      "sha256": "82a7304634d5054c8845d812adb270e79bbd427ecc8d7c48eee21af3bf592178"
+    },
+    {
+      "bytes": 581740,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig3_rwth_margin_sensitivity.png",
+      "sha256": "8355e955840a524024fc7607009c119f9b86245dc70443717c862155e009eb36"
+    },
+    {
+      "bytes": 34419,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig3_rwth_margin_sensitivity.pdf",
+      "sha256": "d9640247e2e66b235f5180d2ed82e8a82c1dfd689f47dd11e30c5895235e812a"
+    },
+    {
+      "bytes": 163228,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig3_rwth_margin_sensitivity.svg",
+      "sha256": "ef7ce1c006849d6760faf9509f1bbdb1fe4ebb6f4cfbdb3fc46c827817cebe36"
+    },
+    {
+      "bytes": 148005,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig4_sealed_holdout_chronology.png",
+      "sha256": "83e14e83c46f70cf2f8a5fbbfab72bf05856e37052a94c492650589b86017f42"
+    },
+    {
+      "bytes": 26586,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig4_sealed_holdout_chronology.pdf",
+      "sha256": "e74fcf9e028a51c64d1eabafebb2e0b4fcb35d3485dd21d460c30388941cc908"
+    },
+    {
+      "bytes": 68509,
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/fig4_sealed_holdout_chronology.svg",
+      "sha256": "9344e724e6ea47adbb721c658b57a43e188d3d925a8bd25d91e70e024668d1d0"
+    }
+  ],
+  "schema_version": "lifetwin.manuscript.a74r2.assets.v1",
+  "scientific_evidence_increment": 0,
+  "source": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+    "run_id": "A74_ATTRIBUTION_ABLATION_A1_20260828",
+    "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308"
+  },
+  "status": "completed_manuscript_assets_no_new_scientific_analysis"
+}

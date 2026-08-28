@@ -1,0 +1,96 @@
+{
+  "schema_version": "lifetwin.tongji_qualification_run_plan.v0.1",
+  "generated_at_utc": "2026-08-22T22:46:29.506Z",
+  "plan_id": "TONGJI_TWO_PASS_AGGREGATE_QUALIFICATION_V0_20260823",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "frozen_before_first_numeric_csv_data_row_access": true,
+  "upstream_artifacts": {
+    "raw_snapshot_file_sha256": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+    "raw_snapshot_content_sha256": "f8bed1b2c42d72f38b75478038416103ed7bd036cca927237c0d3b845e9fd95a",
+    "archive_inventory_file_sha256": "ef3ea0212ee0fb3ac73aac6e859aec4b153765111b432741b7cdd480959ebe0d",
+    "archive_inventory_content_sha256": "48d4cb0a0b1275fd445162fffbb5a920ef1fe2a407121dc44c463c47e377d652",
+    "header_probe_file_sha256": "60fddd3706c7bdfe68d4f9f21cfdfab5ead5f14488429e1f7aeece1a2b25e29c",
+    "header_probe_content_sha256": "2b445f3519ee0e987b91420fe8e5bee71f22e54fd2975fd586c2829445aa1f22",
+    "qualification_rule_file_sha256": "6ad3ac6d7ffdc5cb7e57f51d3ac7c85547b1b64fda594e7cce1c21a291418636",
+    "qualification_rule_content_sha256": "d43c3c8af6c4706622605e59dfcdf04ccd2d1f3b6630ece2dc9f5a7883b2f5b6"
+  },
+  "implementation_freeze": {
+    "qualification_logic_file_sha256": "f44d9e1d2b0b3918813cc0c8f61d9670c1c9909832033c24f6360daf5ee505b5",
+    "qualification_run_file_sha256": "8395da250f7a456b4a5e6efd1d80d3ba5842afa3acfaaaa4cb3476d27bbec06c",
+    "qualification_script_file_sha256": "57acf7b40a777d8797b9d3138e535a0a384e67ae3d90da45bfc8d29b660235d5",
+    "qualification_logic_test_file_sha256": "afac3bef69d790556280c1cd0397f824c2a3c241caeabc6ae1d41e3e251e74a5",
+    "qualification_run_test_file_sha256": "afb5d681e586ecf8bce60707f63a600093bfecbe05c74dde90dc442aa027d1c7",
+    "qualification_validator_file_sha256": "3819ae3bef727ea85454ad73758026722bf945fefcaf5bb0c893dc7ca2a674f9",
+    "dependency_lock_file_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "python_environment": ".venv Python 3.12.13",
+    "pytest_version": "9.1.1",
+    "pre_freeze_test_result": "26 passed",
+    "ruff_result": "all checks passed"
+  },
+  "execution": {
+    "landmarks_in_order": [
+      50,
+      100
+    ],
+    "expected_identity_count_by_archive": {
+      "Dataset_1_NCA_battery.zip": 66,
+      "Dataset_2_NCM_battery.zip": 55,
+      "Dataset_3_NCM_NCA_battery.zip": 9
+    },
+    "expected_total_composite_identity_count": 130,
+    "full_snapshot_size_md5_sha256_verification_before_each_landmark": true,
+    "fresh_zip_handles_per_landmark": true,
+    "every_csv_member_read_to_eof_per_landmark": true,
+    "p100_may_be_derived_from_p50_read": false,
+    "numeric_fields_parsed": [
+      "cycle number",
+      "Q discharge/mA.h"
+    ],
+    "per_cycle_capacity_aggregation": "maximum positive finite Q discharge within exact positive integer raw cycle",
+    "processing_order": "sorted archive name then Unicode-NFC-casefolded CSV basename; identity retained internally only",
+    "parallel_member_processing": false,
+    "member_extraction_to_disk": false,
+    "precomputed_or_wrapper_life_label_open": false
+  },
+  "qualification_gates": {
+    "minimum_sample_gate_id": "MAIN_LODO_MIN25_V0_20260822",
+    "minimum_at_risk_per_prefix": 25,
+    "minimum_observed_l80_after_landmark_per_prefix": 25,
+    "minimum_common_p50_p100_observed_l80": 25,
+    "thresholds_may_not_change_after_run": true,
+    "q_ref_or_l80_rule_may_not_change_after_run": true
+  },
+  "output_custody": {
+    "p50_aggregate_checkpoint": "TONGJI_P50_QUALIFICATION_CHECKPOINT_V0.json",
+    "aggregate_summary": "TONGJI_QUALIFICATION_SUMMARY_V0.csv",
+    "aggregate_audit": "TONGJI_QUALIFICATION_AUDIT_V0.json",
+    "aggregate_validation": "TONGJI_QUALIFICATION_VALIDATION_V0.json",
+    "refuse_to_overwrite_existing_output": true,
+    "p50_checkpoint_not_to_be_inspected_before_p100_finishes": true,
+    "individual_identity_exported": false,
+    "individual_prefix_package_written": false,
+    "individual_capacity_l80_or_followup_exported": false,
+    "common_observed_identity_set_retained_in_memory_only": true
+  },
+  "stop_conditions": [
+    "snapshot, upstream, implementation, dependency, or test hash mismatch",
+    "archive identity count differs from frozen inventory",
+    "archive size, MD5, SHA-256, ZIP CRC, decoding, or CSV parsing failure",
+    "required header, nonblank row width, or integral cycle schema is malformed",
+    "any opened CSV member does not drain to EOF",
+    "count conservation or aggregate validator fails"
+  ],
+  "policy": {
+    "three_archives_count_as_one_campaign": true,
+    "three_archives_count_as_one_source_family": true,
+    "counts_as_lfp_source_family": false,
+    "confirmation_eligible": false,
+    "qualification_pass_alone_authorizes_project_training": false,
+    "model_training_performed": false,
+    "training_authorized": false,
+    "team_member_review_required": false
+  },
+  "run_plan_content_sha256": "22718bf0415e637a7daff0fa457556f6972d05dabaca3bc0afbf2f8e9e0fc10f"
+}

@@ -1,0 +1,126 @@
+{
+  "bindings": {
+    "bounded_probability": {
+      "path": "src/lifetwin/experiments/a61r1_interval_pairwise_lodo.py",
+      "sha256": "17e8c326580e52c9866023c639fbd1606b9f2cce3061720d91149652370123ec",
+      "size_bytes": 11519
+    },
+    "environment_lock": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    "farasis_endpoint": {
+      "path": "src/lifetwin/data/farasis_rpt_observation_a56.py",
+      "sha256": "b26c3055d6f88fc54b413b1bb612dc11959c70319631441f714e37af487894f2",
+      "size_bytes": 21957
+    },
+    "farasis_grouped_reducer": {
+      "path": "src/lifetwin/data/farasis_grouped_rpt_a56r6.py",
+      "sha256": "6c80d967d62b82933758ae38c595aa2c5ba6a1385f0ef1c79b1517a1a5992ab1",
+      "size_bytes": 12524
+    },
+    "farasis_loader": {
+      "path": "src/lifetwin/data/farasis_rpt_prefix_a58.py",
+      "sha256": "de9b9a8be925720e255f642daab86fb4b580abc7669f1247532ffd0325858d45",
+      "size_bytes": 6775
+    },
+    "freeze_script": {
+      "path": "scripts/freeze_a65_four_source_pairwise_ood_lodo.py",
+      "sha256": "ee48c9f122b8c61f9e2be5e4324c4c4375538ab0fb5e1a990b6f5bed2a5c5f9f",
+      "size_bytes": 6125
+    },
+    "module": {
+      "path": "src/lifetwin/experiments/a65_four_source_pairwise_ood_lodo.py",
+      "sha256": "a0a304bb7e24e2ebd4ad41f94e77d3b2034756a48c85f1d117c4f19431becda6",
+      "size_bytes": 33788
+    },
+    "p100_feature_base": {
+      "path": "src/lifetwin/experiments/a59_trajectory_source_within_efficacy.py",
+      "sha256": "c33ac370f9ebe2a4a44df1ddffae19ddb251c4dbad6d2856c7d08e6e9b65938a",
+      "size_bytes": 19952
+    },
+    "p100_loader": {
+      "path": "src/lifetwin/experiments/a59r2_trajectory_source_within_efficacy.py",
+      "sha256": "e3317ba41deef34ec527083fa3e48b400ed776feb276810a0110e21724bd7031",
+      "size_bytes": 6221
+    },
+    "pair_contract": {
+      "path": "src/lifetwin/experiments/a61_interval_pairwise_lodo.py",
+      "sha256": "2a578705aa25e799cd6d951f7dfd64679d5966dac2b5c89c834809a832c83665",
+      "size_bytes": 19278
+    },
+    "parent_failure_index": {
+      "path": "research/early_cycle_shift/reproducibility/A64_TONGJI_PAIRWISE_SCORE_RESULT_INDEX_20260827.json",
+      "sha256": "0fab0bc87b919e5197ad1dd400c91604badaea8199c3082294de775d11e99ee4",
+      "size_bytes": 2920
+    },
+    "protocol": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_20260828.json",
+      "sha256": "773d8e1724eb26f7b6fdf1756dec8143dfb1f5b14814ab096af97c4a691916a0",
+      "size_bytes": 10679
+    },
+    "run_reservation": {
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+      "size_bytes": 26111
+    },
+    "runner_script": {
+      "path": "scripts/run_a65_four_source_pairwise_ood_lodo.py",
+      "sha256": "0bae7114f49888120734012fea2de9202af6c9b0fe326d95a1f3b74dfce4a7fa",
+      "size_bytes": 12347
+    },
+    "tests": {
+      "path": "tests/test_a65_four_source_pairwise_ood_lodo.py",
+      "sha256": "0fc3e7511f70f9186f1301341d930f344be231d81bec1efea00b76502591020b",
+      "size_bytes": 5257
+    }
+  },
+  "exact_input_bindings": {
+    "FARASIS_COMMERCIAL_NMC": {
+      "archive_path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "archive_sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "archive_size_bytes": 1728551
+    },
+    "MATR_A123_FASTCHARGE": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3"
+    }
+  },
+  "execution_boundary": {
+    "current_pointer_unchanged": true,
+    "four_source_family_lodo": true,
+    "post_A64_result_informed_development": true,
+    "rwth_any_access": false,
+    "scientific_evidence_increment": 0,
+    "tongji_any_access": false
+  },
+  "implementation_bundle_sha256": "547db0ff85433db780f76bdedfed83f82623065a983d12dbdfc65e76908aff30",
+  "lock_type": "A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_IMPLEMENTATION_LOCK",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_20260828",
+  "protocol_sha256": "773d8e1724eb26f7b6fdf1756dec8143dfb1f5b14814ab096af97c4a691916a0",
+  "runtime": {
+    "numpy": "2.5.2",
+    "python": "3.12.13",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "scikit_learn": "1.9.0",
+    "scipy": "1.18.0"
+  },
+  "schema_version": 1,
+  "written_at_local": "2026-08-28T09:17:22.046162+08:00"
+}

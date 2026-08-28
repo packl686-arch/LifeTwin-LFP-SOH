@@ -1,0 +1,340 @@
+{
+  "schema_version": "lifetwin.local_lfp_asset_audit.v0.2",
+  "audit_date": "2026-08-22",
+  "source_root_reference": "user_declared_external_data_root_outside_workspace",
+  "workspace_relation": {
+    "external_root_present": true,
+    "copied_into_workspace": false,
+    "project_data_directory_targets_external_root": false,
+    "repository_absolute_path_reference_present_before_audit": false,
+    "raw_source_write_operation_count": 0
+  },
+  "current_root_inventory": {
+    "scope": "historical_initial_audit_before_hust_mendeley_transport",
+    "total_file_count": 373,
+    "lock_file_count": 3,
+    "valid_file_count": 370,
+    "total_bytes": 33169497983,
+    "metadata_inventory_sha256": "118444fd303d41ae7aa90558cdb0573cb5d0cc1c34d650c3d061c685bd2cd070"
+  },
+  "subsequent_root_inventory_after_hust_mendeley_transport": {
+    "observed_date": "2026-08-23",
+    "total_file_count": 382,
+    "total_bytes": 34624145326,
+    "added_transport_file_count": 9,
+    "added_transport_bytes": 1454647343,
+    "metadata_inventory_sha256": null,
+    "interpretation": "the 2026-08-22 metadata fingerprint remains a historical initial snapshot and must not be presented as the current whole-root fingerprint"
+  },
+  "subsequent_root_inventory_after_isu_transport_and_qualification": {
+    "observed_date": "2026-08-23",
+    "scope": "metadata_only_whole_root_inventory_after_isu_and_tongji_metadata_transport",
+    "total_file_count": 389,
+    "total_bytes": 45762307704,
+    "file_count_delta_from_prior_inventory": 7,
+    "byte_count_delta_from_prior_inventory": 11138162378,
+    "isu_file_count_added": 6,
+    "isu_bytes_added": 11138155477,
+    "tongji_metadata_file_count_added": 1,
+    "tongji_metadata_bytes_added": 6901,
+    "metadata_inventory_sha256": "86ff3eebabfb39c2536dd9573d85595cceea3abbcd13f9a1c21ca1343f680afe",
+    "metadata_inventory_algorithm": "sort relative paths; relative_path_forward_slash TAB bytes TAB last_write_time_utc_ticks LF; UTF-8; SHA-256",
+    "free_bytes_on_d_drive_at_observation": 40444030976,
+    "interpretation": "this is a current metadata fingerprint rather than a content snapshot; the initial 373-file and later 382-file inventories remain historical and are not rewritten"
+  },
+  "subsequent_root_inventory_after_tongji_raw_transport_and_qualification": {
+    "observed_date": "2026-08-23",
+    "scope": "metadata_only_whole_root_inventory_after_three_tongji_cycling_archives",
+    "total_file_count": 392,
+    "total_bytes": 47435051045,
+    "file_count_delta_from_prior_inventory": 3,
+    "byte_count_delta_from_prior_inventory": 1672743341,
+    "tongji_raw_archive_file_count_added": 3,
+    "tongji_raw_archive_bytes_added": 1672743341,
+    "metadata_inventory_sha256": "8859a1b4b28ae543f8bf960dc9684ba8f96298965d1b8a2f079ea8a536015324",
+    "metadata_inventory_algorithm": "PowerShell Get-ChildItem -File -Recurse -Force; relative path with forward slashes; Sort-Object relative path; relative_path TAB bytes TAB LastWriteTimeUtc.Ticks LF; UTF-8 without BOM; SHA-256",
+    "free_bytes_on_d_drive_at_observation": 38768115712,
+    "interpretation": "the 392-file fingerprint is the current metadata-only observation; every earlier whole-root inventory remains an immutable historical observation and is not silently recalculated"
+  },
+  "comparison_with_2026_08_06_v1_freeze": {
+    "prior_total_file_count": 261,
+    "prior_total_bytes": 33038472637,
+    "file_count_delta": 112,
+    "byte_count_delta": 131025346,
+    "strict_v1_inventory_auditor_status": "rejected_expected_representation_drift",
+    "observed_representation_change": "13 NASA ZIP bundles are absent while their extracted 48-file regular and 77-file randomized representations are present",
+    "interpretation": "the whole-root V1 freeze must not be reused as the current snapshot; the LFP-focused assets require their own new freeze"
+  },
+  "lfp_assets": {
+    "matr_fastcharge_json": {
+      "file_count": 140,
+      "total_bytes": 27946112408,
+      "metadata_inventory_sha256": "7742ce857f0e70979a9cee8dfa127a58d07ea753f440be020c0b79890cdd5f3e",
+      "content_snapshot_id": "MATR_FASTCHARGE_LOCAL_140_JSON_20260822",
+      "content_manifest_file": "MATR_FASTCHARGE_SNAPSHOT_MANIFEST_V0.json",
+      "content_manifest_sha256": "7f4c9bd6c65c344aa73b97cd305ac3e24893195adc75e061d84ba0f315f47416",
+      "unique_physical_barcode_count": 135,
+      "additional_segment_file_count": 5,
+      "identity_conflict_count": 0,
+      "parse_error_count": 0,
+      "protocol_count": 70,
+      "physical_cells_by_transport_batch": {
+        "MATR_RAW_2017_05_12": 45,
+        "MATR_RAW_2017_06_30": 43,
+        "MATR_RAW_2018_04_12": 47
+      },
+      "campaign_crosswalk_status": "all_135_assigned_to_severson_activity_paper_124_membership_pending",
+      "campaign_assignment_file": "MATR_CAMPAIGN_ASSIGNMENT_V0.csv",
+      "campaign_assignment_file_sha256": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+      "campaign_assignment_manifest_file": "MATR_CAMPAIGN_ASSIGNMENT_MANIFEST_V0.json",
+      "campaign_assignment_manifest_file_sha256": "43b69ba1bad5cedbda8dfed8fcb9a74c172b8ccfdac8475e475ce9864be0b50a",
+      "severson_campaign_local_physical_cell_count": 135,
+      "attia_clo_local_physical_cell_count": 0,
+      "published_analysis_cohort_count": 124,
+      "published_analysis_membership_status": "pending_11_exclusion_index_to_barcode_join",
+      "license_status": "CC-BY-4.0_official_project_page",
+      "qualification_status": "declared_qualified_pending_train_policy_gate",
+      "qualification_rule_file_sha256": "0172307c1825676e3ac679b06d85033352005a3eb54a67aa231a4ba7b56ddda9",
+      "qualification_summary_file_sha256": "0b308f59ad5fa00df84a20bc63251a9b251a5966bc948e5bb25abad61a95a259",
+      "qualification_aggregate": {
+        "p50": {
+          "physical_cells_total": 135,
+          "prefix_complete_count": 134,
+          "at_risk_count": 134,
+          "observed_l80_count": 83,
+          "right_censored_count": 51,
+          "prefix_incomplete_count": 1
+        },
+        "p100": {
+          "physical_cells_total": 135,
+          "prefix_complete_count": 134,
+          "at_risk_count": 134,
+          "observed_l80_count": 83,
+          "right_censored_count": 51,
+          "prefix_incomplete_count": 1
+        },
+        "common_observed_l80_count": 83
+      },
+      "training_role": "qualified_development_candidate_pending_project_gate"
+    },
+    "matr_root_mat_representations": {
+      "file_count": 5,
+      "total_bytes": 2124561666,
+      "physical_cells_added": 0,
+      "per_cell_mapping_status": "ambiguous_without_value_based_linkage_excluded"
+    },
+    "snl_lfp": {
+      "file_count": 60,
+      "total_bytes": 1157422326,
+      "metadata_inventory_sha256": "2fc32f55fae306ec14e5dc9d43d9fb40c6f06ec26f9a7d824f30228009431a61",
+      "physical_filename_pair_count": 30,
+      "cycle_data_file_count": 30,
+      "timeseries_file_count": 30,
+      "content_open_count": 0,
+      "content_hash_count": 0,
+      "initial_assertion_scope": "filename_metadata_audit_before_snl_snapshot_freeze",
+      "subsequent_exact_snapshot": {
+        "snapshot_id": "SNL_PREGER_LFP_LOCAL_30PAIRS_60CSV_20260823",
+        "file_count": 60,
+        "physical_cell_count": 30,
+        "manifest_content_sha256": "bdaefc02f6abbfdfb67889a8649410944efcb70d145d4fe9b7db89608000cdc6",
+        "manifest_file_sha256": "b11fc5d258f59c476e008c1491689a0a4fd9ee944b47eb569d6e51b6c0f110cd"
+      },
+      "role": "development_censoring_dominant_not_scoreable",
+      "confirmation_eligible_now": false
+    },
+    "hust_mendeley_v2_original": {
+      "official_snapshot_file_count": 1,
+      "official_snapshot_size_bytes": 1188136932,
+      "archive_md5": "96d8b45936ae29b6bb94b79dea987f36",
+      "archive_sha256": "071d24617153693b0d29059568525e620f6af6512acc9d00c98c7adcf15125db",
+      "archive_entry_count": 78,
+      "physical_cell_count": 77,
+      "download_support_file_count": 8,
+      "download_support_file_bytes": 266510411,
+      "download_support_files_are_snapshots": false,
+      "qualification_status": "blocked_by_frozen_count_gate",
+      "qualification_aggregate": {
+        "p50": {
+          "at_risk_count": 77,
+          "observed_l80_count": 0,
+          "right_censored_count": 77
+        },
+        "p100": {
+          "at_risk_count": 77,
+          "observed_l80_count": 0,
+          "right_censored_count": 77
+        },
+        "common_observed_l80_count": 0
+      },
+      "confirmation_eligible_now": false,
+      "training_authorized": false
+    }
+  },
+  "multi_chem_assets": {
+    "tongji_zenodo_revision_2": {
+      "chemistry": "NCA; NCM; NCM+NCA commercial 18650",
+      "raw_archive_file_count": 3,
+      "raw_archive_total_bytes": 1672743341,
+      "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+      "raw_snapshot_file_sha256": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+      "archive_inventory_file_sha256": "ef3ea0212ee0fb3ac73aac6e859aec4b153765111b432741b7cdd480959ebe0d",
+      "physical_cell_count": 130,
+      "identity_count_by_archive": {
+        "Dataset_1_NCA_battery.zip": 66,
+        "Dataset_2_NCM_battery.zip": 55,
+        "Dataset_3_NCM_NCA_battery.zip": 9
+      },
+      "three_archives_count_as_one_campaign_and_family": true,
+      "qualification_status": "declared_qualified_pending_train_policy_gate",
+      "qualification_aggregate": {
+        "p50": {
+          "physical_cells_total": 130,
+          "prefix_complete_count": 118,
+          "prefix_incomplete_count": 12,
+          "at_risk_count": 100,
+          "not_at_risk_count": 18,
+          "observed_l80_count": 85,
+          "right_censored_count": 15,
+          "outcome_missing_count": 0
+        },
+        "p100": {
+          "physical_cells_total": 130,
+          "prefix_complete_count": 117,
+          "prefix_incomplete_count": 13,
+          "at_risk_count": 78,
+          "not_at_risk_count": 39,
+          "observed_l80_count": 63,
+          "right_censored_count": 15,
+          "outcome_missing_count": 0
+        },
+        "common_observed_l80_count": 63
+      },
+      "qualification_summary_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+      "source_family_id": "TONGJI_COMMERCIAL_18650",
+      "counts_as_independent_lfp_family": false,
+      "confirmation_eligible_now": false,
+      "training_authorized": false
+    },
+    "isu_ilcc_figshare_v2": {
+      "chemistry": "NMC/graphite 502030 Li-polymer",
+      "document_file_count": 4,
+      "document_total_bytes": 660108,
+      "raw_archive_file_count": 2,
+      "raw_archive_total_bytes": 11137495369,
+      "snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+      "raw_snapshot_file_sha256": "387931be96ac4835d12990284a507c57c5a501dd7539453101c137ec11b4b265",
+      "archive_inventory_file_sha256": "7d4ad57923a5099ab5176f16d0c53df4a713bcf405f1764972630c0f8d84352c",
+      "physical_cell_count": 251,
+      "exact_official_identity_set_match": true,
+      "qualification_status": "declared_qualified_pending_train_policy_gate",
+      "qualification_aggregate": {
+        "p50": {
+          "physical_cells_total": 251,
+          "prefix_complete_count": 251,
+          "at_risk_count": 251,
+          "observed_l80_count": 203,
+          "right_censored_count": 46,
+          "outcome_missing_count": 2
+        },
+        "p100": {
+          "physical_cells_total": 251,
+          "prefix_complete_count": 247,
+          "prefix_incomplete_count": 4,
+          "at_risk_count": 247,
+          "observed_l80_count": 203,
+          "right_censored_count": 40,
+          "outcome_missing_count": 4
+        },
+        "common_observed_l80_count": 203
+      },
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "counts_as_independent_lfp_family": false,
+      "confirmation_eligible_now": false,
+      "training_authorized": false
+    }
+  },
+  "access_assertions": {
+    "matr_summary_parser_call_count": 0,
+    "matr_outcome_value_materialized_count": 0,
+    "snl_content_open_count": 0,
+    "individual_l80_accessed": false,
+    "model_training_performed": false,
+    "assertion_scope": "initial_identity_and_snapshot_freeze_before_matr_summary_guardian"
+  },
+  "subsequent_matr_qualification": {
+    "source_snapshot_hash_verification_passes": 1,
+    "summary_file_parse_count": 280,
+    "individual_l80_materialized_inside_guardian": true,
+    "individual_l80_or_followup_exported": false,
+    "cycles_interpolated_json_parsed": false,
+    "cycles_interpolated_materialized": false,
+    "qualification_count_gate_pass": true,
+    "training_authorized": false
+  },
+  "subsequent_snl_qualification": {
+    "rule_version": "SNL_LFP_LOCAL_PREFIX_AND_L80_V1_20260823",
+    "source_snapshot_hash_verification_passes": 2,
+    "cycle_data_file_parse_count": 60,
+    "timeseries_numeric_file_parse_count": 0,
+    "missing_cycle_imputation_performed": false,
+    "individual_l80_materialized_inside_guardian": true,
+    "individual_l80_or_followup_exported": false,
+    "qualification_aggregate": {
+      "p50": {
+        "at_risk_count": 28,
+        "observed_l80_count": 7,
+        "right_censored_count": 21,
+        "prefix_incomplete_count": 2
+      },
+      "p100": {
+        "at_risk_count": 28,
+        "observed_l80_count": 7,
+        "right_censored_count": 21,
+        "prefix_incomplete_count": 2
+      },
+      "common_observed_l80_count": 7
+    },
+    "qualification_summary_sha256": "ec449b6e8d6bbe5746763974a4750f9a01632f8de2585b22d7cd9f98d0b5236e",
+    "qualification_validation_status": "blocked_as_designed",
+    "qualification_validation_issue_count": 0,
+    "qualification_count_gate_pass": false,
+    "training_authorized": false
+  },
+  "subsequent_isu_ilcc_qualification": {
+    "full_snapshot_hash_verification_passes": 2,
+    "independent_landmark_archive_rereads": 2,
+    "paired_member_reads_per_landmark": 251,
+    "all_opened_members_drained_to_eof": true,
+    "individual_l80_materialized_inside_guardian": true,
+    "individual_identity_or_l80_exported": false,
+    "qv_or_numeric_time_series_materialized": false,
+    "qualification_summary_sha256": "4754305ebf79dbff9d89656a73ab1a08630bf9550fb4b3681c8b9ca25f55b513",
+    "qualification_validation_status": "declared_qualified_pending_train_policy_gate",
+    "qualification_validation_issue_count": 0,
+    "qualification_count_gate_pass": true,
+    "training_authorized": false
+  },
+  "subsequent_tongji_qualification": {
+    "full_snapshot_hash_verification_passes": 2,
+    "independent_landmark_archive_rereads": 2,
+    "csv_member_reads_per_landmark": 130,
+    "all_opened_members_drained_to_eof": true,
+    "only_cycle_number_and_discharge_capacity_parsed_as_numeric": true,
+    "individual_l80_materialized_inside_guardian": true,
+    "individual_identity_or_l80_exported": false,
+    "qualification_summary_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+    "qualification_validation_status": "declared_qualified_pending_train_policy_gate",
+    "qualification_validation_issue_count": 0,
+    "qualification_count_gate_pass": true,
+    "training_authorized": false
+  },
+  "gate_status": "three_development_families_qualified_multi_chemistry_protocol_holdout_and_release_pending",
+  "training_authorized": false,
+  "remaining_blockers": [
+    "freeze the optional 124-paper-cohort index-to-barcode join without inferring the 11 excluded barcodes",
+    "freeze a result-independent multi-chemistry protocol revision and source-family LODO membership",
+    "freeze a process-sealed holdout path and the later development-label release stage",
+    "pass automated leakage lineage count and environment gates then issue a separate TRAIN_AUTHORIZATION artifact; UConn exact bytes remain blocked and current HUST and SNL paths failed their frozen gates"
+  ]
+}

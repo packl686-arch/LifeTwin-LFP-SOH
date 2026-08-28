@@ -1,0 +1,52 @@
+{
+  "schema_version": "lifetwin.current_evidence_map.v1",
+  "status": "current_claim_governance",
+  "generated_at": "2026-08-26T00:39:37.231427+08:00",
+  "current_protocol_generation": "A35R1_observation_defined_delayed_entry_interval_recetification",
+  "current_scientific_status": {
+    "support_qualified_development_families": 5,
+    "analysis_eligible_comparable_development_families": 3,
+    "corrected_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "v2_model_results_available": false,
+    "strong_baseline_results_available": false,
+    "tongji_individual_truth_opened": false
+  },
+  "current_claims": [
+    {
+      "claim_id": "A35R1_MATR_SUPPORT",
+      "protocol_generation": "A35R1",
+      "evidence_status": "verified_computation_not_model_evidence",
+      "machine_evidence": "research/early_cycle_shift/q1_v2_outputs/matr35r1a1/aggregate_recertification.json",
+      "claim_boundary": "135 ITT; primary 134 at risk, 43 interval events, 91 right-censored; planned schedule/CAR unresolved; comparable/model-ready increment 0"
+    },
+    {
+      "claim_id": "A35R1_CURRENT_GATE",
+      "protocol_generation": "A35R1",
+      "evidence_status": "current_status",
+      "machine_evidence": "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A35R1_MATR_COMPLETE_ISU_PENDING_20260826.json",
+      "claim_boundary": "support qualification is not measurement comparability or model readiness"
+    },
+    {
+      "claim_id": "V1_H1_H2",
+      "protocol_generation": "V1_legacy_operational_first_recorded_complete_case",
+      "evidence_status": "historical_exploratory_superseded",
+      "machine_evidence": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h1_report.json; research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h2_development_report.json",
+      "claim_boundary": "two-source complete-case development audit only; never a V2 model result, external validation, or current Q1 evidence"
+    },
+    {
+      "claim_id": "V1_FIGURE_TABLE_MAP",
+      "protocol_generation": "V1_legacy_operational_first_recorded_complete_case",
+      "evidence_status": "historical_exploratory_superseded",
+      "machine_evidence": "research/early_cycle_shift/reproducibility/FIGURE_TABLE_EVIDENCE_MAP_V1_20260823.csv",
+      "claim_boundary": "must carry historical/superseded/complete-case labels whenever cited; cannot populate current A35R1 abstract, main result, or Q1 decision"
+    }
+  ],
+  "forbidden_current_shortcuts": [
+    "formal_development_v0_without_historical_or_superseded_or_complete_case_qualifier",
+    "support_gate_as_model_performance",
+    "MATR_or_Michigan_as_model_ready_without_schedule_and_construct_gate",
+    "Tongji_as_external_blinded_untouched_validation"
+  ],
+  "scientific_evidence_increased_by_map": false
+}

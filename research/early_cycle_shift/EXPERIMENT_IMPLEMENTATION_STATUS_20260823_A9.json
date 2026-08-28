@@ -1,0 +1,120 @@
+{
+  "schema_version": "lifetwin.early_cycle_experiment_implementation_status.v0.5",
+  "generated_at_utc": "2026-08-23T06:33:51.047Z",
+  "status_id": "EXPERIMENT_IMPLEMENTATION_20260823_A9",
+  "status": "week13_pre_authorization_interfaces_complete_v2_lock_valid_real_execution_no_go",
+  "supersedes_status_file": "EXPERIMENT_IMPLEMENTATION_STATUS_20260823_A8.json",
+  "supersedes_status_file_sha256": "222ae8aee23f2cac54dd7c20643a0116224069fb53f43d02270078a9a8b7fc4e",
+  "current_progress": {
+    "week3_4": "complete_data_roles_and_process_sealed_custody_ready",
+    "week5_6": "pre_authorization_engineering_complete",
+    "week7_8": "pre_authorization_engineering_complete",
+    "week9": "H1_synthetic_analysis_implementation_locked",
+    "week10_12": "H2_truth_free_export_development_analysis_and_sealed_scoring_synthetic_complete_locked",
+    "week13": "target_prefix_perturbation_and_descriptive_reporting_synthetic_complete_locked",
+    "week14_15": "aggregate_sealed_base_and_H2_scorers_synthetic_complete_input_and_truth_closed",
+    "week16_20": "result_dependent_tasks_not_started"
+  },
+  "result_free_protocol_closure": {
+    "file": "PROTOCOL_AMENDMENT_V3_20260823.json",
+    "file_sha256": "77c287e0f243f474dd5424ce032203ed3abe8083020207bf9a55937895b6863d",
+    "content_sha256": "160710e5beb25581ca3b6671bd873c9ed1d244f976f59ecd7af8b3964fab5b6c",
+    "reason": "prevent_target_family_labels_from_reentering_their_own_H2_threshold_through_other_LODO_folds",
+    "scientific_result_used_to_choose_change": false,
+    "changes_H1_or_H2_success_rule": false
+  },
+  "h2_fold_specific_threshold_and_export": {
+    "threshold_identity": [
+      "held_out_source_family_id",
+      "prefix_p",
+      "model_seed",
+      "method_id"
+    ],
+    "source_score_minimum_per_unit": 25,
+    "target_selective_coverage": 0.8,
+    "threshold_ties_included_and_realized_coverage_reported": true,
+    "source_score_code_sha256": "e596f0b1ae9c8002625e43c84376eec4c326dbd6b1b3d9e1e19bcb72b9d5967e",
+    "source_score_test_sha256": "69480b3fb04ff526c9fb95c336bf0aa5a27d3d016006a936c24b233a4afcd3e3",
+    "truth_free_export_code_sha256": "2c3f0db29011d3c2b8a90853c9a42495586e71ca2939c6821bf287fa37fbe8d7",
+    "truth_free_export_test_sha256": "8fd4fc4fd932b71584ac2b190f1787ca6404ae775e339799a9f30cfddf68dd64",
+    "target_outcomes_accepted_by_export_api": false,
+    "frozen_lodo_file_modified": false,
+    "end_to_end_export_to_H2_synthetic_test_passed": true
+  },
+  "week13_robustness_reporting": {
+    "scenario_count": 8,
+    "robustness_seed_count": 5,
+    "fixed_pipeline_no_refit_or_reselection": true,
+    "campaign_macro_equal_weight": true,
+    "all_frozen_model_and_robustness_seeds_reported": true,
+    "metrics": [
+      "absolute_natural_log_L80_error",
+      "AURC",
+      "risk_at_80_percent_selective_coverage",
+      "empirical_interval_coverage",
+      "mean_log_interval_width",
+      "abstain_rate",
+      "invalid_perturbed_prefix_count"
+    ],
+    "invalid_unit_action": "not_estimable_no_resampling_or_cohort_replacement",
+    "binary_robustness_success_claim_defined": false,
+    "can_rescue_failed_H1_or_H2": false,
+    "reporting_code_sha256": "1d93d0116729b5b06700707508767a59a88eb835779974a5452b3fc26c080b6e",
+    "reporting_test_sha256": "30c965e25a1cf0a0cba7e3b91f6b001fa61e4ac629e0b9f0138f1192ef6fb3e8",
+    "real_execution_scope_implemented": false
+  },
+  "analysis_code_lock_state": {
+    "current_file": "ANALYSIS_CODE_SUPPLEMENT_LOCK_V2_20260823.json",
+    "current_file_sha256": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e",
+    "current_content_sha256": "e1e1386f1f23c3ab95f04a36446475b11946ba451746bef34dd2c72736ba4ed7",
+    "validator_code_sha256": "c255c725ff00eaddd30d49fb1b62a47b165461ab23e715ef52f60ea19453063d",
+    "validator_test_sha256": "5b63de32f8c582ef210f40567c3af848b827505c8cb440cbee9830d8206a3364",
+    "machine_valid": true,
+    "v1_retained_as_superseded_history": true,
+    "lock_validation_authorizes_execution": false
+  },
+  "h3_readiness": {
+    "role_locked_few_shot_target_count": 0,
+    "h3_ready": false,
+    "tongji_few_shot_use_allowed": false,
+    "sample_grid_frozen": false,
+    "exact_width_tolerance_frozen": false
+  },
+  "validation_evidence": {
+    "integrated_changed_research_test_files": 53,
+    "integrated_tests_passed": 342,
+    "integrated_tests_failed": 0,
+    "integrated_test_errors": 0,
+    "warnings": 1,
+    "warning_scope": "synthetic Gaussian-process optimizer lower-bound warning only",
+    "pytest_basetemp": ".tmp_pytest_v2_export_final_integrated_20260823_001",
+    "changed_python_files_ruff_checked": 140,
+    "ruff_status": "passed",
+    "real_model_training_in_validation": false
+  },
+  "execution_state": {
+    "train_authorization_artifact_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_H1_H2_H3_performed": false,
+    "real_robustness_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false,
+    "scientific_result_exists": false,
+    "D_drive_real_outcome_data_read_in_this_continuation": false
+  },
+  "authorization_boundary": {
+    "exact_TRAIN_AUTHORIZATION_required": true,
+    "future_real_authorization_must_bind_base_freeze_and_current_V2_lock": true,
+    "current_V2_lock_file_sha256_to_bind": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e",
+    "separate_one_time_scoring_authorization_required": true,
+    "training_authorized": false,
+    "real_H1_H2_authorized": false,
+    "real_robustness_authorized": false,
+    "holdout_input_open_authorized": false,
+    "holdout_truth_release_or_scoring_authorized": false
+  },
+  "next_safe_action_without_training_authorization": "freeze_week16_result_figure_and_table_output_schemas_using_synthetic_placeholders_only_or_wait_for_exact_TRAIN_AUTHORIZATION_for_real_week7_13_execution",
+  "status_content_sha256": "c40925557481f5dc5e98dd34e1834a600b132b2859bf1c3494957cdf32e29650"
+}

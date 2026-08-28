@@ -1,0 +1,121 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a59r1.trajectory_source_within_efficacy",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A59R1_TRAJECTORY_SOURCE_WITHIN_EFFICACY_20260827",
+  "status": "post_result_forward_development_lock_preexecution",
+  "amendment_timing": "forward development experiment after A44R2/A47/A58 diagnostics; not preregistration or confirmation",
+  "supersedes": null,
+  "current_pointer_effect": "non_current; A44R2 remains the current scientific state",
+  "scientific_scope": {
+    "development_only": true,
+    "execution_authorized": true,
+    "training_current_pointer_changed": false,
+    "source_gate_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "tongji_accessed": false,
+    "pooled_or_lodo_claim": false,
+    "cross_source_absolute_nll_ranking": false
+  },
+  "source_scope": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING",
+    "MICHIGAN_BATTERY_LAB_NMC"
+  ],
+  "estimand": {
+    "endpoint": "A35R1 primary observation-defined 80-percent capacity-threshold crossing",
+    "event": "L < T <= R after delayed entry E",
+    "right_censor": "T > C after delayed entry E",
+    "conditional_event_probability": "[S(max(L,E))-S(R)]/S(E)",
+    "conditional_right_censor_probability": "S(C)/S(E)",
+    "inspection_process": "source-specific schedule; CAR/noninformative inspection remains unproven",
+    "interpretation": "within-source conditional predictive likelihood only; not physical L80 equivalence across sources"
+  },
+  "feature_lock": {
+    "prefix_required_positions": "exact positions 1 through 100",
+    "normalization": "each prefix capacity divided by the endpoint release reference_capacity_Ah; no suffix or endpoint values",
+    "trajectory_feature_names_in_order": [
+      "trajectory_capacity_norm_pos_10",
+      "trajectory_capacity_norm_pos_50",
+      "trajectory_capacity_norm_pos_100",
+      "trajectory_capacity_norm_slope_01_to_100",
+      "trajectory_capacity_norm_curvature_early_late"
+    ],
+    "trajectory_formulas": {
+      "pos_10": "capacity_norm[10]",
+      "pos_50": "capacity_norm[50]",
+      "pos_100": "capacity_norm[100]",
+      "slope_01_to_100": "OLS slope of capacity_norm on positions 1..100",
+      "curvature_early_late": "OLS slope on positions 51..100 minus OLS slope on positions 1..50"
+    },
+    "early_comparator_names_in_order": [
+      "early10_capacity_norm_pos_10",
+      "early10_capacity_norm_delta_01_to_10",
+      "early10_capacity_norm_slope_01_to_10",
+      "early10_capacity_norm_mean_01_to_10",
+      "early10_valid_count_01_to_10"
+    ],
+    "intercept_comparator": "one constant zero column; no feature values enter the fit",
+    "forbidden_inputs": [
+      "positions greater than 100",
+      "endpoint labels or L/R/C bounds",
+      "follow-up length or inspection gaps",
+      "BatteryLife train/validation/test labels",
+      "source-specific endpoint metadata beyond the bound source identity"
+    ],
+    "missingness": "current released prefixes must contain all 100 finite positive capacity observations; any missing, nonnumeric, nonfinite, nonpositive, duplicate, or misordered position is a hard contract failure"
+  },
+  "nested_evaluation": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "grouping_unit": "anonymous physical cell within source family",
+    "group_aware_higher_level_split": "not available in the bound release; results are source-within cell-wise diagnostics, not unseen-campaign generalization",
+    "fold_algorithm": "sort unique anonymous cell keys by SHA-256('A59R1|purpose|source_family_id|cell') bytes, assign sorted keys round-robin",
+    "outer_role": "score only",
+    "inner_role": "select L2 penalty only",
+    "penalty_grid": [0.0, 0.01, 0.1, 1.0],
+    "selection": "minimum finite row-pooled inner NLL; absolute difference <=1e-12 then smallest penalty",
+    "model": "interval log-normal AFT with delayed-entry full likelihood",
+    "baseline_models": [
+      "same-likelihood interval log-normal AFT with early-ten-position features",
+      "same-likelihood interval log-normal AFT intercept-only"
+    ],
+    "fit_starts": 3,
+    "failure_policy": "any nonfinite fit or OOF log probability fails the source/model unit; no silent row deletion or metric cleaning"
+  },
+  "primary_outputs": {
+    "source_level": [
+      "row-pooled OOF interval NLL for trajectory, early10, and intercept",
+      "paired trajectory-minus-early10 delta NLL",
+      "paired trajectory-minus-intercept delta NLL",
+      "per-cell paired log-probability differences",
+      "fold-level fit diagnostics and selected penalties"
+    ],
+    "not_allowed": [
+      "cross-source absolute NLL ranking",
+      "current model-ready or comparable count increase",
+      "LODO, external validation, holdout, or deployment-performance claim"
+    ]
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "interpretation_boundary": "A59R1 is a post-result, source-within-family development diagnostic designed to test whether the complete first-100 observation trajectory adds predictive information beyond the existing first-ten representation. It does not repair A44R2 comparability, does not add a source family, and cannot be used as a positive Q1 claim without a later pre-result common-estimand lock, strong-baseline comparison, and sealed holdout."
+}

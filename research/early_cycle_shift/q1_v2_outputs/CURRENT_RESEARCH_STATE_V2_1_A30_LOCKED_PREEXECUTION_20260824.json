@@ -1,0 +1,49 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a30.locked_preexecution",
+  "status_time": "2026-08-24T13:08:54+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A30_20260824",
+    "effective_protocol_chain_sha256": "3bee706436a5bc689faebd81a880bc44fa6026dd0dbf4163a1b64062bf35a543",
+    "protocol_pointer_sha256": "836aa04996fc75fd836f728230ee81540bfdb9127fa1eb0de256501cf2eeefe8",
+    "implementation_lock_sha256": "1d58ada1f68b6ea77f29ee98ab2cb786151b3194c7b75c40af1aa0c2e4777a77",
+    "engineering_validation_receipt_sha256": "a77c3215151f76caedaaf0c18e7f8fefbda38c53dd0bad2f72b37a9de0a87e0a",
+    "targeted_tests_passed": 63,
+    "execution_status": "ready_not_started"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "execution_status": "completed_181_of_181",
+    "result_sha256": "f55de41202cf0c14330ec89febd40075b42989673e718009f78441cdf78ac066",
+    "evidence_role": "completed_static_edge_path_schema_pass_only"
+  },
+  "A30_locked_execution": {
+    "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+    "status": "not_started",
+    "canonical_archive_path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+    "canonical_archive_size_bytes": 6534047028,
+    "canonical_archive_sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "numeric_access_started": false,
+    "pickle_reconstruction_or_deserialization_authorized": false,
+    "prefix_and_endpoint_outputs_physically_separate": true,
+    "main_coordinate": "processed_sequence_position",
+    "already_spent_cycles_individual_output_allowed": false,
+    "support_increment_if_future_gate_passes": 1,
+    "measurement_comparability_increment_under_A30": 0
+  },
+  "scientific_source_gate": {
+    "historical_support_qualified_development_families": 4,
+    "historical_measurement_comparable_provisional_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "evidence_boundaries": {
+    "engineering_tests_equal_scientific_support": false,
+    "Stanford_numeric_endpoint_or_support_evaluated": false,
+    "V2_interval_model_results_exist": false,
+    "new_strong_baseline_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

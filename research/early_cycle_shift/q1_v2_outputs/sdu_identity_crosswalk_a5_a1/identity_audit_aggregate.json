@@ -1,0 +1,43 @@
+{
+  "A1_retried_or_overwritten": false,
+  "archive_identity": {
+    "md5": "15d94a62d47dd9036899889b3f36992d",
+    "member_count": 86,
+    "member_identity_sha256": "0e678620b3166691cf917833b9eb0c9be458a8d2d1bf7df69df81f39a0a8cfcd",
+    "sha256": "1424a2e3ce551ad79a44679e827f99ef13fa5fdb5f6eec4c4b65d5d0caa56c20",
+    "size_bytes": 2694002794
+  },
+  "capacity_or_L80_semantically_parsed": false,
+  "computation_status": "completed",
+  "duplicate_battery_ids": [],
+  "execution_status": "completed",
+  "filename_equals_battery_id_count": 5,
+  "filename_mismatch_count": 81,
+  "first_record_other_fields_transiently_tokenized": true,
+  "member_count": 86,
+  "member_to_battery_id_one_to_one": true,
+  "numeric_qualification_authorized": false,
+  "protocol_ids": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "run_id": "SDU_IDENTITY_CROSSWALK_A5_A1",
+  "scientific_gate_status": "not_evaluated_identity_only",
+  "training_authorized": false,
+  "unique_battery_id_count": 86,
+  "unique_protocol_id_count": 16
+}

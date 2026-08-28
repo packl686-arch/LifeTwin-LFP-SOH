@@ -1,0 +1,21 @@
+{
+  "assertions": {
+    "A8_preserved": true,
+    "holdout_scoring_authorized": false,
+    "post_result_timing_disclosed": true,
+    "protocol_aggregate_only": true,
+    "sixteen_protocols_one_source_family": true,
+    "training_authorized": false
+  },
+  "decision": "postclose_protocol_aggregate_construct_audit_may_run_once_no_endpoint_recalculation",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/SDU_A8_POSTCLOSE_MEASUREMENT_CONSTRUCT_AUDIT_RULE_20260824.json": "3e617804b2f1615c17afe3d51dd74e535c9917dd760be756b733e62cc15f17f0",
+    "research/early_cycle_shift/q1_protocol_v2/SDU_A8_POSTCLOSE_MEASUREMENT_CONSTRUCT_AUDIT_RULE_20260824.md": "aa5ec9e2b2805025c05479232944df4eac54e0798e1e30e5867bb4856ce46873",
+    "scripts/audit_sdu_a8_measurement_construct.py": "3f826505e7a06c4b3fe2cf19fb2d5d2f6921dcaf61dc95fbd9cbadc8b95c2823",
+    "src/lifetwin/data/sdu_a8_measurement_construct_audit.py": "5ed5dc6be737885e9e44fec5b243ac936c37364ca3538c9defe221ccf1ae8e91",
+    "tests/test_sdu_a8_measurement_construct_audit.py": "3907cccea29b860d29761150046646c83c93f154f531907601feadafee18edb2"
+  },
+  "rule_bundle_sha256": "090e077e5cd84b0241f89c65037d3dfe10f2294efacc2bfb2f671189d80d4802",
+  "rule_id": "SDU_A8_POSTCLOSE_MEASUREMENT_CONSTRUCT_AUDIT_RULE_20260824",
+  "run_id": "SDU_A8_POSTCLOSE_MEASUREMENT_CONSTRUCT_AUDIT_20260824"
+}

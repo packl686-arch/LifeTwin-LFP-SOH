@@ -1,0 +1,33 @@
+{
+  "receipt_id": "A47R7_IMPLEMENTATION_LOCK_RECEIPT_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R7_20260826",
+  "protocol_sha256": "bd544bb859594cac8b6313f24f7e1008a4757b8ce70f2ce93c930e73c8edf670",
+  "status": "preexecution_lock_complete",
+  "execution_authorized": true,
+  "evidence_role": "post_result_development_only_source_within_family_diagnostic",
+  "runner_path": "src/lifetwin/experiments/a47r7_source_within_censor_aware_runner.py",
+  "runner_sha256": "b763b2dfe30795ef0a07f6491d8c64feb22ab04d170871c611eff827714ac208",
+  "test_path": "tests/test_a47r7_source_within_censor_aware_runner.py",
+  "test_sha256": "eceb71af9a6180063dea6f771546ec46bd54db020d08f21ae8789c607820f8bc",
+  "environment_path": "uv.lock",
+  "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+  "dependency_sha256": {
+    "src/lifetwin/experiments/a46_source_within_family_interval_diagnostic.py": "82539f758f30e52f52c9ef1378e90722e1b611ed9985e3f4f139770de8fdce4c",
+    "src/lifetwin/experiments/a45r4_grid_imputation.py": "27a943e848113bde16fda5b5d098d85bd2b8a10afa969eb8e7a7f77df0fc72b8",
+    "src/lifetwin/experiments/a47_interval_aft_baseline_comparison.py": "dfc4697f94a2b81c7ff9cfbb6884a795c36aef844d9141e99f1b7f76b7cab351"
+  },
+  "target_inputs": "three A35R1 development-only prefix/endpoint JSONL pairs; exact hashes are in the protocol",
+  "preexecution_tests": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q --basetemp .tmp_pytest_a47r7 tests/test_a47r7_source_within_censor_aware_runner.py",
+    "result": "4 passed",
+    "ruff": "passed",
+    "git_diff_check": "passed"
+  },
+  "current_state_effect": {
+    "current_pointer_changed": false,
+    "current_comparable_increment": 0,
+    "current_model_ready_increment": 0,
+    "holdout_access": false,
+    "tongji_access": false
+  }
+}

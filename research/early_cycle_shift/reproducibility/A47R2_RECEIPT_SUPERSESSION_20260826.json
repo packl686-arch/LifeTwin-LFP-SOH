@@ -1,0 +1,8 @@
+{
+  "schema_version": "lifetwin.a47r2.receipt_supersession.v0.1",
+  "superseded_receipt": "A47R2_IMPLEMENTATION_LOCK_RECEIPT_20260826.json",
+  "reason": "receipt was generated before the final runner/protocol bytes and recorded execution_started=false; it is not an execution receipt",
+  "replacement_evidence": "A47R2_RESULT_INDEX_20260826.json",
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true
+}

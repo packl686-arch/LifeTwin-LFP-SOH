@@ -1,0 +1,72 @@
+{
+  "A6_source_family_count_increment": 0,
+  "computation_status": "completed",
+  "individual_identities_exported": false,
+  "input_A6_preserved": true,
+  "record_count": 251,
+  "run_id": "ISU_A6_POSTCLOSE_LANDMARK_RISK_AUDIT_20260824",
+  "scientific_gate_status": "diagnostic_not_countable",
+  "training_authorized": false,
+  "variants": {
+    "persistence_80": {
+      "confirmed_interval_event_count": 183,
+      "confirmed_right_censor_count": 59,
+      "confirmed_support_status_diagnostic": "sufficient_25_25",
+      "crossing_landmark_ambiguous_count": 0,
+      "flow_count_sum": 251,
+      "flow_counts": {
+        "exact_p100_above_confirmed": 8,
+        "no_post_landmark_followup": 4,
+        "post_p100_above_confirmed": 234,
+        "prefix_incomplete": 4,
+        "unresolved_pre_p100_left_bound": 1
+      },
+      "risk_set_confirmed_count": 242
+    },
+    "primary_80": {
+      "confirmed_interval_event_count": 202,
+      "confirmed_right_censor_count": 40,
+      "confirmed_support_status_diagnostic": "sufficient_25_25",
+      "crossing_landmark_ambiguous_count": 1,
+      "flow_count_sum": 251,
+      "flow_counts": {
+        "crossing_landmark_ambiguous": 1,
+        "exact_p100_above_confirmed": 8,
+        "no_post_landmark_followup": 4,
+        "post_p100_above_confirmed": 234,
+        "prefix_incomplete": 4
+      },
+      "risk_set_confirmed_count": 242
+    },
+    "threshold_79": {
+      "confirmed_interval_event_count": 202,
+      "confirmed_right_censor_count": 40,
+      "confirmed_support_status_diagnostic": "sufficient_25_25",
+      "crossing_landmark_ambiguous_count": 1,
+      "flow_count_sum": 251,
+      "flow_counts": {
+        "crossing_landmark_ambiguous": 1,
+        "exact_p100_above_confirmed": 8,
+        "no_post_landmark_followup": 4,
+        "post_p100_above_confirmed": 234,
+        "prefix_incomplete": 4
+      },
+      "risk_set_confirmed_count": 242
+    },
+    "threshold_81": {
+      "confirmed_interval_event_count": 203,
+      "confirmed_right_censor_count": 38,
+      "confirmed_support_status_diagnostic": "sufficient_25_25",
+      "crossing_landmark_ambiguous_count": 2,
+      "flow_count_sum": 251,
+      "flow_counts": {
+        "crossing_landmark_ambiguous": 2,
+        "exact_p100_above_confirmed": 8,
+        "no_post_landmark_followup": 4,
+        "post_p100_above_confirmed": 233,
+        "prefix_incomplete": 4
+      },
+      "risk_set_confirmed_count": 241
+    }
+  }
+}

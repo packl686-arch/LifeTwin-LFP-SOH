@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "byte_count": 2924,
+      "relative_path": "aggregate_qualification.json",
+      "sha256": "ca2480313da1b8e908b6c79424c4fbf375b3a9d5f1831317adb8c6708b73ea3d"
+    },
+    {
+      "byte_count": 1402097,
+      "relative_path": "capacity_observations_development_only.csv",
+      "sha256": "016c2f813f276dfbb2d11b121a24cf324d66d1b10ee63338feba9f89e946bebe"
+    },
+    {
+      "byte_count": 12296,
+      "relative_path": "cell_qualification_development_only.csv",
+      "sha256": "e27bbc1886b7397f0f81fc17760cf84bcebf0dce057f4d7f5cc7d73a4f4b994c"
+    },
+    {
+      "byte_count": 3669,
+      "relative_path": "pickle_static_audit.csv",
+      "sha256": "54172b48456336f27283090c0b46aaec7f24a6d1f22d0838fd6830e0b5c23cce"
+    },
+    {
+      "byte_count": 1112,
+      "relative_path": "qualification_report.md",
+      "sha256": "8699f142deae98738e601e956c69bec3f80ae3c00dbd10854d623f81ac7c734b"
+    }
+  ],
+  "manifest_self_hash_excluded": true,
+  "rule_id": "LIFETWIN_Q1_V2_MICHIGAN_FORMATION_QUALIFICATION_20260823",
+  "source_snapshot_sha256": "1a6031debc9b9d295fb3b4e1143a650eddbb7d9016e7e61b1df434cf22dfac77"
+}

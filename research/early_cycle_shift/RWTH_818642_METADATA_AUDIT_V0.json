@@ -1,0 +1,89 @@
+{
+  "schema_version": "lifetwin.rwth_metadata_audit.v0.1",
+  "generated_at_utc": "2026-08-22T18:58:20.000Z",
+  "campaign_id": "RWTH_ONESHOT_2021",
+  "source_family_id": "RWTH_NMC",
+  "record_snapshot_id": "RWTH_PUBLICATIONS_818642_METADATA_20260823",
+  "official_record": {
+    "record_id": 818642,
+    "doi": "10.18154/RWTH-2021-04545",
+    "record_uri": "https://publications.rwth-aachen.de/record/818642/",
+    "resource_type": "dataset",
+    "publication_year": 2021,
+    "license_id": "CC-BY-4.0",
+    "open_access": true,
+    "record_last_modified_display": "2025-09-30"
+  },
+  "official_files": [
+    {
+      "name": "Content_RWTH-2021-04545.pdf",
+      "display_size": "111.7 KB",
+      "semantic_role": "dataset_protocol_and_license",
+      "exact_byte_snapshot_available_now": false
+    },
+    {
+      "name": "Rawdata.zip",
+      "display_size": "5.07 GB",
+      "semantic_role": "raw_time_series_and_rpt_csv",
+      "exact_byte_snapshot_available_now": false
+    }
+  ],
+  "protocol": {
+    "physical_cell_count": 48,
+    "cell_model": "Sanyo/Panasonic UR18650E C-grade cylindrical cell",
+    "chemistry": "NMC/carbon",
+    "production_relation": "same production lot and manufacturer grade",
+    "documented_mean_capacity_ah": 1.85,
+    "a_grade_nominal_capacity_ah": 2.05,
+    "ambient_temperature_c": 25,
+    "aging_profile": "30 minute discharge to 3.5 V then 30 minute charge to 3.9 V, each limited to 4 A",
+    "aging_soc_window_approx_percent": [
+      20,
+      80
+    ],
+    "aging_charge_turnover_ah_approx": 1.0,
+    "rpt_schedule": "regular intervals; exact raw cycle positions pending",
+    "rpt_capacity_measurement": "2 A discharge capacity at 25 C",
+    "capacity_semantics_warning": "partial-window aging charge turnover must not be used as full-cell SOH; L80 must use RPT capacity"
+  },
+  "identity_and_lineage": {
+    "official_physical_cell_count_known": 48,
+    "one_raw_csv_per_tested_cell_claimed": true,
+    "all_cells_same_experimental_profile": true,
+    "four_cell_staggered_start_batches_define_separate_campaigns": false,
+    "raw_member_identity_manifest_verified": false,
+    "wrapper_aliases_must_map_to_same_family": [
+      "BatteryML/RWTH",
+      "BatteryLife/RWTH"
+    ]
+  },
+  "qualification_state": {
+    "p50_p100_exact_prefix_verified": false,
+    "q_ref_rule_frozen": false,
+    "rpt_l80_and_censoring_verified": false,
+    "minimum_25_event_gate_run": false,
+    "qualified_as_lodo_fold_now": false,
+    "confirmation_eligible_now": false,
+    "counts_as_lfp_source_family": false
+  },
+  "transport_availability": {
+    "official_file_listing_visible": true,
+    "head_request_date": "2026-08-23",
+    "head_request_result": "both direct file endpoints returned a 248-byte text/html response instead of the listed PDF or ZIP",
+    "tls_first_attempt_note": "Windows revocation lookup failed offline; a second HEAD-only request used curl --ssl-no-revoke and still received the same official HTML response",
+    "large_raw_download_attempted": false,
+    "nonofficial_mirror_used": false
+  },
+  "access_assertions": {
+    "official_record_metadata_opened": true,
+    "official_two_page_protocol_pdf_text_opened_via_web_parser": true,
+    "raw_zip_downloaded": false,
+    "raw_zip_central_directory_opened": false,
+    "raw_csv_opened": false,
+    "individual_capacity_l80_lifetime_or_followup_opened": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "gate_status": "metadata_protocol_rights_and_lineage_passed_exact_raw_transport_identity_prefix_and_l80_pending",
+  "next_gate": "retry the official exact file endpoint later or obtain an author-maintained byte-identical path; freeze bytes and 48 member identities before any CSV values; then freeze the 1.85-Ah-versus-initial-RPT Q_ref decision before outcomes"
+}

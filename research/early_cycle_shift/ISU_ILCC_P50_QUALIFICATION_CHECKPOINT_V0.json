@@ -1,0 +1,88 @@
+{
+  "schema_version": "lifetwin.isu_ilcc_landmark_checkpoint.v0.1",
+  "generated_at_utc": "2026-08-22T20:49:52.612Z",
+  "campaign_id": "ISU_ILCC_2024",
+  "snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+  "landmark_pass": {
+    "landmark_cycle": 50,
+    "physical_cells_total": 251,
+    "prefix_complete_count": 251,
+    "prefix_incomplete_count": 0,
+    "at_risk_count": 251,
+    "not_at_risk_count": 0,
+    "observed_l80_count": 203,
+    "right_censored_count": 46,
+    "outcome_missing_count": 2,
+    "other_excluded_after_prefix_count": 0,
+    "released_population_count": 249,
+    "released_prefix_row_count": 12450,
+    "complete_released_prefix_grid": true,
+    "exclusion_reason_counts": {
+      "no_valid_rpt_mapped_after_landmark": 2
+    },
+    "individual_identities_exported": false,
+    "individual_outcomes_exported": false,
+    "cycling_stream": {
+      "member_count": 251,
+      "raw_source_bytes_read": 66334788215,
+      "decoded_inner_bytes": 64905096659,
+      "projected_bytes": 157460647,
+      "maximum_peak_raw_outer_buffer_bytes": 16777280,
+      "maximum_peak_decoded_chunk_bytes": 16777216,
+      "maximum_peak_inner_cursor_buffer_bytes": 16777216,
+      "maximum_projected_bytes_for_one_member": 14942617,
+      "observed_top_level_key_set_count": 1,
+      "observed_top_level_key_sets": [
+        [
+          "QV_charge",
+          "QV_discharge",
+          "capacity_charge",
+          "capacity_discharge",
+          "start_stop_time",
+          "time_series_charge",
+          "time_series_discharge"
+        ]
+      ]
+    },
+    "rpt_stream": {
+      "member_count": 251,
+      "raw_source_bytes_read": 7126883089,
+      "decoded_inner_bytes": 6968362887,
+      "projected_bytes": 477330,
+      "maximum_peak_raw_outer_buffer_bytes": 16777280,
+      "maximum_peak_decoded_chunk_bytes": 16777208,
+      "maximum_peak_inner_cursor_buffer_bytes": 16777208,
+      "maximum_projected_bytes_for_one_member": 6641,
+      "observed_top_level_key_set_count": 2,
+      "observed_top_level_key_sets": [
+        [
+          "DCR",
+          "QV_charge_C_2",
+          "QV_charge_C_5",
+          "QV_discharge_C_2",
+          "QV_discharge_C_5",
+          "capacity_charge_C_2",
+          "capacity_charge_C_5",
+          "capacity_discharge_C_2",
+          "capacity_discharge_C_5",
+          "start_stop_time"
+        ],
+        [
+          "QV_charge_C_2",
+          "QV_charge_C_5",
+          "QV_discharge_C_2",
+          "QV_discharge_C_5",
+          "capacity_charge_C_2",
+          "capacity_charge_C_5",
+          "capacity_discharge_C_2",
+          "capacity_discharge_C_5",
+          "start_stop_time"
+        ]
+      ]
+    }
+  },
+  "observed_identity_set_retained_in_memory_only": true,
+  "individual_identities_or_outcomes_exported": false,
+  "training_authorized": false,
+  "checkpoint_content_sha256": "a11c1943fb5c00f40027a0d9cd61850834cf58ad88e0a73fa2a48d1f32dc1335"
+}

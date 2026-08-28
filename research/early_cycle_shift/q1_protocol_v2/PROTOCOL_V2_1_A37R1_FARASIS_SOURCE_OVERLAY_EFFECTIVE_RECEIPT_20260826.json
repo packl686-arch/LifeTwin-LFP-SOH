@@ -1,0 +1,11 @@
+{
+  "activated_at": "2026-08-26T02:06:54.710927+08:00",
+  "effective_overlay_id": "LIFETWIN_Q1_V2_1_A37R1_FARASIS_SOURCE_OVERLAY_20260826",
+  "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A37R1_FARASIS_SOURCE_OVERLAY_EFFECTIVE_MANIFEST_20260826.json",
+  "manifest_sha256": "cbe996e99cbc07920be97e11738951a0383034685d1db78a208ca625a13d4260",
+  "parent_failure_preserved": true,
+  "row_values_read_before_overlay": false,
+  "schema_version": "lifetwin.q1_protocol_v2_1.a37r1_farasis_source_overlay_effective_receipt.v0.1",
+  "status": "effective_overlay_activated_after_preserved_A37_failure",
+  "support_or_model_count_increment": 0
+}

@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "exact_first_recorded_secondary_only": true,
+    "holdout_authorized": false,
+    "interval_likelihood_primary": true,
+    "source_interval_recertification_may_begin": true,
+    "training_authorized": false
+  },
+  "bundle_sha256": "d55e490c90948c9e14abdde3ea27ff7857a3d82b208a0c06c77fa5c06c4faa55",
+  "decision": "interval_recertification_may_begin_training_and_holdout_no_go",
+  "effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/INTERVAL_SURVIVAL_IMPLEMENTATION_LOCK_V2_1_A4_20260824.json": "a3ade79665d0696a441dd055134e2dda3a324635e40435454c2554fa42e7c91b",
+    "research/early_cycle_shift/q1_protocol_v2/INTERVAL_SURVIVAL_IMPLEMENTATION_LOCK_V2_1_A4_20260824.md": "5ddb3f05cdea9502eaf41e9c09be1ce71dce04be7b6282fc538cd542425148d4",
+    "src/lifetwin/evaluation/interval_survival.py": "3ccf20ef9e8cd717ff646d1c94f73cf6c1da2095c8fa044fa0bccc366c4de7d0",
+    "tests/test_interval_survival_evaluation_v2_a4.py": "60ce6272e61e2a01ad1e4ffd29a54b2a739429d86f50247ca009879dc5e52b0d"
+  },
+  "lock_id": "LIFETWIN_Q1_V2_1_A4_INTERVAL_SURVIVAL_LOCK_20260824"
+}

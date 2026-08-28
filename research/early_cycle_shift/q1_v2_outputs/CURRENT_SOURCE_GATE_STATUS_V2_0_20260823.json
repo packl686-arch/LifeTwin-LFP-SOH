@@ -1,0 +1,43 @@
+{
+  "status_time": "2026-08-23T23:32:00+08:00",
+  "protocol_id": "LIFETWIN_Q1_V2_0_20260823",
+  "protocol_bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+  "latest_amendment": "A3_MICHIGAN_CROSSWALK",
+  "latest_amendment_bundle_sha256": "4d17af9370600cda7626146d7d18513565fe881c5fff93c0599bce4793122af9",
+  "qualified_evaluable_development_families": 3,
+  "minimum_evaluable_development_families": 4,
+  "qualified_untouched_holdout_families": 1,
+  "minimum_untouched_holdout_families": 2,
+  "qualified_total_families": 4,
+  "publication_target_total_minimum": 7,
+  "publication_target_total_preferred": 8,
+  "development_families_counting_now": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING",
+    "MICHIGAN_BATTERY_LAB_NMC"
+  ],
+  "holdout_families_counting_now": [
+    "TONGJI_COMMERCIAL_18650"
+  ],
+  "failed_or_noncounting_completed_audits": {
+    "NASA_AMES_18650": "p100_at_risk_7_p100_events_3_below_25_25",
+    "FARASIS_COMMERCIAL_NMC_RPT_ONLY": "schema_only_no_exact_p100_cycle_coordinate_without_raw_or_frozen_map",
+    "STANFORD_FORMATION_NMC_41_WRAPPER": "41_of_186_subset_identity_exclusion_and_outcome_selection_boundary_unresolved_no_numeric_access",
+    "XJTU_NMC_BATTERYLIFE_V11_WRAPPER": "23_members_below_minimum_25_events_but_first_party_55_cell_raw_record_remains_candidate"
+  },
+  "michigan_result": {
+    "rule_bundle_sha256": "6eabdd676bb059640aa889ceda3293f9269f41ae1b5149042a374ba72f713a96",
+    "source_snapshot_sha256": "1a6031debc9b9d295fb3b4e1143a650eddbb7d9016e7e61b1df434cf22dfac77",
+    "cells": 40,
+    "p100_at_risk": 40,
+    "p100_events": 40,
+    "threshold_lowered": false
+  },
+  "source_gate_passed": false,
+  "formal_training_authorized": false,
+  "holdout_prediction_or_scoring_authorized": false,
+  "tongji_model_input_opened": false,
+  "tongji_individual_truth_opened": false,
+  "tongji_scored": false,
+  "decision": "continue_result_independent_source_acquisition_and_qualification_training_no_go"
+}

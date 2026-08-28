@@ -1,0 +1,78 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A7_20260824",
+  "freeze_time": "2026-08-24T02:32:55+08:00",
+  "timing_class": "post_MATR_A6_and_ISU_A6_results_post_ISU_risk_set_flaw_pre_A7_transform_pre_any_A6_model_training",
+  "parent_effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "classification": "post_result_forward_estimand_and_landmark_risk_correction_not_preregistration",
+  "known_at_freeze": {
+    "current_countable_interval_development_families": 2,
+    "current_countable_interval_internal_holdout_families": 0,
+    "MATR_A6_primary_at_risk": 134,
+    "MATR_A6_primary_interval_events": 83,
+    "MATR_A6_persistence_and_threshold79_events": 43,
+    "MATR_A6_threshold81_events": 127,
+    "ISU_A6_raw_primary_at_risk": 243,
+    "ISU_A6_raw_primary_interval_events": 203,
+    "ISU_A6_primary_crossing_landmark_ambiguous": 1,
+    "ISU_A6_diagnostic_confirmed_at_risk": 242,
+    "ISU_A6_diagnostic_confirmed_interval_events": 202,
+    "Michigan_primary_first_crossing_recovery_count": 7,
+    "SDU_A6_execution_failed_and_not_retried": true,
+    "A6_model_predictions_seen": false,
+    "Tongji_model_input_truth_or_score_seen": false
+  },
+  "estimand_wording": {
+    "canonical": "capacity-threshold crossing interval under the frozen source-specific observation rule",
+    "latent_physical_L80_equivalence_claim_allowed": false,
+    "reason": "discrete inspections threshold sensitivity and observed post-crossing recovery do not identify a latent monotone first crossing without a measurement-error model"
+  },
+  "p100_risk_set_correction": {
+    "primary_landmark": 100,
+    "risk_confirmed_if": [
+      "an exact mapped p100 capacity inspection is above the endpoint threshold",
+      "or a threshold-above inspection mapped after p100 occurs before the endpoint event or censoring bound"
+    ],
+    "crossing_landmark_definition": "left_bound_coordinate < 100 < right_bound_coordinate",
+    "crossing_landmark_action": "exclude_from_conditional_p100_risk_set_as_landmark_risk_ambiguous",
+    "no_post_landmark_followup_action": "exclude_from_scoreable_conditional_p100_risk_set",
+    "unresolved_pre_p100_left_bound_action": "exclude_from_scoreable_conditional_p100_risk_set",
+    "required_invariant": "no retained p100 interval event may satisfy L < 100 < R",
+    "future_observations_allowed_for_features": false,
+    "future_observations_allowed_for_endpoint_and_risk_set_adjudication": true,
+    "joint_left_truncation_or_uncertain_risk_model_selected": false,
+    "correction_option": "exclude_ambiguous_and_report_flow"
+  },
+  "ISU_forward_transform": {
+    "run_id": "ISU_INTERVAL_RECERTIFICATION_A7_A1",
+    "input_path": "research/early_cycle_shift/q1_v2_outputs/isu_interval_recertification_a6_a1/cell_interval_endpoints_development_only.jsonl",
+    "input_sha256": "90ebd51f9d858c5ae627eecb505b4e9a1d061002c0fcd1d5b22e2aa9c88f6425",
+    "raw_archives_may_be_reopened": false,
+    "all_251_records_required": true,
+    "same_run_id_retry_allowed": false,
+    "four_frozen_endpoint_variants_required": true,
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "both_support_conditions_required": true,
+    "support_threshold_lowering_allowed": false,
+    "passed_source_may_count_as_development_family": true,
+    "passed_source_is_confirmatory_evidence": false
+  },
+  "reporting": {
+    "required_flow_classes": [
+      "exact_p100_above_confirmed",
+      "post_p100_above_confirmed",
+      "crossing_landmark_ambiguous",
+      "no_post_landmark_followup",
+      "prefix_incomplete",
+      "not_at_risk_or_no_anchor",
+      "unresolved_pre_p100_left_bound"
+    ],
+    "reference_measurement_coordinate_table_required": true,
+    "MATR_phrase": "support adequate but endpoint-sensitive",
+    "A6_results_preserved_as_diagnostic": true
+  },
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}
+

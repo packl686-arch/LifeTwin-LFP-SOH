@@ -1,0 +1,129 @@
+{
+  "A34_terminal_evidence": {
+    "comparable_increment": 0,
+    "completed_member_count": null,
+    "computation_status": "failed",
+    "endpoint_qc_failure_member_count": null,
+    "endpoint_qc_pass_member_count": null,
+    "endpoint_row_count": null,
+    "holdout_increment": 0,
+    "manifest_sha256": null,
+    "model_ready_increment": 0,
+    "payload_files": [
+      {
+        "mtime_ns": 1787585563066853600,
+        "relative_path": "FAILED.json",
+        "sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8",
+        "size_bytes": 981
+      },
+      {
+        "mtime_ns": 1787585563064635800,
+        "relative_path": "interval_endpoints_development_only.jsonl",
+        "sha256": "9f600b8ba416394543ddae154bd83ed100fbff95d64e06f43e8ad05eb24fb8c6",
+        "size_bytes": 704814
+      },
+      {
+        "mtime_ns": 1787585563051039500,
+        "relative_path": "prefix_position_100_development_only.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      {
+        "mtime_ns": 1787585563050040900,
+        "relative_path": "prefix_qualification_ledger_181.jsonl",
+        "sha256": "55b178ef0576c6dad3d421e4ce97d447d8e94237b284ffbf7a7341d97c04cdf2",
+        "size_bytes": 58282
+      }
+    ],
+    "payload_manifest_sha256": "4c8c59cec43f230ad2e88820633af7a23fd029b87777b384925a7a60132f3aa7",
+    "prefix_row_count": null,
+    "primary_at_risk": null,
+    "primary_interval_events": null,
+    "primary_right_censored": null,
+    "result_sha256": null,
+    "scientific_gate_status": "not_evaluated",
+    "support_increment": 0,
+    "terminal_kind": "failed",
+    "terminal_marker_mtime_ns": 1787585563066853600,
+    "terminal_marker_name": "FAILED.json",
+    "terminal_marker_not_earlier_than_payloads": true,
+    "terminal_marker_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8"
+  },
+  "current_effective_protocol": {
+    "effective_manifest_sha256": "f394e308f84eb5997758a0da8a762bf9ff8c4e7752b71bd6b94cf863a6637052",
+    "effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+    "engineering_validation_receipt_sha256": "342b57e6d32e04de1806168ec60b9ac85f7071db11629dedcc9fb0da4d4e6490",
+    "execution_status": "failed_computation_scientific_gate_not_evaluated",
+    "implementation_lock_sha256": "240b96d1d9d3904fea182d7f6044184e1f077b025cd537ff309c7bda29e1b397",
+    "protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824",
+    "real_archive_access_started_under_A34": true,
+    "receipt_sha256": "787c8dc9f828980a34718d3431a3a73a0fc2429515eef0069795abd419dbd666"
+  },
+  "earlier_terminal_attempt": {
+    "execution_status": "failed_before_main",
+    "failure_sha256": "acdf29204fb43eb898e6902ec524a87d705625a7e995bcac5a78ce9486ff245e",
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A32_A1",
+    "scientific_gate_status": "not_evaluated"
+  },
+  "in_flight_execution": null,
+  "known_execution_limitation": {
+    "A34_runner_rejects_any_sibling_inprogress_directory_before_payload_access": false,
+    "current_A34_implementation_may_be_modified_while_running": false,
+    "future_runner_requirement": "atomic_nonreusable_run_reservation_reject_any_sibling_inprogress_failed_or_complete_and_persist_command_stdout_stderr",
+    "limitation_changes_current_scientific_result": false,
+    "same_A34_run_id_may_be_retried_if_interrupted": false
+  },
+  "latest_completed_execution": {
+    "complete_sha256": "fdf82627a40cff8c9d7a0dc07cd614f89a451c761b4e2ed688f894e2e74859f0",
+    "execution_status": "completed_diagnostic_only",
+    "manifest_sha256": "73c89e9d10ccdc7df1dfd25d059a3b65aaf41dfe4b15fa14493831310cce3e3a",
+    "prefix_is_model_eligible": false,
+    "prefix_row_count": 0,
+    "result_sha256": "f6d37f5778645609d0f94b25c8e66b5763199ef1ba3107f119bdc45968d60e3a",
+    "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+    "scientific_support_gate_status": "failed",
+    "semantic_QC_failure_member_count": 181
+  },
+  "latest_terminal_attempt": {
+    "comparable_increment": 0,
+    "execution_status": "failed_computation_scientific_gate_not_evaluated",
+    "holdout_increment": 0,
+    "model_ready_increment": 0,
+    "payload_manifest_sha256": "4c8c59cec43f230ad2e88820633af7a23fd029b87777b384925a7a60132f3aa7",
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+    "scientific_gate_status": "not_evaluated",
+    "support_increment": 0,
+    "terminal_marker": "FAILED.json",
+    "terminal_marker_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8"
+  },
+  "prior_terminal_attempt": {
+    "aggregate_or_release_seen": false,
+    "closure_sha256": "f184ec5e2424b9459fc1bd24d33a7b07c3df9b743302fef613ecb83aae5f3c5e",
+    "execution_status": "interrupted_during_restricted_member_processing",
+    "failure_sha256": "83d031b6f98a677ab4eb912ceb2b12fd80a398e8cdb02ba968ec7ad0dcec5cd1",
+    "last_public_progress_ordinal_observed": 70,
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A33_A1",
+    "same_run_retried_or_resumed": false,
+    "scientific_gate_status": "not_evaluated"
+  },
+  "schema_version": "lifetwin.current_execution_status.v2.1.a34.failed.terminal",
+  "scientific_evidence_increased_by_state_pointer_update": false,
+  "scientific_status": {
+    "A34_measurement_comparable_increment": 0,
+    "A34_support_qualified_provisional_increment": 0,
+    "JCR_Q1_readiness": "not_reached",
+    "V2_interval_model_results_exist": false,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "engineering_close_equal_scientific_validation": false,
+    "engineering_recovery_equal_scientific_support": false,
+    "holdout_scoring_authorized": false,
+    "intermediate_progress_equal_scientific_support": false,
+    "interval_internal_holdout_families": 0,
+    "strong_baseline_results_under_current_protocol_exist": false,
+    "training_authorized": false
+  },
+  "source_gate_baseline_support_count": 4,
+  "source_gate_current_support_count_including_A34": 4,
+  "source_gate_pointer_updated_by_A34_closeout": true,
+  "status_time": "2026-08-25T01:15:00+08:00"
+}

@@ -1,0 +1,20 @@
+{
+  "effective_at": "2026-08-26T02:31:49.604003+08:00",
+  "effective_overlay_id": "LIFETWIN_Q1_V2_1_A39_FARASIS_COORDINATE_AUDIT_20260826",
+  "outputs": {
+    "aggregate_coordinate_diagnostics_only": true,
+    "endpoint_events_created": false,
+    "individual_rows_persisted": false,
+    "support_or_model_count_increment": 0,
+    "training_authorized": false
+  },
+  "parent_A38_complete_path": "research/early_cycle_shift/q1_v2_outputs/farasis38a1/COMPLETE.json",
+  "parent_A38_complete_sha256": "2232c0a2ef296e8d082fd7153d09dee9fa3adc78306c13fa99816bfc3f323068",
+  "parent_protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A39_FARASIS_COORDINATE_AUDIT_20260826.json",
+  "parent_protocol_sha256": "ad62850f9d9531b27cf3e24b3ef4903213e53d55566edf5f50f19b639bf810f4",
+  "row_access_scope": "the same eight lexicographically first A38 representatives only",
+  "schema_version": "lifetwin.q1_protocol_v2_1.a39_farasis_coordinate_audit_effective_manifest.v0.1",
+  "scientific_evidence_increased_by_activation": false,
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "status": "effective_source_specific_coordinate_audit_no_endpoint_no_support_increment"
+}

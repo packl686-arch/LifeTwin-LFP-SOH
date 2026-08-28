@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-26T02:16:09.625946+08:00",
+  "finalized_at_utc": "2026-08-25T18:16:09.625946Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "fcc6b7d9aa2043f8bcdd509d250de151",
+  "reservation_sha256": "6acdfb37173d9e1a8fce9ad95660171bfdfbdb588063a0e347b1ce401116e457",
+  "run_basename": "farasis38a1",
+  "run_id": "FARASIS_A38_RAW_SEMANTICS_PILOT_V2_1_A1",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

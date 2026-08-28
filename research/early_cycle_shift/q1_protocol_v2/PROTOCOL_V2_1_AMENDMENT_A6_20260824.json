@@ -1,0 +1,62 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A6_20260824",
+  "freeze_time": "2026-08-24T01:39:00+08:00",
+  "timing_class": "post_SDU_A1_execution_failure_post_outcome_free_identity_crosswalk_post_XJTU_A5_support_failure_pre_SDU_A6_numeric_access_pre_any_A5_model_training",
+  "parent_effective_protocol_chain_sha256": "32292c94d4a78e62cb08ec2acfa8ae456f46b170cd948b2673f6193532d89f6c",
+  "known_at_freeze": {
+    "SDU_A1_execution_failure_known": true,
+    "SDU_A1_support_or_endpoint_counts_exist": false,
+    "SDU_identity_crosswalk_member_count": 86,
+    "SDU_identity_crosswalk_unique_Battery_ID_count": 86,
+    "SDU_identity_crosswalk_duplicate_Battery_ID_count": 0,
+    "SDU_filename_Battery_ID_match_count": 5,
+    "SDU_filename_Battery_ID_mismatch_count": 81,
+    "SDU_capacity_cycle_or_L80_seen_during_identity_audit": false,
+    "XJTU_A5_support_failure_known": true,
+    "A5_interval_recertified_development_families": 1,
+    "A5_interval_recertified_internal_holdout_families": 0,
+    "A5_model_prediction_seen": false,
+    "Tongji_model_input_truth_or_score_seen": false
+  },
+  "classification": "post_failure_forward_mechanical_identity_correction_not_full_preregistration",
+  "SDU_identity_erratum": {
+    "historical_A1_run_id": "SDU_PRIMARY_INTERVAL_QUALIFICATION_V2_1_A4_A1",
+    "historical_A1_must_remain_failed": true,
+    "historical_A1_retry_or_overwrite_allowed": false,
+    "historical_filename_equals_Battery_ID_assumption_valid": false,
+    "authoritative_member_identity": "the unique first-row Battery_ID constant across every row within the member and joined to the frozen outcome-free 86-member crosswalk",
+    "protocol_identity": "the first-row Protocol_ID frozen in the crosswalk and required constant across every row within the member",
+    "member_name_is_physical_Battery_ID": false,
+    "crosswalk_path": "research/early_cycle_shift/q1_v2_outputs/sdu_identity_crosswalk_a5_a1/member_identity_crosswalk.csv",
+    "crosswalk_sha256": "737bb69c1d71872f201cb70e73df7d02b96e26a1a18ab8a151de534ecfd9124a",
+    "crosswalk_is_outcome_free": true
+  },
+  "new_numeric_attempt": {
+    "run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A6_A2",
+    "role": "development_only",
+    "same_run_id_retry_allowed": false,
+    "all_86_members_required": true,
+    "identity_crosswalk_must_match_hash": true,
+    "endpoint_measurement_and_coordinate_rules_changed_from_A4": false,
+    "primary_landmark": 100,
+    "primary_threshold_fraction": 0.8,
+    "minimum_reference_observations": 5,
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "both_support_conditions_required": true,
+    "persistence_80_and_threshold_79_81_sensitivities_inherited_from_A5": true,
+    "support_threshold_lowering_allowed": false,
+    "result_may_be_selected_to_change_endpoint_or_identity_rule": false
+  },
+  "evidence_interpretation": {
+    "passed_source_may_count_as_development_family": true,
+    "passed_source_may_be_called_independent_confirmation": false,
+    "failed_source_may_be_called_no_physical_ageing": false,
+    "all_results_must_be_labeled_post_failure_forward_identity_repair": true,
+    "source_family_count_increment_if_support_passes": 1,
+    "source_family_count_increment_if_support_fails": 0
+  },
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

@@ -1,0 +1,10 @@
+{
+  "Tongji_accessed": false,
+  "computation_status": "failed_closed",
+  "exception_message_sha256": "4a1b7e705b6460a9ca7ef57e2bad300cf498a76d4cb788bd220913d9daecaef4",
+  "exception_type": "FarasisA56ContractError",
+  "failure_stage": "post_reservation_numeric_qualification",
+  "run_id": "FARASIS_A56R4_LONG_RPT_OBSERVATION_QUALIFICATION_A1_20260827",
+  "scientific_increment": 0,
+  "training_performed": false
+}

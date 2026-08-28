@@ -1,0 +1,55 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a32.locked.a30.diagnostic_running",
+  "status_time": "2026-08-24T14:12:56+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A32_20260824",
+    "effective_protocol_chain_sha256": "ca1c9ec6c74dae50a1f06ee6a9f2ad6d9c7c1671a7c1a235a55674347dd0ed92",
+    "receipt_sha256": "6c0e682521ce20f98fb16ab52cd3c1e997298399f8bd3203de8da36a3f17b778",
+    "effective_manifest_sha256": "70f9fc0322884c4fa5ba660cd24b97b05be1371b9a9570cd48430cdc86e86c7c",
+    "implementation_lock_sha256": "1a2c02493f1980884f66962a0307c65893a95f9237e3bef8a93e97ae4716d787",
+    "engineering_validation_receipt_sha256": "e0e5b3418db3ccce07e71a5f2e1db72a69f7ed6c2b6d24300bcb22b4944cf43c",
+    "implementation_status": "locked_engineering_validation_passed",
+    "numeric_access_started_under_A32": false
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "execution_status": "completed_181_of_181",
+    "evidence_role": "completed_static_edge_path_schema_pass_only"
+  },
+  "in_flight_execution": {
+    "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+    "start_time": "2026-08-24T13:12:21+08:00",
+    "status": "running_to_natural_atomic_close_diagnostic_only",
+    "last_public_progress_ordinal_at_status_write": 150,
+    "expected_member_count": 181,
+    "intermediate_directory_is_scientific_result": false,
+    "final_aggregate_seen": false,
+    "completion_marker_seen": false,
+    "individual_identity_capacity_or_endpoint_exported_to_console": false,
+    "prefix_release_is_model_eligible": false
+  },
+  "retired_without_execution": {
+    "A31_run_id": "STANFORD_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A31_A1",
+    "reason": "pathless_full_sequence_nonmapping_count_did_not_cover_suffix_element_kind_invariance",
+    "A31_locked_files_and_engineering_receipt_preserved": true
+  },
+  "scientific_source_gate": {
+    "historical_support_qualified_development_families": 4,
+    "historical_measurement_comparable_provisional_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "evidence_boundaries": {
+    "A30_intermediate_progress_or_completion_equal_scientific_support": false,
+    "A30_prefix_may_enter_training": false,
+    "A31_run_id_executed": false,
+    "A32_position_preserving_suffix_invariance_implementation_exists": true,
+    "A32_engineering_validation_equal_scientific_support": false,
+    "Stanford_endpoint_support_or_measurement_comparability_evaluated": false,
+    "V2_interval_model_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

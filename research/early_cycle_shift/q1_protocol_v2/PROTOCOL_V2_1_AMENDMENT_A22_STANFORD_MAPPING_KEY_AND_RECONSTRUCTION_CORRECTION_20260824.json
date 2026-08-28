@@ -1,0 +1,121 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A22_STANFORD_MAPPING_KEY_AND_RECONSTRUCTION_CORRECTION_20260824",
+  "freeze_time": "2026-08-24T09:19:00+08:00",
+  "timing_class": "during_A21_execution_after_member50_progress_pre_A21_final_aggregate_pre_A22_implementation_pre_corrected_archive_scan",
+  "classification": "forward_pre_A21_result_definition_correction_for_mapping_keys_optional_fields_and_reconstruction_inventory_not_A21_rewrite",
+  "parent_effective_protocol_chain_sha256": "7ced10d4a2e8104600d7fb68f8e0629948fd99f14fd7ca58bf8d1cdeb46461d5",
+  "known_at_freeze": {
+    "A21_run_id": "STANFORD_STATIC_PICKLE_SCHEMA_V2_1_A21_A1",
+    "A21_execution_started": true,
+    "A21_last_seen_completed_member_ordinal": 50,
+    "A21_final_aggregate_seen": false,
+    "A21_parser_counts_documented_strings_without_proving_mapping_key_position": true,
+    "counterexample_value_cell_id_false_key_detection_seen": true,
+    "ordinary_NumPy_protocol4_pickle_uses_reconstruction_opcodes_seen": true,
+    "A21_must_complete_unchanged_and_be_reclassified_as_token_opcode_inventory": true,
+    "A21_cannot_support_schema_or_static_safety_pass_claim": true,
+    "Stanford_numeric_semantics_endpoint_or_support_seen": false
+  },
+  "corrected_static_contract": {
+    "run_id": "STANFORD_MAPPING_KEY_AND_RECONSTRUCTION_AUDIT_V2_1_A22_A1",
+    "allowed_reads": [
+      "after A21 closes revalidate exact A14 archive size and SHA256",
+      "stream all 181 Pickles through a nonexecuting abstract stack and container interpreter",
+      "count a string as a mapping key only when consumed in DICT SETITEM or SETITEMS key position",
+      "inventory memo get nested mapping collection and reconstruction opcodes without executing them",
+      "consume every stream to EOF for separate CRC and container completion evidence"
+    ],
+    "allowed_aggregate_outputs": [
+      "container CRC completion malformed and trailing-byte counts",
+      "actual mapping-key union intersection and per-field member coverage counts",
+      "required optional forbidden and unknown mapping-key gate summaries without individual rows",
+      "protocol opcode and exact reconstruction-global aggregate inventory",
+      "pure_builtin requires_known_reconstruction and unknown_global_fail_closed member counts",
+      "separate container integrity schema contract and reconstruction dependency decisions"
+    ],
+    "forbidden_reads_or_outputs": [
+      "execute Pickle reconstruction import globals or call pickle load or loads",
+      "count a string token as a key without mapping-key stack-position proof",
+      "interpret or output numeric values arrays cycles capacities lifetimes endpoints or support counts",
+      "output individual member identities paths sizes CRCs key rows or failure rows",
+      "treat REDUCE BUILD STACK_GLOBAL or NumPy reconstruction alone as malicious or scientific failure",
+      "change required optional forbidden or known-global groups after seeing A21 final aggregate",
+      "use BatteryLife split labels in any modeling role",
+      "increment source count authorize training or score holdouts"
+    ],
+    "required_core_mapping_keys": [
+      "cell_id",
+      "cycle_data",
+      "cycle_number",
+      "current_in_A",
+      "discharge_capacity_in_Ah",
+      "time_in_s",
+      "nominal_capacity_in_Ah"
+    ],
+    "optional_allowed_mapping_keys": [
+      "voltage_in_V",
+      "charge_capacity_in_Ah",
+      "temperature_in_C",
+      "internal_resistance_in_ohm",
+      "form_factor",
+      "anode_material",
+      "cathode_material",
+      "electrolyte_material",
+      "depth_of_charge",
+      "depth_of_discharge",
+      "already_spent_cycles",
+      "max_voltage_limit_in_V",
+      "min_voltage_limit_in_V",
+      "max_current_limit_in_A",
+      "min_current_limit_in_A",
+      "reference",
+      "description",
+      "charge_protocol",
+      "discharge_protocol",
+      "SOC_interval"
+    ],
+    "forbidden_outcome_or_split_mapping_keys_normalized": [
+      "cycle_life",
+      "life",
+      "lifetime",
+      "l80",
+      "label",
+      "target",
+      "remaining_useful_life",
+      "rul",
+      "end_of_life",
+      "eol",
+      "batterylife_split",
+      "batterylife_train",
+      "batterylife_validation",
+      "batterylife_test",
+      "third_party_split_label"
+    ],
+    "known_reconstruction_globals": [
+      "numpy.core.multiarray._reconstruct",
+      "numpy._core.multiarray._reconstruct",
+      "numpy.ndarray",
+      "numpy.dtype"
+    ],
+    "unknown_mapping_key_action": "block_numeric_access_pending_new_outcome_free_review",
+    "missing_required_key_action": "fail_schema_contract",
+    "forbidden_key_action": "fail_closed_as_leakage_risk",
+    "optional_key_missing_action": "report_coverage_only",
+    "unknown_global_action": "fail_closed_before_deserialization",
+    "unlisted_reads_or_outputs_are_forbidden": true
+  },
+  "post_audit_rule": {
+    "A21_output_is_inventory_only_regardless_of_its_internal_gate_label": true,
+    "A21_files_and_result_remain_immutable": true,
+    "A22_container_pass_does_not_imply_schema_or_science_pass": true,
+    "A22_schema_pass_does_not_imply_endpoint_support_or_measurement_comparability": true,
+    "deserialization_or_numeric_access_requires_new_protocol": true,
+    "processed_selected_181_cell_cohort_wording_persists": true,
+    "third_party_split_firewall_persists": true,
+    "Stanford_development_family_count_increment": 0
+  },
+  "numeric_semantic_access_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

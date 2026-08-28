@@ -1,0 +1,11 @@
+{
+  "A38_result_seen_before_activation": true,
+  "activated_at": "2026-08-26T02:31:49.604003+08:00",
+  "effective_overlay_id": "LIFETWIN_Q1_V2_1_A39_FARASIS_COORDINATE_AUDIT_20260826",
+  "individual_rows_persisted_before_activation": false,
+  "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A39_FARASIS_COORDINATE_AUDIT_EFFECTIVE_MANIFEST_20260826.json",
+  "manifest_sha256": "512f85d02c12553ccbd9fa82bbeb976ab41e0e0eb8485c44d7f1e81353d2a338",
+  "schema_version": "lifetwin.q1_protocol_v2_1.a39_farasis_coordinate_audit_effective_receipt.v0.1",
+  "status": "effective_coordinate_audit_activated",
+  "support_or_model_count_increment": 0
+}

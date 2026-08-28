@@ -1,0 +1,16 @@
+{
+  "A1_failure_preserved": true,
+  "content_time_basis": "2026-08-26T01:21:22.6920544+08:00",
+  "holdout_scoring_authorized": false,
+  "implementation_bundle_sha256": "6d5b67e35f30532084539a95676b03b31dd08a6bd73396dbe159c96da1ce530d",
+  "parent_effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "raw_ISU_bytes_read": false,
+  "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2R1",
+  "schema_version": "lifetwin.isu_a35r1_a2r1.source_lock_receipt.v0.1",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "source_implementation_lock_path": "research/early_cycle_shift/q1_protocol_v2/ISU_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_A2R1_20260826.json",
+  "source_implementation_lock_sha256": "62e07537d73d64aa69969ce8c13969158f5bbb22dfd98f9c3d4dbb336ba9eb89",
+  "status": "source_specific_lock_ready_for_apply",
+  "superseded_A2_candidate_preserved": true,
+  "training_authorized": false
+}

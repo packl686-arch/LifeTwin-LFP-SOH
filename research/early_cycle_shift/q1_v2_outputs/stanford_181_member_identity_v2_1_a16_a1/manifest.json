@@ -1,0 +1,10 @@
+{
+  "completion_marker_written_last": true,
+  "implementation_lock_sha256": "143cade923ddbce446b1812fee5a56f8d26f07ed9b7ed876428db277b90963b8",
+  "individual_member_names_or_identity_tokens_exported": false,
+  "member_payloads_or_pickle_opcodes_read": false,
+  "numeric_values_seen": false,
+  "protocol_effective_sha256": "ff3568c8f69735bca25399b8889e270c54de26be58fe283430c89d73741d7e48",
+  "result_sha256": "1f02962d0a2dfbb1f8e3416f880c657a4d17368bb4c1372e7d58cbb6d013f129",
+  "run_id": "STANFORD_181_MEMBER_IDENTITY_V2_1_A16_A1"
+}

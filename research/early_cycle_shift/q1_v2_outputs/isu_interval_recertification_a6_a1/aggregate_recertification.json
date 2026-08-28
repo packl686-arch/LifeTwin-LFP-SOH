@@ -1,0 +1,92 @@
+{
+  "cell_median_RPT_gap_median": 123.0,
+  "cell_median_RPT_gap_q90": 236.0,
+  "computation_status": "completed",
+  "execution_status": "completed",
+  "physical_cell_count": 251,
+  "post_result_mechanical_recertification": true,
+  "role": "development_only",
+  "run_id": "ISU_INTERVAL_RECERTIFICATION_A6_A1",
+  "scientific_gate_status": "passed_support_gate",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "stream_counts": {
+    "cycling_raw_member_bytes_read": 66334788215,
+    "rpt_raw_member_bytes_read": 7126883089
+  },
+  "support_status": "sufficient_25_25",
+  "training_authorized": false,
+  "variants": {
+    "persistence_80": {
+      "first_crossing_recovery_count": 0,
+      "interval_width_max": 1190.0,
+      "interval_width_median": 142.0,
+      "interval_width_q90": 442.2000000000001,
+      "p100_at_risk_count": 243,
+      "p100_interval_event_count": 183,
+      "p100_right_censor_count": 60,
+      "p100_unscoreable_mapping_count": 0,
+      "qualification_state_count_sum": 251,
+      "qualification_state_counts": {
+        "no_valid_rpt_followup_after_landmark": 4,
+        "persistence_confirmed_interval_event": 183,
+        "prefix_incomplete": 4,
+        "right_censored_no_persistent_event": 60
+      },
+      "support_status": "sufficient_25_25"
+    },
+    "primary_80": {
+      "first_crossing_recovery_count": 0,
+      "interval_width_max": 1190.0,
+      "interval_width_median": 135.0,
+      "interval_width_q90": 433.4000000000001,
+      "p100_at_risk_count": 243,
+      "p100_interval_event_count": 203,
+      "p100_right_censor_count": 40,
+      "p100_unscoreable_mapping_count": 0,
+      "qualification_state_count_sum": 251,
+      "qualification_state_counts": {
+        "interval_event_observed": 203,
+        "no_valid_rpt_followup_after_landmark": 4,
+        "prefix_incomplete": 4,
+        "right_censored": 40
+      },
+      "support_status": "sufficient_25_25"
+    },
+    "threshold_79": {
+      "first_crossing_recovery_count": 0,
+      "interval_width_max": 1190.0,
+      "interval_width_median": 136.0,
+      "interval_width_q90": 433.4000000000001,
+      "p100_at_risk_count": 243,
+      "p100_interval_event_count": 203,
+      "p100_right_censor_count": 40,
+      "p100_unscoreable_mapping_count": 0,
+      "qualification_state_count_sum": 251,
+      "qualification_state_counts": {
+        "interval_event_observed": 203,
+        "no_valid_rpt_followup_after_landmark": 4,
+        "prefix_incomplete": 4,
+        "right_censored": 40
+      },
+      "support_status": "sufficient_25_25"
+    },
+    "threshold_81": {
+      "first_crossing_recovery_count": 0,
+      "interval_width_max": 952.0,
+      "interval_width_median": 133.0,
+      "interval_width_q90": 418.9999999999999,
+      "p100_at_risk_count": 243,
+      "p100_interval_event_count": 205,
+      "p100_right_censor_count": 38,
+      "p100_unscoreable_mapping_count": 0,
+      "qualification_state_count_sum": 251,
+      "qualification_state_counts": {
+        "interval_event_observed": 205,
+        "no_valid_rpt_followup_after_landmark": 4,
+        "prefix_incomplete": 4,
+        "right_censored": 38
+      },
+      "support_status": "sufficient_25_25"
+    }
+  }
+}

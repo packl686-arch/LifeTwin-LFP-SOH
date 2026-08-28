@@ -1,0 +1,24 @@
+{
+  "schema_version": "lifetwin.protocol_amendment.v0.1",
+  "amendment_id": "EARLY_CYCLE_PROTOCOL_AMENDMENT_V8_20260823",
+  "status": "pre_resume_dual_execution_receipt_lineage_fix",
+  "problem": "The immutable truth-free prediction manifest correctly binds the V3 execution lock that generated predictions, while resumed scoring must bind a later lock containing the mechanical validator fix. Requiring the two execution receipts to be byte-identical would erase valid lineage or block the resume.",
+  "resolution": {
+    "truth_free_prediction_receipt": "must remain exactly equal to the receipt persisted in the immutable truth-free manifest and be bound in the resume authorization",
+    "scoring_execution_receipt": "must be freshly validated against the current post-fix execution lock and be persisted in the final robustness manifest",
+    "lineage_link": "the final manifest binds the immutable truth-free manifest content hash, both receipts, and the exact resume authorization file hash"
+  },
+  "unchanged": [
+    "truth-free prediction bytes and V3 receipt",
+    "prediction rows and physical-cell cohorts",
+    "models, features, scenarios, seeds, scores, decisions, and metrics",
+    "development outcome bytes",
+    "Tongji access state"
+  ],
+  "result_exposure_at_amendment": {
+    "robustness_metrics_computed": false,
+    "robustness_report_persisted": false,
+    "tongji_opened": false
+  },
+  "amendment_content_sha256": "22219780097c6a8fbe0db38892d0a03186bcb12d30b0c28dccf0085204bb2900"
+}

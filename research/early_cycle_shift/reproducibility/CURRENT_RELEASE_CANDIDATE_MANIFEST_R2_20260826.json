@@ -1,0 +1,53 @@
+{
+  "schema_version": "lifetwin.current_release_candidate_manifest.v0.2",
+  "manifest_id": "CURRENT_RELEASE_CANDIDATE_MANIFEST_R2_20260826",
+  "supersedes": "CURRENT_RELEASE_CANDIDATE_MANIFEST_R1_20260826",
+  "status": "candidate_not_published",
+  "scientific_boundary": "A44R2 current; current comparable=0; model-ready=0; interval holdout=0; JCR Q1 not reached",
+  "included_files": {
+    "state/source_gate_pointer": {"path": "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json", "sha256": "8384da235b4d4d505e0f29d55e71ccfdd4b874267b6425c5bb07da961e719d31", "archived": false},
+    "state/research_pointer": {"path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json", "sha256": "9a1469b0a9bdaf5279ff7de849bcd2d0ecebd6d89f128471d387f4fa362ec162", "archived": false},
+    "state/execution_pointer": {"path": "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json", "sha256": "c4421ae075c6f126e43d5e2184548d8495905c44a51c46f2c87f7b088b205c0d", "archived": false},
+    "state/protocol_pointer": {"path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json", "sha256": "ef107be5fc25620c33bb587c6e3f3e85f8115e9881d33303a66caddadb74fc24", "archived": false},
+    "state/CURRENT_STATUS.md": {"path": "research/early_cycle_shift/CURRENT_STATUS.md", "sha256": "cd37421fe4023a98e1cf0ec29ded2a0736a9df66d5f58764c255edfbf8da615a", "archived": false},
+    "state/current_evidence_map": {"path": "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_A35R1_THREE_SOURCE_SUPPORT_20260826.json", "sha256": "1611f0db9591388fdab04227bc1dc2a072506d17e58b4ec6379e8349cecc44fa", "archived": false},
+    "protocol/A47R14": {"path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A47R14_SOURCE_WITHIN_FINITE_METRIC_DIAGNOSTIC_20260826.json", "sha256": "a019f54de88a38a5925eb6b4e2a43cd3c6711c9fc562ece8f5490f740252db36", "archived": false},
+    "code/A47R14_runner": {"path": "src/lifetwin/experiments/a47r14_source_within_finite_metric_diagnostic.py", "sha256": "d637c4ff8f093fb52e3031c800065e7a70d45bde8404b29e3c0ae7a83e95b899", "archived": false},
+    "tests/A47R14_lock": {"path": "tests/test_a47r14_source_within_finite_metric_diagnostic.py", "sha256": "fa6114bfa5e5e1a15d33c53af3af1999b3edff02da8f89654046f6d154c234a6", "archived": false},
+    "tests/A47R14_result_validator": {"path": "tests/test_validate_a47r14_result.py", "sha256": "4d4278b001afc64818f35c7308c88df824a6e00981c77bc65841138da1cccbbf", "archived": false},
+    "tests/manuscript_citations": {"path": "tests/test_current_audit_manuscript_citations.py", "sha256": "434417f7d861c3c5bc9e0f493a3ff454fe10d77c8f45d0105f1797e26ddd2bd1", "archived": false},
+    "tests/release_manifest": {"path": "tests/test_release_candidate_manifest.py", "sha256": "20aba5f1000e085118ed81db13a83702bf885bfc32d516b85846c3a6e24893de", "archived": false},
+    "scripts/release_manifest_validator": {"path": "scripts/validate_release_candidate_manifest.py", "sha256": "69407b81e4d5424b2d24d4dbdc2d4ba819c671a003a3bd1b8dd76fd28be27810", "archived": false},
+    "protocol/A47R14_receipt": {"path": "research/early_cycle_shift/reproducibility/A47R14_IMPLEMENTATION_LOCK_RECEIPT_20260826.json", "sha256": "4ac58286c33c216430a88d5c79fb4160f2c1f1bcd724a2482efcb1a048720879", "archived": false},
+    "result/A47R14_aggregate": {"path": "research/early_cycle_shift/q1_v2_outputs/a47r14_source_within_finite_metric_diagnostic_a1/aggregate_source_within_censor_aware.json", "sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2", "archived": false},
+    "result/A47R14_payload_manifest": {"path": "research/early_cycle_shift/q1_v2_outputs/a47r14_source_within_finite_metric_diagnostic_a1/PAYLOAD_MANIFEST.json", "sha256": "2310061cd51ef2da05fbcee3bc34898a2508b1fafaf41f78e506920e1dc6a470", "archived": false},
+    "result/A47R14_complete": {"path": "research/early_cycle_shift/q1_v2_outputs/a47r14_source_within_finite_metric_diagnostic_a1/COMPLETE.json", "sha256": "c0e63fe443cb22e83f5b793550cf3c948010df4943bf11f8c2d3e3e6685c319a", "archived": false},
+    "result/A47R14_boundary_notice": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_BOUNDARY_NOTICE_20260826.json", "sha256": "dcfb084e74da36b25a78c172bc94a9cb73798ba6966dcfe11cd30b6de6ed7997", "archived": false},
+    "result/A47R14_numeric_audit": {"path": "research/early_cycle_shift/reproducibility/A47R14_NUMERIC_RESULT_AUDIT_20260826.json", "sha256": "79bdf6e814af9677b6d63ab12b21399928450defd9cc3d46b400fb12620eb273", "archived": false},
+    "result/A47R14_index": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_INDEX_20260826.json", "sha256": "acda791d0a69f5d36429041a09f511c9916555365d0676db8b59aaf8bfff3763", "archived": false},
+    "result/post_A44R2_addendum_R4_json": {"path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R4_20260826.json", "sha256": "15c495e615bc0a345b1b78b7f67a3b91ab3c40bec74a7c281d6777371bbbbccc", "archived": false},
+    "result/post_A44R2_addendum_R4_markdown": {"path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R4_20260826.md", "sha256": "cb987ddce55df304ff9250b9dd30c684dc4c8eacbcf957d52d73549b24577321", "archived": false},
+    "manuscript/current_audit": {"path": "research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_AUDIT_MANUSCRIPT_V0_20260826.md", "sha256": "55d8ffb719b1bd419f9291c2b403f046cac4799b959c18339adc2504600d2662", "archived": false},
+    "manuscript/references": {"path": "research/early_cycle_shift/literature/references.bib", "sha256": "b11f7ea1bd884e9c46506b1ae2db5f7c31759adc7b1c5edaf96ad6ad49563aaa", "archived": false},
+    "manuscript/competitor_matrix": {"path": "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_MATRIX_V2_20260826.csv", "sha256": "2dea935eeee6ec7eb8023d61485458fb263742aa498ddf7f0615fb77f17c9824", "archived": false},
+    "manuscript/citation_map": {"path": "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_CITATION_MAP_V2_20260826.csv", "sha256": "00b2d08dcccdd5f9f593e0d23c00eca888e3a73e4e20f1fde1f1fd5a93a73d8e", "archived": false},
+    "boundary/D_LFPData": {"path": "research/early_cycle_shift/reproducibility/D_LFPDATA_USAGE_BOUNDARY_20260826.md", "sha256": "a931dd65414a78b85f4e75ca31badc204bd6bcdc73503a3fa65206666f80bab7", "archived": false},
+    "boundary/A50R2": {"path": "research/early_cycle_shift/reproducibility/A50R2_RESULT_BOUNDARY_NOTICE_20260826.json", "sha256": "120ad6eec3f4040363ccfc28be0a18b4d9c34c3b67909800a247e3269d10135b", "archived": false},
+    "delivery/index_V9": {"path": "research/early_cycle_shift/FINAL_DELIVERABLES_INDEX_V9_20260826.md", "sha256": "0785a6a6c8f718949fb02a1006b8732b8e6640821d256c2790b620f27445a7f3", "archived": false}
+  },
+  "excluded_by_policy": [
+    "raw_private_or_custody_archives",
+    "Tongji_individual_truth_and_scores",
+    "historical_or_superseded_manuscripts_and_results",
+    "pytest_cache_pycache_temp_directories",
+    "untracked_scratch_and_intermediate_files"
+  ],
+  "validation": {
+    "whitespace_check": "passed",
+    "path_hash_check": "passed",
+    "release_closure": "open_untracked_or_unarchived",
+    "clean_clone_replay": "not_run",
+    "scientific_interpretation": "no_increment; source-within exploratory only"
+  },
+  "data_boundary": "D:/LFPData was used for bounded NASA and Stanford diagnostics; no D-drive object is promoted to current model-ready or holdout evidence."
+}

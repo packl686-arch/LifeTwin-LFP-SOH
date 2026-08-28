@@ -1,0 +1,57 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A33_STANFORD_MODULE_ENTRYPOINT_REPAIR_20260824",
+  "freeze_time": "2026-08-24T14:30:22+08:00",
+  "timing_class": "post_A30_diagnostic_COMPLETE_post_A32_A1_pre_main_execution_failure_pre_A33_real_archive_access",
+  "classification": "forward_post_result_mechanical_entrypoint_repair_without_scientific_engine_change",
+  "parent_effective_protocol_chain_sha256": "ca1c9ec6c74dae50a1f06ee6a9f2ad6d9c7c1671a7c1a235a55674347dd0ed92",
+  "known_at_freeze": {
+    "A30_computation_status": "completed_diagnostic_only",
+    "A30_prefix_row_count": 0,
+    "A30_endpoint_row_count": 181,
+    "A30_semantic_QC_failure_member_count": 181,
+    "A30_scientific_support_gate_status": "failed",
+    "A30_measurement_comparability_status": "not_evaluated_blocked",
+    "A30_result_is_model_eligible": false,
+    "A32_A1_computation_status": "failed_before_main",
+    "A32_A1_failure_class": "entrypoint_import_resolution_failure",
+    "A32_A1_archive_or_member_bytes_read": false,
+    "A32_A1_numeric_or_endpoint_seen": false,
+    "A32_A1_scientific_gate_evaluated": false,
+    "A32_A1_failed_run_id_will_not_be_retried": true,
+    "A31_run_id_remains_unexecuted": true
+  },
+  "bound_failure_evidence": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/stanford_positional_prefix_suffix_firewall_interval_support_v2_1_a32_a1/FAILED.json",
+    "sha256": "acdf29204fb43eb898e6902ec524a87d705625a7e995bcac5a78ce9486ff245e"
+  },
+  "A33_mechanical_repair_contract": {
+    "new_run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A33_A1",
+    "required_entrypoint_form": "python_-m_scripts.audit_stanford_positional_prefix_suffix_firewall_a33",
+    "direct_file_entrypoint_for_A33_allowed": false,
+    "A32_locked_scientific_engine_reused_without_edit": true,
+    "A32_protocol_and_implementation_files_may_be_modified": false,
+    "A32_failed_output_may_be_overwritten_or_removed": false,
+    "A32_run_id_may_be_reused": false,
+    "A33_runner_and_protocol_must_be_new_files": true,
+    "A33_implementation_hash_lock_required_before_execution": true,
+    "module_import_smoke_test_required_before_execution": true,
+    "module_import_smoke_test_may_read_archive_or_numeric_payload": false
+  },
+  "scientific_contract_inherited_without_relaxation": {
+    "identity_universe": "all_181_unique_regular_members_proven_by_A26",
+    "prefix_eligibility_scope": "identity_plus_positions_1_to_100_only",
+    "cycle_data_element_position_and_kind_preserved": true,
+    "post_position_100_nonmapping_element_cannot_delete_or_mutate_prefix": true,
+    "prefix_and_endpoint_outputs_physically_separate": true,
+    "join_key": "anonymous_cell_hash",
+    "raw_identity_export_allowed": false,
+    "pickle_object_reconstruction_or_deserialization_allowed": false,
+    "support_increment_if_future_gate_passes": 1,
+    "analysis_eligible_comparable_increment_under_A33": 0,
+    "corrected_endpoint_model_ready_family_count_before_A33": 0,
+    "interval_internal_holdout_family_count_before_A33": 0,
+    "training_authorized": false,
+    "holdout_numeric_access_prediction_commitment_or_scoring_authorized": false,
+    "tests_hashes_or_completion_equal_scientific_support": false
+  }
+}

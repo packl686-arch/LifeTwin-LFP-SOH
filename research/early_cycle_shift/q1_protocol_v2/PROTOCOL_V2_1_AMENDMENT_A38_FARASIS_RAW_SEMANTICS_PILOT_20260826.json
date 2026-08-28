@@ -1,0 +1,37 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a38_farasis_raw_semantics_pilot.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A38_FARASIS_RAW_SEMANTICS_PILOT_20260826",
+  "status": "candidate_only_pre_numeric_row_access",
+  "parent_structure_evidence": "research/early_cycle_shift/q1_v2_outputs/farasis37r2a1/aggregate_structure_audit.json",
+  "parent_structure_run_id": "FARASIS_A37R2_STRUCTURE_AUDIT_V2_1_A1",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "source_role": "development_only_candidate_cannot_be_holdout",
+  "selection_rule": {
+    "representatives": "lexicographically first member path per cell_type from A37R2 member inventory",
+    "representative_count": 8,
+    "selection_uses_outcome_or_lifetime": false,
+    "mission_profile_updated_members_are_not_excluded_by_name_alone": true
+  },
+  "allowed_row_access": {
+    "archive": "raw_data.zip direct Parquet members",
+    "columns": ["current (A)", "voltage (V)", "step_no", "rpt", "soc", "time_stamp", "temp", "net_thrgh_ah", "del_time"],
+    "row_scope": "all rows of the eight representatives only",
+    "number_relationship_xlsx_allowed": false,
+    "imported_cycle_life_or_efc_labels_allowed": false
+  },
+  "outputs_allowed": {
+    "schema_and_dtype_presence": true,
+    "aggregate_missingness_and_segment_counts": true,
+    "individual_rows_or_raw_values": false,
+    "endpoint_events_or_l80": false,
+    "support_or_model_count_increment": 0
+  },
+  "semantic_questions": [
+    "whether rpt identifies standardized C/3 RPT segments in raw rows",
+    "whether discharge capacity can be derived without imported workbook or interpolation",
+    "whether a noninterpolated coordinate supports a p100 landmark",
+    "whether mission-profile members can be separated without outcome-dependent rules"
+  ],
+  "training_authorized": false,
+  "scientific_evidence_increased_by_candidate_creation": false
+}

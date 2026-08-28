@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "result_index_id": "A61R1_RESULT_INDEX_20260827",
+  "canonical_run_id": "A61R1_INTERVAL_PAIRWISE_LODO_A1_20260827",
+  "status": "completed_post_result_development_lodo_advance_gate_failed",
+  "scientific_current_state": "A44R2 unchanged",
+  "lineage": {
+    "A61_INTERVAL_PAIRWISE_LODO_A1_20260827": {
+      "terminal_status": "FAILED",
+      "scientific_result_produced": false,
+      "reason": "finite logistic decisions saturated to exact 0/1 probability and the strict pre-score gate failed closed",
+      "failed_marker": {
+        "path": "research/early_cycle_shift/q1_v2_outputs/a61_interval_pairwise_lodo_a1/FAILED.json",
+        "sha256": "6f9c27279d23c8ab9b76d5a2e75e840f6d565e7c638c247cec516986c99d1a24"
+      }
+    },
+    "A61R1_INTERVAL_PAIRWISE_LODO_A1_20260827": {
+      "terminal_status": "COMPLETE",
+      "forward_correction": "finite probabilities clipped to [1e-12,1-1e-12] with inner and outer counts reported; no scientific threshold changed",
+      "terminal_lifecycle_verified": true
+    }
+  },
+  "bindings": {
+    "parent_protocol": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A61_INTERVAL_PAIRWISE_LODO_20260827.json",
+      "sha256": "fcbba4bd989738bcadd3cd5562b9bf095a0d5519946c5df14d540b2040d4f2dc"
+    },
+    "parent_lock": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/A61_INTERVAL_PAIRWISE_LODO_IMPLEMENTATION_LOCK_20260827.json",
+      "sha256": "4ce7fc70b97b4c4eb7dabb4cef9c7a7969e791dadb7613fb055362cb4824b327"
+    },
+    "protocol": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A61R1_INTERVAL_PAIRWISE_LODO_20260827.json",
+      "sha256": "091bfcb21c57e276b4167ef7e6ada8553c476cca95e9e3b7840dcba32f599063"
+    },
+    "implementation_lock": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/A61R1_INTERVAL_PAIRWISE_LODO_IMPLEMENTATION_LOCK_20260827.json",
+      "sha256": "6fcf5b80d5ba058ef3acf1e7370a654649567ac810891fe5c822de85b05e5e84"
+    },
+    "complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a61r1_interval_pairwise_lodo_a1/COMPLETE.json",
+      "sha256": "ebff770e268f7ae230b59184f2e7bda8478be96a80a333f417a45e5d5ec3bccc"
+    },
+    "payload_manifest": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a61r1_interval_pairwise_lodo_a1/PAYLOAD_MANIFEST.json",
+      "sha256": "e61a5dc20251e9201ac79c5def88fb79404cef32e630d0a9845a6b882b914290"
+    },
+    "aggregate": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a61r1_interval_pairwise_lodo_a1/aggregate_pairwise_lodo.json",
+      "sha256": "45b17053855f19106a4314f8cee316a8c4d9d29aae4a4d4e9ca3913a378f321d"
+    },
+    "pair_predictions": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a61r1_interval_pairwise_lodo_a1/pair_predictions.jsonl",
+      "sha256": "931d66ec90f1422bdb5356509c9ffec17424aa9d2dab19231a62f5b3ad206251"
+    },
+    "feature_records": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a61r1_interval_pairwise_lodo_a1/feature_records.jsonl",
+      "sha256": "24991bb120c4e9b194a9c77ae2a840a9cd2e5f4c245c59c223a3e23c9987a74d"
+    },
+    "report": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a61r1_interval_pairwise_lodo_a1/pairwise_lodo_report.md",
+      "sha256": "b0890f20cf072fd77737c57d9968fb47be53806a9d1d74a105b751312f3a8ffc"
+    }
+  },
+  "identified_pair_counts": {
+    "MATR_A123_FASTCHARGE": 7024,
+    "MICHIGAN_BATTERY_LAB_NMC": 777,
+    "UCONN_ISU_ILCC_AGING": 14813
+  },
+  "primary_model": {
+    "model_id": "pairwise_logistic_trajectory",
+    "family_macro_pair_auc": 0.7849032188866483,
+    "held_out_pair_auc": {
+      "MATR_A123_FASTCHARGE": 0.9604617658669687,
+      "MICHIGAN_BATTERY_LAB_NMC": 0.434074388496843,
+      "UCONN_ISU_ILCC_AGING": 0.9601735022961331
+    }
+  },
+  "primary_comparator": {
+    "model_id": "pairwise_logistic_early10",
+    "family_macro_pair_auc": 0.8178686408091922,
+    "held_out_pair_auc": {
+      "MATR_A123_FASTCHARGE": 0.968673439446762,
+      "MICHIGAN_BATTERY_LAB_NMC": 0.526284023982597,
+      "UCONN_ISU_ILCC_AGING": 0.958648458998218
+    }
+  },
+  "advance_gate": {
+    "passed": false,
+    "failed_checks": [
+      "trajectory macro AUC did not exceed early10 by 0.02",
+      "trajectory held-out Michigan AUC was below 0.55"
+    ],
+    "action": "do not open Tongji; do not promote the trajectory model; use the complete result to design a separately frozen selective-rejection development experiment"
+  },
+  "interpretation": {
+    "positive_development_signal": "relative-order prediction transferred strongly to held-out MATR and ISU, and the simpler early10 model exceeded the full trajectory model in family-macro AUC",
+    "negative_development_signal": "neither model transferred usefully to held-out Michigan; full trajectory was below chance and the predeclared primary advance gate failed",
+    "claim_boundary": "post-result development LODO point estimates on dependent cell pairs; not physical L80, external validation, algorithm-level confidence intervals, or a current model-ready result"
+  },
+  "scientific_increments": {
+    "source_gate": 0,
+    "analysis_eligible_comparable": 0,
+    "model_ready": 0,
+    "interval_holdout": 0
+  },
+  "tongji": {
+    "prefix_accessed": false,
+    "truth_accessed": false,
+    "prediction_commitment_created": false
+  }
+}

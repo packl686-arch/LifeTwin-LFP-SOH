@@ -1,0 +1,53 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a61r1.interval_pairwise_lodo",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A61R1_INTERVAL_PAIRWISE_LODO_20260827",
+  "status": "post_a61_execution_failure_forward_numerical_correction_preexecution",
+  "frozen_at": "2026-08-27T20:08:14+08:00",
+  "supersedes_protocol_id": "LIFETWIN_Q1_V2_1_A61_INTERVAL_PAIRWISE_LODO_20260827",
+  "parent_protocol": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A61_INTERVAL_PAIRWISE_LODO_20260827.json",
+    "sha256": "fcbba4bd989738bcadd3cd5562b9bf095a0d5519946c5df14d540b2040d4f2dc",
+    "inheritance": "all scientific estimand, pair construction, features, folds, models, comparators, metrics, success thresholds, exact inputs, and interpretation boundaries remain unchanged except the explicit numerical rule below"
+  },
+  "a61_terminal_attempt": {
+    "run_id": "A61_INTERVAL_PAIRWISE_LODO_A1_20260827",
+    "terminal_status": "FAILED",
+    "failure_stage": "inner training-family LODO probability scoring",
+    "failure_type": "A61ContractError",
+    "failure_message": "pair probabilities must be finite and strictly inside (0,1)",
+    "scientific_result_produced": false,
+    "tongji_prefix_accessed": false,
+    "tongji_truth_accessed": false,
+    "immutable_output": "research/early_cycle_shift/q1_v2_outputs/a61_interval_pairwise_lodo_a1"
+  },
+  "forward_correction": {
+    "known_at_freeze": "scikit-learn returned finite-score logistic probabilities numerically saturated to exact 0 or 1; the A61 strict metric gate rejected them before aggregate metrics or ranking",
+    "rule": "at every inner and outer probability boundary, first require a one-dimensional finite numeric array, then clip to [1e-12, 1-1e-12] before log loss or output",
+    "epsilon": 1e-12,
+    "required_audit": "record clipped probability counts for each C candidate in inner source-family LODO and for each outer held-out model",
+    "residual_nonfinite_policy": "NaN, infinity, malformed rank, or a nonfinite metric remains fail-closed; serialization never cleans a critical value",
+    "scientific_justification": "finite-probability clipping is a pre-scoring numerical stability rule and does not change labels, pairs, features, folds, model selection objective, comparison family, or success threshold"
+  },
+  "scientific_scope": {
+    "development_only": true,
+    "execution_authorized": true,
+    "post_result_design": true,
+    "current_pointer_effect": "non_current; A44R2 remains the scientific current state",
+    "source_gate_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "tongji_prefix_accessed": false,
+    "tongji_truth_accessed": false,
+    "external_validation_claim": false
+  },
+  "required_tests": [
+    "exact zero and one probabilities are clipped and counted",
+    "finite interior probabilities are unchanged",
+    "NaN and infinity fail closed",
+    "wrong-rank arrays fail closed",
+    "all A61 pair construction, target-family isolation, and synthetic LODO tests continue to pass"
+  ],
+  "advance_gate": "identical to the parent A61 protocol; failure thresholds are not relaxed",
+  "interpretation_boundary": "A61R1 remains a post-result development LODO diagnostic. Passing cannot create a current comparable/model-ready family, open Tongji truth, or establish external validation."
+}

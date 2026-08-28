@@ -1,0 +1,24 @@
+{
+  "schema_version": "lifetwin.formal_attempt_record.v0.1",
+  "attempt_id": "FORMAL_WEEK13_ROBUSTNESS_20260823_A1",
+  "status": "interrupted_after_truth_free_prediction_freeze_before_persisted_report",
+  "observed_at_local": "2026-08-23T19:40:01+08:00",
+  "output_directory": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1",
+  "truth_free_manifest_file_sha256": "20a49416169335a8015ae490a3eda0c6d401cce29b5d2e8a7fa8844c705344dd",
+  "truth_free_manifest_content_sha256": "99e40f99a2a4e5a4703f8936195efe3c74df78bc96dcd9cd4fd93d81f22f1524",
+  "frozen_prediction_file_sha256": "d403dd1b9ee0fdcc99068e2dd5ffc98ef8486819103a6cd48bdffeedf2183c01",
+  "frozen_prediction_row_count": 152000,
+  "persisted_report_exists_at_record_time": false,
+  "persisted_final_manifest_exists_at_record_time": false,
+  "exact_process_exit_reason_available": false,
+  "diagnostic_note": "The unified execution session was no longer available on the next turn. The last durable artifacts are a complete truth-free prediction CSV and its content-hashed manifest. No final robustness report or final manifest was present.",
+  "assertions": {
+    "truth_free_prediction_was_frozen_before_outcome_join": true,
+    "target_label_count_received_by_prediction_stage": 0,
+    "model_fit_or_reselection_during_robustness": false,
+    "tongji_rows_received": false,
+    "prior_lodo_was_not_rerun": true,
+    "attempt_must_not_be_described_as_completed": true
+  },
+  "record_content_sha256": "aa18715a8765b1922b63e93a86616e29fde3aa48a3ffd13966058e12fcffcec4"
+}

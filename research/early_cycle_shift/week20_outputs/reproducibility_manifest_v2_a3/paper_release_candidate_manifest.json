@@ -1,0 +1,231 @@
+{
+  "schema_version": "lifetwin.paper_release_candidate_manifest.v2",
+  "policy_id": "EARLY_CYCLE_PAPER_RELEASE_CANDIDATE_V2_20260823",
+  "policy_path": "research/early_cycle_shift/reproducibility/PAPER_RELEASE_POLICY_V2_20260823.json",
+  "policy_sha256": "7147F10FEBCF0E78A6B59B7FDE11CD34CA942540D14CD3FB0FB7BE9125468D17",
+  "action_performed": "hash_only_inventory_no_copy_no_publish_no_git_stage",
+  "source_revision_binding": {
+    "git_head": "7bd6efaa67dfeeefb6bbf2cb8f3d28dd85b45766",
+    "tracked_worktree_clean": false,
+    "untracked_file_count": 6735,
+    "generated_manifest_outputs_excluded_from_untracked_count": true,
+    "revision_state": "uncommitted_workspace_hash_bound_only",
+    "publishable_revision": false
+  },
+  "file_count": 171,
+  "total_bytes": 6210071,
+  "group_counts": {
+    "aggregate_machine_evidence": 13,
+    "analysis_source_code": 40,
+    "canonical_figures": 27,
+    "canonical_paper": 5,
+    "current_claim_governance": 9,
+    "literature_evidence": 5,
+    "prospective_precision_package": 6,
+    "protocol_and_failure_lineage": 34,
+    "verification_and_environment": 32
+  },
+  "content_tree_sha256": "0EEB61AF039BB02513F9EA57E0F6AC2068856D69523760DCA63FF1715D1DE096",
+  "inventory_file": "paper_release_candidate_inventory.csv",
+  "inventory_sha256": "E87987339811CC6B073FC7AC2CACA88981F832B31675C2002BA094C4615AE0DC",
+  "path_based_checks": {
+    "default_exclusion_policy": true,
+    "all_paths_within_workspace": true,
+    "forbidden_path_markers_absent": true,
+    "locked_membership_checks": [
+      {
+        "rule_id": "protocol_amendments_locked",
+        "pattern": "research/early_cycle_shift/PROTOCOL_AMENDMENT_V?_20260823.*",
+        "expected_count": 16,
+        "observed_count": 16,
+        "expected_path_set_sha256": "1D37311088F00FB83D3BBC317BF5D4D6AD2543D02CE2F4F333B35DA151C7D995",
+        "observed_path_set_sha256": "1D37311088F00FB83D3BBC317BF5D4D6AD2543D02CE2F4F333B35DA151C7D995",
+        "passed": true
+      },
+      {
+        "rule_id": "formal_attempts_locked",
+        "pattern": "research/early_cycle_shift/FORMAL_*_20260823_A?.*",
+        "expected_count": 10,
+        "observed_count": 10,
+        "expected_path_set_sha256": "47BDF83F5EB8C65D519751444652A5C868543134A6081D1A9F26B8E144ADAA8D",
+        "observed_path_set_sha256": "47BDF83F5EB8C65D519751444652A5C868543134A6081D1A9F26B8E144ADAA8D",
+        "passed": true
+      },
+      {
+        "rule_id": "figure_v4_locked_set",
+        "pattern": "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/**/*",
+        "expected_count": 27,
+        "observed_count": 27,
+        "expected_path_set_sha256": "A31F889BA5EBE451AF7D27F6722CA1E197B7C956A70BE9941770B06A691B636E",
+        "observed_path_set_sha256": "A31F889BA5EBE451AF7D27F6722CA1E197B7C956A70BE9941770B06A691B636E",
+        "passed": true
+      },
+      {
+        "rule_id": "source_precision_a3_locked_set",
+        "pattern": "research/early_cycle_shift/week20_outputs/source_level_precision_v1_a3/*",
+        "expected_count": 6,
+        "observed_count": 6,
+        "expected_path_set_sha256": "37109690C28FA83D39F44D9ADA49349345339DCF6102318EE6B6FB5783CF7DCF",
+        "observed_path_set_sha256": "37109690C28FA83D39F44D9ADA49349345339DCF6102318EE6B6FB5783CF7DCF",
+        "passed": true
+      },
+      {
+        "rule_id": "experiment_modules_locked",
+        "pattern": "src/lifetwin/experiments/early_cycle_*.py",
+        "expected_count": 22,
+        "observed_count": 22,
+        "expected_path_set_sha256": "2F73FA2F8BE88F845C4AB77BE9F9B5297B15161A49613DBA71C64DE7E6DE7AFC",
+        "observed_path_set_sha256": "2F73FA2F8BE88F845C4AB77BE9F9B5297B15161A49613DBA71C64DE7E6DE7AFC",
+        "passed": true
+      },
+      {
+        "rule_id": "early_cycle_tests_locked",
+        "pattern": "tests/test_early_cycle_*.py",
+        "expected_count": 28,
+        "observed_count": 28,
+        "expected_path_set_sha256": "19CC1BEF08CAFC7AB309825186E46AE501B3E84136E35BCDA4979C5E00F72D8B",
+        "observed_path_set_sha256": "19CC1BEF08CAFC7AB309825186E46AE501B3E84136E35BCDA4979C5E00F72D8B",
+        "passed": true
+      }
+    ],
+    "all_locked_memberships_passed": true
+  },
+  "content_assertions": {
+    "scanned_file_count": 48,
+    "scanned_files": [
+      "research/early_cycle_shift/ENVIRONMENT_LOCK_V1_20260823.json",
+      "research/early_cycle_shift/EXPERIMENT_DESIGN_LOCK_V0.json",
+      "research/early_cycle_shift/FORMAL_H1_H2_ATTEMPT_20260823_A1.json",
+      "research/early_cycle_shift/FORMAL_H1_H2_ATTEMPT_20260823_A2.json",
+      "research/early_cycle_shift/FORMAL_PREPARE_ATTEMPT_20260823_A1.json",
+      "research/early_cycle_shift/FORMAL_ROBUSTNESS_ATTEMPT_20260823_A1.json",
+      "research/early_cycle_shift/FORMAL_ROBUSTNESS_ATTEMPT_20260823_A2.json",
+      "research/early_cycle_shift/PROTOCOL_AMENDMENT_V1_20260823.json",
+      "research/early_cycle_shift/PROTOCOL_AMENDMENT_V2_20260823.json",
+      "research/early_cycle_shift/PROTOCOL_AMENDMENT_V3_20260823.json",
+      "research/early_cycle_shift/PROTOCOL_AMENDMENT_V4_20260823.json",
+      "research/early_cycle_shift/PROTOCOL_AMENDMENT_V5_20260823.json",
+      "research/early_cycle_shift/PROTOCOL_AMENDMENT_V6_20260823.json",
+      "research/early_cycle_shift/PROTOCOL_AMENDMENT_V7_20260823.json",
+      "research/early_cycle_shift/PROTOCOL_AMENDMENT_V8_20260823.json",
+      "research/early_cycle_shift/PROTOCOL_FREEZE_RECORD_V1_20260823.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_isu_ilcc_2024_v0/package_manifest.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_matr_severson_fastcharge_2019_v0/package_manifest.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/analysis_manifest.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h1_report.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h2_development_report.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/lodo_manifest.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/selection_record.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/prepared_inputs_v1/prepare_manifest.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_manifest.json",
+      "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_report.json",
+      "research/early_cycle_shift/literature/literature_matrix.csv",
+      "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_MATRIX_V1_20260823.csv",
+      "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V3_20260823.md",
+      "research/early_cycle_shift/manuscript/LIFETWIN_SUPPLEMENTARY_INFORMATION_V0_20260823.md",
+      "research/early_cycle_shift/reproducibility/FIGURE_TABLE_EVIDENCE_MAP_V1_20260823.csv",
+      "research/early_cycle_shift/reproducibility/PAPER_RELEASE_POLICY_V2_20260823.json",
+      "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/data/fig1_evidence_roles.csv",
+      "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/data/fig2_model_baselines.csv",
+      "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/data/fig3_aurc_summary.csv",
+      "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/data/fig3_risk_coverage.csv",
+      "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/data/fig4_interval_coverage_width.csv",
+      "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/data/fig5_decision_stability.csv",
+      "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/data/fig5_robustness_deltas.csv",
+      "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/data/fig6_failure_modes.csv",
+      "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/figure_manifest.json",
+      "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_manifest.json",
+      "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_report.json",
+      "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_summary.csv",
+      "research/early_cycle_shift/week20_outputs/manuscript_audit_v2_a1.json",
+      "research/early_cycle_shift/week20_outputs/source_level_precision_v1_a3/source_level_precision_manifest.json",
+      "research/early_cycle_shift/week20_outputs/source_level_precision_v1_a3/source_level_precision_scenarios.csv",
+      "research/early_cycle_shift/week20_outputs/source_level_precision_v1_a3/source_level_precision_summary.json"
+    ],
+    "profile_counts": {
+      "aggregate_csv": 3,
+      "aggregate_json": 33,
+      "binary": 21,
+      "code": 70,
+      "competitor_csv": 1,
+      "figure_csv": 8,
+      "manuscript": 1,
+      "simulation_csv": 1,
+      "supplement": 1,
+      "text": 32
+    },
+    "sensitive_individual_keys_checked": [
+      "absolute_log_error",
+      "cell_id",
+      "censor_time",
+      "event_observed",
+      "event_time",
+      "l80_cycle",
+      "physical_cell_id",
+      "prediction",
+      "target_l80",
+      "truth"
+    ],
+    "violation_count": 0,
+    "violations": [],
+    "all_content_checks_passed": true
+  },
+  "explicit_exclusions": [
+    {
+      "category": "sealed_holdout",
+      "examples": [
+        "all Tongji prefix, truth, and scoring packages"
+      ],
+      "reason": "untouched scientific role and no public-release decision"
+    },
+    {
+      "category": "individual_level_derived_data",
+      "examples": [
+        "prefix rows",
+        "individual labels",
+        "outcomes",
+        "fold predictions",
+        "risk-score rows"
+      ],
+      "reason": "licence and redistribution review pending; aggregate evidence is sufficient for this candidate"
+    },
+    {
+      "category": "superseded_paper_drafts",
+      "examples": [
+        "manuscript V1/V2 and component drafts"
+      ],
+      "reason": "exact canonical membership prevents manuscript-directory drift"
+    },
+    {
+      "category": "failed_or_superseded_outputs",
+      "examples": [
+        "figure V1-V3 directories, Week19 manifest V1, source-precision A1 partial output"
+      ],
+      "reason": "failure records may be cited, but superseded or partial machine packages are not canonical release members"
+    },
+    {
+      "category": "large_intermediate_models",
+      "examples": [
+        "joblib models",
+        "152000-row robustness prediction table"
+      ],
+      "reason": "large local intermediates are separated from the lightweight paper package"
+    },
+    {
+      "category": "unrelated_workspace_content",
+      "examples": [
+        "competition artefacts",
+        "deliverables",
+        "temporary pytest directories",
+        ".venv"
+      ],
+      "reason": "not part of the paper reproduction contract"
+    }
+  ],
+  "release_actions": {
+    "files_copied": false,
+    "files_published": false,
+    "git_staging_performed": false,
+    "doi_created": false
+  }
+}

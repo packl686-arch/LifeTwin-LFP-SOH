@@ -1,0 +1,187 @@
+{
+  "schema_version": "lifetwin.multi_chemistry_route_amendment.v0.1",
+  "generated_at_utc": "2026-08-22T23:28:20.059Z",
+  "amendment_id": "EARLY_CYCLE_MULTI_CHEMISTRY_ROUTE_V0_20260823",
+  "basis": {
+    "interim_gate_decision_id": "EARLY_CYCLE_DATA_GATE_INTERIM_20260823_A2",
+    "interim_gate_file_sha256": "90fef9e828b60ce151e0e3cc5ae551d7e5fe748f0f8befc6516c5b7667fb9f9b",
+    "interim_gate_content_sha256": "7a79ef575676ee5bb0d0e0633768ec2bad3c3e0400264fc554cfd5955c98533e",
+    "dataset_registry_file_sha256": "8cb577a425e31eba698d3feed1fae61d9bb957c83fad267b192e0b9857b6a398",
+    "source_lineage_crosswalk_file_sha256": "870fae0514fe7f36a8682d7ab44c4a8e801059e02a39d9b7034a53f944ba4b8a",
+    "access_log_file_sha256_at_freeze": "8839f1be4fa25802198a98b7cf82fcca6d43f03c1dd1b593766cd8c530f63a6e"
+  },
+  "freeze_timing": {
+    "aggregate_qualification_counts_already_exposed": true,
+    "individual_target_identity_l80_or_followup_exported": false,
+    "model_training_or_tuning_performed": false,
+    "model_prediction_or_target_error_accessed": false,
+    "frozen_before_any_model_result": true,
+    "aggregate_prior_exposure_must_be_disclosed": true
+  },
+  "scope_revision": {
+    "route_decision": "multi_chem_revise",
+    "primary_population": "cross-dataset rechargeable-battery cycle-life prediction across explicitly labeled chemistry domains",
+    "lfp_specific_primary_claim_allowed": false,
+    "chemistry_domain_is_explicit_input_and_reporting_stratum": true,
+    "chemistry_domain_source": "frozen campaign or archive-stratum metadata only",
+    "chemistry_may_not_be_inferred_or_selected_from_target_outcomes": true,
+    "primary_landmarks": [
+      50,
+      100
+    ],
+    "primary_outcome": "first observed raw L80 event under each campaign's frozen Q_ref and no-interpolation rule"
+  },
+  "source_role_lock": {
+    "role_lock_file": "SOURCE_FAMILY_ROLE_LOCK_V0.csv",
+    "role_lock_file_sha256": "1d8ced2759caffa3081299f69ec537839fb9e652a6b0ec3d647ea3e9e9a9f26f",
+    "development_campaign_ids": [
+      "MATR_SEVERSON_FASTCHARGE_2019",
+      "ISU_ILCC_2024"
+    ],
+    "development_source_family_ids": [
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "process_sealed_holdout_campaign_id": "TONGJI_MULTI_CHEM_2022",
+    "process_sealed_holdout_source_family_id": "TONGJI_COMMERCIAL_18650",
+    "holdout_selection_rule": "first lineage-independent candidate after the two development families to pass the result-independent qualification gate without individual outcome export",
+    "holdout_not_selected_by_model_performance": true,
+    "tongji_three_archive_strata_must_remain_one_family": true,
+    "uconn_candidates_must_remain_joint_with_isu_family": true,
+    "matr_related_campaigns_must_remain_joint_with_matr_family": true
+  },
+  "qualification_evidence": [
+    {
+      "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "qualification_summary_sha256": "0b308f59ad5fa00df84a20bc63251a9b251a5966bc948e5bb25abad61a95a259",
+      "common_p50_p100_observed_l80_count": 83
+    },
+    {
+      "campaign_id": "ISU_ILCC_2024",
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "qualification_summary_sha256": "4754305ebf79dbff9d89656a73ab1a08630bf9550fb4b3681c8b9ca25f55b513",
+      "common_p50_p100_observed_l80_count": 203
+    },
+    {
+      "campaign_id": "TONGJI_MULTI_CHEM_2022",
+      "source_family_id": "TONGJI_COMMERCIAL_18650",
+      "qualification_summary_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+      "common_p50_p100_observed_l80_count": 63
+    }
+  ],
+  "chemistry_domains": {
+    "MATR_SEVERSON_FASTCHARGE_2019": [
+      "lfp"
+    ],
+    "ISU_ILCC_2024": [
+      "nmc"
+    ],
+    "TONGJI_MULTI_CHEM_2022": [
+      "nca",
+      "ncm",
+      "ncm_nca_blend"
+    ]
+  },
+  "development_lodo_design": {
+    "unit_of_holdout": "source_family_id",
+    "development_folds": [
+      {
+        "fold_id": "DEV_LODO_MATR_FAMILY",
+        "target_campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_training_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "role": "development_only"
+      },
+      {
+        "fold_id": "DEV_LODO_ISU_FAMILY",
+        "target_campaign_id": "ISU_ILCC_2024",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_training_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "role": "development_only"
+      }
+    ],
+    "target_labels_for_model_selection": false,
+    "hyperparameter_and_threshold_selection": "physical-cell cross-fitting inside the source-training family plus macro agreement across the two development folds",
+    "if_development_fold_directions_disagree": "hypothesis_not_supported_and_no_target_holdout_rescue_tuning",
+    "final_fit_after_all_choices_frozen_uses_both_development_families": true
+  },
+  "process_sealed_holdout_design": {
+    "fold_id": "SEALED_TONGJI_FAMILY",
+    "custody_mode": "process_sealed_same_path",
+    "target_campaign_id": "TONGJI_MULTI_CHEM_2022",
+    "held_out_source_family_id": "TONGJI_COMMERCIAL_18650",
+    "source_training_family_ids": [
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "target_may_fit_representation_scaler_model_threshold_or_selector": false,
+    "target_prefix_package_required_before_training_authorization": true,
+    "target_prefix_package_contains_individual_outcomes": false,
+    "prediction_configuration_code_environment_and_eligible_opaque_id_commitment_required_before_truth_release": true,
+    "one_time_scoring_only": true,
+    "evidence_name": "process-sealed retrospective holdout evaluation",
+    "external_confirmation_claim_allowed": false,
+    "few_shot_target_calibration_allowed_in_this_holdout": false,
+    "aggregate_qualification_prior_exposure": {
+      "p50_observed_l80_count": 85,
+      "p100_observed_l80_count": 63,
+      "common_observed_l80_count": 63
+    }
+  },
+  "chemistry_stress_test": {
+    "status": "pre_registered_feasibility_gated_sensitivity",
+    "family_conservative_exclusion_required": true,
+    "minimum_source_training_families": 2,
+    "minimum_observed_target_events_per_landmark": 25,
+    "tongji_stratum_specific_qualification_must_be_frozen_before_stratum_outcome_counts": true,
+    "infeasible_setting_action": "report_not_estimable_without_replacing_by_random_or_wrapper_split",
+    "may_replace_primary_source_family_lodo": false,
+    "primary_success_endpoint": false
+  },
+  "hypothesis_boundaries": {
+    "h1_h2_model_and_threshold_choices_use_development_folds_only": true,
+    "tongji_may_only_receive_the_frozen_h1_h2_pipeline_once": true,
+    "h3_few_shot_is_separate_from_zero_label_and_sealed_holdout": true,
+    "h3_requires_a_new_target_role_and_physical_adaptation_calibration_test_split": true,
+    "ordinary_conformal_cross_domain_formal_coverage_claim_allowed": false
+  },
+  "development_release_plan": {
+    "campaign_ids": [
+      "MATR_SEVERSON_FASTCHARGE_2019",
+      "ISU_ILCC_2024"
+    ],
+    "release_authorized_now": false,
+    "generator_code_and_output_manifest_must_be_frozen_before_train_authorization": true,
+    "individual_development_labels_may_be_released_only_after_train_authorization": true,
+    "each_training_run_must_record_exact_development_package_hashes": true
+  },
+  "holdout_failure_policy": {
+    "prefix_package_failure_before_prediction_commitment": "halt_and_issue_new_role_lock_revision; RWTH then Stanford may only be considered after full independent qualification",
+    "failure_after_prediction_commitment_or_scoring_start": "terminal_holdout_attempt; no substitute confirmatory target and no threshold or method revision",
+    "lower_sample_gate_or_switch_wrapper_version": false
+  },
+  "remaining_pretraining_gates": [
+    "Tongji prefix-only process-sealed package generator code test hash and valid package receipt",
+    "MATR and ISU development-release generator code tests and exact output-manifest plan",
+    "metrics random seeds model candidate grid and success/failure criteria freeze",
+    "protocol code environment and source-family split hash freeze",
+    "automated leakage lineage count and future-label firewall checks",
+    "separate machine-readable TRAIN_AUTHORIZATION artifact"
+  ],
+  "authorization": {
+    "protocol_freeze_record_issued": false,
+    "train_authorization_issued": false,
+    "development_label_release_authorized": false,
+    "model_training_authorized": false,
+    "formal_lodo_authorized": false,
+    "holdout_scoring_authorized": false,
+    "independent_human_review": false,
+    "team_member_review_required": false
+  },
+  "amendment_content_sha256": "e1ed489608ffadaf8a73f2a0fbaa913ab148b9f786f0c1fc1922e18b53c08582"
+}

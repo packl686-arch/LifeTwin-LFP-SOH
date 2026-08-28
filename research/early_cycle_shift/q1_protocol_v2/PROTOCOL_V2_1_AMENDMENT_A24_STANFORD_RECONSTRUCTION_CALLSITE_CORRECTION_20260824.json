@@ -1,0 +1,91 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A24_STANFORD_RECONSTRUCTION_CALLSITE_CORRECTION_20260824",
+  "freeze_time": "2026-08-24T10:28:06+08:00",
+  "timing_class": "during_A23_execution_after_member20_progress_pre_A23_final_aggregate_pre_A24_implementation_pre_callsite_archive_scan",
+  "classification": "forward_pre_A23_result_definition_correction_for_reconstruction_callsite_provenance_not_A23_rewrite",
+  "parent_effective_protocol_chain_sha256": "511524c036d4c5b2df30f78bc2c5fd51639e040c5e929afb8ade5eb1f944d05a",
+  "known_at_freeze": {
+    "A22_execution_completed": true,
+    "A22_result_seen": true,
+    "A22_result_role": "pathless_mapping_key_and_reconstruction_inventory_only_not_hierarchical_schema_pass",
+    "A23_execution_started": true,
+    "A23_last_seen_completed_member_ordinal": 20,
+    "A23_final_aggregate_seen": false,
+    "A23_hierarchical_path_contract_remains_applicable": true,
+    "A23_reconstruction_classifier_does_not_bind_each_callsite_to_callable_or_receiver_provenance": true,
+    "no_GLOBAL_invalid_REDUCE_counterexample_seen": true,
+    "A23_must_complete_unchanged_and_reconstruction_part_is_inventory_only": true,
+    "synthetic_NumPy_protocol4_callsite_shape_seen": true,
+    "Stanford_numeric_semantics_endpoint_or_support_seen": false
+  },
+  "callsite_static_contract": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AND_CALLSITE_AUDIT_V2_1_A24_A1",
+    "inherits_A23_hierarchical_field_and_path_contract_exactly": true,
+    "known_global_references": [
+      "numpy._core.multiarray._reconstruct",
+      "numpy.core.multiarray._reconstruct",
+      "numpy.dtype",
+      "numpy.ndarray"
+    ],
+    "allowlisted_reduce_callables": [
+      "numpy._core.multiarray._reconstruct",
+      "numpy.core.multiarray._reconstruct",
+      "numpy.dtype"
+    ],
+    "allowlisted_newobj_classes": [],
+    "allowlisted_build_receiver_producers": [
+      "numpy._core.multiarray._reconstruct",
+      "numpy.core.multiarray._reconstruct",
+      "numpy.dtype"
+    ],
+    "reduce_requirement": "callable_at_each_REDUCE_must_resolve_to_allowlisted_global_including_through_memo",
+    "reduce_output_provenance": "reconstructed_by_exact_resolved_callable",
+    "build_requirement": "receiver_at_each_BUILD_must_resolve_to_object_reconstructed_by_allowlisted_build_receiver_producer",
+    "newobj_requirement": "class_at_each_NEWOBJ_or_NEWOBJ_EX_must_resolve_to_allowlisted_class_including_through_memo",
+    "obj_inst_action": "fail_closed_as_unexpected_reconstruction_callsite",
+    "unresolved_or_wrong_kind_callsite_action": "fail_closed_before_deserialization",
+    "unknown_global_or_reference_action": "fail_closed_before_deserialization",
+    "dependency_pass_wording": "allowlisted_callsites_resolved_without_execution_not_safe_deserialization",
+    "not_malicious_wording_forbidden": true,
+    "every_reconstruction_callsite_reports_total_resolved_unresolved_counts": true,
+    "dependency_gate_requires_zero_unresolved_callsites": true,
+    "unlisted_reads_or_outputs_are_forbidden": true,
+    "allowed_reads": [
+      "after A23 closes revalidate exact A14 archive size and SHA256",
+      "stream all 181 Pickles through the A23 path-aware nonexecuting interpreter extended with per-callsite provenance",
+      "track global reconstructed-object and memo provenance without importing or calling any object",
+      "consume every stream to EOF for separate CRC and container completion evidence"
+    ],
+    "allowed_aggregate_outputs": [
+      "all A23 hierarchical aggregate fields without individual rows or record counts",
+      "per reconstruction opcode total resolved and unresolved member and callsite counts",
+      "allowlisted callable and receiver-producer aggregate counts",
+      "anonymous unknown-global hashes and unsupported-reference counts",
+      "separate container hierarchical-schema and callsite-dependency decisions"
+    ],
+    "forbidden_reads_or_outputs": [
+      "execute Pickle reconstruction import globals or call pickle load or loads",
+      "treat absence of unknown GLOBAL as proof that each REDUCE NEWOBJ or BUILD callsite is resolved",
+      "interpret or output numeric values arrays cycles capacities lifetimes endpoints or support counts",
+      "output individual member identities paths sizes CRCs schema rows failure rows or record counts",
+      "expand a callable class or receiver-producer allowlist after seeing A23 final aggregate",
+      "use BatteryLife split labels in any modeling role",
+      "increment source count authorize training or score holdouts"
+    ]
+  },
+  "post_audit_rule": {
+    "A23_hierarchical_structure_result_may_be_reported_under_its_frozen_scope": true,
+    "A23_reconstruction_dependency_result_is_inventory_only_regardless_of_internal_label": true,
+    "A23_files_and_result_remain_immutable": true,
+    "A24_hierarchical_or_callsite_pass_does_not_imply_safe_deserialization": true,
+    "A24_pass_does_not_imply_numeric_semantics_endpoint_support_or_measurement_comparability": true,
+    "deserialization_or_numeric_access_requires_new_protocol": true,
+    "processed_selected_181_cell_cohort_wording_persists": true,
+    "third_party_split_firewall_persists": true,
+    "Stanford_development_family_count_increment": 0
+  },
+  "numeric_semantic_access_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

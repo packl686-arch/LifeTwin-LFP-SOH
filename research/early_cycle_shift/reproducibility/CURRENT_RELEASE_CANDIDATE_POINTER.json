@@ -1,0 +1,22 @@
+{
+  "pointer_id": "CURRENT_RELEASE_CANDIDATE_POINTER",
+  "current_manifest": {
+    "path": "research/early_cycle_shift/reproducibility/CURRENT_RELEASE_CANDIDATE_MANIFEST_R32_20260827.json",
+    "sha256": "f2b15eac8b9db1e99eba836f0a4db244aac1a58f89337004f93765298e571042"
+  },
+  "status": "candidate_not_published",
+  "release_closure": "closed_archived_release",
+  "clean_clone_replay": "not_run",
+  "supersedes": "CURRENT_RELEASE_CANDIDATE_MANIFEST_R31_20260827",
+  "archive": {
+    "path": "research/early_cycle_shift/reproducibility/LIFETWIN_CURRENT_RELEASE_ARCHIVE_R25_20260827.zip",
+    "sha256": "4409aeafa463499d8ddbf26b4a295a11d8b4177ccedf4f8c89c50746302b5cc9",
+    "published": false,
+    "citable_doi": null
+  },
+  "validation_receipt": {
+    "path": "research/early_cycle_shift/reproducibility/CURRENT_RELEASE_CANDIDATE_R32_VALIDATION_RECEIPT_20260827.json",
+    "status": "passed"
+  },
+  "scientific_boundary": "A44R2 current; comparable=0; model-ready=0; holdout=0; A54/A55R2 are zero-increment observation-process diagnostics; historical V1 D-drive FastCharge/MATR+ISU used in training/LODO; newer D-drive objects remain bounded diagnostics, holdout, or excluded by role"
+}

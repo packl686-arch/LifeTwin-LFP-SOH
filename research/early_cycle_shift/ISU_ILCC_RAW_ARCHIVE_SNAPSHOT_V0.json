@@ -1,0 +1,44 @@
+{
+  "schema_version": "lifetwin.isu_ilcc_raw_archive_snapshot.v0.1",
+  "generated_at_utc": "2026-08-22T19:18:29.372Z",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+  "upstream_metadata_snapshot_id": "ISU_ILCC_FIGSHARE_ARTICLE_22582234_V2_API_20260823",
+  "upstream_document_snapshot_id": "ISU_ILCC_FIGSHARE_V2_SMALL_DOCS_20260823",
+  "transport_plan_file_sha256": "3bb9b0ec9f10a3375bb92035678196e61119433d98b3f60504588ea9abbe7e6c",
+  "external_root": "D:/LFPData/ISU_ILCC_Figshare_v2_raw",
+  "archives": [
+    {
+      "figshare_file_id": 43777470,
+      "name": "Cycling_json.zip",
+      "semantic_role": "raw_cycling_candidate",
+      "source_uri": "https://ndownloader.figshare.com/files/43777470",
+      "size_bytes": 10208088439,
+      "md5": "27ac156b31f7c35d4f27a78267c0dd56",
+      "sha256": "eb58c27fa94bcc7d76a6b8eb8f3330a122bc44dc936fc61f0be5817047313fec"
+    },
+    {
+      "figshare_file_id": 43756491,
+      "name": "RPT_json.zip",
+      "semantic_role": "raw_rpt_candidate",
+      "source_uri": "https://ndownloader.figshare.com/files/43756491",
+      "size_bytes": 929406930,
+      "md5": "36331bf80f21d00e19a9a45095f542e8",
+      "sha256": "3d72b176789b07d9547ad6fda4c2531f276a6fd039a36ed407051c1cf9563072"
+    }
+  ],
+  "transport_status": "complete_verified",
+  "assertions": {
+    "official_size_and_md5_verified": true,
+    "local_sha256_computed": true,
+    "resumable_part_files_remaining": false,
+    "zip_central_directory_opened": false,
+    "zip_member_payload_opened": false,
+    "zip_member_extracted": false,
+    "individual_capacity_or_l80_accessed": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "snapshot_content_sha256": "f45f17ae76833347cd3fba4c88268048aaa693914b1ea54b6a980f0f524030b2"
+}

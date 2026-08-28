@@ -1,0 +1,87 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a37_candidate.v0.1",
+  "protocol_candidate_id": "LIFETWIN_Q1_V2_1_A37_FARASIS_CANDIDATE_20260826",
+  "status": "candidate_only_not_effective_no_numeric_access",
+  "created_at": "2026-08-26T01:55:00+08:00",
+  "parent_effective_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "parent_effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "source_role": {
+    "source_family_id": "FARASIS_COMMERCIAL_NMC",
+    "role": "development_only_candidate",
+    "cannot_become_holdout": true,
+    "published_physical_cell_count": 123,
+    "published_cell_group_count": 37,
+    "published_cell_type_count": 8,
+    "mission_profile_rpt_only_cells": 7
+  },
+  "bound_custody_evidence": {
+    "raw_custody_complete": "D:/LFPData/_lifetwin_custody/FARASIS_RAW_ACQUISITION_V2_1_A12_A1/COMPLETE.json",
+    "member_structure_audit": "research/early_cycle_shift/q1_v2_outputs/farasis_raw_member_structure_v2_1_a13_a1/farasis_member_structure_audit.json",
+    "compatibility_snapshot": "research/early_cycle_shift/q1_protocol_v2/FARASIS_METHOD_AND_ENDPOINT_COMPATIBILITY_SNAPSHOT_20260824.json",
+    "numeric_rows_opened_before_A37": false
+  },
+  "numeric_access_contract": {
+    "access_only_after_effective_receipt_and_run_reservation": true,
+    "primary_raw_archive_path": "D:/LFPData/_lifetwin_custody/FARASIS_RAW_ACQUISITION_V2_1_A12_A1/raw_data.zip",
+    "primary_raw_archive_sha256": "12f5dbbc4c00196c23c3b5d1a3df58c9681b1918e1b04253d24f5c6c8811b2e0",
+    "primary_raw_archive_size_bytes": 8988222015,
+    "raw_member_paths_allowed": ["raw_data.zip direct Parquet members only"],
+    "small_rpt_package_path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+    "small_rpt_package_role": "metadata_only_or_sensitivity_not_primary_raw_coordinate",
+    "number_relationship_xlsx_allowed": false,
+    "imported_cycle_life_or_EFC_labels_allowed": false,
+    "payload_values_returned_to_modeling_path_before_qualification": false,
+    "maximum_run_attempts": 1,
+    "same_run_id_retry_or_role_switch_forbidden": true
+  },
+  "identity_and_coverage_contract": {
+    "expected_published_cells": 123,
+    "mission_profile_rpt_only_cells_must_be_crosswalked": 7,
+    "physical_cell_key_must_be_frozen_before_split": true,
+    "duplicate_or_unmapped_identity_action": "fail_closed_and_report_aggregate_only",
+    "source_family_count_increment_before_measurement_gate": 0
+  },
+  "endpoint_contract": {
+    "estimand": "observation_defined_capacity_threshold_crossing_interval",
+    "landmark": "sequence_or_documented_cycle_position_100_only_if_noninterpolated_mapping_proven",
+    "threshold_fraction": 0.8,
+    "interpolation_allowed": false,
+    "rpt_measurement": "periodic_C_over_3_constant_current_discharge_capacity",
+    "reference_rule": "median_of_first_5_eligible_same_segment_C_over_3_RPT_capacities",
+    "reference_observations_must_be_at_or_before_landmark": true,
+    "minimum_reference_observations": 5,
+    "reference_incomplete_action": "non_at_risk_terminal_reason_no_post_result_rescue",
+    "post_landmark_reference_observations_forbidden": true,
+    "capacity_segment_binding_required": true,
+    "p100_entry": "exact_landmark_above_or_two_sided_post_landmark_above_with_delayed_entry_conditioning",
+    "pre_landmark_crossing": "exclude_from_landmark_risk_set_and_report_aggregate_flow",
+    "post_landmark_followup": "interval_event_or_right_censor_only",
+    "recovery_and_threshold_sensitivity": ["first_crossing_80", "persistence_80", "threshold_79", "threshold_81"],
+    "no_followup_or_ambiguous_entry": "non_at_risk_terminal_reason"
+  },
+  "observation_process_contract": {
+    "cell_type_specific_rpt_cadence_must_be_reported": true,
+    "planned_vs_realized_schedule_provenance": "required_or_estimand_limited_to_observed_process",
+    "common_sparse_schedule_sensitivity": "required_before_comparability_gate",
+    "coarsening_at_random": "not_assumed_proven; sensitivity_or_explicit_limitation_required",
+    "inspection_gap_must_not_enter_prefix_features": true
+  },
+  "prefix_firewall": {
+    "prefix_positions": "only_frozen_observations_at_or_before_landmark",
+    "post_landmark_capacity_or_lifetime_fields": "forbidden",
+    "final_RPT_count_or_published_cycle_life": "forbidden",
+    "suffix_qc_must_not_remove_prefix_member": true,
+    "suffix_invariance_attack_tests": true
+  },
+  "qualification_and_claim_boundary": {
+    "minimum_at_risk": 25,
+    "minimum_interval_events": 25,
+    "support_pass_does_not_equal_measurement_comparability": true,
+    "analysis_eligible_comparable_increment_before_harmonization": 0,
+    "model_ready_increment_before_harmonization": 0,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "candidate_does_not_imply_q1_readiness": true
+  },
+  "scientific_evidence_increased_by_candidate_creation": false
+}

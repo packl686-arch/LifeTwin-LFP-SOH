@@ -1,0 +1,42 @@
+{
+  "schema_version": "lifetwin.a55r2.payload_semantic_audit.v0.1",
+  "audit_id": "A55R2_PAYLOAD_SEMANTIC_AUDIT_20260827",
+  "audit_time": "2026-08-27T17:00:17.4025162+08:00",
+  "audit_role": "separate_read_only_automated_validator_in_same_repository_not_external_independent_review",
+  "run_id": "A55R2_SOURCE_SPECIFIC_ENDPOINT_COARSENING_A1",
+  "validation_status": "passed",
+  "checks_executed": [
+    "exact result file set",
+    "protocol hash in RUN_STARTED and PAYLOAD_MANIFEST",
+    "payload path/byte/hash bindings",
+    "COMPLETE to PAYLOAD_MANIFEST hash",
+    "run and protocol identity",
+    "three exact source-family rows",
+    "raw ITT and event/censor conservation",
+    "coarsening-evaluability conservation",
+    "explicit no-post-entry-grid-visit count",
+    "zero scientific/readiness increments",
+    "no non-finite aggregate values"
+  ],
+  "validator": {
+    "path": "scripts/validate_a55r2_source_specific_coarsening.py",
+    "sha256": "bf614c04b28b2b286109327924a4f2eb70d3b20d7b41ad6106447cfd99a89808"
+  },
+  "validator_test": {
+    "path": "tests/test_validate_a55r2_source_specific_coarsening.py",
+    "sha256": "1cfce7171f50ef9309325e582d1f276438dde58c476b36e2d0a2bb4e1c68ea53",
+    "command": ".venv\\Scripts\\python.exe -m pytest -q tests/test_validate_a55r2_source_specific_coarsening.py --basetemp .tmp-pytest-a55r2-validate-1",
+    "result": "4 passed",
+    "negative_tamper_cases": 3
+  },
+  "bound_result": {
+    "protocol_sha256": "051034cce40ee3c40d395f93599caeea9a260e13cea3db4baf9334f82d4cb5d1",
+    "run_started_sha256": "0ab36cd87f290568e8e2fa9d30405fce16ecab408bcd4ddcf813ac33a92d152c",
+    "aggregate_sha256": "3904e19840ce5b56bbe929901cce4966d83cc05d28e3827f20e7662914c43bdf",
+    "report_sha256": "bb9f3752f9709b212d11cd31cad4d3eb67073f04144da2a6512ddfeabd7dd1d1",
+    "payload_manifest_sha256": "95b2be7504daf4f7f2846d0e47f738a0e2a094af8b90804170d1e3f292a4ec0d",
+    "complete_sha256": "51ec4367eebb4ae96db1830bed1beb7ee01312c2099567a31c0b2d8cb7dc4bbf"
+  },
+  "scientific_interpretation": "completed within-source numeric-coordinate sensitivity; not a common physical schedule, CAR proof, measurement-comparability result, model result, LODO, or holdout validation",
+  "scientific_evidence_increment": 0
+}

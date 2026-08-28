@@ -1,0 +1,87 @@
+{
+  "schema_version": "lifetwin.isu_ilcc_streaming_access_rule.v0.1",
+  "generated_at_utc": "2026-08-22T19:36:13.696Z",
+  "rule_id": "ISU_ILCC_BOUNDED_STREAMING_MEMBER_ACCESS_V0_20260823",
+  "campaign_id": "ISU_ILCC_2024",
+  "snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+  "frozen_before_first_raw_json_member_open": true,
+  "upstream_gates": {
+    "raw_snapshot_file_sha256": "387931be96ac4835d12990284a507c57c5a501dd7539453101c137ec11b4b265",
+    "raw_snapshot_content_sha256": "f45f17ae76833347cd3fba4c88268048aaa693914b1ea54b6a980f0f524030b2",
+    "inventory_v0_failure_preserved": true,
+    "inventory_v1_file_sha256": "7d4ad57923a5099ab5176f16d0c53df4a713bcf405f1764972630c0f8d84352c",
+    "inventory_v1_content_sha256": "12af412e4597cffe541d1dba554b5e55ddffb04dfbf5877a271d1fe42d7a39c0",
+    "inventory_v1_identity_gate_passed": true,
+    "official_identity_set_exact_match": true
+  },
+  "observed_archive_scale": {
+    "cycling_total_uncompressed_bytes": 66334788215,
+    "cycling_maximum_uncompressed_member_bytes": 1125136975,
+    "rpt_total_uncompressed_bytes": 7126883327,
+    "rpt_maximum_uncompressed_member_bytes": 118703961,
+    "ordinary_double_json_load_allowed": false
+  },
+  "streaming_implementation": {
+    "module": "lifetwin.data.isu_ilcc_streaming_reader",
+    "module_file_sha256_at_freeze": "aa313f0e7d2fde3afe671a3879de14df8ae2d1b84c19cc30e06fc07dfa779a78",
+    "incremental_parser": "ijson 3.5.1",
+    "ijson_version_constraint": ">=3.5,<4",
+    "dependency_lock_file_sha256_at_freeze": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "raw_chunk_size_bytes": 8388608,
+    "maximum_selected_projection_bytes_per_member": 67108864,
+    "outer_json_string_decoded_in_bounded_fragments": true,
+    "unselected_top_level_values_materialized": false,
+    "source_member_drained_to_eof_for_zip_crc": true,
+    "member_extraction_to_disk": false
+  },
+  "cycling_access": {
+    "required_top_level_fields": [
+      "capacity_discharge",
+      "capacity_charge",
+      "QV_discharge",
+      "QV_charge",
+      "start_stop_time",
+      "time_series_discharge",
+      "time_series_charge"
+    ],
+    "selected_top_level_fields": [
+      "capacity_discharge",
+      "capacity_charge",
+      "time_series_discharge"
+    ],
+    "qv_or_numeric_time_series_materialized": false
+  },
+  "rpt_access": {
+    "required_top_level_fields": [
+      "capacity_discharge_C_5",
+      "capacity_charge_C_5",
+      "capacity_discharge_C_2",
+      "capacity_charge_C_2",
+      "QV_discharge_C_5",
+      "QV_charge_C_5",
+      "QV_discharge_C_2",
+      "QV_charge_C_2",
+      "start_stop_time"
+    ],
+    "selected_top_level_fields": [
+      "capacity_discharge_C_5",
+      "start_stop_time"
+    ],
+    "derived_capacity_fade_or_q_interpolated_materialized": false
+  },
+  "first_probe": {
+    "pair_selection": "paired JSON identity minimizing the maximum of Cycling and RPT uncompressed member bytes, tie-broken by normalized identity",
+    "pair_count": 1,
+    "individual_identity_exported": false,
+    "individual_capacity_l80_or_followup_exported": false,
+    "probe_may_establish_dataset_qualification": false,
+    "probe_may_authorize_training": false
+  },
+  "post_probe": {
+    "full_qualification_requires_all_251_pairs": true,
+    "p50_and_p100_require_independent_full_archive_rereads": true,
+    "minimum_25_event_gates_unchanged": true,
+    "supplemental_m_member_may_be_opened_or_executed": false,
+    "model_training_authorized": false
+  }
+}

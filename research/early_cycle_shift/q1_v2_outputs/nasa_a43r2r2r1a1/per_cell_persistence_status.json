@@ -1,0 +1,277 @@
+{
+  "rows": [
+    {
+      "any_first_crossing": true,
+      "capacity_values_exported": false,
+      "cell_id": "B0005",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "confirmed_low",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0006",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": true,
+      "capacity_values_exported": false,
+      "cell_id": "B0007",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "confirmed_low",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0018",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0025",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0026",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0027",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0028",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0029",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0030",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0031",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0032",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": true,
+      "capacity_values_exported": false,
+      "cell_id": "B0033",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "confirmed_low",
+      "recovery_after_single_crossing": true
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0034",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0036",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0038",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0039",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0040",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0041",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0042",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0043",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0044",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0045",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0046",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0047",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0048",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0049",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0050",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0051",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0052",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0053",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": true,
+      "capacity_values_exported": false,
+      "cell_id": "B0054",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "no_next_valid_observation",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0055",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    },
+    {
+      "any_first_crossing": false,
+      "capacity_values_exported": false,
+      "cell_id": "B0056",
+      "endpoint_rows_exported": false,
+      "persistence_confirmation_status": "not_applicable",
+      "recovery_after_single_crossing": false
+    }
+  ],
+  "schema_version": "lifetwin.nasa.a43r2r2r1.per_cell_persistence_status.v0.1"
+}

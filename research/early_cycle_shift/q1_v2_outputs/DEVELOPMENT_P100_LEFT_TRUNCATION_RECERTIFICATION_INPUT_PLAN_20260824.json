@@ -1,0 +1,333 @@
+{
+  "schema_version": "lifetwin.development_p100_left_truncation_recertification_input_plan.v0.1",
+  "plan_id": "DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824",
+  "generated_at": "2026-08-24T22:54:11+08:00",
+  "status": "planning_only_read_only_inventory_not_an_effective_protocol_not_executed",
+  "scope": {
+    "development_source_families": [
+      "MICHIGAN_BATTERY_LAB_NMC",
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "raw_or_cell_level_data_opened_by_this_inventory": false,
+    "existing_development_outputs_read": true,
+    "holdout_or_Tongji_or_RWTH_data_read": false,
+    "A34_touched": false,
+    "protocol_or_current_state_pointer_changed": false,
+    "recertification_implemented_or_executed": false
+  },
+  "current_scientific_status": {
+    "corrected_endpoint_model_ready_development_family_count": 0,
+    "interval_holdout_family_count": 0,
+    "V2_interval_model_result_exists": false,
+    "training_authorized_by_this_plan": false,
+    "holdout_scoring_authorized_by_this_plan": false
+  },
+  "defect_to_be_recertified": {
+    "name": "variant_specific_p100_left_truncation",
+    "description": "Historical dense endpoint construction checked the exact p100 capacity but did not exclude every variant-specific event that began before p100 and later recovered. Historical sparse-RPT rows also do not contain enough visit-level evidence to reproduce the complete mutually exclusive flow for every variant.",
+    "historical_outputs_overwritten": false,
+    "historical_outputs_model_ready": false
+  },
+  "future_common_output_contract": {
+    "new_run_ids_and_new_immutable_output_paths_required": true,
+    "plain_input_cell_ids_may_appear_in_nonpublic_development_inputs": true,
+    "future_endpoint_rows_use_protocol_salted_anonymous_cell_key": true,
+    "future_endpoint_rows_must_not_export_plain_cell_id_or_physical_cell_id": true,
+    "one_row_per_physical_cell_per_variant": true,
+    "required_standard_variants": [
+      "primary_80",
+      "persistence_80",
+      "threshold_79",
+      "threshold_81"
+    ],
+    "terminal_reason_priority": [
+      "semantic_QC_fail",
+      "prefix_incomplete",
+      "reference_incomplete",
+      "landmark_unavailable_or_ambiguous",
+      "crossing_before_p100",
+      "crossing_at_p100",
+      "p100_not_above_without_confirmed_event",
+      "no_post_p100_followup",
+      "at_risk"
+    ],
+    "required_terminal_conservation": "total_physical_cells_equals_sum_of_mutually_exclusive_terminal_reason_counts",
+    "required_risk_conservation": "at_risk_equals_interval_event_plus_right_censored",
+    "required_stage_denominators": [
+      "total_physical_cells",
+      "after_semantic_QC",
+      "after_prefix_complete",
+      "after_reference_complete",
+      "after_landmark_available",
+      "after_crossing_before_p100_exclusion",
+      "after_crossing_at_p100_exclusion",
+      "after_p100_above_requirement",
+      "after_post_p100_followup_requirement",
+      "at_risk"
+    ],
+    "stage_denominators_must_be_nonincreasing": true,
+    "required_endpoint_fields": [
+      "source_family_id",
+      "anonymous_cell_key",
+      "endpoint_variant_id",
+      "landmark_mode",
+      "landmark_coordinate",
+      "reference_capacity_Ah",
+      "threshold_fraction",
+      "persistence_required",
+      "terminal_reason",
+      "first_variant_event_coordinate",
+      "first_variant_event_confirmation_coordinate",
+      "at_risk",
+      "event_observed",
+      "censor_type",
+      "left_bound_coordinate",
+      "right_bound_coordinate",
+      "right_censor_bound",
+      "event_interval_width"
+    ],
+    "minimum_future_artifacts": [
+      "cell_interval_endpoints_development_only.jsonl",
+      "aggregate_recertification.json",
+      "recertification_report.md",
+      "payload_manifest.json",
+      "COMPLETE.json_or_FAILED.json_written_last"
+    ],
+    "support_pass_does_not_equal_measurement_comparability": true,
+    "support_pass_does_not_equal_model_performance": true
+  },
+  "sources": [
+    {
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "historical_run": "MICHIGAN_INTERVAL_RECERTIFICATION_A5_A1",
+      "role": "post_result_development_only",
+      "existing_cell_level_release": {
+        "exists": true,
+        "contains_plain_public_cell_identity": true,
+        "anonymous": false,
+        "path": "research/early_cycle_shift/q1_v2_outputs/michigan_formation_qualification_v2_a1/capacity_observations_development_only.csv",
+        "sha256": "016c2f813f276dfbb2d11b121a24cf324d66d1b10ee63338feba9f89e946bebe",
+        "data_row_count": 19895,
+        "eligible_capacity_row_count": 19881,
+        "physical_cell_count": 40,
+        "columns": [
+          "cell_id",
+          "stored_cycle_number",
+          "capacity_eligible",
+          "capacity_reason",
+          "published_capacity_ah",
+          "sample_count"
+        ],
+        "read_only_structural_findings": {
+          "unique_coordinate_within_cell_for_eligible_rows": true,
+          "cells_with_all_exact_positions_1_through_100": 40,
+          "cells_with_exact_p100": 40,
+          "cells_with_at_least_one_post_p100_eligible_observation": 40,
+          "minimum_post_p100_eligible_observation_count": 325
+        }
+      },
+      "cell_metadata_release": {
+        "path": "research/early_cycle_shift/q1_v2_outputs/michigan_formation_qualification_v2_a1/cell_qualification_development_only.csv",
+        "sha256": "e27bbc1886b7397f0f81fc17760cf84bcebf0dce057f4d7f5cc7d73a4f4b994c",
+        "data_row_count": 40,
+        "contains_plain_public_cell_identity": true
+      },
+      "historical_endpoint_release": {
+        "path": "research/early_cycle_shift/q1_v2_outputs/michigan_interval_recertification_a5_a1/cell_interval_endpoints_development_only.jsonl",
+        "sha256": "70b0b1ebed5eb9bc345b33d8e76be00bc001e79cacb5741f956584736b6c55bd",
+        "row_count": 40,
+        "contains_plain_public_cell_identity": true,
+        "sufficient_as_formal_recertification_input_by_itself": false,
+        "reason": "It contains derived endpoints but not the complete visit sequence; the separate capacity release supplies that sequence."
+      },
+      "mechanical_forward_conversion": {
+        "possible_without_raw_archive_reopen": true,
+        "required_inputs": [
+          "capacity_observations_development_only.csv",
+          "cell_qualification_development_only.csv"
+        ],
+        "landmark_mode": "dense_exact_p100",
+        "all_40_ITT_cells_retained_in_flow": true,
+        "post_result_disclosure": "Historical V1 results and A5 endpoint counts were already seen; the future run is a post-result mechanical correction and not confirmation."
+      },
+      "measurement_contract": {
+        "measurement_class": "BatteryLife_v11_published_standardized_discharge_capacity",
+        "coordinate_class": "BatteryLife_v11_published_standardized_post_cleaning_cycle_coordinate",
+        "primary_reference": "median_of_eligible_capacities_at_exact_positions_1_through_10",
+        "future_primary_reference_completeness": "10_of_10_exact_positions_required",
+        "nominal_reference_sensitivity_Ah": 2.36,
+        "interpolation_extrapolation_smoothing_or_monotonic_repair": false
+      },
+      "variant_input_sufficiency": {
+        "primary_80": "complete_visit_release_sufficient",
+        "persistence_80": "complete_visit_release_sufficient",
+        "threshold_79": "complete_visit_release_sufficient",
+        "threshold_81": "complete_visit_release_sufficient",
+        "nominal_2p36Ah_primary80_sensitivity": "complete_visit_release_plus_preexisting_nominal_capacity_provenance_sufficient"
+      },
+      "formal_raw_development_data_reread_required": false
+    },
+    {
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "historical_run": "MATR_INTERVAL_RECERTIFICATION_A6_A1",
+      "role": "post_result_development_only",
+      "existing_cell_level_release": {
+        "exists": true,
+        "contains_plain_public_cell_identity": true,
+        "anonymous": false,
+        "path": "research/early_cycle_shift/q1_v2_outputs/matr_interval_recertification_a6_a1/cell_interval_endpoints_development_only.jsonl",
+        "sha256": "824ab5fd312821c50df5a20b1c7c4da1bd57146c7b665937aa4c2f884b77ded0",
+        "row_count": 135,
+        "sufficient_as_formal_recertification_input_by_itself": false,
+        "reason": "The rows contain one derived endpoint per variant but no visit-level prefix or follow-up capacity sequence."
+      },
+      "existing_p100_prefix_release": {
+        "exists": true,
+        "contains_plain_public_cell_identity": true,
+        "anonymous": false,
+        "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_matr_severson_fastcharge_2019_v0/prefix_p100.csv",
+        "sha256": "b63561057e0a5dc087fef7ba570427f5444fa363eb3210e23bfacd60fedc59ec",
+        "data_row_count": 13400,
+        "physical_cell_count": 134,
+        "grid": "134_cells_times_exact_positions_1_through_100",
+        "columns": [
+          "source_family_id",
+          "campaign_id",
+          "snapshot_id",
+          "physical_cell_id",
+          "cycle_index",
+          "prefix_p",
+          "discharge_capacity_ah",
+          "q_ref_ah",
+          "q_ref_rule_id",
+          "soh",
+          "capacity_rule_id",
+          "cycle_index_rule_id",
+          "upstream_snapshot_id"
+        ]
+      },
+      "partial_mechanical_diagnostic": {
+        "possible_from_released_rows": true,
+        "scope": "For the 134 prefix-complete cells, positions 1 through 100 can diagnose primary/79/81 crossings before or at p100 and persistence events fully confirmed by position 100.",
+        "formal_current_endpoint_allowed": false,
+        "limitations": [
+          "The 135th ITT cell is absent from the p100 prefix release.",
+          "There is no visit-level post-p100 release for recomputing interval events and right censor bounds.",
+          "A persistence event beginning at p100 may require the next qualified observation after p100 for confirmation.",
+          "Historical A6 endpoint rows cannot repair these missing visit-level facts."
+        ]
+      },
+      "formal_mechanical_forward_conversion": {
+        "possible_without_raw_development_reread": false,
+        "required_raw_development_inputs": [
+          "all_140_hash_locked_BEEP_structure_JSON_segments",
+          "research/early_cycle_shift/MATR_CAMPAIGN_ASSIGNMENT_V0.csv",
+          "research/early_cycle_shift/MATR_FASTCHARGE_SNAPSHOT_MANIFEST_V0.json"
+        ],
+        "assignment_sha256": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+        "snapshot_manifest_file_sha256": "0e5f3fef73129df75fbe8405d6220e311f983057f5789340c849d1e75d7b71ef",
+        "snapshot_content_sha256": "7f4c9bd6c65c344aa73b97cd305ac3e24893195adc75e061d84ba0f315f47416",
+        "landmark_mode": "dense_exact_p100",
+        "all_135_ITT_cells_required": true,
+        "cycles_interpolated_payload_must_remain_unparsed": true,
+        "post_result_disclosure": "V1 results and A6 counts were already seen; the future run is a post-result correction and cannot be confirmation."
+      },
+      "measurement_contract": {
+        "measurement_class": "BEEP_summary_per_recorded_cycle_discharge_capacity_Ah",
+        "coordinate_class": "one_based_chronological_concatenated_BEEP_summary_position",
+        "primary_reference": "published_fixed_nominal_1p1_Ah",
+        "separate_alternative_reference_sensitivity_frozen": false,
+        "interpolation_extrapolation_or_monotonic_repair": false
+      },
+      "variant_input_sufficiency": {
+        "primary_80": "formal_run_requires_raw_BEEP_summary_reread",
+        "persistence_80": "formal_run_requires_raw_BEEP_summary_reread",
+        "threshold_79": "formal_run_requires_raw_BEEP_summary_reread",
+        "threshold_81": "formal_run_requires_raw_BEEP_summary_reread",
+        "separate_reference_sensitivity": "not_yet_frozen_do_not_invent_or_execute"
+      },
+      "formal_raw_development_data_reread_required": true
+    },
+    {
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "historical_run": "ISU_INTERVAL_RECERTIFICATION_A7_A1",
+      "role": "post_result_development_only",
+      "existing_cell_level_release": {
+        "exists": true,
+        "contains_plain_public_cell_identity": true,
+        "anonymous": false,
+        "path": "research/early_cycle_shift/q1_v2_outputs/isu_interval_recertification_a7_a1/cell_interval_endpoints_development_only.jsonl",
+        "sha256": "c61d88aafe7729e382ff99c99428b26fae902138c8d9c605086e00a31070021c",
+        "row_count": 251,
+        "sufficient_as_formal_recertification_input_by_itself": false,
+        "reason": "A7 preserves derived A6/A7 endpoint states but not the ordered mapped RPT observations or variant-event coordinates for every excluded cell."
+      },
+      "existing_p100_prefix_release": {
+        "exists": true,
+        "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_isu_ilcc_2024_v0/prefix_p100.csv",
+        "sha256": "c05ab7aad573eecdf02f82290d7d9b28d8e3ce71386bbc7212a4c03be637067f",
+        "physical_cell_count": 243,
+        "endpoint_measurement_compatible": false,
+        "reason": "This release contains raw-cycling prefix features, whereas the current interval endpoint is defined on sparse C/5 RPT capacity mapped to cycling position. It cannot replace the RPT visit sequence."
+      },
+      "formal_mechanical_forward_conversion": {
+        "possible_without_raw_development_reread": false,
+        "required_raw_development_inputs": [
+          "D:/LFPData/ISU_ILCC_Figshare_v2_raw/Cycling_json.zip",
+          "D:/LFPData/ISU_ILCC_Figshare_v2_raw/RPT_json.zip",
+          "research/early_cycle_shift/ISU_ILCC_RAW_ARCHIVE_SNAPSHOT_V0.json",
+          "research/early_cycle_shift/ISU_ILCC_RAW_ARCHIVE_INVENTORY_V1.json"
+        ],
+        "snapshot_manifest_file_sha256": "387931be96ac4835d12990284a507c57c5a501dd7539453101c137ec11b4b265",
+        "inventory_file_sha256": "7d4ad57923a5099ab5176f16d0c53df4a713bcf405f1764972630c0f8d84352c",
+        "cycling_archive_sha256": "eb58c27fa94bcc7d76a6b8eb8f3330a122bc44dc936fc61f0be5817047313fec",
+        "rpt_archive_sha256": "3d72b176789b07d9547ad6fda4c2531f276a6fd039a36ed407051c1cf9563072",
+        "landmark_mode": "sparse_rpt_exact_or_two_sided_above",
+        "all_251_ITT_cells_required": true,
+        "no_interpolation_or_manufactured_p100_observation": true,
+        "post_result_disclosure": "A6 and A7 endpoint results were already seen; the future run is a post-result all-variant left-truncation recertification."
+      },
+      "measurement_contract": {
+        "measurement_class": "raw_sparse_RPT_C5_discharge_capacity_Ah",
+        "coordinate_class": "RPT_timestamp_mapped_to_documented_raw_cycling_position",
+        "primary_reference": "published_rated_0p25_Ah",
+        "separate_alternative_reference_sensitivity_frozen": false,
+        "inspection_interval_width_must_be_reported": true,
+        "interpolation_extrapolation_or_manufactured_landmark": false
+      },
+      "variant_input_sufficiency": {
+        "primary_80": "formal_run_requires_raw_Cycling_and_RPT_member_reread",
+        "persistence_80": "formal_run_requires_raw_Cycling_and_RPT_member_reread",
+        "threshold_79": "formal_run_requires_raw_Cycling_and_RPT_member_reread",
+        "threshold_81": "formal_run_requires_raw_Cycling_and_RPT_member_reread",
+        "separate_reference_sensitivity": "not_yet_frozen_do_not_invent_or_execute"
+      },
+      "formal_raw_development_data_reread_required": true
+    }
+  ],
+  "recommended_fixed_execution_order_after_a_new_effective_protocol_and_implementation_lock": [
+    {
+      "order": 1,
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "reason": "Complete visit-level development release already exists; no raw archive reopen is needed."
+    },
+    {
+      "order": 2,
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "reason": "Requires a verified reread of the 140 BEEP segments but uses a dense exact-position contract."
+    },
+    {
+      "order": 3,
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "reason": "Requires paired streaming of large Cycling and RPT archives and the sparse observation-process contract."
+    }
+  ],
+  "execution_order_invariance": {
+    "earlier_source_results_may_change_later_source_rules": false,
+    "earlier_source_results_may_change_thresholds_or_variants": false,
+    "each_source_failure_must_be_preserved": true,
+    "measurement_comparability_gate_runs_only_after_endpoint_recertification": true,
+    "model_ready_count_remains_zero_until_new_runs_and_separate_comparability_decisions_are_complete": true
+  }
+}

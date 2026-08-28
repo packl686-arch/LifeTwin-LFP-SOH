@@ -1,0 +1,26 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-26T02:41:54.977996+08:00",
+  "finalized_at_utc": "2026-08-25T18:41:54.977996Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "measurement_construct_decision.json",
+      "sha256": "385464da0ec7b51b243d1bbc1135edeb492a29c74df36cb757c2b9e0b17ad4cb",
+      "size_bytes": 1184
+    },
+    {
+      "relative_path": "measurement_construct_report.md",
+      "sha256": "a721bff199f24ea655a2b0edb5e8af769f657d462806390da6f257de119df0d6",
+      "size_bytes": 155
+    }
+  ],
+  "payload_file_count": 2,
+  "payload_total_size_bytes": 1339,
+  "relative_path_encoding": "posix",
+  "reservation_id": "fdefed782c2e43baac278322d8f6a2f6",
+  "run_basename": "farasis40a1",
+  "run_id": "FARASIS_A40_MEASUREMENT_CONSTRUCT_GATE_V2_1_A1",
+  "schema_version": 1
+}

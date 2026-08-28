@@ -1,0 +1,126 @@
+{
+  "capacity_qc_reason_counts": {
+    "cutoff_not_observed": 19,
+    "qualified": 2750,
+    "starts_at_or_below_cutoff": 25
+  },
+  "counts": {
+    "campaigns": 9,
+    "discharge_operations": 2794,
+    "p100_at_risk_cells": 7,
+    "p100_evaluable_cells": 7,
+    "p100_observed_events": 3,
+    "p50_at_risk_cells": 13,
+    "p50_observed_events": 7,
+    "physical_mat_files": 38,
+    "qualifying_capacity_observations": 2750,
+    "unique_physical_cells": 34
+  },
+  "evidence_role": "prior_exposed_development_only",
+  "gate": {
+    "ageing_subcohort_gate_passed": false,
+    "campaigns_counted_as_independent_families": false,
+    "minimum_at_risk_cells_p100": 25,
+    "minimum_observed_post_p100_events": 25,
+    "nasa_family_qualified": false
+  },
+  "per_campaign": [
+    {
+      "campaign_id": "NASA_FY08Q4_ROOM_TEMP_CC2A",
+      "cell_count": 4,
+      "p100_at_risk_count": 2,
+      "p100_evaluable_count": 2,
+      "p100_event_count": 2,
+      "p50_at_risk_count": 4,
+      "p50_event_count": 4
+    },
+    {
+      "campaign_id": "NASA_PULSE_ROOM_TEMP_B25_28",
+      "cell_count": 4,
+      "p100_at_risk_count": 0,
+      "p100_evaluable_count": 0,
+      "p100_event_count": 0,
+      "p50_at_risk_count": 0,
+      "p50_event_count": 0
+    },
+    {
+      "campaign_id": "NASA_43C_4A_B29_32",
+      "cell_count": 4,
+      "p100_at_risk_count": 0,
+      "p100_evaluable_count": 0,
+      "p100_event_count": 0,
+      "p50_at_risk_count": 0,
+      "p50_event_count": 0
+    },
+    {
+      "campaign_id": "NASA_ROOM_TEMP_B33_34_36",
+      "cell_count": 3,
+      "p100_at_risk_count": 3,
+      "p100_evaluable_count": 3,
+      "p100_event_count": 1,
+      "p50_at_risk_count": 3,
+      "p50_event_count": 1
+    },
+    {
+      "campaign_id": "NASA_MULTI_TEMP_LOAD_B38_40",
+      "cell_count": 3,
+      "p100_at_risk_count": 0,
+      "p100_evaluable_count": 0,
+      "p100_event_count": 0,
+      "p50_at_risk_count": 0,
+      "p50_event_count": 0
+    },
+    {
+      "campaign_id": "NASA_4C_MIXED_LOAD_B41_44",
+      "cell_count": 4,
+      "p100_at_risk_count": 0,
+      "p100_evaluable_count": 0,
+      "p100_event_count": 0,
+      "p50_at_risk_count": 1,
+      "p50_event_count": 0
+    },
+    {
+      "campaign_id": "NASA_4C_1A_B45_48",
+      "cell_count": 4,
+      "p100_at_risk_count": 0,
+      "p100_evaluable_count": 0,
+      "p100_event_count": 0,
+      "p50_at_risk_count": 1,
+      "p50_event_count": 1
+    },
+    {
+      "campaign_id": "NASA_4C_2A_CRASH_B49_52",
+      "cell_count": 4,
+      "p100_at_risk_count": 0,
+      "p100_evaluable_count": 0,
+      "p100_event_count": 0,
+      "p50_at_risk_count": 0,
+      "p50_event_count": 0
+    },
+    {
+      "campaign_id": "NASA_4C_2A_B53_56",
+      "cell_count": 4,
+      "p100_at_risk_count": 2,
+      "p100_evaluable_count": 2,
+      "p100_event_count": 0,
+      "p50_at_risk_count": 4,
+      "p50_event_count": 1
+    }
+  ],
+  "random_walk_included": false,
+  "rights_boundary": {
+    "analysis_and_derived_aggregate_reporting_candidate": true,
+    "dataset_specific_license_identifier": null,
+    "final_institutional_rights_check_required_before_public_release": true,
+    "official_access_level": "public",
+    "official_catalog_url": "https://catalog.data.gov/dataset/li-ion-battery-aging-datasets",
+    "official_intended_use": "prognostic_algorithm_development",
+    "raw_mat_redistribution_allowed": false
+  },
+  "rule_bundle_sha256": "03d94d57511ca2b93321193195734a57b6c2875083db6b1267d74fe0ad08e0df",
+  "rule_id": "LIFETWIN_Q1_V2_NASA_AMES_AGING_QUALIFICATION_20260823",
+  "source_family_id": "NASA_AMES_18650",
+  "source_snapshot_sha256": "1fe9c48f46f762f1859c9632a41ad2e36cc1620caace6b6d935c58bcd42d4267",
+  "status": "passed",
+  "tongji_accessed": false
+}

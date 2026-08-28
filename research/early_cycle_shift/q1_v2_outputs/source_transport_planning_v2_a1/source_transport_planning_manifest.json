@@ -1,0 +1,21 @@
+{
+  "analysis_role": "planning_only_not_empirical_result",
+  "files": [
+    {
+      "bytes": 39820,
+      "name": "transport_estimand_sensitivity.csv",
+      "sha256": "57c51600cdd3141171fa51d17f80f245c187b521468febf7e27342982cbdaa01"
+    },
+    {
+      "bytes": 4047,
+      "name": "nested_selection_sensitivity.csv",
+      "sha256": "999d2c8b3cfcd915e9c20878c20e8e1ba642340b925c19d8dd8e449809bf6443"
+    },
+    {
+      "bytes": 15593,
+      "name": "source_transport_planning_summary.json",
+      "sha256": "fe73b0a2d677341b1b1c3a7b5d88e73388a3b4db5bcde589e3385a0002798087"
+    }
+  ],
+  "schema_version": "lifetwin.source_transport_planning_manifest.v2"
+}

@@ -1,0 +1,18 @@
+{
+  "erratum_id": "A50R2_DEPENDENCY_BINDING_ERRATUM_20260826",
+  "run_id": "STANFORD_NUMERIC_CAPACITY_ONLY_V2_1_A50R2_A1",
+  "original_result_remains_immutable": true,
+  "status": "completed_but_transitive_dependency_binding_incomplete",
+  "current_scientific_interpretation": "post_result_development_only_sensitivity",
+  "unbound_transitive_dependencies": [
+    "src/lifetwin/data/stanford_numeric_interval_a50r1.py",
+    "src/lifetwin/data/stanford_numeric_interval_a30.py",
+    "src/lifetwin/data/interval_endpoint_left_truncation_a30.py"
+  ],
+  "required_future_correction": "A50R3 must bind all transitive readers/helpers before payload access and fail closed on byte drift",
+  "scientific_increment": {
+    "current_comparable_increment": 0,
+    "current_model_ready_increment": 0,
+    "holdout_increment": 0
+  }
+}

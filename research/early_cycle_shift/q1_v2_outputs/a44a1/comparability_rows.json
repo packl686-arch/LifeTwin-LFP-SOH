@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "CAR_or_noninformative_inspection_established": false,
+      "ITT_physical_cell_count": 135,
+      "at_risk": 134,
+      "common_schedule_sensitivity_executed": false,
+      "comparability_status": "blocked_schedule_or_measurement_construct",
+      "coordinate_class": "one_based_observation_order_pending_real_cycle_audit",
+      "interval_events": 83,
+      "interval_width_max": 1,
+      "interval_width_median": 1,
+      "interval_width_q90": null,
+      "measurement_class": "BEEP_summary_discharge_capacity_per_recorded_cycle",
+      "measurement_comparability_increment": 0,
+      "model_ready_increment": 0,
+      "planned_inspection_schedule_provenance": "not_established_by_candidate_adapter",
+      "right_censored": 51,
+      "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+      "source_family_id": "MATR_A123_FASTCHARGE"
+    },
+    {
+      "CAR_or_noninformative_inspection_established": false,
+      "ITT_physical_cell_count": 251,
+      "at_risk": 189,
+      "common_schedule_sensitivity_executed": false,
+      "comparability_status": "blocked_schedule_or_measurement_construct",
+      "coordinate_class": "RPT_timestamp_mapped_to_documented_raw_cycling_position",
+      "interval_events": 174,
+      "interval_width_max": 741,
+      "interval_width_median": 118.0,
+      "interval_width_q90": null,
+      "measurement_class": "raw_sparse_RPT_C5_discharge_capacity_Ah",
+      "measurement_comparability_increment": 0,
+      "model_ready_increment": 0,
+      "planned_inspection_schedule_provenance": "not_established_by_candidate_adapter",
+      "right_censored": 15,
+      "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2R1",
+      "source_family_id": "UCONN_ISU_ILCC_AGING"
+    },
+    {
+      "CAR_or_noninformative_inspection_established": false,
+      "ITT_physical_cell_count": 40,
+      "at_risk": 40,
+      "common_schedule_sensitivity_executed": false,
+      "comparability_status": "blocked_schedule_or_measurement_construct",
+      "coordinate_class": null,
+      "interval_events": 40,
+      "interval_width_max": null,
+      "interval_width_median": null,
+      "interval_width_q90": null,
+      "measurement_class": null,
+      "measurement_comparability_increment": 0,
+      "model_ready_increment": 0,
+      "planned_inspection_schedule_provenance": "not_established_by_candidate_adapter",
+      "right_censored": null,
+      "run_id": "MICHIGAN_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC"
+    }
+  ],
+  "schema_version": "lifetwin.a44.source_comparability.rows.v0.1"
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "lifetwin.process_sealed_prefix_release_policy.v0.1",
+  "generated_at_utc": "2026-08-23T00:20:36.096Z",
+  "record_id": "TONGJI_PROCESS_SEALED_PREFIX_RELEASE_POLICY_V1_20260823",
+  "package_id": "tongji_2022_process_sealed_v1_20260823",
+  "decision": "freeze_package_and_custody_defer_model_input_open",
+  "role": "process_sealed_same_path_holdout",
+  "source_role_lock": {
+    "file": "SOURCE_FAMILY_ROLE_LOCK_V1.csv",
+    "file_sha256": "abfbbc2dab9c166f7ce3d7b99cbaee1a4f32a5ccbe7de96a25d15a1aebae2310",
+    "tongji_model_fit_or_selection_use": "prohibited",
+    "tongji_target_outcome_release_policy": "one_time_truth_later_after_prediction_commitment"
+  },
+  "failure_history": {
+    "v0_attempt_file": "TONGJI_PREFIX_PACKAGE_ATTEMPT_V0.json",
+    "v0_attempt_file_sha256": "e5045340d5d26b717bc1418e844d8f8cfc861794e042b098c66e6b366083a7aa",
+    "v0_status": "failed_closed_before_package_creation",
+    "v0_package_id_retired": true,
+    "v1_access_amendment_file": "TONGJI_PREFIX_ACCESS_RULE_AMENDMENT_V1.json",
+    "v1_access_amendment_file_sha256": "9779057bea0954d16f6af51054c684eb5ee63627ec67f7b198ed3b8e21fc956d"
+  },
+  "run_plan": {
+    "file": "TONGJI_PREFIX_PACKAGE_RUN_PLAN_V1.json",
+    "file_sha256": "aa14123782802b809f97f10706b394605f245fc9d48199d4795ed41e4be881a2",
+    "content_sha256": "cd345dbe9391dd598912d42b016f3c67282d9f95054cf58aa4a907617588881b"
+  },
+  "package": {
+    "package_schema_version": "confirmation-prefix-v0.4",
+    "relative_directory": "confirmation_prefix_tongji_2022_process_sealed_v1_20260823",
+    "physical_cell_count_union": 100,
+    "prefix_p50_cell_count": 100,
+    "prefix_p50_row_count": 5000,
+    "prefix_p100_cell_count": 78,
+    "prefix_p100_row_count": 7800,
+    "common_opaque_cell_count": 78,
+    "files": {
+      "feature_schema.json": "b0bf507c397b2adff42fc329ada94cc1f816b3ea88aac994dc613692f7a0521c",
+      "hashes.sha256": "43574072a92bbe235d06ff5d7497768ac5cff6359beee37381561ca4e26f8a57",
+      "package_manifest.json": "0db51c07887a51497a914dfbfdcf553c216a8ecae089ee62f390adf04d7bb0bf",
+      "prefix_p050.csv": "8a9ee2cd0bc6cc65a594f079ab2d4fcd01cdc44c63e0bfe323a9df160e92599a",
+      "prefix_p100.csv": "c1937b18a7596b95e63d69d75ab9e8b2e9ac5c2494511fa36d370f4c610624c2"
+    },
+    "individual_raw_identity_present": false,
+    "individual_outcome_present": false,
+    "post_prefix_feature_present": false,
+    "target_batch_statistics_present": false
+  },
+  "execution_evidence": {
+    "audit_file": "TONGJI_PREFIX_PACKAGE_AUDIT_V1.json",
+    "audit_file_sha256": "b342d0d1e852c2847dbad8e4b328b0fa9cc29dee913899236b83f182b0bbd8c5",
+    "audit_content_sha256": "5fb7b4bb394dad2ee3089335e5563ad51451b89f487365236f651df4515aff1c",
+    "validation_file": "TONGJI_PREFIX_PACKAGE_VALIDATION_V1.json",
+    "validation_file_sha256": "3dc86a9aa94f8f8c429c40f8899737b46e8df27c290f1532614955692292d261",
+    "validation_status": "valid_pending_release_policy_gate",
+    "validation_issues": [],
+    "all_members_drained_to_eof_both_passes": true,
+    "full_snapshot_verified_before_both_passes": true,
+    "p50_derived_from_p100": false,
+    "post_prefix_capacity_or_other_numeric_value_parsed": false
+  },
+  "custody": {
+    "mode": "process_sealed_same_path",
+    "external_directory": "D:/LFPData/LifeTwin_process_custody/TONGJI_2022_PREFIX_V1_20260823",
+    "opaque_id_count": 130,
+    "opaque_id_map_sha256": "1c4d67e84903fbebe211368d630c8d8477e62d950c044e1b4d0958078940e8e0",
+    "opaque_id_key_sha256": "e25b8a07e8ce104216debbb9ac5b9ef7f11f6d89b8485e6895243006d4084c82",
+    "custody_manifest_sha256": "b830d7821fa306e52c2b25e993e14a9377164e8018d1950f8d98d614394b0711",
+    "all_custody_files_marked_read_only": true,
+    "mapping_contains_outcomes": false,
+    "mapping_or_key_in_modeling_package": false,
+    "independent_external_custodian": false
+  },
+  "access_log": {
+    "package_manifest_frozen_pre_execution_log_sha256": "60d692a1221d444df443d5674ffe5a0569c64c47f8d7617999fb38026ce6da4d",
+    "completion_event_id": "ACCESS-20260823-060",
+    "post_completion_log_sha256": "12c7724e7306d78469bb2015c7549adf83b76237bfe907f7b4cce7c71ff841e7"
+  },
+  "policy_gate": {
+    "machine_package_valid": true,
+    "process_sealed_holdout_package_and_custody_ready": true,
+    "package_frozen_against_mutation": true,
+    "authorized_for_model_development": false,
+    "authorized_to_open_as_model_input_now": false,
+    "future_open_requires_separate_prediction_input_authorization": true,
+    "future_open_requires_source_training_and_all_model_choices_frozen": true,
+    "future_truth_release_requires_prediction_commitment": true,
+    "one_time_scoring_only": true,
+    "external_confirmation_claim_allowed": false
+  },
+  "authorization": {
+    "development_label_release_authorized": false,
+    "model_training_authorized": false,
+    "formal_lodo_authorized": false,
+    "prediction_input_open_authorized": false,
+    "holdout_truth_release_authorized": false,
+    "holdout_scoring_authorized": false,
+    "training_authorized": false
+  },
+  "record_content_sha256": "9d8b5c3cc98b98a5f3c808c6d76888289fc96988a0c6b9f2aa8c117e7d70722e"
+}

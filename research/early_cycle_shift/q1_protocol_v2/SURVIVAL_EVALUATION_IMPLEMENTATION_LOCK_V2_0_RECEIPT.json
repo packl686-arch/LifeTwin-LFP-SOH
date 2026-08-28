@@ -1,0 +1,21 @@
+{
+  "assertions": {
+    "holdout_excluded_from_censoring_reference": true,
+    "holdout_scoring_authorized": false,
+    "right_censoring_primary": true,
+    "training_authorized": false,
+    "undefined_calibration_fails_closed": true,
+    "v2_predictions_unseen_at_lock": true
+  },
+  "bundle_sha256": "5d0ca8bb088be2619dc33c5c152ffabaf35ebac24e17e3885ce574551436f27b",
+  "decision": "locked_training_and_holdout_still_no_go",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/SURVIVAL_EVALUATION_IMPLEMENTATION_LOCK_V2_0_20260823.json": "39f6f705852cca10a05030c32b93275262fe200109d1b21a6a78b5c076f34c8e",
+    "research/early_cycle_shift/q1_protocol_v2/SURVIVAL_EVALUATION_IMPLEMENTATION_LOCK_V2_0_20260823.md": "07a53b9852822b7b585a8757ac78b023ff332e02e6a3bdbcef0a8e595bc24851",
+    "src/lifetwin/evaluation/ipcw.py": "752b986fc712528c81955c75ad594c596874625da0389c03441d9d0404837422",
+    "src/lifetwin/evaluation/survival.py": "6798c372301234b4465192e8dffb832952a618d953b475780534d82ae6af92b4",
+    "tests/test_ipcw_evaluation_v2.py": "14cf8f7ff99c67c1b6266383daf0c070ca521a837de9d118c401186ed8eccd57",
+    "tests/test_survival_evaluation_v2.py": "69c986845a961921b8f2e3e4fcb6a947e8b45c33d2bd627698f67fa99e088dd3"
+  },
+  "lock_id": "LIFETWIN_Q1_V2_SURVIVAL_EVALUATION_LOCK_20260823"
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a17.complete",
+  "status_time": "2026-08-24T08:44:00+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A17_20260824",
+    "effective_protocol_chain_sha256": "d9663c1eda7c139d63b59b6a2f0e9a9c19c126e6a7a7bb66e428cc2942488d97",
+    "protocol_pointer": "../q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json",
+    "protocol_pointer_sha256": "3e0e257db05e4fefb792c3f7463b600557b6ea4a139a3d93dc2e81217644e491",
+    "status": "effective_execution_completed",
+    "A16_status": "completed_failed_representation_gate_immutable"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_PUBLIC_IDENTITY_CROSSWALK_V2_1_A17_A1",
+    "status_json": "CURRENT_EXECUTION_STATUS_V2_1_A17_COMPLETE_20260824.json",
+    "status_json_sha256": "2e99fa4c4279d5135224dda6c1bfdf01b5bc894f8d6d51358a5a7c9f1abc7365",
+    "execution_status": "completed",
+    "official_list_to_181_wrapper": "exact_anonymous_set_match_181_of_181",
+    "A16_three_mismatches": "all_reference_category",
+    "A16_representation_gate": "failed_immutable",
+    "first_party_186_to_processed_181_exclusion_boundary": "unresolved_five_cells",
+    "scientific_support_status": "not_evaluated",
+    "source_count_increment": 0
+  },
+  "scientific_source_gate": {
+    "pointer": "SOURCE_GATE_CURRENT_POINTER.json",
+    "snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "snapshot_sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "support_qualified_development_families": 4,
+    "analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0,
+    "gate_passed": false
+  },
+  "next_scientific_action": {
+    "status": "requires_new_pre_access_protocol",
+    "description": "resolve the public 186-to-181 exclusion/selection rule, then freeze a static Stanford payload-schema and observation-defined interval-endpoint qualification contract",
+    "may_rewrite_A16_as_pass": false,
+    "payload_or_numeric_access_allowed_before_new_protocol": false
+  },
+  "evidence_boundaries": {
+    "public_code_metadata_exposure_only": true,
+    "Stanford_member_payload_schema_or_numeric_access": false,
+    "V2_interval_model_results_exist": false,
+    "new_strong_baseline_results_exist": false,
+    "RWTH_qualification_or_scoring_opened": false,
+    "Tongji_individual_input_truth_or_score_opened": false,
+    "training_authorized": false,
+    "holdout_prediction_commitment_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  },
+  "historical_phase_closeout": {
+    "twenty_week_beginner_report": "../LIFETWIN_20_WEEK_BEGINNER_LEARNING_REPORT_20260823.md",
+    "manuscript_v3": "../manuscript/LIFETWIN_FULL_MANUSCRIPT_V3_20260823.md",
+    "status": "historical_phase_closeout_superseded_for_current_scientific_state",
+    "deletion_or_rewrite_allowed": false
+  }
+}

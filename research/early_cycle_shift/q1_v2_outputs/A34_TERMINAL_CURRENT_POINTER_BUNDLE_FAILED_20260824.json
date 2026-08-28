@@ -1,0 +1,188 @@
+{
+  "current_status_snapshot": "CURRENT_STATUS_A34_TERMINAL_FAILED_20260824.md",
+  "current_status_snapshot_sha256": "3b78bc080ec5b6046c3b5d685bf0002cd93baadb4deef025d50aa032c0d537cb",
+  "pointer_candidates": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json": {
+      "A34_comparable_increment_observed": 0,
+      "A34_comparable_increment_under_this_protocol": 0,
+      "A34_numeric_access_started": true,
+      "A34_run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+      "A34_support_increment_observed": 0,
+      "A34_terminal_marker": "FAILED.json",
+      "A34_terminal_marker_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8",
+      "A34_terminal_payload_manifest_sha256": "4c8c59cec43f230ad2e88820633af7a23fd029b87777b384925a7a60132f3aa7",
+      "canonical_archive_path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+      "canonical_archive_sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+      "canonical_archive_size_bytes": 6534047028,
+      "corrected_endpoint_model_ready_family_count": 0,
+      "effective_manifest": "PROTOCOL_V2_1_A34_EFFECTIVE_MANIFEST.json",
+      "effective_manifest_sha256": "f394e308f84eb5997758a0da8a762bf9ff8c4e7752b71bd6b94cf863a6637052",
+      "effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+      "effective_protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824",
+      "engineering_validation_receipt": "STANFORD_A34_ENGINEERING_VALIDATION_RECEIPT_20260824.json",
+      "engineering_validation_receipt_sha256": "342b57e6d32e04de1806168ec60b9ac85f7071db11629dedcc9fb0da4d4e6490",
+      "execution_status": "failed_computation_scientific_gate_not_evaluated",
+      "historical_protocol_files_preserved": true,
+      "implementation_lock": "STANFORD_INTERRUPTION_RECOVERY_IMPLEMENTATION_LOCK_A34_20260824.json",
+      "implementation_lock_exists": true,
+      "implementation_lock_sha256": "240b96d1d9d3904fea182d7f6044184e1f077b025cd537ff309c7bda29e1b397",
+      "in_flight_execution": null,
+      "interval_internal_holdout_family_count": 0,
+      "known_A34_execution_limitation": {
+        "any_sibling_inprogress_directory_is_mechanically_rejected": false,
+        "current_running_implementation_may_be_modified": false,
+        "future_runner_requires_atomic_nonreusable_run_reservation": true,
+        "same_run_id_may_be_reused_after_interruption": false
+      },
+      "latest_completed_execution": {
+        "completion_marker_sha256": "fdf82627a40cff8c9d7a0dc07cd614f89a451c761b4e2ed688f894e2e74859f0",
+        "manifest_sha256": "73c89e9d10ccdc7df1dfd25d059a3b65aaf41dfe4b15fa14493831310cce3e3a",
+        "prefix_model_eligible": false,
+        "prefix_row_count": 0,
+        "result_sha256": "f6d37f5778645609d0f94b25c8e66b5763199ef1ba3107f119bdc45968d60e3a",
+        "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+        "semantic_QC_failure_members": 181,
+        "source_count_increment": 0,
+        "status": "completed_diagnostic_scientific_support_failed"
+      },
+      "latest_terminal_attempt": {
+        "comparable_increment": 0,
+        "holdout_increment": 0,
+        "model_ready_increment": 0,
+        "payload_manifest_sha256": "4c8c59cec43f230ad2e88820633af7a23fd029b87777b384925a7a60132f3aa7",
+        "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+        "scientific_gate_status": "not_evaluated",
+        "status": "failed_computation_scientific_gate_not_evaluated",
+        "support_increment": 0,
+        "terminal_marker": "FAILED.json",
+        "terminal_marker_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8"
+      },
+      "pointer_scope": "latest_effective_research_protocol_not_latest_completed_execution",
+      "prior_terminal_attempt": {
+        "aggregate_or_release_seen": false,
+        "closure_sha256": "f184ec5e2424b9459fc1bd24d33a7b07c3df9b743302fef613ecb83aae5f3c5e",
+        "failure_sha256": "83d031b6f98a677ab4eb912ceb2b12fd80a398e8cdb02ba968ec7ad0dcec5cd1",
+        "last_public_progress_ordinal": 70,
+        "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A33_A1",
+        "same_run_id_retried_or_resumed": false,
+        "scientific_gate_evaluated": false,
+        "status": "interrupted_during_restricted_member_processing"
+      },
+      "receipt": "PROTOCOL_V2_1_AMENDMENT_A34_RECEIPT.json",
+      "receipt_sha256": "787c8dc9f828980a34718d3431a3a73a0fc2429515eef0069795abd419dbd666",
+      "schema_version": "lifetwin.protocol_current_pointer.v1",
+      "scientific_evidence_increased_by_pointer_update": false,
+      "source_count_increment": 0,
+      "training_authorized": false
+    },
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": {
+      "A34_terminal_closeout_applied": true,
+      "current_state_json": "CURRENT_RESEARCH_STATE_V2_1_A34_FAILED_20260824.json",
+      "current_state_markdown": "CURRENT_RESEARCH_STATE_V2_1_A34_FAILED_20260824.md",
+      "execution_pointer": "EXECUTION_STATUS_CURRENT_POINTER.json",
+      "historical_state_files_preserved": true,
+      "protocol_pointer": "../q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json",
+      "schema_version": "lifetwin.current_research_state_pointer.v1",
+      "scientific_evidence_increased_by_pointer_update": false,
+      "sha256": {
+        "CURRENT_RESEARCH_STATE_V2_1_A34_FAILED_20260824.json": "5c193181f06355137a912ffdbcffe3e824b87d354ab556d480c99d9f2e679527",
+        "CURRENT_RESEARCH_STATE_V2_1_A34_FAILED_20260824.md": "52ca65bdb236300071e819652f5e0e6fc58897d669263bd9dea29a1a7443c273"
+      },
+      "source_gate_pointer": "SOURCE_GATE_CURRENT_POINTER.json",
+      "supersedes": [
+        "CURRENT_RESEARCH_STATE_V2_1_A34_RUNNING_A30_COMPLETE_A33_INTERRUPTED_20260824.md",
+        "CURRENT_RESEARCH_STATE_V2_1_A34_RUNNING_A30_COMPLETE_A33_INTERRUPTED_20260824.json",
+        "CURRENT_RESEARCH_STATE_V2_1_A34_LOCKED_A30_COMPLETE_A33_INTERRUPTED_20260824.json",
+        "CURRENT_RESEARCH_STATE_V2_1_A34_LOCKED_A30_COMPLETE_A33_INTERRUPTED_20260824.md",
+        "CURRENT_RESEARCH_STATE_V2_1_A33_RUNNING_A30_COMPLETE_A32_FAILED_20260824.json",
+        "CURRENT_RESEARCH_STATE_V2_1_A33_RUNNING_A30_COMPLETE_A32_FAILED_20260824.md"
+      ]
+    },
+    "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": {
+      "A34_terminal_closeout_applied": true,
+      "corrected_endpoint_model_ready_family_count": 0,
+      "current_status_json": "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_FAILED_20260824.json",
+      "current_status_markdown": "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_FAILED_20260824.md",
+      "effective_protocol_pointer": "../q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json",
+      "historical_endpoint_outputs_preserved": true,
+      "interval_internal_holdout_family_count": 0,
+      "schema_version": "lifetwin.endpoint_recertification_current_pointer.v1",
+      "scientific_evidence_increased_by_pointer_update": false,
+      "sha256": {
+        "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_FAILED_20260824.json": "4c0a25dfb4a04f141f06a5b54ce351914d38535830e638f565f5e7b3110de16a",
+        "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_FAILED_20260824.md": "1e9d4c22e09b91969b2eeb9ca6512327b618c41a8a13a005e6d23a440eeec305"
+      },
+      "source_gate_pointer": "SOURCE_GATE_CURRENT_POINTER.json",
+      "supersedes": [
+        "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_RUNNING_20260824.md",
+        "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_RUNNING_20260824.json",
+        "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_LOCKED_20260824.json",
+        "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_LOCKED_20260824.md",
+        "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A33_RUNNING_20260824.json",
+        "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A33_RUNNING_20260824.md"
+      ],
+      "training_authorized": false
+    },
+    "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": {
+      "A34_terminal_closeout_applied": true,
+      "current_research_state_pointer": "CURRENT_RESEARCH_STATE_POINTER.json",
+      "current_status_json": "CURRENT_EXECUTION_STATUS_V2_1_A34_FAILED_20260824.json",
+      "current_status_markdown": "CURRENT_EXECUTION_STATUS_V2_1_A34_FAILED_20260824.md",
+      "effective_protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824",
+      "effective_protocol_pointer": "../q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json",
+      "historical_execution_files_preserved": true,
+      "pointer_scope": "latest_completed_execution_plus_latest_terminal_attempt_and_effective_protocol_context",
+      "schema_version": "lifetwin.execution_status_current_pointer.v1",
+      "scientific_evidence_increased_by_pointer_update": false,
+      "sha256": {
+        "CURRENT_EXECUTION_STATUS_V2_1_A34_FAILED_20260824.json": "70b6a7d3a027179be9074bfed65dfc86ff134f457934ddacc305fea1db2e56ce",
+        "CURRENT_EXECUTION_STATUS_V2_1_A34_FAILED_20260824.md": "b86cbc16076c0d49d2774aeec26d9cbe18241e1b49c71e2cb2c2c1ec144120f2"
+      },
+      "source_gate_pointer_remains": "SOURCE_GATE_CURRENT_POINTER.json",
+      "supersedes": [
+        "CURRENT_EXECUTION_STATUS_V2_1_A30_COMPLETE_A33_INTERRUPTED_A34_RUNNING_R1_20260824.md",
+        "CURRENT_EXECUTION_STATUS_V2_1_A30_COMPLETE_A33_INTERRUPTED_A34_RUNNING_R1_20260824.json",
+        "CURRENT_EXECUTION_STATUS_V2_1_A30_COMPLETE_A33_INTERRUPTED_A34_RUNNING_20260824.json",
+        "CURRENT_EXECUTION_STATUS_V2_1_A30_COMPLETE_A33_INTERRUPTED_A34_RUNNING_20260824.md",
+        "CURRENT_EXECUTION_STATUS_V2_1_A30_COMPLETE_A33_INTERRUPTED_A34_LOCKED_20260824.json",
+        "CURRENT_EXECUTION_STATUS_V2_1_A30_COMPLETE_A33_INTERRUPTED_A34_LOCKED_20260824.md",
+        "CURRENT_EXECUTION_STATUS_V2_1_A30_COMPLETE_A32_FAILED_A33_RUNNING_20260824.json",
+        "CURRENT_EXECUTION_STATUS_V2_1_A30_COMPLETE_A32_FAILED_A33_RUNNING_20260824.md"
+      ]
+    },
+    "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json": {
+      "A34_terminal_closeout_applied": true,
+      "current_status_json": "CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.json",
+      "current_status_markdown": "CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.md",
+      "legacy_files_preserved": true,
+      "schema_version": "lifetwin.source_gate_current_pointer.v1",
+      "scientific_evidence_increased_by_pointer_update": false,
+      "sha256": {
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.json": "961eb6f6cb3e216c66ac0620d3edb0eaccc10c646badc753a846b3cb64e89781",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.md": "45c1678241a385cf0d740591f48623d60cb24ea1f2b1a3c1a82e5b1669bf46cb"
+      },
+      "supersedes": [
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.md",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R1_20260824.json",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R1_20260824.md",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_20260824.json",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_20260824.md",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A7_20260824.json",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A7_20260824.md",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A6_R1_20260824.json",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A6_R1_20260824.md",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A6_20260824.json",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A6_20260824.md",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A5_20260824.json",
+        "CURRENT_SOURCE_GATE_STATUS_V2_1_A5_20260824.md",
+        "CURRENT_SOURCE_GATE_STATUS_V2_0_20260823.json",
+        "CURRENT_SOURCE_GATE_STATUS_V2_0_20260823.md"
+      ]
+    }
+  },
+  "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+  "schema_version": "lifetwin.a34_terminal_current_pointer_bundle.v1",
+  "scientific_evidence_increased_by_pointer_bundle": false,
+  "status_time": "2026-08-25T01:15:00+08:00"
+}

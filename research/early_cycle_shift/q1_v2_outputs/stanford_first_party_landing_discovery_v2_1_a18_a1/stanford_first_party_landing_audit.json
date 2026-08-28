@@ -1,0 +1,48 @@
+{
+  "development_family_count_increment": 0,
+  "execution_status": "completed",
+  "first_party_186_to_processed_181_boundary_status": "unresolved",
+  "hyperlinks_followed": false,
+  "implementation_lock": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/STANFORD_FIRST_PARTY_LANDING_IMPLEMENTATION_LOCK_A18_20260824.json",
+    "sha256": "188336883c1fad86c40827e4509a274ef016d30e234d33d96e57d8b1b36067d2"
+  },
+  "landing_page_audit": {
+    "aggregate_181_or_186_statement_excerpt": "",
+    "aggregate_excerpt_word_count": 0,
+    "first_party_paper_documentation_or_supplement_candidate_exists": true,
+    "html_title": "Data-driven analysis of battery formation reveals the role of electrode utilization in extending cycle life",
+    "hyperlink_count": 7,
+    "hyperlink_host_counts": {
+      "other_host": 3,
+      "same_host": 4
+    },
+    "hyperlink_scheme_counts": {
+      "https": 7
+    },
+    "hyperlink_suffix_counts": {
+      ".gz": 1,
+      ".tgz": 1,
+      "no_suffix": 5
+    },
+    "hyperlinks_followed": false,
+    "individual_cell_filenames_or_identity_tokens_exported": false,
+    "individual_hyperlinks_exported": false,
+    "page_language": "en",
+    "sorted_hyperlink_set_sha256": "edf4683af1b1fdbcf095875e50881af3f8451cf71e08232a230cb6e0e6c2565d",
+    "unique_hyperlink_count": 6
+  },
+  "local_Stanford_archives_or_members_opened": false,
+  "payload_schema_numeric_outcome_or_support_access": false,
+  "response_receipt": {
+    "content_type": "text/html",
+    "final_url": "https://data.matr.io/8/",
+    "http_status": 200,
+    "requested_url": "https://data.matr.io/8/",
+    "response_byte_count": 3773,
+    "response_sha256": "e3001d7d4b273700d74f74ab1c84f6e2f5e659e94a7236061b4445fdc0542d2a"
+  },
+  "run_id": "STANFORD_FIRST_PARTY_LANDING_DISCOVERY_V2_1_A18_A1",
+  "third_party_split_future_role": "processed_wrapper_provenance_only",
+  "training_authorized": false
+}

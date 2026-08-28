@@ -1,0 +1,31 @@
+{
+  "assertions": {
+    "current_source_gate_passed": false,
+    "json_valid": true,
+    "matr_isu_development_only": true,
+    "p100_primary_p50_secondary": true,
+    "right_censoring_primary": true,
+    "seeds_not_source_replicates": true,
+    "source_distribution_estimands_present": true,
+    "tongji_input_closed": true,
+    "tongji_truth_closed": true,
+    "tongji_unscored": true
+  },
+  "bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+  "current_counts": {
+    "qualified_evaluable_development_families": 2,
+    "qualified_untouched_holdout_families": 1
+  },
+  "decision": "protocol_frozen_source_qualification_may_continue_formal_training_and_holdout_scoring_no_go",
+  "files": {
+    "BASELINE_AND_SURVIVAL_METRIC_SPEC_V2_0_20260823.md": "c6a362e69c720ae81fc8acf38fa27eaf045370e373b32cdb5738c24ff019df44",
+    "DATA_ACQUISITION_PLAN_V2_0_20260823.md": "3b99607fb2a40f864747e063892859bb5c2ecdc01bda4f13ebd9548750aafbd9",
+    "KNOWN_INFORMATION_AT_FREEZE_V2_0_20260823.md": "71aed9df65beae6d344f2a626e58df54cf660687d5b661257eecaf188b069a6e",
+    "LOCAL_DATA_SOURCE_AUDIT_V0_20260823.md": "45129eef1022340d25cb350aa2fe0c47d5301e6dec4ff33b3c7fac01a6638c1d",
+    "PROTOCOL_V2_0_20260823.json": "2f9f4b487f77242bd6097055ecea460fe55130087b3e36c3eca7d725573d9d01",
+    "PROTOCOL_V2_0_20260823.md": "49097f43a1fe85e9ead38f4c733a9136adc0f1da6ae972a9e31aa391e257f9d1",
+    "SOURCE_ROLE_LOCK_V2_0_20260823.csv": "5b0716c6fd08c7fc9571412235fcfdc9a75f829321b7ebf7244171794661e9d7"
+  },
+  "freeze_time": "2026-08-23T22:17:26+08:00",
+  "protocol_id": "LIFETWIN_Q1_V2_0_20260823"
+}

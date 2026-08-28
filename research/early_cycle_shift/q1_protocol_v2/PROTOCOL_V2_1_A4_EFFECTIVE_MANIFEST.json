@@ -1,0 +1,38 @@
+{
+  "chain": [
+    {
+      "sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+      "stage": "base"
+    },
+    {
+      "sha256": "01c2a689271290ef507e5b978448999257c88673881f8c1f4e9ed86425a56c02",
+      "stage": "A1"
+    },
+    {
+      "sha256": "ce861259d2840c32e364d84595135bf4b31a7320fa09276dde0ef95355ef705f",
+      "stage": "A2"
+    },
+    {
+      "sha256": "4d17af9370600cda7626146d7d18513565fe881c5fff93c0599bce4793122af9",
+      "stage": "A3"
+    },
+    {
+      "sha256": "5d0ca8bb088be2619dc33c5c152ffabaf35ebac24e17e3885ce574551436f27b",
+      "stage": "exact_event_implementation_lock_historical_sensitivity"
+    },
+    {
+      "sha256": "5dad75da864560679cd9d1265bc71f2e3a33742be09bd3e87ec02b564c84e7a4",
+      "stage": "transport_estimand_spec"
+    },
+    {
+      "sha256": "830f53bc8906273940d21f3a1de534a17d28546f0cda31eeea8ea66150b3dd0d",
+      "stage": "A4_interval_endpoint_and_search_cutoff"
+    }
+  ],
+  "current_primary_estimand": "latent_physical_L80_interval_censored_on_predeclared_source_coordinate",
+  "current_source_gate": "0_interval_recertified_development_plus_0_interval_recertified_internal_holdout_at_A4_freeze",
+  "effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "holdout_scoring_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A4_20260823",
+  "training_authorized": false
+}

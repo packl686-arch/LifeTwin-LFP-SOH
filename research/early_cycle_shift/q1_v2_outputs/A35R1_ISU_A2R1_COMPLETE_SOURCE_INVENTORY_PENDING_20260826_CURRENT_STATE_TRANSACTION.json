@@ -1,0 +1,29 @@
+{
+  "activation_commit_token": "5d00751b5028688b5ca49e691d43e5699a1fd8895a981bfc44e7a54f831f4b37",
+  "commit_pointer_written_last": true,
+  "commit_status": "committed",
+  "current_pointer_candidate_sha256": {
+    "research/early_cycle_shift/CURRENT_STATUS.md": "95249aef6ed2feaa857a9b827168bff6c7741bd3a34c73c4ae0da24f1776b9d6",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json": "ce822fcf55adb232b69ee8c9d8b59d1e3a1b3ee36f363b818c081775081c7cf8",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": "84a4389a27f0e200af06645c90e7c729b445ad45b3b89001ce16632e7b5fb5bc",
+    "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": "1b87e94a5d2e403e728ab3b9aed3b603976c0faab4502a7977993097c2566c33",
+    "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": "4f1fd7da757683a9647f783ca5d9b1e606a91369b8fc3bf702ddbe5c1174e9b0",
+    "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json": "35e58ae1b33e624932aa6a2a228eb8ea8e242cc4f6f33e1edd688154ac1482f7"
+  },
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "immutable_output_sha256": {
+    "research/early_cycle_shift/q1_v2_outputs/m35r1a1/COMPLETE.json": "5ba66d2ac10d347df26091ecf258133ed596153ac78f7aa9b603cb4e5a2fbbde",
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a1/COMPLETE.json": "fe2f93c3b4e39ce7a90d050385e3bdbfc7b23286d2a6679ef8d1666d7d7edf1d",
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a1/PAYLOAD_MANIFEST.json": "278a040c15c917107c3d21bda3e091bb08dcd6b137c71518b63711f31c13d278",
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/COMPLETE.json": "47ff9478c2c1be7852c7ad926399210ac0f9995ebea0ef25fe882b679e89ef14",
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/PAYLOAD_MANIFEST.json": "0c0c82c082da51e53b4d9358844c353d500f142117b50cbdfd33d8294e6ae7b5",
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/aggregate_recertification.json": "d4b53a515688cd39465359d24345fa7878414a19321eb418a7349ffa6c4b20c2",
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/recertification_manifest.json": "af65e88d16118b9bdeeffd0a9114a6ec2e58741726527dd173762ee313954259"
+  },
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "schema_version": "lifetwin.current_state_transaction.v2.a35r1.forward",
+  "scientific_evidence_increased_by_commit_pointer": false,
+  "source_gate_pointer_sha256": "35e58ae1b33e624932aa6a2a228eb8ea8e242cc4f6f33e1edd688154ac1482f7",
+  "state_label": "a35r1_isu_a2r1_completed_source_inventory_pending",
+  "transition_id": "A35R1_ISU_A2R1_COMPLETE_SOURCE_INVENTORY_PENDING_20260826"
+}

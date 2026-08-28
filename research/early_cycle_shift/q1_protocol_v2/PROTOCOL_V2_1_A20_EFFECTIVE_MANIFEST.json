@@ -1,0 +1,12 @@
+{
+  "A19_failure_immutable": true,
+  "amendment_a20_bundle_sha256": "a80532f71153e41e763e0cbc6e7b9208c061a2ea4e2eaaea1182a556486e061b",
+  "archive_PDF_payload_access_authorized": false,
+  "effective_protocol_chain_sha256": "6b72f2898a4b185228b7eb7677c42e34d99fe9472e38f0db01e75bfad59c8323",
+  "local_payload_or_numeric_access_authorized": false,
+  "parent_effective_protocol_chain_sha256": "e87e82005dced664afb8302dbf020fd5095cf00c645f3afbe86a5206b76a84fb",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A20_20260824",
+  "run_id": "STANFORD_EXTERNAL_HTML_LINEAGE_V2_1_A20_A1",
+  "source_count_increment": 0,
+  "training_authorized": false
+}

@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-26T02:55:13.436262+08:00",
+  "finalized_at_utc": "2026-08-25T18:55:13.436262Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "c33e06420c264854b4f46374661c4820",
+  "reservation_sha256": "7d5699c72c6455e3c38c8bfe8832cec9e6a787e2fb22ee0c2ffa9bb27f4c313b",
+  "run_basename": "d_lfpdata_selection_a41a1",
+  "run_id": "D_LFPDATA_SOURCE_SELECTION_V2_1_A1",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

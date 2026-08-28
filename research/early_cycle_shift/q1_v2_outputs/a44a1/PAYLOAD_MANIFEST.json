@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "relative_path": "comparability_aggregate.json",
+      "sha256": "1a8a823eb3cf4d1e06b68a7caa1dc89dffa7772456c161aa6e14558690c093c6",
+      "size_bytes": 3322
+    },
+    {
+      "relative_path": "comparability_report.md",
+      "sha256": "54f8027a19b39253314aa0d16a437b979c56e5add159abe16896c6b672f6b8f5",
+      "size_bytes": 859
+    },
+    {
+      "relative_path": "comparability_rows.json",
+      "sha256": "ecc8c6a5c04813ec9c77d88a333b71864c871e0c25464f6f96a75651ba64656f",
+      "size_bytes": 2621
+    }
+  ],
+  "run_id": "SOURCE_COMPARABILITY_AUDIT_A44_V2_1_A1",
+  "schema_version": "lifetwin.payload_manifest.v1.a44"
+}

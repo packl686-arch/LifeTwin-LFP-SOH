@@ -1,0 +1,52 @@
+{
+  "schema_version": "lifetwin.a51.execution_receipt.v2",
+  "run_id": "A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826",
+  "protocol": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826.json",
+    "sha256": "006d9e6be8e8c591ff784a0df546cb371d1b1caa230c06864dd63b5eac318232"
+  },
+  "runner": {
+    "path": "src/lifetwin/experiments/a51_source_within_oof_uncertainty.py",
+    "sha256": "4e2543afe2801fdaba03eb1b9bc21f34ea8ef9b81617498b95defc4cbd92cae6"
+  },
+  "tests": {
+    "path": "tests/test_a51_source_within_oof_uncertainty.py",
+    "sha256": "4cb5ee55498cd255424e5a382e1acdc6e623df198e2d0e4afe8d932f1e7f5ae2",
+    "command": "python -m pytest -q tests/test_a51_source_within_oof_uncertainty.py --basetemp .pytest_tmp_a51r5",
+    "exit_code": 0,
+    "passed": 5,
+    "failed": 0
+  },
+  "lint": {
+    "command": "ruff check src/lifetwin/experiments/a51_source_within_oof_uncertainty.py src/lifetwin/experiments/validate_a51r5_payload.py src/lifetwin/experiments/validate_a51r5_bundle_r2.py tests/test_a51_source_within_oof_uncertainty.py",
+    "exit_code": 0
+  },
+  "input": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/a47r14_source_within_finite_metric_diagnostic_a1/aggregate_source_within_censor_aware.json",
+    "sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2"
+  },
+  "payload": {
+    "run_started_sha256": "dc1a3fb3a51d14d387d841fc75a6103a8c865dd8117583b7059a2ea72485b08a",
+    "aggregate_sha256": "3620d2893bc23461dbbf7c384e840bc466828ba738875204a4b78d8f3b3efcf1",
+    "report_sha256": "13cfd9f2e0d448bc50adc3480bcfe063c7d8032de3449191a84800866d853e9d",
+    "payload_manifest_sha256": "0fded763ca4aa963369812e0b4130e4d0a9e5f1c51275d83918bb1bb6c4af800",
+    "complete_sha256": "e042523464fc395f7059e2a52ac8c800e5ed42d137a72961b85bf2d30380344f"
+  },
+  "semantic_audit": {
+    "path": "research/early_cycle_shift/reproducibility/A51R5_PAYLOAD_SEMANTIC_AUDIT_R2_20260826.json",
+    "sha256": "5c0866a565c4b9ca450e34cef6c92de84f2ba3c82f768227c507c77fb9f7df88",
+    "validator_path": "src/lifetwin/experiments/validate_a51r5_bundle_r2.py",
+    "validator_sha256": "18822f00a24ba0f6b1875dab741deb06985a5df6934b96d38e24014d655bb206",
+    "validation_status": "passed"
+  },
+  "scientific_boundary": {
+    "scientific_evidence_increment": 0,
+    "current_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false,
+    "cross_source_ranking": false,
+    "interpretation": "conditional fixed-OOF-row, physical-cell bootstrap uncertainty within already exposed sources; not an algorithmic performance CI, LODO, external validation, or current-state evidence"
+  },
+  "recorded_at": "2026-08-26T22:44:00+08:00"
+}

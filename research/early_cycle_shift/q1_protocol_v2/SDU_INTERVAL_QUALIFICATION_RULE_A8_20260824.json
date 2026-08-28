@@ -1,0 +1,102 @@
+{
+  "rule_id": "SDU_INTERVAL_QUALIFICATION_RULE_A8_20260824",
+  "run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A8_A3",
+  "effective_protocol_chain_sha256": "7efd3a15695ab18d817fc5f33e1b7c10965076a82ed6f472bf0f8fa06394498e",
+  "source_family_id": "SDU_MULTI_STAGE_NMC",
+  "role": "development_only",
+  "timing": {
+    "A1_execution_failure_known": true,
+    "A6_execution_failure_known": true,
+    "A1_or_A6_support_counts_available": false,
+    "postclose_structure_audit_known": true,
+    "A8_capacity_or_endpoint_seen_before_rule_freeze": false,
+    "A7_model_prediction_seen": false
+  },
+  "archive": {
+    "path": "D:/LFPData/SDU_Zenodo_14859405_V1/Primary_use_phase.zip",
+    "size_bytes": 2694002794,
+    "sha256": "1424a2e3ce551ad79a44679e827f99ef13fa5fdb5f6eec4c4b65d5d0caa56c20",
+    "member_count": 86,
+    "member_identity_sha256": "0e678620b3166691cf917833b9eb0c9be458a8d2d1bf7df69df81f39a0a8cfcd",
+    "primary_use_only": true,
+    "second_life_archive_included": false
+  },
+  "identity": {
+    "crosswalk_path": "research/early_cycle_shift/q1_v2_outputs/sdu_identity_crosswalk_a5_a1/member_identity_crosswalk.csv",
+    "crosswalk_sha256": "737bb69c1d71872f201cb70e73df7d02b96e26a1a18ab8a151de534ecfd9124a",
+    "physical_key": "Battery_ID",
+    "container_key": "member_name",
+    "Battery_ID_required_constant_across_entire_member": true,
+    "Protocol_ID_required_constant_across_entire_member": true,
+    "all_86_members_required": true,
+    "filename_equality_required": false,
+    "missing_or_duplicate_physical_key_allowed": false
+  },
+  "coordinate": {
+    "record_sequence": "raw_CSV_row_order_no_sorting",
+    "endpoint_coordinate": "positive_integral_Cycle_Index",
+    "Cycle_Index_nondecreasing_required": true,
+    "Test_Time_global_monotonicity_required": false,
+    "Test_Time_role": "stage_reset_audit_only",
+    "structure_aggregate_path": "research/early_cycle_shift/q1_v2_outputs/sdu_fullfile_identity_clock_a6_postclose_a1/identity_clock_aggregate.json",
+    "structure_aggregate_sha256": "98a822c1cab07d8485d511b955224d5a1124952e25622429b29dfbfa23a98bf1",
+    "expected_members_with_Test_Time_resets": 29,
+    "expected_Test_Time_reset_boundaries": 59,
+    "sorting_allowed": false,
+    "clock_repair_allowed": false,
+    "clock_segmentation_allowed": false
+  },
+  "same_cycle_aggregation": {
+    "capacity": "maximum_finite_nonnegative_Discharge_Capacity_Ah",
+    "negative_current": "arithmetic_mean_all_finite_negative_Current_A",
+    "merge_across_chunks": true,
+    "one_observation_per_unique_Cycle_Index": true,
+    "diagnostic_RPT_current_band_A": [-0.51, -0.45],
+    "all_other_eligible_negative_current_cycles_are_routine": true
+  },
+  "endpoint": {
+    "measurement_class": "routine_discharge_capacity_outside_frozen_RPT_current_band",
+    "reference_capacity": "median_exact_routine_Cycle_Index_1_through_10",
+    "minimum_reference_observations": 5,
+    "landmark": 100,
+    "exact_routine_landmark_required": true,
+    "primary_threshold_fraction": 0.8,
+    "sensitivities": [
+      "persistence_80",
+      "threshold_79",
+      "threshold_81"
+    ],
+    "interpolation": false,
+    "extrapolation": false,
+    "imported_life_label": false,
+    "future_observations_as_features": false,
+    "retained_interval_left_bound_minimum": 100
+  },
+  "within_source_heterogeneity": {
+    "Protocol_ID_count": 16,
+    "source_family_count": 1,
+    "protocols_may_cross_source_split": false,
+    "protocol_stratified_reporting_required": true
+  },
+  "scientific_gate": {
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "both_required": true,
+    "threshold_lowering_allowed": false,
+    "source_family_increment_if_pass": 1,
+    "source_family_increment_if_fail": 0
+  },
+  "implementation_sha256": {
+    "src/lifetwin/data/sdu_interval_qualification_a8.py": "3dcf948fedf91d4ba5b8d35239614a8e906d94dbcecce7bbe181edd76f670f3f",
+    "src/lifetwin/data/sdu_interval_qualification_a6.py": "e4bf0e5b07824a13f2118136ef3b67b0c8ef9918a9052888a673714d987ae633",
+    "src/lifetwin/data/sdu_interval_qualification_v2.py": "68ad71507049f6a147675a6f3d9497d973e0a3d945391ece2859a97cbea7b193",
+    "src/lifetwin/data/interval_endpoint_variants_a5.py": "25ebc09ed31aac60d8f0b854e126c412efe0fd53125111e2309a2b8ed39d0049",
+    "scripts/qualify_sdu_interval_development_a8.py": "5bf7d363bf355125239aeac5866b7ed8fec684b491ec61ae06ebaaf67f8ce93c",
+    "tests/test_sdu_interval_qualification_a8.py": "737b3d27cce393ee7c964dfa582f6c35de41b4f9c020bd0adafd9caec1cabc53"
+  },
+  "historical_A1_retried_or_overwritten": false,
+  "historical_A6_retried_or_overwritten": false,
+  "same_run_id_retry_allowed": false,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

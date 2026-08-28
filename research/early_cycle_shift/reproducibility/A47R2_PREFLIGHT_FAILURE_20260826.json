@@ -1,0 +1,12 @@
+{
+  "schema_version": "lifetwin.a47r2.preflight_failure.v0.1",
+  "attempt_id": "A47R2_INTERVAL_AFT_BASELINE_COMPARISON_PREFLIGHT_20260826_1",
+  "terminal_status": "failed_before_input_validation",
+  "error": "relative output directory was compared as a string with an absolute expected path",
+  "payload_access": false,
+  "numeric_values_opened": false,
+  "holdout_accessed": false,
+  "scientific_evidence_increment": 0,
+  "formal_run_id_reserved": false,
+  "superseded_by": "corrected_path_resolution_in_same_non-current_preexecution_lock"
+}

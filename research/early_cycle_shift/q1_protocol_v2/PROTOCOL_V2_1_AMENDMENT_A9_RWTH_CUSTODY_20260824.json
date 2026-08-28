@@ -1,0 +1,90 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A9_RWTH_CUSTODY_20260824",
+  "freeze_time": "2026-08-24T03:14:30+08:00",
+  "timing_class": "post_SDU_A8_R2_schedule_gate_failure_pre_RWTH_raw_byte_acquisition_pre_any_model_training",
+  "parent_effective_protocol_chain_sha256": "7efd3a15695ab18d817fc5f33e1b7c10965076a82ed6f472bf0f8fa06394498e",
+  "classification": "prospective_byte_custody_amendment_not_endpoint_or_model_preregistration",
+  "known_at_freeze": {
+    "interval_support_qualified_development_families": 4,
+    "interval_analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0,
+    "SDU_primary_schedule_gate_passed": false,
+    "SDU_A9_endpoint_created": false,
+    "RWTH_raw_archive_acquired": false,
+    "RWTH_numeric_rows_seen": false,
+    "RWTH_individual_outcomes_seen": false,
+    "Tongji_model_input_truth_or_score_seen": false,
+    "A8_model_predictions_seen": false
+  },
+  "source_registry": {
+    "source_family_id": "RWTH_NMC",
+    "prospective_attempt_number": 6,
+    "remaining_numeric_order_at_A4": 4,
+    "frozen_role": "process_sealed_internal_holdout_candidate",
+    "post_cutoff_use": "process_sealed_internal_holdout_only",
+    "source_family_count": 1,
+    "forty_eight_cells_may_be_split_into_multiple_families": false
+  },
+  "first_party_evidence": {
+    "record_url": "https://publications.rwth-aachen.de/record/818642/",
+    "dataset_doi": "10.18154/RWTH-2021-04545",
+    "raw_archive_url": "https://publications.rwth-aachen.de/record/818642/files/Rawdata.zip",
+    "metadata_url": "https://publications.rwth-aachen.de/record/818642/files/Content_RWTH-2021-04545.pdf",
+    "official_code_repository": "https://github.com/isea-rwth-aachen/battery-degradation-trajectory-prediction",
+    "official_code_head_observed": "488eb68c23898f46308f58b9299088c287b9380d",
+    "physical_cell_count": 48,
+    "cell_type": "Sanyo_Panasonic_UR18650E",
+    "chemistry": "NMC_graphite",
+    "RPT_performance_measure": "2_A_discharge_capacity",
+    "license": "CC_BY_4_0"
+  },
+  "byte_custody_contract": {
+    "run_id": "RWTH_RAW_ACQUISITION_V2_1_A9_A1",
+    "target_directory": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1",
+    "target_archive": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "allowed_before_acquisition_complete": [
+      "navigate first-party record and download endpoint",
+      "write exact response bytes to target archive",
+      "record final byte size and SHA256",
+      "verify ZIP local-file magic bytes only",
+      "record download timestamp and first-party URL"
+    ],
+    "forbidden_before_separate_qualification_rule": [
+      "list ZIP central-directory members",
+      "extract archive",
+      "read CSV headers or rows",
+      "deserialize processed data",
+      "derive per-cell or aggregate endpoint counts",
+      "copy archive into modeling path"
+    ],
+    "download_response_must_be_zip_magic": true,
+    "HTML_challenge_bytes_are_not_dataset_bytes": true,
+    "same_run_retry_after_completed_archive_allowed": false,
+    "partial_or_challenge_response_must_remain_failed_attempt": true
+  },
+  "visibility_contract": {
+    "pre_qualification_visible_fields": [
+      "download_success_or_failure",
+      "archive_size_bytes",
+      "archive_SHA256",
+      "ZIP_magic_pass_or_fail"
+    ],
+    "modeling_path_archive_access_allowed": false,
+    "individual_features_visible": false,
+    "individual_labels_visible": false,
+    "aggregate_at_risk_or_event_counts_visible": false,
+    "source_may_be_called_external_or_blinded": false,
+    "canonical_role_if_acquired": "process-sealed internal holdout candidate with byte custody only"
+  },
+  "next_step_after_success": {
+    "separate_hash_bound_structure_and_interval_qualification_rule_required": true,
+    "qualification_must_precede_any_prediction_commitment": true,
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "gate_threshold_lowering_allowed": false,
+    "precommit_custodian_output_should_be_minimal": true
+  },
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

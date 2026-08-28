@@ -1,0 +1,20 @@
+{
+  "schema_version": "lifetwin.post_a44r2.diagnostic_evidence_addendum.r4",
+  "date": "2026-08-26",
+  "supersedes_for_current_interpretation": "POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R3_20260826",
+  "current_state": "A44R2_unchanged",
+  "a47r14_result_index": "research/early_cycle_shift/reproducibility/A47R14_RESULT_INDEX_20260826.json",
+  "a47r14_numeric_audit": "research/early_cycle_shift/reproducibility/A47R14_NUMERIC_RESULT_AUDIT_20260826.json",
+  "validator_role": "separate_read_only_automated_validator_same_repository_not_external_review",
+  "source_model_status": {
+    "MATR_A123_FASTCHARGE": {"lognormal": "NA_six_nonfinite_inner_nll_paths", "weibull": "complete_delta_-0.546133537699176"},
+    "UCONN_ISU_ILCC_AGING": {"lognormal": "complete_delta_-0.7904668291480221", "weibull": "complete_delta_-0.7563992677362372"},
+    "MICHIGAN_BATTERY_LAB_NMC": {"lognormal": "complete_delta_+0.17317425220415839", "weibull": "NA_no_finite_inner_nll"}
+  },
+  "scientific_evidence_increment": 0,
+  "current_comparable_increment": 0,
+  "model_ready_increment": 0,
+  "interval_holdout_increment": 0,
+  "tongji_accessed": false,
+  "interpretation": "source-within exploratory diagnostic only; no cross-source ranking or efficacy claim"
+}

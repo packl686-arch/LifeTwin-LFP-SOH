@@ -1,0 +1,54 @@
+{
+  "schema_version": "lifetwin.robustness_resume_authorization.v0.2",
+  "resume_id": "WEEK13_ROBUSTNESS_SCORING_RESUME_20260823_A2",
+  "status": "authorized_scoring_only_from_frozen_predictions",
+  "created_at_local": "2026-08-23T20:35:00+08:00",
+  "reason": "A1 froze predictions; A2 exposed a pre-metric campaign-index validator bug; V7 fixed only that index; V8 and execution lock V5 preserve distinct prediction-generation and scoring-execution receipts.",
+  "attempt_records": [
+    "research/early_cycle_shift/FORMAL_ROBUSTNESS_ATTEMPT_20260823_A1.json",
+    "research/early_cycle_shift/FORMAL_ROBUSTNESS_ATTEMPT_20260823_A2.json"
+  ],
+  "protocol_amendments": [
+    "research/early_cycle_shift/PROTOCOL_AMENDMENT_V7_20260823.json",
+    "research/early_cycle_shift/PROTOCOL_AMENDMENT_V8_20260823.json"
+  ],
+  "output_directory": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1",
+  "truth_free_manifest_file_sha256": "20a49416169335a8015ae490a3eda0c6d401cce29b5d2e8a7fa8844c705344dd",
+  "truth_free_manifest_content_sha256": "99e40f99a2a4e5a4703f8936195efe3c74df78bc96dcd9cd4fd93d81f22f1524",
+  "frozen_prediction_file_sha256": "d403dd1b9ee0fdcc99068e2dd5ffc98ef8486819103a6cd48bdffeedf2183c01",
+  "frozen_prediction_row_count": 152000,
+  "outcomes_file_sha256": "4a40b663061e3541a95d1c8b9dbb81de5830bddd62959dfef9e528e1c012cb68",
+  "truth_free_authorization_receipt": {
+    "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+    "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+    "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+    "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+    "analysis_code_supplement_lock_file_sha256": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e",
+    "execution_supplement_lock_file_sha256": "e095c109f4184b911043a88ce256d414d079d530185c758491c795d4745ab6a2"
+  },
+  "execution_lock_file_sha256": "35bad4f472e3b42f25e3b2a0def34440c70efe5e4c992a4c3642e4e84e1ffeec",
+  "execution_lock_content_sha256": "178d3a2fcdfc771f320b9cd7317fa9419a9b1ed2203fd39d201557e3b1b5660f",
+  "authorized_run_code_file_sha256": "32befe668b917ba3783d7ee3122ee8f6a2dd369e44c1d8d25a54c7e1b8720c18",
+  "authorized_robustness_code_file_sha256": "cd58706769c1759560c5fd48123e4e86177817a41ddbf14f5462b4ad57a0adce",
+  "resume_script_file_sha256": "ac7c7bfa5d52ec8eb34b66bbd208d67db34f15fe15a8c7b284fec8d870c51a3c",
+  "allowed_action": "validate the immutable V3-generated prediction artifacts, validate V5 for scoring, join the already-authorized development outcomes once, run the fixed descriptive evaluator, and persist one report and final manifest with both receipts",
+  "forbidden_actions": [
+    "regenerate perturbations or predictions",
+    "refit or reselect any model",
+    "change features, cohorts, scores, weights, thresholds, seeds, scenarios, or metrics",
+    "rerun formal LODO",
+    "open Tongji input or truth",
+    "overwrite any existing robustness report or manifest"
+  ],
+  "assertions": {
+    "report_absent_before_resume_record": true,
+    "final_manifest_absent_before_resume_record": true,
+    "frozen_prediction_cohort_validator_passed_152000_rows": true,
+    "resume_is_scoring_only": true,
+    "truth_free_prediction_hash_is_immutable": true,
+    "prediction_and_scoring_execution_receipts_are_distinct_and_bound": true,
+    "can_rescue_h1_or_h2": false,
+    "binary_robustness_success_claim_defined": false
+  },
+  "record_content_sha256": "35c6d4774ec94514ad7b14c5e9f230a6ba72d917f8bcf5f4efc1cc437c0855ee"
+}

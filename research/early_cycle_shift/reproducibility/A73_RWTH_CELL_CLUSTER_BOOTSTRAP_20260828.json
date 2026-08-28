@@ -1,0 +1,61 @@
+{
+  "cell_count": 48,
+  "degenerate_replicates": 0,
+  "identifiable_pair_count": 603,
+  "interpretation": "conditional fixed-prediction physical-cell cluster bootstrap; supplementary only",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828",
+  "replicates_non_degenerate": 5000,
+  "replicates_requested": 5000,
+  "schema_version": "lifetwin.a73.rwth_cell_cluster_bootstrap.result.v1",
+  "seed": 20260828,
+  "summary": {
+    "direct_pos5_accuracy": {
+      "estimate": 0.9581320450885669,
+      "lower_2p5": 0.8744928905069378,
+      "n": 5000,
+      "upper_97p5": 1.0
+    },
+    "direct_pos5_auc": {
+      "estimate": 0.9883841403512601,
+      "lower_2p5": 0.9444772523948168,
+      "n": 5000,
+      "upper_97p5": 1.0
+    },
+    "primary_accuracy": {
+      "estimate": 0.9581320450885669,
+      "lower_2p5": 0.8744928905069378,
+      "n": 5000,
+      "upper_97p5": 1.0
+    },
+    "primary_auc": {
+      "estimate": 0.989930869102033,
+      "lower_2p5": 0.9534310362260638,
+      "n": 5000,
+      "upper_97p5": 1.0
+    },
+    "primary_minus_direct_auc": {
+      "estimate": 0.0013894844660995997,
+      "lower_2p5": -0.001244104872066426,
+      "n": 5000,
+      "upper_97p5": 0.010523451171819888
+    },
+    "primary_minus_rf_auc": {
+      "estimate": 0.005540300790860597,
+      "lower_2p5": -0.004015555565147766,
+      "n": 5000,
+      "upper_97p5": 0.029851572994122635
+    },
+    "random_forest_accuracy": {
+      "estimate": 0.9565903935791021,
+      "lower_2p5": 0.8725246305418719,
+      "n": 5000,
+      "upper_97p5": 0.9984202834631543
+    },
+    "random_forest_auc": {
+      "estimate": 0.9831693910622901,
+      "lower_2p5": 0.9349333608826532,
+      "n": 5000,
+      "upper_97p5": 1.0
+    }
+  }
+}

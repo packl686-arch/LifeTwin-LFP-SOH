@@ -1,0 +1,65 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a33.locked.a30.complete.a32.failed",
+  "status_time": "2026-08-24T14:35:19+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A33_20260824",
+    "effective_protocol_chain_sha256": "bc79e4744e8fcc100e6029dcfdf3c51dbf2dc3da576f82117683641d0523a6a8",
+    "implementation_status": "locked_engineering_validation_passed_94_tests_ruff_and_module_smoke",
+    "real_archive_access_started": false
+  },
+  "execution_timeline": {
+    "A30": "completed_diagnostic_scientific_support_failed_prefix_not_model_eligible",
+    "A31": "retired_without_execution",
+    "A32": "failed_before_main_entrypoint_import_no_archive_access_science_not_evaluated",
+    "A33": "locked_ready_not_started_new_run_same_A32_scientific_engine"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+    "status": "completed_diagnostic_scientific_support_failed",
+    "complete_sha256": "fdf82627a40cff8c9d7a0dc07cd614f89a451c761b4e2ed688f894e2e74859f0",
+    "manifest_sha256": "73c89e9d10ccdc7df1dfd25d059a3b65aaf41dfe4b15fa14493831310cce3e3a",
+    "result_sha256": "f6d37f5778645609d0f94b25c8e66b5763199ef1ba3107f119bdc45968d60e3a"
+  },
+  "latest_terminal_attempt": {
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A32_A1",
+    "status": "failed_before_main_scientific_gate_not_evaluated",
+    "failure_sha256": "acdf29204fb43eb898e6902ec524a87d705625a7e995bcac5a78ce9486ff245e"
+  },
+  "next_execution": {
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A33_A1",
+    "status": "locked_ready_not_started"
+  },
+  "in_flight_execution": null,
+  "A30_diagnostic_result": {
+    "processed_members": 181,
+    "semantic_QC_pass_members": 0,
+    "semantic_QC_failure_members": 181,
+    "prefix_rows": 0,
+    "endpoint_rows": 181,
+    "support_increment": 0,
+    "comparable_increment": 0,
+    "interpretation": "representation_and_semantic_QC_failure_not_battery_event_absence"
+  },
+  "scientific_source_gate": {
+    "historical_support_qualified_development_families": 4,
+    "historical_measurement_comparable_provisional_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "evidence_boundaries": {
+    "A30_completion_equal_scientific_support": false,
+    "A30_prefix_may_enter_training": false,
+    "A32_failure_equal_Stanford_data_or_scientific_failure": false,
+    "A33_engineering_validation_equal_scientific_support": false,
+    "V2_interval_model_results_exist": false,
+    "strong_baseline_results_under_current_protocol_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  },
+  "current_deliverable": {
+    "version": "V4R2_20260824",
+    "status": "historical_boundary_safe_but_A31_label_superseded_by_pending_V5_A33_update"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "A35_original_candidate_status": "permanently_superseded_before_effective",
+  "activation_commit_token": "5d00751b5028688b5ca49e691d43e5699a1fd8895a981bfc44e7a54f831f4b37",
+  "activation_lock_must_be_absent_for_effective_evidence_or_source_execution": true,
+  "activation_lock_path": "research/early_cycle_shift/q1_v2_outputs/.A35R1_EFFECTIVE_ACTIVATION_TRANSACTION.lock",
+  "activation_requires_matching_CURRENT_STATE_TRANSACTION_POINTER": true,
+  "content_time_basis": "2026-08-25T01:51:00+08:00",
+  "current_counts": {
+    "corrected_endpoint_model_ready_development_families": 0,
+    "historical_interval_analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0,
+    "source_count_increment_from_protocol_activation": 0,
+    "support_qualified_development_families": 4
+  },
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "fixed_source_order": [
+    "MICHIGAN_BATTERY_LAB_NMC",
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING"
+  ],
+  "holdout_numeric_access_authorized": false,
+  "holdout_scoring_authorized": false,
+  "implementation_lock_path": "research/early_cycle_shift/q1_protocol_v2/DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+  "implementation_lock_sha256": "3e0f9e6933bdb11e79e3ff500401c260c9ba04abf723cd3195cf1e01f5d80f0b",
+  "prediction_commitment_authorized": false,
+  "preimage_journal_path": "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_PREIMAGE_JOURNAL_20260825.json",
+  "preimage_journal_sha256": "e779f38d35f5071e00659c0453f3547bbbfb0265e21219fd0a33db6bc345cadd",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "receipt_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_RECEIPT.json",
+  "receipt_sha256": "afc1e1affb0db3dbc08a02d99ec731d1af8fbab5017ba9047bc8dd31deafe4fe",
+  "run_ids": {
+    "MATR_A123_FASTCHARGE": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+    "MICHIGAN_BATTERY_LAB_NMC": "MICHIGAN_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+    "UCONN_ISU_ILCC_AGING": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1"
+  },
+  "schema_version": "lifetwin.a35r1.effective_manifest.v1",
+  "scientific_evidence_increased_by_activation": false,
+  "source_count_increment_on_activation": 0,
+  "source_endpoint_recertification_execution_authorized": true,
+  "source_specific_implementation_lock_required_before_execution": true,
+  "standalone_manifest_is_not_activation_evidence": true,
+  "status": "effective",
+  "training_authorized": false
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "lifetwin.interim_data_gate_status.v0.1",
+  "generated_at_utc": "2026-08-22T22:07:02.390Z",
+  "decision_id": "EARLY_CYCLE_DATA_GATE_INTERIM_20260823_A1",
+  "status": "continue_data_qualification_multi_chemistry_path",
+  "required_qualified_independent_source_families": 3,
+  "fully_qualified_original_campaigns": 2,
+  "qualified_development_source_families": 2,
+  "qualified_lfp_source_families": 1,
+  "additional_qualified_independent_families_required": 1,
+  "locked_confirmation_ready": 0,
+  "training_authorized": false,
+  "formal_lodo_authorized": false,
+  "confirmation_scoring_authorized": false,
+  "qualified_campaigns": [
+    {
+      "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "chemistry": "LFP/graphite",
+      "common_p50_p100_observed_l80_count": 83,
+      "qualification_summary_sha256": "0b308f59ad5fa00df84a20bc63251a9b251a5966bc948e5bb25abad61a95a259"
+    },
+    {
+      "campaign_id": "ISU_ILCC_2024",
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "chemistry": "NMC/graphite",
+      "common_p50_p100_observed_l80_count": 203,
+      "qualification_summary_sha256": "4754305ebf79dbff9d89656a73ab1a08630bf9550fb4b3681c8b9ca25f55b513"
+    }
+  ],
+  "current_failed_paths": [
+    {
+      "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS",
+      "reason": "official original and processed representations each have zero observed L80 under the frozen gate"
+    },
+    {
+      "source_family_id": "SNL_COMMERCIAL_18650",
+      "reason": "raw representation has seven common observed L80 and processed confirmation snapshot cannot prove at least 25 LFP cases"
+    }
+  ],
+  "current_conditional_lfp_path": {
+    "source_family_id": "UCONN_ISU_ILCC_AGING",
+    "campaign_ids": [
+      "UCONN_ISU_ILCC_LFP_2025",
+      "UCONN_MATHWORKS_LFP_SECOND_LIFE_2025"
+    ],
+    "status": "official_file_endpoints_blocked_and_not_qualified",
+    "must_remain_joint_with_qualified_isu_campaign": true
+  },
+  "next_frozen_candidate_order": [
+    "TONGJI_MULTI_CHEM_2022",
+    "RWTH_ONESHOT_2021",
+    "STANFORD_FORMATION_2024"
+  ],
+  "allowed_next_actions": [
+    "freeze Tongji raw transport identity and source-specific qualification rules before numeric outcome access",
+    "continue rights lineage snapshot and aggregate qualification work",
+    "continue generic no-leakage pipeline tests without fitting a real model"
+  ],
+  "prohibited_actions": [
+    "train or tune any lifetime or abstention model",
+    "run formal LODO H1 H2 or H3",
+    "lower the frozen minimum-25 event gate",
+    "count UConn and ISU as independent source families",
+    "use wrapper or extrapolated lifetime labels to fill observed L80"
+  ],
+  "status_content_sha256": "07dbe6dc895634f8cbb93882660b9f84bf0dac91ead75fd047e2332f637ea3d6"
+}

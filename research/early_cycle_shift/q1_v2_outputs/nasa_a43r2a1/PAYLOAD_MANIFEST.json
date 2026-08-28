@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "relative_path": "aggregate_observation_diagnostic.json",
+      "sha256": "bad59cb5c7661d8bcb4b8011a6164f32193c730bda1d17e221dd4a9449ba30fd",
+      "size_bytes": 1872
+    },
+    {
+      "relative_path": "coordinate_mapping_aggregate.json",
+      "sha256": "58529b0699c50ae1e375063576735ad68b4002fdbf79b8e694f5297d93eeea96",
+      "size_bytes": 8499
+    },
+    {
+      "relative_path": "observation_diagnostic_report.md",
+      "sha256": "568555c0c4434c176a82bbeeed52e5e1c9171b142d5f45d6dbc7e40d95e5a642",
+      "size_bytes": 595
+    }
+  ],
+  "run_id": "NASA_AMES_ORDINARY_AGEING_OBSERVATION_DIAGNOSTIC_A43R2_V2_1_A1",
+  "schema_version": "lifetwin.payload_manifest.v1.a43r2"
+}

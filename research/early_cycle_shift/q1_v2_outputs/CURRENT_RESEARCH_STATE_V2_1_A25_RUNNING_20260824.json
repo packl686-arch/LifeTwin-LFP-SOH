@@ -1,0 +1,47 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a25.running",
+  "status_time": "2026-08-24T11:11:53+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A25_20260824",
+    "effective_protocol_chain_sha256": "b4191323b21fa6ff3520bd4a37835d7b7d52b2c74a3795ddca4c0aac4ff7d541",
+    "protocol_pointer_sha256": "a328fd3ae4af9fe22d42fb2e891cab3a3fba1869e387c1474070b095192a2c33",
+    "implementation_lock_sha256": "8f3beaa59cec371b26bc054b8f1ff87281afb494e8a1f7baa73c8c77d0996207",
+    "engineering_validation_receipt_sha256": "b7e35ef30d59092ddac4193fdf672fc249a722b1f090f53e784b40eec259f6aa",
+    "execution_status": "running_to_natural_close"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AUDIT_V2_1_A23_A1",
+    "status_json": "CURRENT_EXECUTION_STATUS_V2_1_A23_COMPLETE_20260824.json",
+    "evidence_role": "root_cycle_structure_satisfied_but_protocol_role_omission_superseded",
+    "reconstruction_role": "inventory_only"
+  },
+  "A24": {
+    "status": "retired_without_execution",
+    "reason": "known_protocol_entry_role_omission_before_first_run"
+  },
+  "A25_in_flight": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_PROTOCOL_ROLE_AND_CALLSITE_AUDIT_V2_1_A25_A1",
+    "last_seen_member_ordinal": 1,
+    "protocol_entry_role_required": true,
+    "per_callsite_provenance_required": true,
+    "numeric_semantic_access_authorized": false
+  },
+  "scientific_source_gate": {
+    "snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "snapshot_sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "support_qualified_development_families": 4,
+    "analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0,
+    "gate_passed": false
+  },
+  "evidence_boundaries": {
+    "Stanford_pickle_deserialization_or_numeric_semantic_access": false,
+    "Stanford_endpoint_support_or_measurement_comparability_evaluated": false,
+    "Stanford_source_count_increment": 0,
+    "V2_interval_model_results_exist": false,
+    "new_strong_baseline_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

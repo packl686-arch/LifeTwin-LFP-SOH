@@ -1,0 +1,135 @@
+{
+  "schema_version": "lifetwin.tongji_archive_inventory.v0.1",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "snapshot_file_sha256": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+  "inventory_rule_id": "TONGJI_DATASET_STRATUM_PLUS_CSV_BASENAME_IDENTITY_V0_20260823",
+  "inventory_rule_file_sha256": "83afb5d3ae391d4c3ab0b0f61d8984902e3fcc893df20847ad2a3e6589436995",
+  "expected_total_identity_count": 130,
+  "archives": [
+    {
+      "archive_name": "Dataset_1_NCA_battery.zip",
+      "archive_stratum": "dataset_1_nca_lg_inr18650_35e",
+      "central_directory_entry_count": 67,
+      "file_count": 66,
+      "directory_count": 1,
+      "csv_identity_file_count": 66,
+      "non_csv_file_count": 0,
+      "duplicate_normalized_basename_count": 0,
+      "duplicate_normalized_path_count": 0,
+      "encrypted_file_count": 0,
+      "symbolic_link_count": 0,
+      "total_compressed_member_bytes": 579616684,
+      "total_uncompressed_member_bytes": 1923069298,
+      "maximum_compressed_member_bytes": 19524399,
+      "maximum_uncompressed_member_bytes": 77438138,
+      "archive_comment_bytes": 0,
+      "extension_counts": {
+        ".csv": 66
+      },
+      "compression_type_counts": {
+        "8": 66
+      },
+      "central_directory_content_sha256": "1e2eb8f86475fe8d3e0632e7fcad385d056b60ae65ef751d6847cd4663e8efb9",
+      "normalized_basename_set_sha256": "d41a4dbcdf3a5362ad57246c70862fa485788730cf3f2916847748de493909c3",
+      "normalized_composite_identity_set_sha256": "f1c85693b66e053056ed4150d09abfdc413c94caedbfc0cc3aaf83d9e92988d1",
+      "individual_member_names_exported": false,
+      "member_payload_opened": false,
+      "member_extracted": false
+    },
+    {
+      "archive_name": "Dataset_2_NCM_battery.zip",
+      "archive_stratum": "dataset_2_ncm_samsung_inr18650_mj1",
+      "central_directory_entry_count": 56,
+      "file_count": 55,
+      "directory_count": 1,
+      "csv_identity_file_count": 55,
+      "non_csv_file_count": 0,
+      "duplicate_normalized_basename_count": 0,
+      "duplicate_normalized_path_count": 0,
+      "encrypted_file_count": 0,
+      "symbolic_link_count": 0,
+      "total_compressed_member_bytes": 737036955,
+      "total_uncompressed_member_bytes": 2405394399,
+      "maximum_compressed_member_bytes": 34480854,
+      "maximum_uncompressed_member_bytes": 111472053,
+      "archive_comment_bytes": 0,
+      "extension_counts": {
+        ".csv": 55
+      },
+      "compression_type_counts": {
+        "8": 55
+      },
+      "central_directory_content_sha256": "033345f9a03496d3b7bec31eb91fbe8d673e5314297dc7d1ea40c83428c09c1e",
+      "normalized_basename_set_sha256": "a37b3e89f8fb9176f7b2a99d36c67dbb75a15f188f8ea484561945fbacf391fa",
+      "normalized_composite_identity_set_sha256": "35c54bcd568335b0b8f1c39c84bbeb3807ad8d9d9824799cd4f0dbdf7af6af2c",
+      "individual_member_names_exported": false,
+      "member_payload_opened": false,
+      "member_extracted": false
+    },
+    {
+      "archive_name": "Dataset_3_NCM_NCA_battery.zip",
+      "archive_stratum": "dataset_3_ncm_nca_samsung_inr18650_25r",
+      "central_directory_entry_count": 10,
+      "file_count": 9,
+      "directory_count": 1,
+      "csv_identity_file_count": 9,
+      "non_csv_file_count": 0,
+      "duplicate_normalized_basename_count": 0,
+      "duplicate_normalized_path_count": 0,
+      "encrypted_file_count": 0,
+      "symbolic_link_count": 0,
+      "total_compressed_member_bytes": 356064528,
+      "total_uncompressed_member_bytes": 1280816591,
+      "maximum_compressed_member_bytes": 43923674,
+      "maximum_uncompressed_member_bytes": 155706621,
+      "archive_comment_bytes": 0,
+      "extension_counts": {
+        ".csv": 9
+      },
+      "compression_type_counts": {
+        "8": 9
+      },
+      "central_directory_content_sha256": "12e292e5eeace0931dba332c23772faf1fc810fe32d368db4d696789fb6b0651",
+      "normalized_basename_set_sha256": "7b002753fef33a3ac5b6a154041a37f0500790bc9eb6122caa76e283db0c3677",
+      "normalized_composite_identity_set_sha256": "5d1c8558ced673466615d2819e5e3e82cfd73f8c1b1b4b7216729ec42362fce1",
+      "individual_member_names_exported": false,
+      "member_payload_opened": false,
+      "member_extracted": false
+    }
+  ],
+  "identity_conservation": {
+    "archive_count": 3,
+    "campaign_count": 1,
+    "source_family_count": 1,
+    "identity_count_by_archive": {
+      "Dataset_1_NCA_battery.zip": 66,
+      "Dataset_2_NCM_battery.zip": 55,
+      "Dataset_3_NCM_NCA_battery.zip": 9
+    },
+    "total_composite_identity_count": 130,
+    "expected_total_identity_count_match": true,
+    "all_archives_nonempty": true,
+    "all_non_directory_members_are_csv_identities": true,
+    "unique_normalized_basenames_within_archive": true,
+    "same_basename_across_strata_allowed": true,
+    "reused_normalized_basename_across_strata_count": 50,
+    "normalized_composite_identity_set_sha256": "8c9f8785c3da65f918763fabe2e00251272b012d2e91e48681ec22dd0f773e8f",
+    "no_duplicate_member_paths": true,
+    "no_encrypted_members": true,
+    "no_symbolic_link_members": true,
+    "identity_gate_passed": true
+  },
+  "assertions": {
+    "full_archive_snapshot_verified_before_inventory": true,
+    "zip_central_directory_only": true,
+    "individual_member_names_exported": false,
+    "member_payload_opened": false,
+    "member_extracted": false,
+    "individual_capacity_l80_lifetime_or_followup_accessed": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "inventory_content_sha256": "48d4cb0a0b1275fd445162fffbb5a920ef1fe2a407121dc44c463c47e377d652"
+}

@@ -1,0 +1,120 @@
+{
+  "access_assertions": {
+    "capacity_or_rul_scalar_values_inspected_by_probe_logic": false,
+    "confirmation_eligible": false,
+    "dataframe_values_materialized_in_restricted_process": true,
+    "full_object_reconstructed_in_restricted_process": true,
+    "individual_capacity_or_rul_exported": false,
+    "individual_cycle_count_exported": false,
+    "model_training_performed": false,
+    "rul_values_materialized_in_restricted_process": true,
+    "training_authorized": false
+  },
+  "archive_sha256": "071d24617153693b0d29059568525e620f6af6512acc9d00c98c7adcf15125db",
+  "campaign_id": "HUST_DEEP_TRANSFER_2022",
+  "identity": {
+    "filename_outer_key_match_count": 77,
+    "filename_outer_key_mismatch_count": 0
+  },
+  "prefix_presence_before_capacity_screen": {
+    "capacity_values_inspected": false,
+    "observed_l80_checked": false,
+    "p100_exact_key_prefix_available_count": 77,
+    "p50_exact_key_prefix_available_count": 77,
+    "rul_values_inspected": false
+  },
+  "remaining_gate": "freeze raw dq units, cycle-key, Q_ref, L80, prefix release, and minimum event rules before any numeric capacity access",
+  "restricted_reconstruction": {
+    "allowed_globals": [
+      {
+        "module": "builtins",
+        "name": "slice"
+      },
+      {
+        "module": "numpy",
+        "name": "dtype"
+      },
+      {
+        "module": "numpy",
+        "name": "ndarray"
+      },
+      {
+        "module": "numpy.core.multiarray",
+        "name": "_reconstruct"
+      },
+      {
+        "module": "numpy.core.multiarray",
+        "name": "scalar"
+      },
+      {
+        "module": "pandas.core.frame",
+        "name": "DataFrame"
+      },
+      {
+        "module": "pandas.core.indexes.base",
+        "name": "Index"
+      },
+      {
+        "module": "pandas.core.indexes.base",
+        "name": "_new_Index"
+      },
+      {
+        "module": "pandas.core.indexes.range",
+        "name": "RangeIndex"
+      },
+      {
+        "module": "pandas.core.internals.managers",
+        "name": "BlockManager"
+      }
+    ],
+    "allowlisted_reconstruction_count": 77,
+    "maximum_uncompressed_entry_bytes": 90000000,
+    "pkl_entry_open_count": 77
+  },
+  "schema": {
+    "canonical_cycle_index_candidate": "exact positive integer dq/rul/data keys if all 77 start at one, increase strictly, and are consecutive",
+    "cycle_keys_consecutive_count": 77,
+    "cycle_keys_start_at_one_count": 77,
+    "cycle_keys_strictly_increasing_count": 77,
+    "dataframe_column_schema_file_counts": [
+      {
+        "columns": [
+          "Status",
+          "Cycle number",
+          "Current (mA)",
+          "Voltage (V)",
+          "Capacity (mAh)",
+          "Time (s)"
+        ],
+        "physical_cell_count": 77
+      }
+    ],
+    "dq_rul_data_key_order_and_identity_aligned_count": 77,
+    "dq_value_type_file_counts": [
+      {
+        "physical_cell_count": 77,
+        "type": "numpy.float64"
+      }
+    ],
+    "inner_key_variants": [
+      {
+        "keys": [
+          "data",
+          "dq",
+          "rul"
+        ],
+        "physical_cell_count": 77
+      }
+    ],
+    "rul_value_type_file_counts": [
+      {
+        "physical_cell_count": 77,
+        "type": "numpy.int64"
+      }
+    ]
+  },
+  "schema_version": "lifetwin.hust_original_object_schema_probe.v0.1",
+  "snapshot_id": "MENDELEY_V2_HUST_SHA256_071D24617153693B0D29059568525E620F6AF6512ACC9D00C98C7ADCF15125DB",
+  "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS",
+  "status": "passed_allowlisted_schema_and_key_probe"
+}

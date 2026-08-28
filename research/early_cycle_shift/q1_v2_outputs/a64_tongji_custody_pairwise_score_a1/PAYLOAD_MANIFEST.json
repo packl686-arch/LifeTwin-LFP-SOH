@@ -1,0 +1,31 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T20:52:12.693727+08:00",
+  "finalized_at_utc": "2026-08-27T12:52:12.693727Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_pairwise_score.json",
+      "sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+      "size_bytes": 3963
+    },
+    {
+      "relative_path": "pairwise_score_report.md",
+      "sha256": "2361b66f1db86b884b205bd5aeeb87c0f7142b39a34829dfc3a1268898e673f7",
+      "size_bytes": 775
+    },
+    {
+      "relative_path": "truth_access_receipt.json",
+      "sha256": "b8a45278638e0f2a2db91cc1994c94a082d897174fa13dacbc6c3ac1a7d52c22",
+      "size_bytes": 1102
+    }
+  ],
+  "payload_file_count": 3,
+  "payload_total_size_bytes": 5840,
+  "relative_path_encoding": "posix",
+  "reservation_id": "1aa4ec21902b47fb88556937af47eb6d",
+  "run_basename": "a64_tongji_custody_pairwise_score_a1",
+  "run_id": "A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827",
+  "schema_version": 1
+}

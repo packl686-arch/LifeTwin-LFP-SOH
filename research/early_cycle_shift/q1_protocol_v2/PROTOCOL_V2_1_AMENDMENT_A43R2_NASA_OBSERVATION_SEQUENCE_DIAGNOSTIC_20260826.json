@@ -1,0 +1,67 @@
+{
+  "schema_version": "lifetwin.protocol.v2.1.a43r2.nasa.observation_sequence_diagnostic.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A43R2_NASA_OBSERVATION_SEQUENCE_DIAGNOSTIC_20260826",
+  "status": "frozen_before_numeric_access",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A43R1_NASA_ORDINARY_AGEING_NUMERIC_QUALIFICATION_20260826",
+  "parent_run_id": "NASA_AMES_ORDINARY_AGEING_NUMERIC_QUALIFICATION_A43R1_V2_1_A1",
+  "parent_status": "superseded_before_execution_due_coordinate_estimand_conflict",
+  "run_id": "NASA_AMES_ORDINARY_AGEING_OBSERVATION_DIAGNOSTIC_A43R2_V2_1_A1",
+  "run_basename": "nasa_a43r2a1",
+  "source_family_id": "NASA_AMES_18650",
+  "source_campaign_id": "NASA_AMES_ORDINARY_AGEING",
+  "role": "prior_exposed_development_only_observation_sequence_diagnostic",
+  "data_root": "D:/LFPData/5. Battery Data Set",
+  "estimand_boundary": {
+    "primary_name": "stored_discharge_observation_sequence_capacity_threshold_diagnostic",
+    "not_physical_cycle_l80": true,
+    "not_cross_source_p100_estimand": true,
+    "support_qualification_increment_fixed": 0,
+    "analysis_comparable_increment_fixed": 0,
+    "model_ready_increment_fixed": 0,
+    "holdout_increment_fixed": 0
+  },
+  "coordinate_audit": {
+    "raw_operation_index": "1-based position in root cycle array including charge/discharge/impedance",
+    "discharge_observation_index": "1-based position among discharge operations only",
+    "official_cycle_number": "read only if an explicit scalar field exists; otherwise null and not inferred",
+    "mapping_required_per_cell": true,
+    "monotonicity_and_missingness_required": true,
+    "physical_cycle_100_claim": false,
+    "landmark_for_diagnostic": "discharge observation index 100 only; observation route, not p100"
+  },
+  "reference_and_endpoint": {
+    "reference_window": "first 10 valid discharge capacity observations, each with discharge index <= 10",
+    "post_reference_observations_forbidden": true,
+    "threshold": "0.8 * cell-specific pre-observation reference median",
+    "first_crossing": "first valid observation at-or-below threshold after diagnostic index 100",
+    "persistence_sensitivity": "a secondary event requires two consecutive valid at-or-below observations",
+    "single_crossing_recovery_sensitivity": "report whether a single crossing is followed by any above-threshold observation",
+    "no_interpolation": true,
+    "no_external_life_label_join": true
+  },
+  "allowed_access": {
+    "canonical_mat_payload_deserialization": true,
+    "cycle_type_and_raw_operation_order": true,
+    "discharge_capacity_values_for_aggregate_diagnostic": true,
+    "explicit_cycle_number_if_present": true,
+    "random_walk_campaign_payload": false,
+    "rda_mirror_payload": false,
+    "individual_prefix_feature_export": false,
+    "individual_event_or_capacity_row_export": false,
+    "training_prediction_or_holdout_scoring": false
+  },
+  "flow_and_disclosure": {
+    "unique_cell_count_expected": 34,
+    "duplicate_ids": ["B0025", "B0026", "B0027", "B0028"],
+    "random_walk_excluded": true,
+    "terminal_reasons": ["mat_or_schema_failure", "reference_incomplete", "landmark_unavailable", "already_failed_before_diagnostic_index", "no_post_diagnostic_followup", "single_crossing_event", "persistence_confirmed_event", "right_censored"],
+    "zero_events_is_not_no_degradation": true,
+    "support_gate_is_not_evaluable_as_p100_support": true,
+    "chemistry_unknown_is_preserved": true
+  },
+  "sensitivity_boundary": {
+    "single_crossing_and_persistence_are_predeclared": true,
+    "sensitivity_does_not_change_source_or_model_count": true,
+    "gate_instability_is_reported_as_exploratory_diagnostic": true
+  }
+}

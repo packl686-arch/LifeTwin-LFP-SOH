@@ -1,0 +1,34 @@
+{
+  "A24_retired_without_execution": true,
+  "callsite_provenance_required": true,
+  "deserialization_or_numeric_semantic_access_authorized": false,
+  "freeze_time": "2026-08-24T11:10:41+08:00",
+  "implementation_sha256": {
+    "research/early_cycle_shift/HUST_RESTRICTED_SCHEMA_PROBE_V0.json": "ee82b784c6500209d183514065b3d6ff2fac231fde198bd792ffc3f6f90216f7",
+    "scripts/audit_stanford_protocol_role_callsite_a25.py": "6cdb9293a6483e3f7f1035c5da8a51dc2ca161203b5887097bb59e2a6b69e3de",
+    "scripts/freeze_stanford_a25_implementation.py": "7971237f3a771d3140104fb024244d193df3dd6334e9c0d6c30c2dae77334254",
+    "scripts/validate_stanford_a25_engineering.py": "333df3fa72f621bcd41c763f87369bb93c05dc24c8f477503e308493beb9fb85",
+    "src/lifetwin/data/stanford_hierarchical_callsite_a24.py": "b430ce0d6a743b0f4a45ce14598d65a5ffcdb812cac647fcf25d31d94a787aab",
+    "src/lifetwin/data/stanford_hierarchical_schema_a23.py": "df1b0a8d3cc50c2692028274e7c40804a0ceb755f5ab310e386dd0a2599f7fc1",
+    "src/lifetwin/data/stanford_protocol_role_callsite_a25.py": "c8b39c8a7c06602ae11e58e2f2d0dd27dd324398b479ce969b14f263dfc22b08",
+    "src/lifetwin/experiments/q1_protocol_v2_a24.py": "4a87e65f645cb1f3dc2dbc993053768aff9e0807171260a328a6624e9f4e1b83",
+    "src/lifetwin/experiments/q1_protocol_v2_a25.py": "5839d178d49bc4e650bf7fc81bb17a2ceb160cd93aae0feae71d3191c8d439f7",
+    "tests/test_q1_protocol_v2_a24.py": "8b303da765e90f070fa3127ab79e78004bbd2013a8c2d35ebc37251e35cb4dcd",
+    "tests/test_q1_protocol_v2_a25.py": "38ad1ed9d23815d5b2cf5da9378821fe23af91b825654ade4f8196447b9732fd",
+    "tests/test_stanford_hierarchical_callsite_a24.py": "a88af86071d4f5119054470aed9f6adcafc97a39e72f2fc600c50cc66e4ab96b",
+    "tests/test_stanford_protocol_role_callsite_a25.py": "31d4fd3127f138963722531874997231d59a5b55fd5319525545debb33e72055"
+  },
+  "protocol_effective_sha256": "b4191323b21fa6ff3520bd4a37835d7b7d52b2c74a3795ddca4c0aac4ff7d541",
+  "protocol_entry_role_required": true,
+  "run_id": "STANFORD_HIERARCHICAL_SCHEMA_PROTOCOL_ROLE_AND_CALLSITE_AUDIT_V2_1_A25_A1",
+  "source_count_increment": 0,
+  "targeted_test_suite": [
+    "tests/test_q1_protocol_v2_a24.py",
+    "tests/test_q1_protocol_v2_a25.py",
+    "tests/test_stanford_hierarchical_callsite_a24.py",
+    "tests/test_stanford_protocol_role_callsite_a25.py"
+  ],
+  "tests_passed_does_not_mean_schema_or_science_pass": true,
+  "timing_class": "post_A25_receipt_and_A23_close_pre_A25_protocol_role_scan_A24_retired_unexecuted",
+  "training_authorized": false
+}

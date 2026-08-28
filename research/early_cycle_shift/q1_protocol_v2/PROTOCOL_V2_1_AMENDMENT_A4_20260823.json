@@ -1,0 +1,139 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_A4_20260823",
+  "issued_time": "2026-08-23T23:52:41+08:00",
+  "timing_class": "post_michigan_nasa_qualification_pre_xjtu_sdu_numeric_pre_v2_prediction",
+  "parent_chain": {
+    "base_protocol_bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+    "amendment_a1_bundle_sha256": "01c2a689271290ef507e5b978448999257c88673881f8c1f4e9ed86425a56c02",
+    "amendment_a2_bundle_sha256": "ce861259d2840c32e364d84595135bf4b31a7320fa09276dde0ef95355ef705f",
+    "amendment_a3_bundle_sha256": "4d17af9370600cda7626146d7d18513565fe881c5fff93c0599bce4793122af9",
+    "survival_v2_exact_event_lock_bundle_sha256": "5d0ca8bb088be2619dc33c5c152ffabaf35ebac24e17e3885ce574551436f27b",
+    "transport_spec_sha256": "5dad75da864560679cd9d1265bc71f2e3a33742be09bd3e87ec02b564c84e7a4"
+  },
+  "known_at_amendment": {
+    "v1_results_seen": true,
+    "nasa_legacy_first_recorded_gate": "failed_7_at_risk_3_events",
+    "michigan_legacy_first_recorded_gate": "passed_40_at_risk_40_events",
+    "stanford_41_representation_gate": "failed_before_numeric_access",
+    "legacy_qualified_counts": "3_development_1_process_sealed_internal_holdout",
+    "xjtu_download_in_progress_numeric_members_unopened": true,
+    "sdu_download_in_progress_numeric_members_unopened": true,
+    "v2_model_predictions_seen": false,
+    "tongji_individual_truth_opened_to_modeling_path": false,
+    "claim": "prospective_for_interval_endpoint_and_remaining_registry_not_full_preregistration"
+  },
+  "primary_estimand": {
+    "name": "latent_physical_L80_crossing_on_predeclared_source_coordinate",
+    "population": "cells_at_risk_at_exact_p100_in_the_frozen_eligible_source_registry",
+    "observation_model": "interval_censored_between_last_observed_capacity_above_80_percent_and_first_observed_capacity_at_or_below_80_percent",
+    "interval_event_likelihood": "S(left_bound)-S(right_bound)",
+    "right_censor_likelihood": "S(left_bound)",
+    "probability_clip_epsilon": 1e-12,
+    "primary_landmark": 100,
+    "primary_family_metric": "mean_negative_log_interval_or_right_censor_probability",
+    "source_aggregation": "unweighted_source_family_contrast",
+    "universal_physical_cycle_scale_claimed": false
+  },
+  "operational_sensitivity_estimand": {
+    "name": "first_recorded_L80_on_source_native_inspection_schedule",
+    "status": "secondary_sensitivity_only",
+    "event_time": "right_bound_of_interval_event",
+    "interpretation": "inspection_schedule_dependent_operational_endpoint_not_exact_physical_crossing"
+  },
+  "required_endpoint_fields": [
+    "left_bound_coordinate",
+    "right_bound_coordinate",
+    "censor_type",
+    "measurement_class",
+    "coordinate_class",
+    "inspection_schedule_class"
+  ],
+  "observation_process_analyses": {
+    "per_source_report": [
+      "inspection_interval_median",
+      "inspection_interval_q90",
+      "inspection_interval_max",
+      "interval_width_median",
+      "interval_width_q90",
+      "right_censor_fraction",
+      "measurement_class",
+      "coordinate_class"
+    ],
+    "primary_stratification": "measurement_class_and_coordinate_class",
+    "leave_one_measurement_class_out": true,
+    "visit_schedule_thinning": "deterministically_thin_denser_development_trajectories_to_each_sparser_predeclared_schedule_then_reconstruct_intervals",
+    "common_grid_sensitivity": "coarsen_within_coordinate_class_using_development_schedules_only",
+    "direction_disagreement_action": "downgrade_to_measurement_class_specific_descriptive_claim"
+  },
+  "ipcw_sensitivity_lock": {
+    "primary": "development_train_validation_reverse_km_G",
+    "sensitivity_1": "evaluation_family_reverse_km_G_fitted_only_after_prediction_commitment_for_scoring",
+    "sensitivity_2": "measurement_class_specific_development_reverse_km_G",
+    "sensitivity_3": "common_support_truncation_where_all_applicable_G_are_at_least_0p10",
+    "assumptions": [
+      "conditional_independence_of_censoring_and_latent_crossing_given_model_covariates_and_source_class",
+      "development_G_transportability_for_primary_analysis"
+    ],
+    "joint_reporting": [
+      "estimate",
+      "effective_sample_size",
+      "maximum_weight",
+      "support_failure_fraction",
+      "direction_consistency"
+    ],
+    "direction_disagreement_action": "primary_claim_downgraded_and_all_sensitivities_retained"
+  },
+  "source_search_cutoff": {
+    "registry_freeze_time": "2026-08-23T23:52:41+08:00",
+    "registry_file": "SOURCE_SEARCH_CUTOFF_V2_1_A4_20260823.csv",
+    "maximum_prospective_family_attempts_since_base_freeze": 8,
+    "attempted_before_a4": [
+      "NASA_AMES_18650",
+      "MICHIGAN_BATTERY_LAB_NMC",
+      "STANFORD_FORMATION_NMC"
+    ],
+    "fixed_remaining_numeric_qualification_order": [
+      "SDU_MULTI_STAGE_NMC",
+      "XJTU_NMC",
+      "STANFORD_FORMATION_NMC_full_representation",
+      "RWTH_NMC",
+      "FARASIS_COMMERCIAL_NMC",
+      "CALCE_LIFETIME"
+    ],
+    "stop_rule": "stop_confirmatory_registry_search_at_8_total_gate_eligible_families_or_when_all_frozen_candidates_are_exhausted_whichever_occurs_first",
+    "minimum_execution_gate": "4_interval_recertified_development_plus_2_interval_recertified_process_sealed_internal_holdouts",
+    "post_cutoff_source": "exploratory_only_until_a_new_dated_protocol",
+    "failed_source_action": "retain_failure_do_not_lower_25_at_risk_25_interval_event_gate_advance_in_fixed_order"
+  },
+  "tongji_naming": {
+    "canonical_role": "process_sealed_internal_holdout_with_aggregate_qualification_exposure",
+    "known_aggregate": "78_at_risk_63_first_recorded_events_under_legacy_rule",
+    "model_input_opened": false,
+    "individual_labels_accessible_to_modeling_path": false,
+    "external": false,
+    "blinded": false,
+    "untouched_without_qualification_exposure": false
+  },
+  "status_vocabulary": {
+    "execution_status": "whether_a_pipeline_step_completed_without_software_error",
+    "scientific_gate_status": "whether_prespecified_scientific_support_rules_passed",
+    "forbidden_ambiguous_top_level_value": "passed"
+  },
+  "claim_ladder": {
+    "level_0": "design_and_implementation_evidence_only_before_4_plus_2",
+    "level_1": "multi_source_exploratory_registry_audit_after_4_plus_2_but_below_7_total",
+    "level_2": "bounded_finite_registry_confirmation_only_after_7_to_8_total_and_consistent_interval_censoring_sensitivities",
+    "level_3": "future_source_transport_claim_requires_additional_families_prediction_interval_and_harm_probability_gates_not_created_by_7_to_8_alone"
+  },
+  "effects": {
+    "endpoint_estimand_change": true,
+    "primary_loss_change": true,
+    "source_registry_closed": true,
+    "existing_legacy_qualifications_require_interval_schema_recertification": true,
+    "minimum_family_counts_changed": false,
+    "minimum_at_risk_or_event_counts_changed": false,
+    "tongji_access_changed": false,
+    "training_authorized_now": false,
+    "holdout_scoring_authorized_now": false
+  }
+}

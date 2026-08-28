@@ -1,0 +1,35 @@
+{
+  "lock_id": "FARASIS_MEMBER_STRUCTURE_IMPLEMENTATION_LOCK_A13_20260824",
+  "freeze_time": "2026-08-24T05:09:21+08:00",
+  "timing_class": "post_A13_effective_protocol_post_implementation_tests_pre_first_real_archive_member_name_or_local_header_access",
+  "protocol_effective_sha256": "eb973861b4894536f88bd0175af4c22ba232f0bc90e2aa314f0589199d4ebbb1",
+  "run_id": "FARASIS_RAW_MEMBER_STRUCTURE_V2_1_A13_A1",
+  "implementation_sha256": {
+    "src/lifetwin/data/zip_member_structure_a13.py": "4a5a335d673f7a2d2383c16a087191488df8f8f29444d3506ebeec27ff9b79b0",
+    "scripts/audit_farasis_member_structure_a13.py": "4757d6b8652c45b5477a6e4755ac84cab1a9901d75da50adf0289ba606d9ae0f",
+    "tests/test_zip_member_structure_a13.py": "9c2f8f140a56bb25579b8ae4ade5e31f5b4bd448002d90954c454b08a14d2e2b"
+  },
+  "pre_execution_test_evidence": {
+    "command": ".venv/Scripts/python.exe -m pytest tests/test_zip_member_structure_a13.py tests/test_q1_protocol_v2_a13.py tests/test_q1_protocol_v2_a12.py -q --basetemp D:/LFPData/_lifetwin_pytest/a13_prelock",
+    "result": "21 passed",
+    "ruff_result": "passed",
+    "covered_cases": [
+      "aggregate-only member inventory without exported names",
+      "path-traversal rejection",
+      "case-insensitive duplicate-path rejection",
+      "A13 protocol mutation rejection",
+      "A12 transport-contract mutation rejection"
+    ]
+  },
+  "real_archive_member_names_seen_before_lock": false,
+  "real_archive_local_headers_seen_before_lock": false,
+  "real_archive_member_payloads_seen_before_lock": false,
+  "real_archive_Parquet_footer_schema_or_rows_seen_before_lock": false,
+  "real_archive_numeric_or_outcome_values_seen_before_lock": false,
+  "A12_archive_byte_identity_already_verified": true,
+  "member_name_export_authorized": false,
+  "member_payload_access_authorized": false,
+  "numeric_access_authorized": false,
+  "Farasis_qualification_authorized": false,
+  "training_authorized": false
+}

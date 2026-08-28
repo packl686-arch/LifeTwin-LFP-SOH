@@ -1,0 +1,15 @@
+{
+  "A26_atomic_static_pass_bound": true,
+  "A28_run_id_retired_without_execution": true,
+  "amendment_a29_bundle_sha256": "57a0fbce6f687e7287508f6ed7ea280c998cebbd5fd0d5e624372842b30db4bc",
+  "comparable_increment_under_A29": 0,
+  "effective_protocol_chain_sha256": "8413ec0f9a727285d28a6ed6943164e03eb36e79bd7154f9abba5d53f2384b86",
+  "holdout_numeric_access_or_scoring_authorized": false,
+  "main_coordinate": "processed_sequence_position",
+  "mutually_exclusive_flow_required": true,
+  "parent_effective_protocol_chain_sha256": "a918da40032ebd081172ec375c2afaa192efb25611e5135530a44e238926c5c3",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A29_20260824",
+  "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A29_A1",
+  "support_increment_if_pass": 1,
+  "training_authorized": false
+}

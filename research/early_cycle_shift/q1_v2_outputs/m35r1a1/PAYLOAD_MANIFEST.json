@@ -1,0 +1,41 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-25T02:41:39.363408+08:00",
+  "finalized_at_utc": "2026-08-24T18:41:39.363408Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_recertification.json",
+      "sha256": "1419c582ffe783e0ed60b96488f149bd0931ad3530d9938eb4b4406e05df77e4",
+      "size_bytes": 41812
+    },
+    {
+      "relative_path": "cell_interval_endpoints_development_only.jsonl",
+      "sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62",
+      "size_bytes": 199670
+    },
+    {
+      "relative_path": "prefix_inputs_development_only.jsonl",
+      "sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "size_bytes": 733318
+    },
+    {
+      "relative_path": "recertification_manifest.json",
+      "sha256": "e1898fcdab953d5240dbe86877ad4f1883b8a8fcfc07801b2d8ba65971cfb9fb",
+      "size_bytes": 3197
+    },
+    {
+      "relative_path": "recertification_report.md",
+      "sha256": "bd6cd0d1fa6807ba15283ba5d765ed8753b62ad80dd2c8f60922ece37261f9ee",
+      "size_bytes": 693
+    }
+  ],
+  "payload_file_count": 5,
+  "payload_total_size_bytes": 978690,
+  "relative_path_encoding": "posix",
+  "reservation_id": "ede59033d52c4404aada088574c49f07",
+  "run_basename": "m35r1a1",
+  "run_id": "MICHIGAN_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": 1
+}

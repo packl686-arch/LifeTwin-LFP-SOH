@@ -1,0 +1,11 @@
+{
+  "A21_inventory_only": true,
+  "amendment_a22_bundle_sha256": "6d1857814418543fbf489b5857af8a71b1c994ab7ce8c09b1524de859a556ca0",
+  "effective_protocol_chain_sha256": "622f47121e3cab3522feb42748c39c3614ae7e6b481264fa14852a363682e66e",
+  "numeric_semantic_access_authorized": false,
+  "parent_effective_protocol_chain_sha256": "7ced10d4a2e8104600d7fb68f8e0629948fd99f14fd7ca58bf8d1cdeb46461d5",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A22_20260824",
+  "run_id": "STANFORD_MAPPING_KEY_AND_RECONSTRUCTION_AUDIT_V2_1_A22_A1",
+  "source_count_increment": 0,
+  "training_authorized": false
+}

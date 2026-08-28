@@ -1,0 +1,25 @@
+{
+  "assertions": {
+    "aggregate_only_repository_output": true,
+    "capacity_and_L80_unseen_at_rule_freeze": true,
+    "followup_length_incident_disclosed": true,
+    "holdout_scoring_authorized": false,
+    "interval_endpoint_primary": true,
+    "one_exposed_cell_excluded": true,
+    "six_batches_one_family": true,
+    "training_authorized": false
+  },
+  "decision": "xjtu_aggregate_interval_qualification_may_run_once_internal_holdout_only",
+  "effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/XJTU_INTERVAL_HOLDOUT_QUALIFICATION_RULE_V2_1_A4_20260824.json": "f91e56b351d1478dfa3817b5088fa67a4e5748bfecd5551371742e1a3991a38e",
+    "research/early_cycle_shift/q1_protocol_v2/XJTU_INTERVAL_HOLDOUT_QUALIFICATION_RULE_V2_1_A4_20260824.md": "ce2cd7508a1f605b11e83b33b831493a17dd8848a586f7908d49a95f9f672137",
+    "research/early_cycle_shift/q1_protocol_v2/XJTU_RAW_STRUCTURE_AUDIT_PRENUMERIC_20260824.json": "fcc6ca6f6275d3a2d23fbad14bc3c6e3796fff0126a61f5982ca2ddb39954668",
+    "scripts/qualify_xjtu_interval_holdout_v2.py": "83f9300c4577cdc9a843397f4d7ba3a6ac4558bf573ce9da1e2c3241c8e32bb7",
+    "src/lifetwin/data/xjtu_interval_qualification_v2.py": "43a118491ebf9beaa6659698228c3ef0546e4c1ecde8f9112db5fc99d9df3ad1",
+    "tests/test_xjtu_interval_qualification_v2.py": "d76e0c7d2ed7aac0343f3bd18910a3c92ac1e29b6a513889a33301886620217a"
+  },
+  "interval_score_lock_bundle_sha256": "d55e490c90948c9e14abdde3ea27ff7857a3d82b208a0c06c77fa5c06c4faa55",
+  "rule_bundle_sha256": "ea819895bda5b35517049ea64d8b63fb589a14267cd8634d09ecb10367dbc89a",
+  "rule_id": "XJTU_INTERVAL_HOLDOUT_QUALIFICATION_RULE_V2_1_A4_20260824"
+}

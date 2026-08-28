@@ -1,0 +1,17 @@
+{
+  "A30_prefix_is_model_eligible": false,
+  "A30_run_continues_to_natural_diagnostic_close": true,
+  "A31_run_id_retired_without_execution": true,
+  "amendment_a32_bundle_sha256": "5d1c3f3f76233ad4b4aa739e28a0d61e36e2da390b2eb18affb0b0b0505ab6b3",
+  "comparable_increment_under_A32": 0,
+  "cycle_data_element_position_and_kind_preserved": true,
+  "effective_protocol_chain_sha256": "ca1c9ec6c74dae50a1f06ee6a9f2ad6d9c7c1671a7c1a235a55674347dd0ed92",
+  "holdout_numeric_access_or_scoring_authorized": false,
+  "identity_ledger_expected_members": 181,
+  "parent_effective_protocol_chain_sha256": "101598b623e406e22f7cc72135f7fe7b674508796fdb8f26ab6b51aeb4a848dc",
+  "prefix_eligibility_scope": "identity_plus_positions_1_to_100_only",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A32_20260824",
+  "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A32_A1",
+  "support_increment_if_future_pass": 1,
+  "training_authorized": false
+}

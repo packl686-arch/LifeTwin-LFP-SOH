@@ -1,0 +1,36 @@
+{
+  "schema_version": "lifetwin.a47r13.result_boundary_notice.v0.1",
+  "status": "completed_exploratory_source_within_diagnostic",
+  "raw_output_schema_version_note": "payload writer inherited A47R9 schema label; protocol_id/run_id and this canonical notice define the R13 interpretation",
+  "protocol_generation": "A47R13_post_result_forward_correction",
+  "current_state_unchanged": true,
+  "scientific_evidence_increment": 0,
+  "source_gate_increment": 0,
+  "comparable_family_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "tongji_accessed": false,
+  "claims_forbidden": ["LODO", "external_validation", "cross_source_NLL_ranking", "model_ready", "confirmation", "algorithm_superiority"],
+  "source_results": {
+    "MATR_A123_FASTCHARGE": {"n_at_risk": 134, "n_interval_events": 83, "n_right_censored": 51, "lognormal_delta_nll": -0.4732567987253393, "weibull_delta_nll": -0.546133537699176, "interpretation": "paired source-within diagnostic only"},
+    "UCONN_ISU_ILCC_AGING": {"n_at_risk": 189, "n_interval_events": 174, "n_right_censored": 15, "lognormal_delta_nll": -0.7904668291480221, "weibull_delta_nll": -0.7563992677362372, "interpretation": "paired source-within diagnostic only; sparse inspection and delayed entry limit comparability"},
+    "MICHIGAN_BATTERY_LAB_NMC": {"n_at_risk": 40, "n_interval_events": 40, "n_right_censored": 0, "lognormal_delta_nll": 0.17317425220415839, "weibull_delta_nll": null, "weibull_status": "NA", "weibull_failure_reason": "no finite inner NLL", "interpretation": "paired source-within diagnostic only"}
+  },
+  "version_lineage": [
+    {"version": "A47R7", "status": "FAILED", "role": "preserved engineering failure"},
+    {"version": "A47R8", "status": "FAILED", "role": "preserved engineering failure"},
+    {"version": "A47R9", "status": "FAILED", "role": "preserved engineering failure"},
+    {"version": "A47R10", "status": "FAILED", "role": "no finite inner NLL"},
+    {"version": "A47R11", "status": "FAILED", "role": "wrapper recursion"},
+    {"version": "A47R12", "status": "FAILED", "role": "nonfinite JSON serialization"},
+    {"version": "A47R13", "status": "COMPLETED", "role": "exploratory source-within diagnostic"}
+  ],
+  "machine_evidence": {
+    "aggregate_sha256": "6cb2b16f0c350f33b13ca29096a54ae9ddb4a72fec54e12b52824213112604af",
+    "complete_sha256": "2e23f0d30792eea4aae532d42b39c24d73862aec95ecdd64ac035296e893511c",
+    "payload_manifest_sha256": "33c119a74d2dbce960053bc3e963fd92a6ebbb37be90ccd46d67c1e19d12f607",
+    "canonical_report_sha256": "1df7a1d0b99cd82edfd78db427e09492b357177844bdf6156804a0d359a9f9a0",
+    "protocol_sha256": "6f93a5536470c4fc664de794189c348c092036742ed927613e17f144c7ebac24",
+    "receipt_sha256": "0f845e148850b89c7898f2f562dc65bb03037a45247f57cbb68db90fa3b5c240"
+  }
+}

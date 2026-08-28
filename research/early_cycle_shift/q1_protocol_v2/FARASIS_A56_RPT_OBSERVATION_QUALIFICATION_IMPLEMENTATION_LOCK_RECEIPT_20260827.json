@@ -1,0 +1,10 @@
+{
+  "implementation_lock_path": "research/early_cycle_shift/q1_protocol_v2/FARASIS_A56_RPT_OBSERVATION_QUALIFICATION_IMPLEMENTATION_LOCK_20260827.json",
+  "implementation_lock_sha256": "c83b441d46a0faa8bc152cf6690b138c6920dfba99bda26fb81137c97422afd3",
+  "numeric_xlsx_value_access_by_A56_before_lock": false,
+  "run_basename": "farasis_a56_rpt_observation_qualification_a1",
+  "run_id": "FARASIS_A56_RPT_OBSERVATION_QUALIFICATION_A1_20260827",
+  "schema_version": "lifetwin.farasis_a56.rpt_qualification.lock_receipt.v1",
+  "scientific_evidence_increment": 0,
+  "status": "implementation_locked_pre_numeric_execution"
+}

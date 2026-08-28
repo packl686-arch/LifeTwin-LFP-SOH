@@ -1,0 +1,16 @@
+{
+  "A1_reference_inconsistency_preserved": true,
+  "content_time_basis": "2026-08-26T01:07:47.2268490+08:00",
+  "holdout_scoring_authorized": false,
+  "implementation_bundle_sha256": "e7b9cca1360d21fa86e9389be5a235eafefbbb419a61957ccb07be7e672d09a4",
+  "parent_effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "raw_MATR_bytes_read": false,
+  "reference_rule": "frozen_nominal_1p1_Ah",
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+  "schema_version": "lifetwin.matr_a35r1_nominal_a2.source_lock_receipt.v0.1",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "source_implementation_lock_path": "research/early_cycle_shift/q1_protocol_v2/MATR_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_A2_20260826.json",
+  "source_implementation_lock_sha256": "0da4904ab05619993c237d94fcfcc7d365fb22eb618f473715d876b8b511577f",
+  "status": "source_specific_lock_ready_for_apply",
+  "training_authorized": false
+}

@@ -1,0 +1,33 @@
+{
+  "lock_id": "RWTH_ZIP64_CONTAINER_IMPLEMENTATION_LOCK_A11_20260824",
+  "freeze_time": "2026-08-24T03:48:15+08:00",
+  "timing_class": "post_A11_protocol_freeze_post_implementation_tests_pre_A11_A2_real_archive_execution",
+  "protocol_effective_sha256": "af8cbe0de26200651fd2a448ae586572fe7f739acae76be172594e5f37b91c20",
+  "run_id": "RWTH_RAW_BYTE_AND_CONTAINER_VALIDATION_V2_1_A11_A2",
+  "implementation_sha256": {
+    "src/lifetwin/data/zip64_container_integrity_a11.py": "1d56c92a4830432e201ec10ce24b01cdf95175c03e06827d3fd339aaf40533ba",
+    "scripts/validate_rwth_zip64_container_a11.py": "652df1336661e19270af59534fb97f34d5ae2641801f71a497557dd33c2ab0c3",
+    "tests/test_zip64_container_integrity_a11.py": "023dcc56179fc2cbe45bd4410e571337e49d768f5d58757af10e525d0c0aa7cb"
+  },
+  "pre_execution_test_evidence": {
+    "command": ".venv/Scripts/python.exe -m pytest tests/test_zip64_container_integrity_a11.py --basetemp D:/LFPData/_lifetwin_pytest/zip64_a11 -q",
+    "result": "5 passed",
+    "covered_cases": [
+      "standard ZIP32",
+      "paired ZIP64 65535 disk sentinels",
+      "inconsistent ZIP64 disk placeholders",
+      "multi-disk ZIP64 locator",
+      "truncated ZIP"
+    ],
+    "ruff_result": "passed"
+  },
+  "real_archive_member_names_seen_before_lock": false,
+  "real_archive_member_payloads_seen_before_lock": false,
+  "real_archive_numeric_or_outcome_values_seen_before_lock": false,
+  "A10_failed_run_preserved": true,
+  "member_listing_authorized": false,
+  "numeric_access_authorized": false,
+  "RWTH_qualification_authorized": false,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

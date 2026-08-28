@@ -1,0 +1,96 @@
+{
+  "schema_version": "lifetwin.v2.lowdim_interval_discrete_candidate.v0.1",
+  "candidate_id": "LIFETWIN_V2_LOWDIM_INTERVAL_DISCRETE_BASELINE_CANDIDATE_20260825",
+  "created_at": "2026-08-25T02:38:24+08:00",
+  "status": "forward_candidate_synthetic_validation_only_not_effective",
+  "classification": "model_engineering_and_synthetic_validation_not_endpoint_model_performance_or_Q1_evidence",
+  "forward_scope": {
+    "prior_coordinate_candidate_retained_unchanged": "V2_OUTCOME_FREE_DISCRETE_TIME_GRID_CANDIDATE_20260825",
+    "prior_10000_coordinates_are_support_only": true,
+    "one_independent_alpha_per_coordinate_for_primary_analysis": false,
+    "locked_interval_discrete_time_module_modified": false,
+    "this_candidate_authorizes_real_endpoint_access_fit_or_score": false
+  },
+  "outcome_free_basis": {
+    "coordinate_support_sha256": "85f1f90be046454e18b31f61b1041c0d8c538de4d6994b7a2188827727d5ba14",
+    "parameterization": "piecewise_constant_logit_hazard",
+    "segment_end_coordinates": [
+      50,
+      100,
+      200,
+      400,
+      800,
+      1600,
+      3200,
+      10000
+    ],
+    "baseline_parameter_count": 8,
+    "maximum_feature_count": 4,
+    "maximum_total_parameter_count": 12,
+    "lowdim_basis_sha256": "69aff4db8244fbe321e5763d0f3cc5dbed12721eca1aa952a265056d9559e0ec",
+    "basis_uses_outer_or_holdout_E_L_R_C_or_max_followup": false
+  },
+  "regularization_and_selection": {
+    "baseline_penalty": "first_difference_random_walk_plus_centered_ridge",
+    "smoothness_candidates": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "baseline_ridge_penalty": 0.0001,
+    "baseline_ridge_center": -7.0,
+    "feature_ridge_penalty": 0.01,
+    "penalty_selection_scope": "inner_training_source_families_only",
+    "outer_family_or_holdout_may_select_penalty": false,
+    "all_primary_comparators_share_coordinate_support_and_rows": true
+  },
+  "likelihood_and_weighting": {
+    "interval_event": "(S(L)-S(R))/S(E)",
+    "right_censor": "S(C)/S(E)",
+    "valid_event_order": "0<=E<=L<R<=10000",
+    "valid_right_censor_order": "0<=E<=C<=10000",
+    "training_weight_mode": "source_family_equal_then_mean_one",
+    "source_family_id_is_not_a_feature": true
+  },
+  "resource_limits": {
+    "maximum_rows": 512,
+    "maximum_features": 4,
+    "maximum_total_parameters": 12,
+    "deterministic_start_count": 5,
+    "maximum_iterations_per_start": 500,
+    "maximum_function_evaluations_per_start": 2000,
+    "parameter_absolute_bound": 12.0
+  },
+  "identifiability_gate": {
+    "minimum_event_count": 25,
+    "minimum_accepted_start_count": 3,
+    "minimum_event_to_effective_df_ratio": 1.5,
+    "minimum_penalized_hessian_eigenvalue": 1e-07,
+    "maximum_penalized_hessian_condition_number": 1000000000.0,
+    "maximum_multistart_survival_difference": 0.002,
+    "boundary_parameter_count_required": 0,
+    "penalized_hessian_is_not_unpenalized_data_identifiability": true,
+    "unpenalized_information_rank_reported_separately": true
+  },
+  "synthetic_validation_matrix": {
+    "sample_sizes": [
+      40,
+      135,
+      251
+    ],
+    "parameter_and_prediction_recovery_required": true,
+    "different_entry_schedules_no_spurious_feature_effect_required": true,
+    "no_event_tail_segment_boundary_diagnostic_required": true,
+    "outer_endpoint_perturbation_basis_hash_invariance_required": true,
+    "real_endpoint_rows_read": false
+  },
+  "claim_boundary": {
+    "candidate_is_effective_protocol_or_model_lock": false,
+    "candidate_is_battery_science_result": false,
+    "candidate_is_strong_baseline_result": false,
+    "candidate_changes_model_ready_or_holdout_counts": false,
+    "current_corrected_model_ready_development_family_count": 0,
+    "current_interval_holdout_family_count": 0,
+    "JCR_Q1_readiness_reached": false
+  }
+}

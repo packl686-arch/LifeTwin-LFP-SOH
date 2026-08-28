@@ -1,0 +1,37 @@
+{
+  "schema_version": "lifetwin.a47r10.implementation_lock_receipt.v0.1",
+  "receipt_status": "preexecution_locked_development_only",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R10_20260826",
+  "protocol_sha256": "eec5f65306fe1a21999f12a077c2718db73627d6d42f30111e530450a9cbf997",
+  "runner_path": "src/lifetwin/experiments/a47r10_source_within_censor_aware_runner.py",
+  "runner_sha256": "a58c654031c5ab1855676b54b990af0f6f3c1568b86c7c67488c888d13fd8ad7",
+  "test_path": "tests/test_a47r10_source_within_censor_aware_runner.py",
+  "test_sha256": "5b040360eb6496a66ce0c8636b6983c603019d375ea2e23c00460efac2e48ef8",
+  "environment_path": "uv.lock",
+  "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+  "dependency_sha256": {
+    "src/lifetwin/experiments/a47r10_source_within_censor_aware_runner.py": "a58c654031c5ab1855676b54b990af0f6f3c1568b86c7c67488c888d13fd8ad7",
+    "src/lifetwin/experiments/a47r9_source_within_censor_aware_runner.py": "a652275fcfabaea13d7131ec959570720bfdf3f595f2dfaae2a24a21daf1006a",
+    "src/lifetwin/experiments/a47r8_source_within_censor_aware_runner.py": "8a410b255e19451eefb17963a8efba9d93baf70e4c8430b48328aede093ddd53",
+    "src/lifetwin/experiments/a47r7_source_within_censor_aware_runner.py": "b763b2dfe30795ef0a07f6491d8c64feb22ab04d170871c611eff827714ac208",
+    "src/lifetwin/experiments/a47_interval_aft_baseline_comparison.py": "dfc4697f94a2b81c7ff9cfbb6884a795c36aef844d9141e99f1b7f76b7cab351",
+    "src/lifetwin/experiments/a45r4_grid_imputation.py": "27a943e848113bde16fda5b5d098d85bd2b8a10afa969eb8e7a7f77df0fc72b8",
+    "src/lifetwin/experiments/a46_source_within_family_interval_diagnostic.py": "82539f758f30e52f52c9ef1378e90722e1b611ed9985e3f4f139770de8fdce4c"
+  },
+  "validation": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q --basetemp .tmp_pytest_a47r10_run2 tests/test_a47r10_source_within_censor_aware_runner.py",
+    "exit_code": 0,
+    "tests_passed": 2,
+    "ruff_command": ".venv\\Scripts\\ruff.exe check src/lifetwin/experiments/a47r10_source_within_censor_aware_runner.py tests/test_a47r10_source_within_censor_aware_runner.py",
+    "ruff_exit_code": 0,
+    "default_pytest_environment_error": "PermissionError on system pytest temp root; rerun with workspace basetemp succeeded",
+    "scientific_evidence": false,
+    "execution_started": false,
+    "current_pointer_unchanged": true
+  },
+  "lineage": {
+    "supersedes": "LIFETWIN_Q1_V2_1_A47R9_20260826",
+    "a47r9_failed_artifact_preserved": true,
+    "a47r8_failed_artifact_preserved": true
+  }
+}

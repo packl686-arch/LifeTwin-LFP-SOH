@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a45r3.supersession_notice",
+  "notice_id": "A45R3_SUPERSESSION_NOTICE_20260826",
+  "status": "forward_non_current_protocol_notice",
+  "superseded_protocol": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A45R2_MODEL_AND_EVALUATION_LOCK_20260826.json",
+  "superseding_protocol": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A45R3_EXECUTION_AND_UQ_LOCK_20260826.json",
+  "reason": "A45R3 aligns fold code with the written rule, binds identity into the matrix digest, closes missing-value branches, implements an unbounded overflow rule, and freezes uncertainty, IPCW, cluster bootstrap, cost, and EPV fallback definitions.",
+  "scientific_evidence_increment": 0,
+  "current_pointer_effect": "A44R2 remains current; A45R3 is preexecution only",
+  "non_overwrite_rule": "A45R2 and its outputs remain immutable and historical."
+}

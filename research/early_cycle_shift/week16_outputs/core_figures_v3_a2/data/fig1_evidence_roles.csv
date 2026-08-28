@@ -1,0 +1,4 @@
+dataset,chemistry,role,p50_cells,p50_events,p100_cells,p100_events,model_access
+MATR,LFP,development,134,83.0,134,83.0,True
+ISU-ILCC,NMC,development,249,203.0,243,203.0,True
+Tongji,multi-chemistry,untouched candidate holdout,100,,78,,False

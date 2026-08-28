@@ -1,0 +1,51 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T20:31:50.799202+08:00",
+  "finalized_at_utc": "2026-08-27T12:31:50.799202Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "MODEL_FIT_BEFORE_PREFIX_ACCESS.json",
+      "sha256": "4a9f44d3ced3468bf18341ea35bd18149beacc74c10381a4bc8d731c4a2af58e",
+      "size_bytes": 319
+    },
+    {
+      "relative_path": "cell_risk_scores.jsonl",
+      "sha256": "e4b5fd19f322d54538fa9a7c34d90ae3c5d01f40bf31c0a4b8ffec52d030e78c",
+      "size_bytes": 32324
+    },
+    {
+      "relative_path": "locked_final_model.json",
+      "sha256": "a3d3bcb1dada4e43220ab368950ee4a14a7af0d7aa054ab95f59b8d106c60401",
+      "size_bytes": 5269
+    },
+    {
+      "relative_path": "pairwise_prediction_commitment.jsonl",
+      "sha256": "c00bc713b9cee10eb4a17c96c828932b5a6c3c165235e68c43bb2957e5a8c5c4",
+      "size_bytes": 1816022
+    },
+    {
+      "relative_path": "prediction_commitment.json",
+      "sha256": "6f652d15369a5bdfaf911d0a098c031a443d1714a58ecaf2104e9340fa709979",
+      "size_bytes": 2082
+    },
+    {
+      "relative_path": "prediction_commitment_report.md",
+      "sha256": "46042d2c11e5bef1d63d7dfec40cb5cada23367b074d10b1a33d43ad17b19852",
+      "size_bytes": 740
+    },
+    {
+      "relative_path": "prefix_access_receipt.json",
+      "sha256": "604a4c0ede089d51ced4fb11ea6df6b8d31f6dab3351573e00b626f729154cf1",
+      "size_bytes": 655
+    }
+  ],
+  "payload_file_count": 7,
+  "payload_total_size_bytes": 1857411,
+  "relative_path_encoding": "posix",
+  "reservation_id": "9c5c3e23a0a441d28e4efb012613b1af",
+  "run_basename": "a63_tongji_pairwise_prediction_commitment_a1",
+  "run_id": "A63_TONGJI_PAIRWISE_PREDICTION_COMMITMENT_A1_20260827",
+  "schema_version": 1
+}

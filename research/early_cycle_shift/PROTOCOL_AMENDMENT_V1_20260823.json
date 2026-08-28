@@ -1,0 +1,98 @@
+{
+  "schema_version": "lifetwin.early_cycle_protocol_amendment.v0.1",
+  "amendment_id": "EARLY_CYCLE_RESULT_FREE_AMENDMENT_V1_20260823",
+  "generated_at_utc": "2026-08-23T02:20:00.000Z",
+  "status": "frozen_before_any_real_development_release_or_scientific_result",
+  "supersedes_candidate_eligibility_only": "EXPERIMENT_DESIGN_LOCK_V0.json",
+  "unchanged_design_objects": [
+    "research question and H1-H3 decision rules",
+    "p50 and p100 landmarks",
+    "family-level LODO splits",
+    "absolute natural-log L80 primary error",
+    "campaign-macro aggregation",
+    "risk-coverage AURC and 80 percent acceptance target",
+    "90 percent source-calibrated intervals",
+    "all frozen random seeds",
+    "minimum 25 observed-event gate",
+    "right-censoring without L80 extrapolation",
+    "Tongji process-sealed holdout role and custody"
+  ],
+  "verified_upstream": {
+    "repository": "https://github.com/Ruifeng-Tan/BatteryLife",
+    "commit": "3b17bb53202e10711deae0448c91f84144bb3dd9",
+    "code_license": "MIT",
+    "cycle_patching_implementation": "models/CPTransformer.py",
+    "cycle_patching_run_configuration": "train_eval_scripts/CPTransformer.sh",
+    "requirements_file": "requirements.txt",
+    "upstream_torch_pin": "2.4.1",
+    "upstream_input_contract": "cycle_curve_data[B,early_cycle,fixed_len,num_var] with current_voltage_capacity curve variables",
+    "upstream_default_primary_landmark": 100,
+    "upstream_resampled_charge_discharge_length": 300
+  },
+  "local_pre_result_observations": {
+    "real_development_release_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_performed": false,
+    "sealed_holdout_input_opened": false,
+    "sealed_holdout_truth_opened": false,
+    "scientific_outcome_metrics_seen": false,
+    "current_project_environment_has_torch": false,
+    "matr_release_has_intra_cycle_current_voltage_curves": false,
+    "isu_release_has_intra_cycle_current_voltage_curves": false,
+    "frozen_release_can_losslessly_construct_official_cptransformer_input": false
+  },
+  "decision": {
+    "primary_executable_model_grid_v1": [
+      "source_observed_median",
+      "ridge_early_features",
+      "elastic_net_early_features",
+      "random_forest_early_features",
+      "hist_gradient_boosting_early_features",
+      "gaussian_process_early_features",
+      "lognormal_aft_early_features"
+    ],
+    "lstm_soh_sequence": {
+      "v1_primary_grid_eligible": false,
+      "status": "deferred_secondary_replication_slot",
+      "reason": "no pinned and installed PyTorch execution environment exists before the V1 freeze"
+    },
+    "tcn_soh_sequence": {
+      "v1_primary_grid_eligible": false,
+      "status": "deferred_secondary_replication_slot",
+      "reason": "no pinned and installed PyTorch execution environment exists before the V1 freeze"
+    },
+    "batterylife_cyclepatch_replication": {
+      "v1_primary_grid_eligible": false,
+      "status": "literature_and_future_exact_replication_slot",
+      "reason": "the official curve tensor cannot be reconstructed from the frozen cycle-level capacity and SOH release without a new raw-field contract and qualification pass",
+      "surrogate_or_silent_reimplementation_allowed": false,
+      "upstream_lifetime_labels_allowed_as_project_L80": false,
+      "target_domain_adaptation_allowed": false
+    }
+  },
+  "future_reentry_gate": {
+    "new_protocol_version_required_before_results": true,
+    "required_items": [
+      "pinned and installed PyTorch environment with a clean synthetic smoke test",
+      "exact model code and hyperparameter hashes",
+      "outcome-free current-voltage-capacity prefix schema",
+      "MATR and ISU raw-field qualification and license audit",
+      "source-only normalization and label-isolation proof",
+      "new development release plan and generator hashes",
+      "no use of target labels for adaptation"
+    ],
+    "may_not_be_added_after_viewing_v1_real_results": true
+  },
+  "governance": {
+    "thresholds_relaxed": false,
+    "datasets_reassigned": false,
+    "holdout_role_changed": false,
+    "failed_or_blocked_slots_erased": false,
+    "team_member_mutual_review_required": false,
+    "training_authorized_by_amendment": false,
+    "holdout_open_authorized_by_amendment": false,
+    "scoring_authorized_by_amendment": false
+  },
+  "amendment_content_sha256": "1d25f858fee8a65d7b429fa2501c44fe0d97db3b7a800ddcfc7dca756ac8be67"
+}

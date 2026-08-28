@@ -1,0 +1,27 @@
+{
+  "schema_version": "lifetwin.train_authorization.v0.1",
+  "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+  "status": "authorized",
+  "issued_at_utc": "2026-08-23T06:40:22.018Z",
+  "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "development_release_plan_sha256": "c9ef4f5e66c6a48285045ba23be77a05b41363116a423f8318b99f21232a8ed6",
+  "authorized_campaign_ids": [
+    "MATR_SEVERSON_FASTCHARGE_2019",
+    "ISU_ILCC_2024"
+  ],
+  "authorized_source_family_ids": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING"
+  ],
+  "development_release_generator_sha256_by_campaign": {
+    "MATR_SEVERSON_FASTCHARGE_2019": "a3314002b8522bca72cd74af14f92d9f3c236d705b7be39b4473a2cc7fb3caab",
+    "ISU_ILCC_2024": "14791213639dc832727bd9d863e57a1ef6c3bcefb348c0a04c85066ec407d540"
+  },
+  "development_label_release_authorized": true,
+  "model_training_authorized": true,
+  "formal_lodo_authorized": true,
+  "holdout_input_open_authorized": false,
+  "holdout_truth_release_authorized": false,
+  "holdout_scoring_authorized": false,
+  "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e"
+}

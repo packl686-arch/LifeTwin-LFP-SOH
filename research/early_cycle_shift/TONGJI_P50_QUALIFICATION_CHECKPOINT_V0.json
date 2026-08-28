@@ -1,0 +1,53 @@
+{
+  "schema_version": "lifetwin.tongji_landmark_checkpoint.v0.1",
+  "generated_at_utc": "2026-08-22T22:57:09.495Z",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "landmark_pass": {
+    "landmark_cycle": 50,
+    "physical_cells_total": 130,
+    "prefix_complete_count": 118,
+    "prefix_incomplete_count": 12,
+    "at_risk_count": 100,
+    "not_at_risk_count": 18,
+    "observed_l80_count": 85,
+    "right_censored_count": 15,
+    "outcome_missing_count": 0,
+    "other_excluded_after_prefix_count": 0,
+    "exclusion_reason_counts": {
+      "missing_valid_capacity_in_required_raw_cycle_1_to_p": 12,
+      "observed_l80_at_or_before_landmark": 18
+    },
+    "individual_identities_exported": false,
+    "individual_outcomes_exported": false,
+    "individual_prefix_package_written": false,
+    "stream_audit": {
+      "member_count": 130,
+      "member_count_by_archive": {
+        "Dataset_1_NCA_battery.zip": 66,
+        "Dataset_2_NCM_battery.zip": 55,
+        "Dataset_3_NCM_NCA_battery.zip": 9
+      },
+      "uncompressed_member_bytes_by_archive": {
+        "Dataset_1_NCA_battery.zip": 1923069298,
+        "Dataset_2_NCM_battery.zip": 2405394399,
+        "Dataset_3_NCM_NCA_battery.zip": 1280816591
+      },
+      "total_uncompressed_member_bytes": 5609280288,
+      "members_drained_to_eof": 130,
+      "all_members_drained_to_eof": true,
+      "total_raw_data_rows": 56075702,
+      "total_blank_rows": 0,
+      "total_wrong_width_rows": 0,
+      "total_invalid_cycle_number_rows": 0,
+      "total_nonpositive_cycle_number_rows": 0,
+      "total_invalid_capacity_rows": 37932982,
+      "total_observed_positive_cycle_gaps": 1,
+      "only_cycle_number_and_discharge_capacity_parsed_as_numeric": true
+    }
+  },
+  "observed_identity_set_retained_in_memory_only": true,
+  "individual_identities_or_outcomes_exported": false,
+  "training_authorized": false,
+  "checkpoint_content_sha256": "30740cb90be49c03bf603eccaa937fb94ae7481009c2e6d6473c31d751261e32"
+}

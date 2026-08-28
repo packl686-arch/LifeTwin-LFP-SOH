@@ -1,0 +1,147 @@
+{
+  "schema_version": "lifetwin.post_result_decision_stability.v1",
+  "analysis_role": "post_result_supplementary_descriptive_not_confirmatory",
+  "input_path": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/truth_free/robustness_predictions.csv",
+  "input_bytes": 28148961,
+  "input_sha256": "D403DD1B9EE0FDCC99068E2DD5FFC98EF8486819103A6CD48BDFFEEDF2183C01",
+  "input_row_count": 152000,
+  "baseline_scenario": "baseline_unperturbed",
+  "nonbaseline_scenarios": [
+    "combined_noise_0p005_missing_0p10",
+    "missing_internal_cycles_0p05",
+    "missing_internal_cycles_0p10",
+    "missing_internal_cycles_0p20",
+    "noise_sigma_soh_0p0025",
+    "noise_sigma_soh_0p005",
+    "noise_sigma_soh_0p01"
+  ],
+  "baseline_unit_count": 100,
+  "comparison_unit_count": 700,
+  "summary_row_count": 28,
+  "risk_rank_estimable_unit_count": 0,
+  "risk_rank_not_estimable_unit_count": 700,
+  "worst_by_prefix_scenario": [
+    {
+      "prefix_p": 50,
+      "scenario_id": "combined_noise_0p005_missing_0p10",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 50,
+      "scenario_id": "missing_internal_cycles_0p05",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 50,
+      "scenario_id": "missing_internal_cycles_0p10",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 50,
+      "scenario_id": "missing_internal_cycles_0p20",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 50,
+      "scenario_id": "noise_sigma_soh_0p0025",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 50,
+      "scenario_id": "noise_sigma_soh_0p005",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 50,
+      "scenario_id": "noise_sigma_soh_0p01",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 100,
+      "scenario_id": "combined_noise_0p005_missing_0p10",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 100,
+      "scenario_id": "missing_internal_cycles_0p05",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 100,
+      "scenario_id": "missing_internal_cycles_0p10",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 100,
+      "scenario_id": "missing_internal_cycles_0p20",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 100,
+      "scenario_id": "noise_sigma_soh_0p0025",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 100,
+      "scenario_id": "noise_sigma_soh_0p005",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    },
+    {
+      "prefix_p": 100,
+      "scenario_id": "noise_sigma_soh_0p01",
+      "worst_jaccard_family": "MATR_A123_FASTCHARGE",
+      "worst_min_accepted_set_jaccard": 1.0,
+      "worst_flip_family": "MATR_A123_FASTCHARGE",
+      "worst_max_decision_flip_rate": 0.0
+    }
+  ],
+  "assertions": {
+    "tongji_input_read": false,
+    "target_outcomes_read": false,
+    "models_retrained": false,
+    "thresholds_reselected": false,
+    "all_perturbed_prefixes_valid": true,
+    "physical_cell_sets_matched": true,
+    "constant_risk_correlations_imputed": false,
+    "original_week13_outputs_overwritten": false
+  }
+}

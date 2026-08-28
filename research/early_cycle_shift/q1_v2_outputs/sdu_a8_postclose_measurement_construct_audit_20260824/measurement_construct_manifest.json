@@ -1,0 +1,26 @@
+{
+  "A8_endpoint_rows_sha256": "2b65b7263e05dda58848f0cf6c94175e76a869aad476eba07a9e7fdd31452b25",
+  "A8_result_modified_or_overwritten": false,
+  "computation_status": "completed",
+  "files": {
+    "measurement_construct_audit.json": {
+      "sha256": "c968ace0771d1cbcbb02270eefce1382a01fe45a6ea576f173fe0f30ef3bd284",
+      "size_bytes": 56859
+    },
+    "measurement_construct_audit_report.md": {
+      "sha256": "d0b8d224a3ebc4989da50d2b9f94b524576e5fcc1f5436fde274b2a2d6947517",
+      "size_bytes": 554
+    },
+    "protocol_measurement_construct_flow.csv": {
+      "sha256": "10e5616fc10ad99f772666699a4b22348031e5f3acbfa7507c982de953d27070",
+      "size_bytes": 2089
+    }
+  },
+  "holdout_scoring_authorized": false,
+  "individual_rows_exported": false,
+  "rule_bundle_sha256": "090e077e5cd84b0241f89c65037d3dfe10f2294efacc2bfb2f671189d80d4802",
+  "run_id": "SDU_A8_POSTCLOSE_MEASUREMENT_CONSTRUCT_AUDIT_20260824",
+  "scientific_gate_status": "descriptive_measurement_comparability_audit_only",
+  "source_family_count_increment": 0,
+  "training_authorized": false
+}

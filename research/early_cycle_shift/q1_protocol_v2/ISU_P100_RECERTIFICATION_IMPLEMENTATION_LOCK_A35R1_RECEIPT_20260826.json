@@ -1,0 +1,15 @@
+{
+  "classification": "engineering_traceability_only_not_scientific_evidence",
+  "content_time_basis": "2026-08-26T00:52:00.000000+08:00",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "holdout_scoring_authorized": false,
+  "implementation_bundle_sha256": "f35c4aa2a1064129dd5834e436412e472920f4f4a6af15358535eec82f827ad1",
+  "raw_ISU_bytes_read": false,
+  "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": "lifetwin.isu_a35r1.source_lock_receipt.v0.1",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "source_implementation_lock_path": "research/early_cycle_shift/q1_protocol_v2/ISU_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260826.json",
+  "source_implementation_lock_sha256": "626e89490114f4658616deb20d70e5df4697cf5176f4af811eb0ab04abd48ac6",
+  "status": "source_specific_lock_ready_for_apply",
+  "training_authorized": false
+}

@@ -1,0 +1,480 @@
+{
+  "schema_version": "lifetwin.early_cycle_experiment_design.v0.1",
+  "lock_id": "EARLY_CYCLE_SELECTIVE_LODO_DESIGN_V0_20260823",
+  "generated_at_utc": "2026-08-23T00:53:53.956Z",
+  "status": "design_frozen_implementation_incomplete_training_no_go",
+  "upstream_artifacts": {
+    "development_release_plan_file_sha256": "c9ef4f5e66c6a48285045ba23be77a05b41363116a423f8318b99f21232a8ed6",
+    "multi_chemistry_route_file_sha256": "f2e1885f2a341a2f6a950182da7688baf2a77927f2bdd19ab1fd6e58d7f0a9e5",
+    "source_family_role_lock_v1_file_sha256": "abfbbc2dab9c166f7ce3d7b99cbaee1a4f32a5ccbe7de96a25d15a1aebae2310",
+    "interim_data_gate_a4_file_sha256": "e02057692444a98ccf7cb117e390874a39b9a46cc1283e175fe1e86e5ebabae5",
+    "study_protocol_v1_draft_file_sha256_at_design_lock": "4080c2c81963803758f1ea9927cccf901b7d4d6de27409094c59815c4c3b60a3"
+  },
+  "study_settings": {
+    "primary_setting": "LODO-zero-label",
+    "development_evidence_role": "method_selection_and_exploratory_two_family_lodo",
+    "process_sealed_setting": "process-sealed-retrospective-holdout",
+    "process_sealed_family": "TONGJI_MULTI_CHEM_AGING",
+    "process_sealed_target_labels_used_during_development": false,
+    "process_sealed_input_open_at_design_lock": false,
+    "few_shot_setting": "separate_future_protocol_only",
+    "chemistry_scope": "explicit_multi_chemistry_not_lfp_specific",
+    "independent_human_review_required": false
+  },
+  "landmarks_and_cohorts": {
+    "primary_landmarks": [
+      50,
+      100
+    ],
+    "sensitivity_landmarks": [
+      20
+    ],
+    "p20_status": "blocked_requires_new_prefrozen_release_plan",
+    "primary_point_evaluation_population": "observed_L80_after_landmark_complete_cases",
+    "right_censored_policy": "retain_for_AFT_and_censoring_sensitivity_never_extrapolate",
+    "p50_p100_primary_comparison": "common_observed_event_physical_cell_cohort",
+    "prefix_specific_full_cohorts": "supplement_only",
+    "minimum_gate_id": "MAIN_LODO_MIN25_V0_20260822"
+  },
+  "feature_contract": {
+    "shared_sequence_input": "SOH_cycles_1_through_p_only",
+    "shared_engineered_features": [
+      "soh_cycle_1",
+      "soh_cycle_10",
+      "soh_cycle_p",
+      "delta_soh_cycle_1_to_p",
+      "least_squares_slope_cycles_1_to_p",
+      "least_squares_slope_last_10_cycles",
+      "mean_first_difference",
+      "variance_first_difference_ddof_0",
+      "natural_log_variance_delta_soh_cycle_10_to_p_with_floor_1e-12",
+      "minimum_soh_1_to_p",
+      "maximum_soh_1_to_p",
+      "mean_soh_1_to_p",
+      "standard_deviation_soh_1_to_p_ddof_0"
+    ],
+    "target_transform": "natural_log_L80",
+    "feature_scaler_fit_scope": "source_training_cells_only",
+    "categorical_domain_fields": [
+      "chemistry_domain",
+      "campaign_id",
+      "protocol_id_if_available"
+    ],
+    "categorical_domain_fields_in_primary_point_predictor": false,
+    "categorical_domain_fields_allowed_for_domain_support_score": true,
+    "post_prefix_fields_allowed": false,
+    "full_trajectory_fitted_features_allowed": false
+  },
+  "model_candidate_grid": [
+    {
+      "model_id": "source_observed_median",
+      "model_family": "constant_baseline",
+      "input": "no_features",
+      "fit_population": "source_observed_events_only",
+      "hyperparameters": {},
+      "implementation_status": "pending_early_cycle_runner",
+      "primary_grid_eligible": true
+    },
+    {
+      "model_id": "ridge_early_features",
+      "model_family": "linear_regularized",
+      "input": "shared_engineered_features",
+      "fit_population": "source_observed_events_only",
+      "hyperparameters": {
+        "alpha": [
+          0.001,
+          0.01,
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ]
+      },
+      "implementation_status": "pending_early_cycle_runner",
+      "primary_grid_eligible": true
+    },
+    {
+      "model_id": "elastic_net_early_features",
+      "model_family": "linear_sparse_regularized",
+      "input": "shared_engineered_features",
+      "fit_population": "source_observed_events_only",
+      "hyperparameters": {
+        "alpha": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "l1_ratio": [
+          0.1,
+          0.5,
+          0.9
+        ],
+        "max_iter": 20000
+      },
+      "implementation_status": "pending_early_cycle_runner",
+      "primary_grid_eligible": true
+    },
+    {
+      "model_id": "random_forest_early_features",
+      "model_family": "bagged_tree",
+      "input": "shared_engineered_features",
+      "fit_population": "source_observed_events_only",
+      "hyperparameters": {
+        "n_estimators": 500,
+        "max_depth": [
+          null,
+          6,
+          12
+        ],
+        "min_samples_leaf": [
+          1,
+          3,
+          5
+        ],
+        "max_features": [
+          "sqrt",
+          0.5
+        ]
+      },
+      "implementation_status": "pending_early_cycle_runner",
+      "primary_grid_eligible": true
+    },
+    {
+      "model_id": "hist_gradient_boosting_early_features",
+      "model_family": "boosted_tree_sklearn",
+      "input": "shared_engineered_features",
+      "fit_population": "source_observed_events_only",
+      "hyperparameters": {
+        "learning_rate": [
+          0.03,
+          0.1
+        ],
+        "max_leaf_nodes": [
+          7,
+          15,
+          31
+        ],
+        "l2_regularization": [
+          0.0,
+          1.0
+        ],
+        "max_iter": 500,
+        "early_stopping": false
+      },
+      "implementation_status": "pending_early_cycle_runner",
+      "primary_grid_eligible": true
+    },
+    {
+      "model_id": "gaussian_process_early_features",
+      "model_family": "probabilistic_kernel",
+      "input": "shared_engineered_features",
+      "fit_population": "source_observed_events_only",
+      "hyperparameters": {
+        "kernel": [
+          "constant_times_rbf_plus_white",
+          "constant_times_matern_nu_1p5_plus_white"
+        ],
+        "alpha": [
+          0.000001,
+          0.0001,
+          0.01
+        ],
+        "normalize_y": true,
+        "n_restarts_optimizer": 2
+      },
+      "implementation_status": "pending_early_cycle_runner",
+      "primary_grid_eligible": true
+    },
+    {
+      "model_id": "lognormal_aft_early_features",
+      "model_family": "parametric_survival",
+      "input": "shared_engineered_features",
+      "fit_population": "source_observed_and_right_censored",
+      "hyperparameters": {
+        "l2_penalty": [
+          0.0,
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "implementation_status": "existing_model_requires_new_landmark_runner",
+      "primary_grid_eligible": true
+    },
+    {
+      "model_id": "lstm_soh_sequence",
+      "model_family": "deep_sequence",
+      "input": "SOH_cycles_1_through_p_only",
+      "fit_population": "source_observed_events_only",
+      "hyperparameters": {
+        "hidden_size": 32,
+        "num_layers": 1,
+        "dropout": 0.0,
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 32,
+        "maximum_epochs": 200,
+        "source_only_early_stopping_patience": 20
+      },
+      "implementation_status": "blocked_missing_pinned_torch_and_code",
+      "primary_grid_eligible": false
+    },
+    {
+      "model_id": "tcn_soh_sequence",
+      "model_family": "deep_sequence",
+      "input": "SOH_cycles_1_through_p_only",
+      "fit_population": "source_observed_events_only",
+      "hyperparameters": {
+        "channels": [
+          16,
+          16
+        ],
+        "kernel_size": 3,
+        "dropout": 0.1,
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 32,
+        "maximum_epochs": 200,
+        "source_only_early_stopping_patience": 20
+      },
+      "implementation_status": "blocked_missing_pinned_torch_and_code",
+      "primary_grid_eligible": false
+    },
+    {
+      "model_id": "batterylife_cyclepatch_replication",
+      "model_family": "recent_strong_model_replication",
+      "input": "official_CyclePatch_adapter_over_outcome_free_prefix",
+      "fit_population": "source_observed_events_only",
+      "hyperparameters": {
+        "upstream_repository": "Ruifeng-Tan/BatteryLife",
+        "upstream_commit": "3b17bb53202e10711deae0448c91f84144bb3dd9",
+        "upstream_code_license": "MIT",
+        "target_domain_adaptation_allowed": false,
+        "project_rederived_L80_required": true
+      },
+      "implementation_status": "blocked_pending_exact_executable_config_and_adapter",
+      "primary_grid_eligible": false
+    }
+  ],
+  "split_and_selection": {
+    "development_family_lodo_folds": [
+      {
+        "fold_id": "DEV_LODO_MATR_FAMILY",
+        "source_train_family": "UCONN_ISU_ILCC_AGING",
+        "target_test_family": "MATR_A123_FASTCHARGE"
+      },
+      {
+        "fold_id": "DEV_LODO_ISU_FAMILY",
+        "source_train_family": "MATR_A123_FASTCHARGE",
+        "target_test_family": "UCONN_ISU_ILCC_AGING"
+      }
+    ],
+    "target_labels_used_for_model_or_threshold_selection": false,
+    "inner_source_cv": "GroupKFold_k_min_5_number_of_source_condition_groups_else_seeded_5fold_physical_cells",
+    "inner_cv_model_loss": "mean_absolute_natural_log_L80_error_on_source_observed_events",
+    "hyperparameter_tie_break": "lower_model_complexity_then_lexicographic_parameter_json",
+    "sealed_holdout_final_model_selection": "lowest_development_campaign_macro_primary_risk_then_worst_campaign_risk_then_predeclared_model_order",
+    "predeclared_model_order": [
+      "source_observed_median",
+      "ridge_early_features",
+      "elastic_net_early_features",
+      "random_forest_early_features",
+      "hist_gradient_boosting_early_features",
+      "gaussian_process_early_features",
+      "lognormal_aft_early_features",
+      "lstm_soh_sequence",
+      "tcn_soh_sequence",
+      "batterylife_cyclepatch_replication"
+    ],
+    "sealed_holdout_role_in_selection": "never",
+    "normalization_scope": "source_training_fold_only"
+  },
+  "metrics": {
+    "primary_point_risk": "absolute_natural_log_L80_error",
+    "secondary_point_metrics": [
+      "MAE_cycles",
+      "MAPE_percent",
+      "RMSE_log_L80"
+    ],
+    "aggregation": "campaign_macro_equal_weight",
+    "also_report": [
+      "each_campaign",
+      "cell_pooled_descriptive",
+      "worst_campaign"
+    ],
+    "primary_evaluation_population": "observed_L80_after_landmark_complete_cases",
+    "bootstrap_unit": "physical_cell_within_campaign",
+    "bootstrap_resamples": 2000,
+    "bootstrap_interval": "percentile_95_percent",
+    "H1_association": "Spearman_rho_between_risk_score_and_absolute_log_error",
+    "H1_risk_groups": "within_campaign_quartiles_with_ties_reported",
+    "selective_metrics": [
+      "risk_coverage_curve",
+      "AURC",
+      "risk_at_80_percent_requested_selective_coverage",
+      "worst_campaign_AURC",
+      "worst_campaign_80_percent_risk"
+    ]
+  },
+  "selective_prediction": {
+    "method_ids": [
+      "no_rejection",
+      "random_rejection",
+      "uncertainty_only",
+      "domain_only",
+      "ambiguity_only",
+      "joint_ambiguity_domain_uncertainty"
+    ],
+    "primary_actions": [
+      "accept",
+      "abstain"
+    ],
+    "fallback_secondary_analysis": "source_observed_median_with_rates_and_error_reported_separately_from_primary_RC",
+    "risk_score_direction": "higher_score_is_riskier_and_abstained_first",
+    "threshold_scenarios": [
+      "source_threshold_from_source_cross_fitted_scores_only",
+      "target_unlabeled_batch_ranking_reported_as_transductive"
+    ],
+    "target_selective_coverage": 0.8,
+    "target_accept_count_rule": "max(1,floor(0.8*n))",
+    "aurc_rule": "mean_prefix_risk_for_k_1_through_n",
+    "tie_break_rule": "sha256_of_prefrozen_seed_and_unique_sample_identity",
+    "random_rejection_permutations": 1000,
+    "ambiguity_score": {
+      "label_scale": "natural_log_L80",
+      "neighbor_k_grid": [
+        5,
+        10,
+        20
+      ],
+      "dispersion_grid": [
+        "median_absolute_deviation",
+        "interquartile_range"
+      ],
+      "training_score_rule": "source_only_cross_fitted_without_self_neighbor",
+      "insufficient_support_action": "not_identifiable_defer_to_domain_score"
+    },
+    "domain_score": {
+      "representation": "source_standardized_shared_engineered_features",
+      "neighbor_k_grid": [
+        5,
+        10,
+        20
+      ],
+      "score": "median_Euclidean_distance_to_source_neighbors",
+      "target_statistics_fit_allowed": false
+    },
+    "uncertainty_score": {
+      "primary": "source_cross_fitted_absolute_residual_model_or_native_predictive_log_scale",
+      "ensemble_members_if_used": 25,
+      "target_labels_fit_allowed": false
+    },
+    "joint_score": {
+      "formula": "alpha*ambiguity_percentile+beta*domain_percentile+gamma*uncertainty_percentile",
+      "component_scaling": "source_cross_fitted_empirical_percentile",
+      "weight_grid": "nonnegative_simplex_step_0.25_sum_exactly_1",
+      "selection_objective": "development_campaign_macro_AURC_then_worst_campaign_80_percent_risk",
+      "weight_tie_break": "smallest_squared_distance_to_equal_weights_then_lexicographic_alpha_beta_gamma"
+    }
+  },
+  "intervals": {
+    "primary_nominal_coverage": 0.9,
+    "methods": [
+      "source_split_conformal_absolute_log_residual",
+      "native_GPR_or_AFT_interval_when_available"
+    ],
+    "source_calibration_fraction": 0.2,
+    "source_calibration_physical_isolation": true,
+    "target_labels_used_in_zero_label_calibration": false,
+    "zero_label_formal_coverage_claim_allowed": false,
+    "reported_metrics": [
+      "empirical_interval_coverage",
+      "absolute_interval_coverage_error",
+      "mean_log_interval_width",
+      "median_log_interval_width",
+      "per_campaign_coverage_and_width"
+    ],
+    "few_shot_formal_claim": "requires_separate_exchangeability_and_split_audit"
+  },
+  "random_seeds": {
+    "model_repetition_seeds": [
+      2026082311,
+      2026082312,
+      2026082313,
+      2026082314,
+      2026082315
+    ],
+    "inner_split_seeds": [
+      2026082321,
+      2026082322,
+      2026082323,
+      2026082324,
+      2026082325
+    ],
+    "interval_split_seeds": [
+      2026082331,
+      2026082332,
+      2026082333,
+      2026082334,
+      2026082335
+    ],
+    "bootstrap_seed": 2026082371,
+    "random_rejection_seed": 2026082381,
+    "tie_break_seed": 2026082391,
+    "seed_changes_after_results_allowed": false
+  },
+  "hypothesis_decisions": {
+    "H1_status_at_lock": "not_tested",
+    "H1_support_rule": "for_at_least_one_primary_landmark_both_development_target_folds_have_positive_median_seed_Spearman_and_campaign_macro_95pct_bootstrap_lower_bound_above_zero_and_ambiguity_addition_reduces_macro_AURC",
+    "H1_failure_action": "remove_forecastability_as_core_contribution_do_not_redefine_score_after_results",
+    "H2_status_at_lock": "not_tested",
+    "H2_development_role": "select_joint_configuration_only_not_confirmatory_claim",
+    "H2_process_sealed_support_rule": "joint_score_beats_each_single_nonrandom_score_on_both_AURC_and_80pct_risk_or_has_paired_bootstrap_upper_bound_below_zero_for_one_metric_without_worsening_the_other",
+    "H2_failure_action": "report_negative_result_and_do_not_change_weights_thresholds_or_holdout",
+    "H3_status": "blocked_no_role_locked_target",
+    "H3_execution_rule": "requires_new_prefrozen_target_role_calibration_grid_and_physical_calibration_test_split_never_Tongji"
+  },
+  "stop_conditions": [
+    "development release plan or generator hash mismatch",
+    "TRAIN_AUTHORIZATION absent invalid or not exact",
+    "development release counts differ from frozen qualification counts",
+    "family or physical cell crosses a fold",
+    "target labels influence feature scaling model hyperparameters score weights or thresholds",
+    "any prefix feature contains a post-landmark or outcome field",
+    "fewer than 25 observed target events at either primary landmark",
+    "censoring mechanism makes complete-case interpretation untenable",
+    "required model implementation or dependency remains unpinned",
+    "metric code environment or protocol hash changes after authorization",
+    "process-sealed input truth or scoring opens before its independent gate"
+  ],
+  "implementation_status": {
+    "selective_evaluation_file_sha256": "2296e6a49da2197fe7fd95fcdcebae69484b09755e9cbfd1798c9643efc66ded",
+    "selective_evaluation_test_file_sha256": "e14da7b3b2d0aa84d7e56765ad548f05448af53194e06031c3e93f0a01a66910",
+    "selective_evaluation_tests_passed": 10,
+    "missing_required_model_implementations": [
+      "shared_early_feature_extractor",
+      "family_lodo_experiment_runner",
+      "source_only_model_grid_runner",
+      "ambiguity_domain_uncertainty_score_runner",
+      "source_split_interval_calibrator",
+      "LSTM_and_TCN_with_pinned_torch",
+      "BatteryLife_CyclePatch_exact_replication_adapter"
+    ],
+    "current_pyproject_file_sha256": "4a092631591cd90ca4341ccea39810d618284cde88f65b52ecce50dac0dee28b",
+    "current_uv_lock_file_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "final_training_environment_locked": false,
+    "protocol_freeze_record_issued": false
+  },
+  "authorization": {
+    "development_label_release_authorized": false,
+    "model_training_authorized": false,
+    "formal_lodo_authorized": false,
+    "process_sealed_input_open_authorized": false,
+    "process_sealed_truth_release_authorized": false,
+    "process_sealed_scoring_authorized": false
+  },
+  "lock_content_sha256": "30d8a967c01bdf68c39ea4163bee4d92d45bdd02242471c096909d06fc139752"
+}

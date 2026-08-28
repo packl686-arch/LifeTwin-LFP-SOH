@@ -1,0 +1,24 @@
+{
+  "erratum_id": "A50R1_RESULT_ERRATUM_20260826",
+  "run_id": "STANFORD_NUMERIC_OPTIONAL_MISSINGNESS_V2_1_A50R1_A1",
+  "original_result_remains_immutable": true,
+  "observed_execution_facts": {
+    "restricted_builtin_pickle_deserialization_executed": true,
+    "arbitrary_global_or_class_reconstruction_executed": false,
+    "anonymized_individual_prefix_rows_exported": true,
+    "anonymized_individual_endpoint_rows_exported": true,
+    "raw_cell_ids_or_member_paths_exported": false,
+    "holdout_or_Tongji_access": false
+  },
+  "scientific_interpretation_correction": {
+    "original_181_at_risk_181_events_is_strict_complete_record_sensitivity": true,
+    "capacity_only_primary_route_established": false,
+    "current_source_gate_increment": 0,
+    "current_comparable_increment": 0,
+    "current_model_ready_increment": 0,
+    "holdout_increment": 0,
+    "reason": "A50R1 made current/voltage/charge/time validity and time QC prerequisites for retaining a capacity observation; this was not the capacity-only rule required for the primary correction."
+  },
+  "superseded_by": "A50R2_STANFORD_CAPACITY_ONLY_OBSERVATION_RULE",
+  "tests_or_hashes_equal_scientific_support": false
+}

@@ -1,0 +1,38 @@
+{
+  "bound_evidence": {
+    "a13_member_structure_audit": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/farasis_raw_member_structure_v2_1_a13_a1/farasis_member_structure_audit.json",
+      "sha256": "2271cdd35a2c21e0ad4d4436aae16ade3fbc1cb703477ff0098e4a2532ff4091"
+    },
+    "current_global_state": {
+      "path": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.json",
+      "sha256": "3016a7b52680c6f46c368739f8810be3d21dfad93339a3f923aea66e979d994b"
+    },
+    "raw_custody_complete": {
+      "path": "D:/LFPData/_lifetwin_custody/FARASIS_RAW_ACQUISITION_V2_1_A12_A1/COMPLETE.json",
+      "sha256": "efda28a9f929c6f33b45c10d8ca048629fa206c8257e96af6d3ccdaca1261c9f"
+    },
+    "source_selection": {
+      "path": "research/early_cycle_shift/reproducibility/D_LFPDATA_SOURCE_SELECTION_FARASIS_V0_20260826.json",
+      "sha256": "1791289a02998ff7ef395c2f133e87db509caa15a2d560d71f239920b8a27082"
+    }
+  },
+  "candidate_protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A37_FARASIS_INTERVAL_QUALIFICATION_CANDIDATE_20260826.json",
+  "candidate_protocol_sha256": "882e5dc476bc967628788afacd5d69cc67bfa508a073c07944146b334be0958b",
+  "effective_at": "2026-08-26T02:01:21.489382+08:00",
+  "effective_overlay_id": "LIFETWIN_Q1_V2_1_A37_FARASIS_SOURCE_OVERLAY_20260826",
+  "numeric_access_boundary": {
+    "holdout_scoring_authorized": false,
+    "overlay_activation_read_no_numeric_rows": true,
+    "prediction_commitment_authorized": false,
+    "raw_archive_member_payloads_read_by_activation": false,
+    "support_or_model_count_increment": 0,
+    "training_authorized": false
+  },
+  "parent_global_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "parent_global_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "schema_version": "lifetwin.q1_protocol_v2_1.a37_farasis_source_overlay_effective_manifest.v0.1",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "source_role": "development_only_source_specific_overlay_cannot_be_holdout",
+  "status": "effective_source_specific_development_overlay_no_training_no_model_ready_increment"
+}

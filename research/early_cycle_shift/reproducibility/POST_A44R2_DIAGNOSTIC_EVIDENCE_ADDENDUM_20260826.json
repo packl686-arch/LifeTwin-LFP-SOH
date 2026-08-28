@@ -1,0 +1,21 @@
+{
+  "schema_version": "lifetwin.post_a44r2.diagnostic_evidence_addendum.v1",
+  "status": "supplementary_non_current_evidence_summary",
+  "current_state_unchanged": true,
+  "scientific_evidence_increment": 0,
+  "current_counts": {"current_analysis_eligible_comparable_development_families": 0, "corrected_endpoint_model_ready_development_families": 0, "interval_internal_holdout_families": 0},
+  "a47r2": {
+    "role": "post_result_source_within_family_exploratory_only",
+    "sources": {
+      "MATR_A123_FASTCHARGE": {"lognormal_model_nll": 4.3578627483, "intercept_nll": 4.9124357438, "delta_nll": -0.5545729955},
+      "UCONN_ISU_ILCC_AGING": {"lognormal_model_nll": 2.2840167083, "intercept_nll": 3.0763857376, "delta_nll": -0.7923690293},
+      "MICHIGAN_BATTERY_LAB_NMC": {"lognormal_model_nll": 5.6259501867, "intercept_nll": 5.5284493256, "delta_nll": 0.0975008612}
+    },
+    "cross_source_ranking_allowed": false,
+    "holdout_accessed": false
+  },
+  "a48r1_calce": {"usable_files": 36, "temporary_lock_files_ignored": 3, "physical_file_keys": 2, "payload_values_opened": false, "source_increment": 0},
+  "a49_observation_process": {"MATR_interval_width_median": 1, "ISU_interval_width_median": 118, "ISU_interval_width_q90": 357, "ISU_delayed_entry_n": 181, "Michigan_interval_width_median": 1, "planned_schedule_established": false, "CAR_supported": false, "common_schedule_sensitivity_executed": false},
+  "a47r4": {"status": "candidate_preexecution", "execution_authorized": false, "inputs_opened": false, "engineering_tests_passed": 7, "scientific_increment": 0},
+  "d_lfpdata": {"usage_boundary_path": "research/early_cycle_shift/reproducibility/D_LFPDATA_USAGE_BOUNDARY_20260826.md", "model_numeric_use": false, "holdout_use": false}
+}

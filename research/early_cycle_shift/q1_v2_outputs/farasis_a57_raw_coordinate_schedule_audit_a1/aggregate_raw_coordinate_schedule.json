@@ -1,0 +1,32 @@
+{
+  "Tongji_accessed": false,
+  "coordinate_decision": "EFC_time_or_observation_route_only",
+  "current_scientific_increments": {
+    "analysis_eligible_comparable_family": 0,
+    "interval_holdout_family": 0,
+    "model_ready_family": 0,
+    "support_family": 0
+  },
+  "lifetime_or_imported_labels_accessed": false,
+  "measurement_comparability_established": false,
+  "numeric_capacity_values_exported": false,
+  "official_cycle_field_absent_cells": 123,
+  "official_cycle_field_present_cells": 0,
+  "physical_cycle_mapping_established": false,
+  "planned_vs_realized_RPT_schedule_established": false,
+  "raw_curve_rows_exported": false,
+  "rpt_raw_order_reversal_cells": 1,
+  "schema_variant_count": 4,
+  "schema_variant_member_counts": {
+    "0": 13,
+    "1": 30,
+    "2": 37,
+    "3": 43
+  },
+  "schema_version": "lifetwin.farasis.a57.raw_coordinate_schedule.aggregate.v1",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "step_raw_order_reversal_cells": 123,
+  "total_parquet_members": 123,
+  "training_authorized": false,
+  "unique_anonymous_cells": 123
+}

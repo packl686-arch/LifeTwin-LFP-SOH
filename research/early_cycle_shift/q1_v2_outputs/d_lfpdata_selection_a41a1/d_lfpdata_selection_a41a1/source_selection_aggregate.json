@@ -1,0 +1,59 @@
+{
+  "analysis_eligible_comparable_family_increment": 0,
+  "calce_a123_disposition": "existing_CALCE_A123_SOC_task_incompatible_not_selected",
+  "candidate_role": "prior_exposed_development_only_candidate",
+  "deduplication": {
+    "all_nasa_ames_campaigns_one_source_family": true,
+    "ordinary_ageing_duplicate_b0025_b0028_one_physical_record": true,
+    "random_walk_mat_and_rda_mirrors_one_family": true
+  },
+  "endpoint_events_created": false,
+  "farasis_disposition": "physical_cycle_p100_route_excluded_by_A40",
+  "holdout_family_increment": 0,
+  "individual_rows_opened": false,
+  "measurement_comparability_evaluated": false,
+  "metadata_inventory": {
+    "individual_rows_opened": false,
+    "numeric_or_endpoint_values_opened": false,
+    "ordinary_ageing": {
+      "duplicate_identity_ids": [
+        "B0025",
+        "B0026",
+        "B0027",
+        "B0028"
+      ],
+      "file_count": 48,
+      "mat_path_count": 38,
+      "unique_battery_id_count": 34
+    },
+    "payload_opened": false,
+    "random_walk": {
+      "file_count": 77,
+      "filename_identity_count": 28,
+      "mat_count": 28,
+      "rda_mirror_count": 28,
+      "readme_group_count": 7,
+      "readme_groups": [
+        "1. Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post",
+        "2. Battery_Uniform_Distribution_Discharge_Room_Temp_DataSet_2Post",
+        "3. Battery_Uniform_Distribution_Variable_Charge_Room_Temp_DataSet_2Post",
+        "4. RW_Skewed_High_40C_DataSet_2Post",
+        "5. RW_Skewed_High_Room_Temp_DataSet_2Post",
+        "6. RW_Skewed_Low_40C_DataSet_2Post",
+        "7. RW_Skewed_Low_Room_Temp_DataSet_2Post"
+      ]
+    }
+  },
+  "model_ready_family_increment": 0,
+  "next_run_id": "NASA_AMES_RANDOM_WALK_COORDINATE_ENDPOINT_A42_V2_1_A1",
+  "numeric_or_endpoint_values_opened": false,
+  "oxford_disposition": "existing_OXFORD_KOKAM_POUCH_small_cohort_diagnostic_not_selected",
+  "payload_bytes_opened": false,
+  "run_id": "D_LFPDATA_SOURCE_SELECTION_V2_1_A1",
+  "schema_version": "lifetwin.d_lfpdata.source_selection.a41.aggregate.v0.1",
+  "selection_status": "selected_for_new_coordinate_endpoint_protocol",
+  "source_family_id": "NASA_AMES_18650",
+  "support_gate_evaluated": false,
+  "support_or_model_count_increment": 0,
+  "training_authorized": false
+}

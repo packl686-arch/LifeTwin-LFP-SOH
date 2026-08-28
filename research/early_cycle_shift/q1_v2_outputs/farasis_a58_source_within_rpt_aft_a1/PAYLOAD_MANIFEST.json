@@ -1,0 +1,21 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T18:42:26.922154+08:00",
+  "finalized_at_utc": "2026-08-27T10:42:26.922154Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "failure_report.json",
+      "sha256": "d1d505a4b2d0ff6ff997009c856d164909eacf8274268cc8f363a6aaa6b200d3",
+      "size_bytes": 278
+    }
+  ],
+  "payload_file_count": 1,
+  "payload_total_size_bytes": 278,
+  "relative_path_encoding": "posix",
+  "reservation_id": "2520625d10084e3aa04c6518beec189c",
+  "run_basename": "farasis_a58_source_within_rpt_aft_a1",
+  "run_id": "FARASIS_A58_SOURCE_WITHIN_RPT_AFT_A1_20260827",
+  "schema_version": 1
+}

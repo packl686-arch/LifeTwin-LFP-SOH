@@ -1,0 +1,66 @@
+{
+  "candidate_results": [
+    {
+      "candidate_status": "completed_HTML_metadata_parse",
+      "content_type": "text/html",
+      "final_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http_status": 200,
+      "publication_metadata": {
+        "aggregate_181_or_186_statement_excerpt": "",
+        "aggregate_excerpt_word_count": 0,
+        "citation_DOI": null,
+        "citation_author_count": 0,
+        "citation_journal": null,
+        "citation_publication_date": null,
+        "citation_title": null,
+        "explicit_non_outcome_186_to_181_exclusion_explanation": false,
+        "html_title": "Deed - Attribution-NonCommercial 4.0 International - Creative Commons",
+        "individual_cell_names_or_tokens_exported": false,
+        "mentions_181_activities_or_tests": false,
+        "mentions_181_cells": false,
+        "mentions_186_activities_or_tests": false,
+        "mentions_186_cells": false
+      },
+      "redirect_hop_count": 0,
+      "requested_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "response_body_read": true,
+      "response_byte_count": 35485,
+      "response_sha256": "50eabee9ea4a22d0ea1dd160cc19ea64fdeec1144b7f2ab36287c906ded95b03"
+    },
+    {
+      "candidate_status": "HTTP_error_body_not_read",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.sciencedirect.com/science/article/abs/pii/S2542435124003532",
+      "http_status": 403,
+      "redirect_hop_count": 0,
+      "requested_url": "https://www.sciencedirect.com/science/article/abs/pii/S2542435124003532",
+      "response_body_read": false
+    },
+    {
+      "candidate_status": "HTTP_error_body_not_read",
+      "content_type": "text/html",
+      "final_url": "https://www.tri.global/",
+      "http_status": 403,
+      "redirect_hop_count": 0,
+      "requested_url": "https://www.tri.global/",
+      "response_body_read": false
+    }
+  ],
+  "combined_aggregate_181_or_186_excerpt": "",
+  "combined_excerpt_word_count": 0,
+  "development_family_count_increment": 0,
+  "execution_status": "completed",
+  "explicit_non_outcome_186_to_181_explanation_found": false,
+  "first_party_186_to_processed_181_boundary_status": "unresolved_processed_selected_181_cell_cohort",
+  "implementation_lock": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/STANFORD_EXTERNAL_HTML_LINEAGE_IMPLEMENTATION_LOCK_A20_20260824.json",
+    "sha256": "e9968fcf7da4b8cb2ed205fa7ef1a169849407a864a1fd4a87f4822e3b520763"
+  },
+  "links_inside_external_pages_followed": false,
+  "local_Stanford_payload_or_numeric_access": false,
+  "run_id": "STANFORD_EXTERNAL_HTML_LINEAGE_V2_1_A20_A1",
+  "same_host_or_archive_links_followed": false,
+  "selected_candidate_count": 3,
+  "third_party_split_firewall_persists": true,
+  "training_authorized": false
+}

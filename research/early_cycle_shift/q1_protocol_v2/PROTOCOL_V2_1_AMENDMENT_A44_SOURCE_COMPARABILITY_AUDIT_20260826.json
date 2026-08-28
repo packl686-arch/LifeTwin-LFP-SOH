@@ -1,0 +1,27 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a44.source_comparability_audit",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A44_20260826",
+  "status": "post_result_source_comparability_audit_frozen",
+  "purpose": "Compare the already completed MATR, ISU, and Michigan support artifacts before any model authorization.",
+  "input_artifacts": [
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/aggregate_recertification.json",
+    "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/aggregate_recertification.json",
+    "research/early_cycle_shift/q1_v2_outputs/m35r1a1/aggregate_recertification.json"
+  ],
+  "audit_scope": [
+    "measurement_class",
+    "coordinate_class",
+    "planned_inspection_schedule_provenance",
+    "coarsening_at_random_or_noninformative_inspection",
+    "common_schedule_sensitivity",
+    "risk_event_censor_counts",
+    "interval_width_or_gap_diagnostics"
+  ],
+  "scientific_gate": {
+    "analysis_eligible_comparable_family_increment": 0,
+    "model_ready_family_increment": 0,
+    "holdout_family_increment": 0,
+    "training_authorized": false
+  },
+  "interpretation_boundary": "Support-qualified counts are not interchangeable endpoint evidence; no pooled model or LODO result is created by this audit."
+}

@@ -1,0 +1,80 @@
+{
+  "audit_id": "XJTU_RAW_STRUCTURE_AUDIT_PRENUMERIC_20260824",
+  "audit_time": "2026-08-24T00:15:45.278+08:00",
+  "source_family_id": "XJTU_NMC",
+  "role": "process_sealed_internal_holdout_candidate",
+  "archive": {
+    "path": "D:/LFPData/XJTU_Zenodo_10963339_V1/Battery Dataset.zip",
+    "size_bytes": 2438769934,
+    "md5": "a635cef9678e0de21f9d5c1f78a4342c",
+    "sha256": "009deeda5ca935bf7b6230497aa492db12af120b6fc5211a9af05352affe55b1",
+    "member_count": 58,
+    "cell_mat_count": 55,
+    "other_mat_count": 1,
+    "pdf_count": 2,
+    "uncompressed_bytes": 2903003649,
+    "compressed_member_bytes": 2438757414,
+    "member_identity_sha256": "3bd63892e37064c0748ed0cf91c815f2e46c48c8e71c083dbae4a0fa833b20de"
+  },
+  "batch_cell_counts": {
+    "Batch-1": 8,
+    "Batch-2": 15,
+    "Batch-3": 8,
+    "Batch-4": 8,
+    "Batch-5": 8,
+    "Batch-6": 8
+  },
+  "mat_format": "MATLAB_5",
+  "observed_top_level_schema": {
+    "cell_file": [
+      {"name": "data", "class": "struct"},
+      {"name": "summary", "class": "struct"}
+    ],
+    "temperature_file": [
+      {"name": "Temperature_Compensation", "class": "struct"},
+      {"name": "__function_workspace__", "class": "uint8"}
+    ]
+  },
+  "published_documentation": {
+    "chemistry": "NMC523_graphite",
+    "nominal_capacity_Ah": 2.0,
+    "charge_cutoff_V": 4.2,
+    "full_discharge_cutoff_V": 2.5,
+    "sampling_frequency_Hz": 1,
+    "all_batches_one_source_family": true,
+    "batch_1_to_3_full_discharge_each_outer_cycle": true,
+    "batch_4_capacity_test_after_each_outer_cycle": true,
+    "batch_5_capacity_test_after_cycle_20_then_every_11_outer_cycles": true,
+    "batch_6_capacity_test_approximately_every_5_outer_cycles": true,
+    "published_all_cells_below_80_percent_by_experiment_end": true,
+    "published_statement_is_aggregate_prior_exposure": true
+  },
+  "reader_code_contract": {
+    "commit": "e986a74054fb64c0f5134f2cc97f4643cd7699d2",
+    "per_cycle_fields": [
+      "system_time",
+      "relative_time_min",
+      "voltage_V",
+      "current_A",
+      "capacity_Ah",
+      "power_Wh",
+      "temperature_C",
+      "description"
+    ],
+    "source_capacity_channel": "summary field index 1",
+    "forbidden_imported_label": "summary field index 8 cycle_life",
+    "forbidden_helper": "get_degradation_trajectory",
+    "forbidden_operations": ["interpolation", "extrapolation", "smoothing", "monotonic_repair"]
+  },
+  "custody_incident": {
+    "status": "recorded_before_numeric_endpoint_access",
+    "member": "Battery Dataset/Batch-1/2C_battery-1.mat",
+    "exposure": "whosmat emitted individual data-array length 390",
+    "capacity_or_L80_seen": false,
+    "primary_action": "exclude_member_from_qualification_and_scoring_and_never_open_numeric_arrays"
+  },
+  "remaining_unexposed_cell_count": 54,
+  "numeric_endpoint_arrays_opened": false,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

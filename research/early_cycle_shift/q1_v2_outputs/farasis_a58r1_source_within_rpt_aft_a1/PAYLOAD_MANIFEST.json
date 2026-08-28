@@ -1,0 +1,36 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T18:46:15.261872+08:00",
+  "finalized_at_utc": "2026-08-27T10:46:15.261872Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_source_within_rpt_aft.json",
+      "sha256": "dda0b52ed02e581b88d12cc4dcfa430bf501c77168a3ca8640a3e68c44a0a61e",
+      "size_bytes": 18055
+    },
+    {
+      "relative_path": "feature_matrix_records.jsonl",
+      "sha256": "af9f6a245b14d37b5eeeb0c4d629481fd501c8aae55fcbfe4268827c3d30c2da",
+      "size_bytes": 105444
+    },
+    {
+      "relative_path": "paired_oof_rows.jsonl",
+      "sha256": "81500de81f8e77dafae2aa422a06aea0306c55f314a2cc0b6d5f56e6f6105d55",
+      "size_bytes": 30497
+    },
+    {
+      "relative_path": "source_within_rpt_aft_report.md",
+      "sha256": "dbd25acb5f6bc4ac78210b9777b7cf2d42dc8d113c68d7d391c6be796eff2616",
+      "size_bytes": 692
+    }
+  ],
+  "payload_file_count": 4,
+  "payload_total_size_bytes": 154688,
+  "relative_path_encoding": "posix",
+  "reservation_id": "b6ee95ccd79f40c6b2e0a97eb6237b34",
+  "run_basename": "farasis_a58r1_source_within_rpt_aft_a1",
+  "run_id": "FARASIS_A58R1_SOURCE_WITHIN_RPT_AFT_A1_20260827",
+  "schema_version": 1
+}

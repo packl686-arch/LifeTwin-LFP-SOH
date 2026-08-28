@@ -1,0 +1,27 @@
+{
+  "schema_version": "lifetwin.a47r2.implementation_lock_receipt.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R2_20260826",
+  "run_id": "A47R2_INTERVAL_AFT_BASELINE_COMPARISON_20260826",
+  "status": "locked_preexecution_non_current",
+  "protocol_sha256": "d7ba9b84fbdc42e09b4d901937ede8598bdb47a41b1b49843dab4e9ea96a3c0c",
+  "runner_sha256": "4199bfaecfb32755954dc6b1466aab721b1af56a590c6ba05c71d49cb6bbda1e",
+  "test_sha256": "6d9009e19d3529f81c33b227cc69dc4be6cf02ff6380ac464e9abbe8e0c7d12f",
+  "input_binding_sha256": "65154a0110f6353d7738dad8f13d63d19a94e0411cf9d88e79881feb02d782f2",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "environment_anchor": ".venv/pyvenv.cfg",
+    "environment_anchor_sha256": "768ea33323f51d7a07adc601e14350307556e1a6b6637dd2197f387d9e81590c"
+  },
+  "verification": {
+    "command": "PYTHONPATH=src .venv/Scripts/python.exe -m pytest -q tests/test_a47_interval_aft_baseline_comparison.py tests/test_a47r2_interval_aft_lock.py",
+    "exit_code": 0,
+    "tests_passed": 6,
+    "ruff_command": "PYTHONPATH=src .venv/Scripts/python.exe -m ruff check src/lifetwin/experiments/a47r2_interval_aft_lock.py tests/test_a47r2_interval_aft_lock.py",
+    "ruff_exit_code": 0,
+    "scientific_evidence_increment": 0,
+    "execution_started": false
+  },
+  "boundary": "Engineering lock evidence is not endpoint, model, holdout, or Q1 evidence. A44R2 remains current."
+}

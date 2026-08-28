@@ -1,0 +1,12 @@
+{
+  "computation_status": "failed",
+  "exception_message": "Test_Time(s) is not nondecreasing",
+  "exception_type": "SDUIntervalQualificationError",
+  "execution_status": "failed",
+  "historical_A1_retried_or_overwritten": false,
+  "run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A6_A2",
+  "same_run_id_retry_allowed": false,
+  "scientific_gate_status": "not_evaluable_due_execution_failure",
+  "source_rule_bundle_sha256": "4c097645b0bb2e6733419db59a7915cab9636545b3e5bd6764d4496bcdfb2427",
+  "training_authorized": false
+}

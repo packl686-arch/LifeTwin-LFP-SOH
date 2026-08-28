@@ -1,0 +1,140 @@
+{
+  "schema_version": "lifetwin.snl_cycle_index_probe.v0.1",
+  "snapshot_id": "SNL_PREGER_LFP_LOCAL_30PAIRS_60CSV_20260823",
+  "campaign_id": "SNL_PREGER_MULTI_CHEM_2020",
+  "source_family_id": "SNL_COMMERCIAL_18650",
+  "cycle_data_file_count": 30,
+  "start_index_file_counts": [
+    {
+      "start_index": 1,
+      "file_count": 30
+    }
+  ],
+  "row_count_file_counts": [
+    {
+      "row_count": 2958,
+      "file_count": 1
+    },
+    {
+      "row_count": 3037,
+      "file_count": 2
+    },
+    {
+      "row_count": 3051,
+      "file_count": 1
+    },
+    {
+      "row_count": 3155,
+      "file_count": 1
+    },
+    {
+      "row_count": 3341,
+      "file_count": 2
+    },
+    {
+      "row_count": 3543,
+      "file_count": 1
+    },
+    {
+      "row_count": 3546,
+      "file_count": 1
+    },
+    {
+      "row_count": 3549,
+      "file_count": 1
+    },
+    {
+      "row_count": 3554,
+      "file_count": 1
+    },
+    {
+      "row_count": 3555,
+      "file_count": 1
+    },
+    {
+      "row_count": 3597,
+      "file_count": 1
+    },
+    {
+      "row_count": 3753,
+      "file_count": 1
+    },
+    {
+      "row_count": 3760,
+      "file_count": 1
+    },
+    {
+      "row_count": 3797,
+      "file_count": 1
+    },
+    {
+      "row_count": 3855,
+      "file_count": 1
+    },
+    {
+      "row_count": 4049,
+      "file_count": 1
+    },
+    {
+      "row_count": 4062,
+      "file_count": 2
+    },
+    {
+      "row_count": 4550,
+      "file_count": 1
+    },
+    {
+      "row_count": 4569,
+      "file_count": 1
+    },
+    {
+      "row_count": 5949,
+      "file_count": 1
+    },
+    {
+      "row_count": 6596,
+      "file_count": 1
+    },
+    {
+      "row_count": 7378,
+      "file_count": 1
+    },
+    {
+      "row_count": 7446,
+      "file_count": 1
+    },
+    {
+      "row_count": 11620,
+      "file_count": 1
+    },
+    {
+      "row_count": 12627,
+      "file_count": 1
+    },
+    {
+      "row_count": 18166,
+      "file_count": 1
+    },
+    {
+      "row_count": 19175,
+      "file_count": 1
+    }
+  ],
+  "strictly_increasing_file_count": 16,
+  "consecutive_file_count": 0,
+  "gap_file_count": 30,
+  "duplicate_index_file_count": 14,
+  "nonincreasing_or_reset_file_count": 14,
+  "total_missing_indices_inside_observed_spans": 1072,
+  "maximum_forward_index_step": 955,
+  "assertions": {
+    "snapshot_verified_before_probe": true,
+    "only_cycle_index_column_parsed": true,
+    "capacity_or_voltage_column_parse_count": 0,
+    "timeseries_numeric_file_parse_count": 0,
+    "individual_l80_or_followup_materialized": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "probe_content_sha256": "d111a462e4fb2a443f2651d4d7f65acde953fad73c0c9c2bb9e6f180281635ab"
+}

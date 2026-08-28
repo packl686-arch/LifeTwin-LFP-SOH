@@ -1,0 +1,14 @@
+{
+  "available_unseen_existing_holdouts": [],
+  "current_roadmap_id": "D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V5_20260828",
+  "current_roadmap_json": "research/early_cycle_shift/reproducibility/D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V5_20260828.json",
+  "current_roadmap_markdown": "research/early_cycle_shift/reproducibility/D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V5_20260828.md",
+  "fact_correction_increment": 1,
+  "governing_state": "A72R2_ROUTE_CORRECTION1_RECONCILED_20260828",
+  "json_sha256": "8c4b4b980e728b3b2b35f84c551dd0ddf706b6c915c969df64b6853e819edfe8",
+  "markdown_sha256": "a98863e44bf6b99bf2abe8826a47fb51c699a499b71ddd36693b94a3533a1f16",
+  "schema_version": "lifetwin.d_lfpdata.numeric_access_roadmap.current_pointer.v1",
+  "scientific_evidence_increment_by_pointer": 0,
+  "tongji_role": "consumed_failed_holdout",
+  "tongji_truth_accessed": true
+}

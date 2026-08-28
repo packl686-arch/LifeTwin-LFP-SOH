@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T17:49:14.475463+08:00",
+  "finalized_at_utc": "2026-08-27T09:49:14.475463Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "ff453f5f8e8f4e5ba82c8d65d3b87490",
+  "reservation_sha256": "b17a4a8a5610e7ac3a332ae948c584010a8212c13968824f7ca9841edcdad972",
+  "run_basename": "farasis_a56r4_long_rpt_observation_qualification_a1",
+  "run_id": "FARASIS_A56R4_LONG_RPT_OBSERVATION_QUALIFICATION_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "FAILED"
+}

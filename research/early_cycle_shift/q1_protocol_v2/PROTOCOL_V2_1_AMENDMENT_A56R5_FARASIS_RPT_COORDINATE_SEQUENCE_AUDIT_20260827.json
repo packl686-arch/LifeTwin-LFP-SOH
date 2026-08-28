@@ -1,0 +1,31 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a56r5_farasis_rpt_coordinate_sequence_audit.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A56R5_FARASIS_RPT_COORDINATE_SEQUENCE_AUDIT_20260827",
+  "status": "frozen_post_A56R4_coordinate_order_failure_pre_A56R5_coordinate_string_access",
+  "created_date": "2026-08-27",
+  "standing_user_authorization": "continue_the_full_research_workflow_autonomously",
+  "execution_decision": "authorized_for_one_outcome_free_coordinate_string_sequence_audit",
+  "bound_archive": {
+    "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+    "size_bytes": 1728551,
+    "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+    "expected_workbooks": 123
+  },
+  "access_contract": {
+    "header_string_cells_first_20_rows": true,
+    "coordinate_column_string_cells_after_header": true,
+    "numeric_capacity_or_other_numeric_cells": false,
+    "output": "aggregate_sequence_pattern_duplicate_reversal_and_gap_counts_only",
+    "raw_identity_member_path_or_capacity_export": false,
+    "number_relationship_raw_Parquet_or_Tongji": false
+  },
+  "run_contract": {
+    "run_id": "FARASIS_A56R5_RPT_COORDINATE_SEQUENCE_AUDIT_A1_20260827",
+    "run_basename": "farasis_a56r5_rpt_coordinate_sequence_audit_a1",
+    "RUN_STARTED_before_first_coordinate_string_access": true,
+    "same_run_id_retry": false,
+    "terminal_marker_last": true
+  },
+  "claim_boundary": "Outcome-free coordinate-string audit only. No capacity, endpoint, support, training, validation, or Q1 efficacy inference.",
+  "scientific_evidence_increment": 0
+}

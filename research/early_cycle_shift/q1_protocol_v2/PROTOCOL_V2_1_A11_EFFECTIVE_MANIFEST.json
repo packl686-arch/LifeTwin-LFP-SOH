@@ -1,0 +1,20 @@
+{
+  "A10_failed_run_preserved": true,
+  "A11_implementation_lock_required_before_execution": true,
+  "chain": [
+    {
+      "sha256": "317d8d55bf0b1be3383f0af69e4e3b84a11b9c89bc49df3166705c73aefb6f90",
+      "stage": "A10_effective_parent"
+    },
+    {
+      "sha256": "14ebbe0d2dff082a563c79b6be7d985b1c86617fd46e7163ae1b10f728fd6450",
+      "stage": "A11_ZIP64_post_failure_forward_correction"
+    }
+  ],
+  "effective_protocol_chain_sha256": "af8cbe0de26200651fd2a448ae586572fe7f739acae76be172594e5f37b91c20",
+  "holdout_scoring_authorized": false,
+  "member_listing_authorized": false,
+  "numeric_access_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A11_20260824",
+  "training_authorized": false
+}

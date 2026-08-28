@@ -1,0 +1,53 @@
+{
+  "corrected_endpoint_model_ready_development_families": 0,
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "endpoint_status": "A35R1_matr_a1_reference_inconsistent_matr_a2_pending",
+  "historical_interval_analysis_eligible_comparable_development_families": 3,
+  "holdout_numeric_access_authorized": false,
+  "holdout_scoring_authorized": false,
+  "interval_internal_holdout_families": 0,
+  "measurement_comparability_equals_model_performance": false,
+  "prediction_commitment_authorized": false,
+  "schema_version": "lifetwin.endpoint_recertification_status.v2.1.a35r1.matr_a1_reference_inconsistent_matr_a2_pending",
+  "scientific_evidence_increased_by_pointer_update": false,
+  "source_endpoint_recertification_execution_authorized": true,
+  "source_gate_pointer": "SOURCE_GATE_CURRENT_POINTER.json",
+  "source_status": {
+    "MATR_A123_FASTCHARGE": {
+      "a2_forward_correction_pending": true,
+      "analysis_eligible_comparable_family_increment": 0,
+      "computation_status": "completed_engineering_terminal",
+      "corrected_model_ready_family_increment": 0,
+      "measurement_comparability_status": "blocked_reference_rule_inconsistency",
+      "primary_at_risk": 134,
+      "primary_interval_events": 43,
+      "primary_right_censored": 91,
+      "scientific_support_gate_status": "not_usable_reference_rule_inconsistent"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "analysis_eligible_comparable_family_increment": 0,
+      "common_schedule_sensitivity_executed": false,
+      "computation_status": "completed",
+      "corrected_model_ready_family_increment": 0,
+      "measurement_comparability_status": "blocked_pending_schedule_and_construct_sensitivity",
+      "planned_schedule_provenance": "not_established_by_candidate_adapter",
+      "primary_at_risk": 40,
+      "primary_interval_events": 40,
+      "primary_right_censored": 0,
+      "scientific_support_gate_status": "passed_support_gate"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "a2_forward_repair_pending": true,
+      "analysis_eligible_comparable_family_increment": 0,
+      "computation_status": "failed_execution_before_payload_access",
+      "corrected_model_ready_family_increment": 0,
+      "measurement_comparability_status": "not_evaluated",
+      "scientific_support_gate_status": "not_evaluable_execution_failure"
+    }
+  },
+  "status_time": "2026-08-26T01:01:23.658868+08:00",
+  "support_pass_equals_measurement_comparability": false,
+  "support_qualified_development_families": 5,
+  "training_authorized": false
+}

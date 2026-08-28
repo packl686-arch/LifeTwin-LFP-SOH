@@ -1,0 +1,61 @@
+{
+  "details": {
+    "computation_status": "completed_coordinate_strings_only",
+    "numeric_capacity_values_read": false,
+    "scientific_evidence_increment": 0
+  },
+  "event": "COMPLETE",
+  "finalized_at_local": "2026-08-27T17:51:43.485392+08:00",
+  "finalized_at_utc": "2026-08-27T09:51:43.485392Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 1,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "ee099f822fd878a60cf787dbf6b097ce960fc3c87f2a94eaf19b3a89b9331ee5",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r5_rpt_coordinate_sequence_audit_a1.reservation",
+    "reservation_id": "9cb75fc370834dc4a022872521c540cb",
+    "run_started": {
+      "argv": [
+        "scripts/audit_farasis_rpt_coordinate_a56r5.py",
+        "--workspace-root",
+        ".",
+        "--output-root",
+        "research/early_cycle_shift/q1_v2_outputs",
+        "--stdout-path",
+        "research/early_cycle_shift/reproducibility/FARASIS_A56R5_A1_STDOUT_20260827.log",
+        "--stderr-path",
+        "research/early_cycle_shift/reproducibility/FARASIS_A56R5_A1_STDERR_20260827.log"
+      ],
+      "command": "scripts/audit_farasis_rpt_coordinate_a56r5.py --workspace-root . --output-root research/early_cycle_shift/q1_v2_outputs --stdout-path research/early_cycle_shift/reproducibility/FARASIS_A56R5_A1_STDOUT_20260827.log --stderr-path research/early_cycle_shift/reproducibility/FARASIS_A56R5_A1_STDERR_20260827.log",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r5_rpt_coordinate_sequence_audit_a1",
+      "implementation_sha256": "e584298c3eba76ae54cf7f83556b9061a1e31be0a447bd8c3f471acde7e0a702",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r5_rpt_coordinate_sequence_audit_a1.inprogress-9cb75fc370834dc4a022872521c540cb",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 62040,
+      "protocol_sha256": "d40858a60cdf7e41591835bc87af20875722c2860f9076ba1537ae3de0ed1078",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r5_rpt_coordinate_sequence_audit_a1.reservation",
+      "reservation_id": "9cb75fc370834dc4a022872521c540cb",
+      "run_basename": "farasis_a56r5_rpt_coordinate_sequence_audit_a1",
+      "run_id": "FARASIS_A56R5_RPT_COORDINATE_SEQUENCE_AUDIT_A1_20260827",
+      "schema_version": 1,
+      "started_at_local": "2026-08-27T17:51:43.356805+08:00",
+      "started_at_utc": "2026-08-27T09:51:43.356805Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\reproducibility\\FARASIS_A56R5_A1_STDERR_20260827.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\reproducibility\\FARASIS_A56R5_A1_STDOUT_20260827.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r5_rpt_coordinate_sequence_audit_a1.reservation\\RUN_STARTED.json",
+    "sha256": "d75de5aef2a909f52c10a578cde6d0e833d3b2c01022c5030ab4f134f7badae6"
+  },
+  "reservation_id": "9cb75fc370834dc4a022872521c540cb",
+  "reservation_integrity_verified": true,
+  "run_basename": "farasis_a56r5_rpt_coordinate_sequence_audit_a1",
+  "run_id": "FARASIS_A56R5_RPT_COORDINATE_SEQUENCE_AUDIT_A1_20260827",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

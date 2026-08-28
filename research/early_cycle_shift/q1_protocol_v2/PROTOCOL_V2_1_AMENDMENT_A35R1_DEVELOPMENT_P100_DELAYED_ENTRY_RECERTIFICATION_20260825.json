@@ -1,0 +1,204 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a35r1.final_forward_amendment.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "protocol_frozen_at": "2026-08-25T01:51:00+08:00",
+  "classification": "forward_post_A34_failed_development_only_p100_risk_set_and_delayed_entry_recertification",
+  "status": "frozen_pending_reviewed_receipt_not_yet_effective",
+  "parent_and_A34_terminal_boundary": {
+    "parent_protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824",
+    "parent_effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+    "A34_terminal_marker_path": "research/early_cycle_shift/q1_v2_outputs/stanford_positional_prefix_suffix_firewall_interval_support_v2_1_a34_a1/FAILED.json",
+    "A34_terminal_marker_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8",
+    "A34_payload_manifest_sha256": "4c8c59cec43f230ad2e88820633af7a23fd029b87777b384925a7a60132f3aa7",
+    "A34_closeout_transaction_path": "research/early_cycle_shift/q1_v2_outputs/A34_TERMINAL_CLOSEOUT_TRANSACTION_FAILED_20260824.json",
+    "A34_closeout_transaction_sha256": "e6fb76392f9ee5f7bbb4e22174f80a4524c3849c2faeb7bdaf72a62f481f4b13",
+    "A34_committed_current_transaction_pointer_path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATE_TRANSACTION_POINTER.json",
+    "A34_committed_current_transaction_pointer_sha256": "48a995808c8e1e7f6dba55914361f0dfc86d317ed5b3208f915983d4312b288c",
+    "A34_computation_status": "failed",
+    "A34_scientific_gate_status": "not_evaluated",
+    "A34_support_comparable_model_ready_holdout_increment": [0, 0, 0, 0],
+    "A34_partial_rows_or_failed_payload_may_be_reused_by_A35R1": false,
+    "Stanford_or_A34_data_is_in_A35R1_execution_scope": false
+  },
+  "candidate_ancestry_and_supersession": {
+    "A35_candidate_json_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.json",
+    "A35_candidate_json_sha256": "49c89f6247ebe8629c5ec715578652817ba6d806e40ef0aae87c78bf2278304e",
+    "A35_candidate_md_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.md",
+    "A35_candidate_md_sha256": "680863f70e91c5347784642f3a4b8193cf6625ef07e393bc001e524e91d48893",
+    "A35R1_candidate_erratum_json_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.json",
+    "A35R1_candidate_erratum_json_sha256": "65255442122ab8e68a69f662b44df971e8ab536e34c9d837207ca0537c07d649",
+    "A35R1_candidate_erratum_md_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.md",
+    "A35R1_candidate_erratum_md_sha256": "495f01af7e0f7bdc63b3c8ce3543e54328a76187f78a3db507d8980be4cd9371",
+    "A35_original_candidate_status": "permanently_superseded_before_effective",
+    "A35_original_candidate_may_receive_a_receipt_or_be_made_effective": false,
+    "A35R1_candidate_was_created_before_A34_result_and_remains_preserved": true,
+    "final_A35R1_amendment_frozen_after_A34_failed_result_was_known": true,
+    "A34_failure_changed_source_order_variants_support_thresholds_or_endpoint_rules": false,
+    "pre_effective_freeze_invalidated": {
+      "status": "invalidated_before_receipt_and_before_effective",
+      "prior_claimed_freeze_time": "2026-08-25T01:26:30+08:00",
+      "reconstructed_prior_json_sha256": "882670a559ab97643c46124326484d15bd41792bd9586f3c6f3a06a566a3621e",
+      "reconstructed_prior_md_sha256": "0c9625ce8c69a3b1229b60d8168c6c52558d511eb577d5f062037d0521b3c521",
+      "invalidating_method_file_mtime_observed": "2026-08-25T01:27:05+08:00",
+      "reason": "four_delayed_entry_method_modules_and_three_tests_changed_after_the_initial_pre_effective_freeze",
+      "prior_receipt_effective_manifest_or_pointer_created": false,
+      "prior_freeze_may_be_cited_as_effective_or_current": false,
+      "superseded_by_review_revision_at": "2026-08-25T01:29:30+08:00"
+    },
+    "pre_effective_review_revision": {
+      "status": "revised_before_receipt_and_before_effective",
+      "prior_claimed_freeze_time": "2026-08-25T01:29:30+08:00",
+      "prior_json_sha256": "5d98543e675377b4c3090754c76ccca856d5a37ad3a7d0658918f47da56ac462",
+      "prior_md_sha256": "ef176bd16140b3ae968d857003dad42b9f43307d01f151b550be188d5f1f6b26",
+      "reason": "independent_pre_effective_review_required_full_payload_fail_closed_validation_and_journaled_transaction_rollback",
+      "prior_receipt_effective_manifest_or_pointer_created": false,
+      "prior_revision_may_be_cited_as_effective_or_current": false,
+      "current_stable_freeze_time": "2026-08-25T01:51:00+08:00"
+    }
+  },
+  "bound_planning_evidence": {
+    "input_plan_json_path": "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.json",
+    "input_plan_json_sha256": "d4381171e1aac88ebb59b3edf454b2d619523f98c223ee6563a6be91c01e2a0c",
+    "input_plan_md_path": "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.md",
+    "input_plan_md_sha256": "844c5779aae3a808d14591092cdb1e8d1f5f3da3c598e2caad7ca537d30fae7b",
+    "measurement_plan_json_path": "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.json",
+    "measurement_plan_json_sha256": "075d64dd2ffd5710fbd6d8f567d01a12269ff7b7fe89de3dd0813d47f2bcdcda",
+    "measurement_plan_md_path": "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.md",
+    "measurement_plan_md_sha256": "f008627e1468650235e7a014e9d6fdbf3f02ee1a524e1011df46996c1b0b3343",
+    "planning_evidence_is_not_model_performance_or_source_qualification": true
+  },
+  "bound_method_engineering_receipt": {
+    "current_pointer_path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_CURRENT_POINTER.json",
+    "current_pointer_sha256": "31a95d7609fcf640d4a27630f9a037090c3ef62e23cd59c3059af4c600c8deed",
+    "replacement_receipt_path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_V2_20260824.json",
+    "replacement_receipt_sha256": "9aeba4991da264030f0d95868ddeb707b41f90181bce53f36969ed5c06424b2a",
+    "trust_anchor_path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_TRUST_ANCHOR_V2_20260824.json",
+    "trust_anchor_sha256": "b7b132e8b3948164ab5cc549701bf41176db7eb46cd08d3663639d972815ebf1",
+    "receipt_classification": "engineering_traceability_only_not_scientific_evidence",
+    "receipt_does_not_authorize_source_execution_training_or_scoring": true
+  },
+  "locked_method_modules": {
+    "src/lifetwin/data/multi_source_left_truncation.py": "6d7d79ffadcd0c9c32ef052bf4f4b332cc69156e169ad479d06ab1d63b6e8ecf",
+    "src/lifetwin/evaluation/interval_time_origin.py": "17d21a1196b3c7e4eef5372e27268e3e5bc7121688e0bda5b5b32bd593f042b8",
+    "src/lifetwin/evaluation/interval_survival_scoring.py": "9a1bcbd672300e5c11ffdef48cd7237ae111bd87402809a8b320cd312b3c3e87",
+    "src/lifetwin/models/survival_baselines_v2.py": "480789350e63ad860a98a82498b65d2e599c49ece655f59215a2ddcee24640ec",
+    "src/lifetwin/models/interval_discrete_time.py": "49929216da127c59c2a99625930b03235169ada85097a679479f06c248f48cba"
+  },
+  "locked_method_tests": {
+    "tests/test_multi_source_left_truncation.py": "c31d0690dc2e6d2cfa474e392b1333402e0b88df026567469718db932b008c3c",
+    "tests/test_interval_time_origin.py": "97c709ee0cd2a4e39373b274b69ef5247d865c795b5bd874df80cc5ee54e007c",
+    "tests/test_interval_survival_scoring.py": "b922731fa1cbbd69bfa31c7f1eec15329b57a067b183dd9665cb0af5c499f0d0",
+    "tests/test_survival_baselines_v2_a4.py": "cb9b7e312ea9c8e4547bcf4e27bea0335c2772c3aecdd9af97a0fa0f47d37de9",
+    "tests/test_interval_discrete_time.py": "06b186286794b8a7e744975dfa78e89b48a42caa7e2e3afd7f30ec5a7009403f"
+  },
+  "statistical_estimand_contract": {
+    "primary_landmark": 100,
+    "primary_time_basis": "remaining_observation_coordinate_from_p100",
+    "landmark_risk_set_correction": "exclude_variant_crossing_before_or_at_p100",
+    "landmark_risk_set_correction_is_not_delayed_entry": true,
+    "exact_p100_entry_mode": "exact_p100_entry_with_entry_remaining_zero",
+    "sparse_two_sided_entry_mode": "right_confirmation_anchor_is_row_specific_delayed_entry",
+    "required_entry_fields": [
+      "entry_mode",
+      "entry_absolute_coordinate",
+      "entry_remaining_coordinate",
+      "left_risk_confirmation_anchor_coordinate",
+      "right_risk_confirmation_anchor_coordinate"
+    ],
+    "interval_event_probability": "(S(L)-S(R))/S(E)",
+    "right_censor_probability": "S(C)/S(E)",
+    "ordering": "0<=E<=L<R_for_event_or_0<=E<=C_for_right_censor",
+    "post_p100_entry_or_inspection_information_may_be_used_as_prediction_feature": false,
+    "unconditional_sparse_likelihood_for_delayed_entry": false
+  },
+  "inspection_process_contract": {
+    "primary_assumption": "coarsening_at_random_conditional_on_frozen_source_and_prelandmark_covariates",
+    "assumption_is_empirically_proven": false,
+    "planned_vs_realized_schedule_audit_required": true,
+    "missing_visit_and_early_termination_reason_audit_required": true,
+    "prior_capacity_or_condition_association_audit_required": true,
+    "frozen_sensitivities": [
+      "common_sparse_schedule",
+      "synthetic_entry_and_schedule_shift",
+      "leave_one_measurement_class"
+    ],
+    "failure_or_direction_change_action": "block_general_cross_source_claim_and_report_measurement_schedule_specific_result"
+  },
+  "fixed_development_execution_contract": {
+    "source_family_order": [
+      "MICHIGAN_BATTERY_LAB_NMC",
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "run_ids": {
+      "MICHIGAN_BATTERY_LAB_NMC": "MICHIGAN_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+      "MATR_A123_FASTCHARGE": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+      "UCONN_ISU_ILCC_AGING": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1"
+    },
+    "standard_variants": [
+      "primary_80",
+      "persistence_80",
+      "threshold_79",
+      "threshold_81"
+    ],
+    "ITT_physical_cell_counts": {
+      "MICHIGAN_BATTERY_LAB_NMC": 40,
+      "MATR_A123_FASTCHARGE": 135,
+      "UCONN_ISU_ILCC_AGING": 251
+    },
+    "attempt_each_source_once_in_fixed_order": true,
+    "continue_after_scientific_failure_if_execution_is_safe": true,
+    "same_run_id_retry_resume_or_overwrite": false,
+    "earlier_results_may_change_later_rules_thresholds_variants_or_gates": false,
+    "all_sources_are_previously_opened_development_sources": true,
+    "holdout_sources": [],
+    "Tongji_RWTH_Stanford_A34_or_A34_partial_rows_in_scope": false
+  },
+  "endpoint_and_flow_contract": {
+    "one_row_per_ITT_cell_per_variant": true,
+    "anonymous_cell_key_only": true,
+    "plain_identity_export": false,
+    "anonymous_key_derivation": "HMAC_SHA256_key_equals_SHA256_domain_effective_chain_run_id_source_family_and_frozen_input_hashes",
+    "new_random_salt_requirement_inherited_from_A35": false,
+    "anonymous_key_is_reproducible_pseudonym_not_privacy_anonymization": true,
+    "mutually_exclusive_terminal_reasons_and_nonincreasing_stage_denominators_required": true,
+    "terminal_conservation": "total_ITT_equals_sum_unique_terminal_reasons",
+    "risk_conservation": "at_risk_equals_interval_event_plus_right_censored",
+    "entry_fields_complete_for_every_at_risk_row": true,
+    "entry_fields_null_for_non_scoreable_rows": true,
+    "payload_manifest_and_terminal_marker_last_required": true,
+    "run_reservation_before_payload_access_required": true
+  },
+  "current_counts_and_authorization": {
+    "support_qualified_development_families": 4,
+    "historical_interval_analysis_eligible_comparable_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "source_count_increment_from_protocol_activation": 0,
+    "training_authorized": false,
+    "prediction_commitment_authorized": false,
+    "holdout_numeric_access_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness_reached": false
+  },
+  "activation_and_transaction_contract": {
+    "receipt_effective_manifest_and_implementation_lock_required": true,
+    "default_builder_mode": "dry_run_no_write",
+    "apply_requires_exact_reviewed_digest_from_main_agent": true,
+    "dry_run_and_apply_payload_bytes_must_be_identical": true,
+    "wall_clock_time_may_enter_deterministic_payloads": false,
+    "protocol_frozen_at_is_the_only_embedded_time_basis": true,
+    "protocol_research_execution_and_endpoint_current_updates_are_one_coordinated_transaction": true,
+    "source_gate_pointer_content_changes": false,
+    "current_counts_change_on_activation": false,
+    "commit_pointer_written_last": true,
+    "activation_is_training_or_scoring_authorization": false,
+    "no_source_or_holdout_data_may_be_read_by_validator_or_builder": true
+    ,
+    "windows_true_multi_file_atomic_transaction_available": false,
+    "exclusive_activation_lock_required": true,
+    "persistent_preimage_journal_written_before_current_updates": true,
+    "failure_injection_requires_verified_old_state_rollback": true,
+    "rollback_failure_retains_lock_and_journal_for_manual_review": true
+  }
+}

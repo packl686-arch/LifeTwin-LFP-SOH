@@ -1,0 +1,126 @@
+{
+  "rule_id": "SDU_PRIMARY_INTERVAL_QUALIFICATION_V2_1_A4_20260824",
+  "freeze_time": "2026-08-24T00:04:00+08:00",
+  "source_family_id": "SDU_MULTI_STAGE_NMC",
+  "role": "development_only",
+  "effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "interval_score_lock_bundle_sha256": "d55e490c90948c9e14abdde3ea27ff7857a3d82b208a0c06c77fa5c06c4faa55",
+  "timing": {
+    "archive_bytes_hash_verified": true,
+    "central_directory_seen": true,
+    "one_nonnumeric_header_seen": true,
+    "numeric_data_row_seen": false,
+    "individual_capacity_or_L80_seen": false
+  },
+  "archive_contract": {
+    "size_bytes": 2694002794,
+    "md5": "15d94a62d47dd9036899889b3f36992d",
+    "sha256": "1424a2e3ce551ad79a44679e827f99ef13fa5fdb5f6eec4c4b65d5d0caa56c20",
+    "member_count": 86,
+    "member_identity_sha256": "0e678620b3166691cf917833b9eb0c9be458a8d2d1bf7df69df81f39a0a8cfcd",
+    "member_names": "integer_1_to_88_excluding_61_and_62_dot_csv",
+    "one_member_per_physical_cell": true,
+    "all_members_one_source_family": true,
+    "all_86_members_must_parse_without_structural_repair": true,
+    "second_life_phase_in_primary": false
+  },
+  "header_contract": [
+    "Unnamed: 0",
+    "Test_Time(s)",
+    "Step_Time(s)",
+    "Cycle_Index",
+    "Step_Index",
+    "Current(A)",
+    "Voltage(V)",
+    "Charge_Capacity(Ah)",
+    "Discharge_Capacity(Ah)",
+    "Charge_Energy(Wh)",
+    "Discharge_Energy(Wh)",
+    "Internal_Resistance(Ohm)",
+    "Aux_Temperature_1(C)",
+    "Battery_ID",
+    "Protocol_ID"
+  ],
+  "numeric_fields_allowed": [
+    "Test_Time(s)",
+    "Cycle_Index",
+    "Current(A)",
+    "Discharge_Capacity(Ah)",
+    "Battery_ID",
+    "Protocol_ID"
+  ],
+  "raw_order_contract": {
+    "sort_rows": false,
+    "renumber_cycles": false,
+    "interpolate_missing_cycles": false,
+    "repair_or_replace_cycles": false,
+    "test_time_required_nondecreasing": true,
+    "raw_cycle_index_required_positive_integral_nondecreasing": true,
+    "raw_cycle_gaps_allowed_and_preserved": true,
+    "raw_cycle_must_form_one_contiguous_row_block": true
+  },
+  "capacity_observation": {
+    "per_cycle_value": "maximum_finite_source_Discharge_Capacity_Ah_in_raw_cycle",
+    "missing_capacity_rows": "ignored_only_for_capacity_max_not_imputed",
+    "minimum_finite_capacity_rows_per_cycle": 1,
+    "minimum_negative_current_rows_per_cycle": 1,
+    "capacity_allowed_open_closed_Ah": [0.0, 3.6],
+    "current_integration": "qc_sensitivity_only_not_primary_capacity",
+    "hardcoded_cell_or_cycle_deletions": false
+  },
+  "measurement_class_rule": {
+    "diagnostic_mean_negative_current_target_A": -0.48,
+    "diagnostic_absolute_tolerance_A": 0.03,
+    "primary_rows": "cycles_outside_diagnostic_current_band",
+    "primary_measurement_class": "routine_discharge_capacity",
+    "diagnostic_cycles": "retain_for_secondary_measurement_class_audit_never_replace",
+    "coordinate_class": "raw_routine_cycle_index"
+  },
+  "endpoint": {
+    "landmark": 100,
+    "reference_capacity": "median_of_primary_routine_cycle_capacities_at_raw_cycles_1_to_10",
+    "minimum_reference_observations": 5,
+    "threshold_fraction": 0.8,
+    "at_risk": "exact_raw_cycle_100_primary_routine_capacity_strictly_above_threshold",
+    "minimum_primary_routine_observations_after_landmark": 1,
+    "event_interval_left": "last_primary_routine_observation_above_threshold_before_first_at_or_below_threshold_after_landmark",
+    "event_interval_right": "first_primary_routine_observation_at_or_below_threshold_after_landmark",
+    "right_censor_left": "last_primary_routine_observation_above_threshold_when_no_event_observed",
+    "right_censor_right": null,
+    "post_event_recovery": "flag_and_count_do_not_delete_or_move_first_interval",
+    "interpolation": false,
+    "extrapolation": false,
+    "imported_life_label": false
+  },
+  "scientific_gate": {
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "both_required": true,
+    "threshold_lowering_allowed": false,
+    "legacy_first_recorded_gate_is_current_gate": false
+  },
+  "outputs": {
+    "internal_cell_endpoint_rows": "restricted_not_public_release",
+    "aggregate_required": [
+      "execution_status",
+      "scientific_gate_status",
+      "physical_cell_count",
+      "p100_at_risk_count",
+      "p100_interval_event_count",
+      "p100_right_censor_count",
+      "interval_width_median",
+      "interval_width_q90",
+      "interval_width_max",
+      "routine_inspection_gap_median",
+      "routine_inspection_gap_q90",
+      "routine_inspection_gap_max",
+      "post_event_recovery_cell_count"
+    ],
+    "ambiguous_top_level_passed_forbidden": true
+  },
+  "implementation_sha256": {
+    "src/lifetwin/data/sdu_interval_qualification_v2.py": "68ad71507049f6a147675a6f3d9497d973e0a3d945391ece2859a97cbea7b193",
+    "tests/test_sdu_interval_qualification_v2.py": "446a9ee0c005adc5ac6f97854d2abeaa86f021ad79fe94fa9d5e31855ecdb91e"
+  },
+  "failure_action": "retain_outputs_mark_noncounting_advance_to_next_frozen_source_without_rule_change"
+}

@@ -1,0 +1,11 @@
+{
+  "candidate_protocol_sha256": "882e5dc476bc967628788afacd5d69cc67bfa508a073c07944146b334be0958b",
+  "implementation_bundle_sha256": "68db96a98e94e3d8f4f42290313d43cc2e14bf7a3ef5f3a3fff4eb986895d60b",
+  "overlay_manifest_sha256": "b2028adbcd3de6119630a6cece98fad8d6eab0dfa031be1d3658eb4ba059ed90",
+  "raw_numeric_rows_seen_before_run": false,
+  "run_id": "FARASIS_A37_STRUCTURE_AUDIT_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a37.structure_audit_lock_receipt.v0.1",
+  "source_implementation_lock_sha256": "cb9d46a49cc19c454559bcdd58869d4720e3eae2707c8f3d741ce51993c0a659",
+  "status": "source_specific_lock_ready",
+  "training_authorized": false
+}

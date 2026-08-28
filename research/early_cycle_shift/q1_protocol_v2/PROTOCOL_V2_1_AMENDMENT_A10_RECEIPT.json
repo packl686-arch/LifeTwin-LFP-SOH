@@ -1,0 +1,21 @@
+{
+  "amendment_a10_bundle_sha256": "3cb65f0a6e0626a49cfc2bf0f763db4673b7a939c36ae95b02dc72d023d732fc",
+  "assertions": {
+    "A9_historical_sequence_error_preserved_and_corrected_forward": true,
+    "RWTH_holdout_role_irreversible": true,
+    "fourth_development_family_required_before_RWTH_qualification": true,
+    "holdout_scoring_authorized": false,
+    "member_names_or_payloads_authorized": false,
+    "model_lock_required_before_RWTH_qualification_aggregate": true,
+    "post_acquisition_pre_container_timing_disclosed": true,
+    "training_authorized": false
+  },
+  "decision": "RWTH_byte_and_container_integrity_may_run_without_member_names_all_endpoint_model_and_scoring_actions_no_go",
+  "effective_protocol_chain_sha256": "317d8d55bf0b1be3383f0af69e4e3b84a11b9c89bc49df3166705c73aefb6f90",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A10_RWTH_SEQUENCE_AND_CONTAINER_20260824.json": "d78c84b26ba400d4458064944b95a40a2c4aec1f3a008d898b831e76cde36cb7",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A10_RWTH_SEQUENCE_AND_CONTAINER_20260824.md": "f795c683d21c29e90ef314fe00141f408bdf0ed15d48df0bfda67ff0425bf6f2"
+  },
+  "parent_effective_protocol_chain_sha256": "133f71a053c2c7537c08dd1f358ba38b6aa91bd39c2e85eac2402ed6cfa28a6a",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A10_20260824"
+}

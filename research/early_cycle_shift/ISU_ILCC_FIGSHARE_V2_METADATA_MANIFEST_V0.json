@@ -1,0 +1,118 @@
+{
+  "schema_version": "lifetwin.figshare_metadata_manifest.v0.1",
+  "generated_at_utc": "2026-08-22T18:23:56.393Z",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "metadata_snapshot_id": "ISU_ILCC_FIGSHARE_ARTICLE_22582234_V2_API_20260823",
+  "official_api_uri": "https://api.figshare.com/v2/articles/22582234",
+  "official_record_uri": "https://iastate.figshare.com/articles/dataset/_b_ISU-ILCC_Battery_Aging_Dataset_b_/22582234",
+  "doi": "10.25380/iastate.22582234.v2",
+  "article_id": 22582234,
+  "version": 2,
+  "status": "public",
+  "download_disabled": false,
+  "published_date": "2023-12-21T14:03:15Z",
+  "modified_date": "2023-12-21T14:03:15Z",
+  "license": {
+    "name": "CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "chemistry": "NMC/graphite lithium-polymer cells",
+  "public_count_statements": {
+    "described_total_cells": 251,
+    "described_current_release_cells": 238,
+    "described_still_testing_cells": 12,
+    "count_arithmetic_unresolved": true
+  },
+  "api_response": {
+    "external_path": "D:/LFPData/ISU_ILCC_Figshare_v2_metadata/article_22582234_v2_api.json",
+    "size_bytes": 7659,
+    "sha256": "ed4738a051c51a26a2eafa3198af760d0b21fecb5fb7ecc195e184bd4f022a65"
+  },
+  "file_count": 7,
+  "total_size_bytes": 11186085527,
+  "file_size_sum_matches_article_size": true,
+  "files": [
+    {
+      "file_id": 43754763,
+      "name": "Valid_cells.csv",
+      "size_bytes": 1727,
+      "md5": "88e4a2a884c436831b6b5f1274409bad",
+      "download_uri": "https://ndownloader.figshare.com/files/43754763",
+      "role": "identity_candidate_list",
+      "content_access_status": "bytes_not_downloaded_at_manifest_freeze"
+    },
+    {
+      "file_id": 43754835,
+      "name": "process_data.py",
+      "size_bytes": 9769,
+      "md5": "ccb61a35ffb6f2e17b2d55b336f170c8",
+      "download_uri": "https://ndownloader.figshare.com/files/43754835",
+      "role": "official_preprocessing_code_never_execute",
+      "content_access_status": "bytes_not_downloaded_at_manifest_freeze"
+    },
+    {
+      "file_id": 43754898,
+      "name": "README_V2.0.pdf",
+      "size_bytes": 640953,
+      "md5": "c03da9a1a3499989d2cdb655b41d4d0b",
+      "download_uri": "https://ndownloader.figshare.com/files/43754898",
+      "role": "documentation",
+      "content_access_status": "bytes_not_downloaded_at_manifest_freeze"
+    },
+    {
+      "file_id": 43755582,
+      "name": "capacity_fade.zip",
+      "size_bytes": 140256,
+      "md5": "a25a6f717d51992f30abbb3d9046909f",
+      "download_uri": "https://ndownloader.figshare.com/files/43755582",
+      "role": "derived_capacity_outcome_candidate",
+      "content_access_status": "closed_pending_source_specific_outcome_rule"
+    },
+    {
+      "file_id": 43755588,
+      "name": "Q_interpolated.zip",
+      "size_bytes": 47797453,
+      "md5": "e4402a8a8537956880c2349f2531b358",
+      "download_uri": "https://ndownloader.figshare.com/files/43755588",
+      "role": "interpolated_capacity_derivative_forbidden_for_observed_l80",
+      "content_access_status": "closed"
+    },
+    {
+      "file_id": 43756491,
+      "name": "RPT_json.zip",
+      "size_bytes": 929406930,
+      "md5": "36331bf80f21d00e19a9a45095f542e8",
+      "download_uri": "https://ndownloader.figshare.com/files/43756491",
+      "role": "raw_rpt_candidate",
+      "content_access_status": "not_downloaded_pending_docs_identity_and_storage_gate"
+    },
+    {
+      "file_id": 43777470,
+      "name": "Cycling_json.zip",
+      "size_bytes": 10208088439,
+      "md5": "27ac156b31f7c35d4f27a78267c0dd56",
+      "download_uri": "https://ndownloader.figshare.com/files/43777470",
+      "role": "raw_cycling_candidate",
+      "content_access_status": "not_downloaded_pending_docs_identity_and_storage_gate"
+    }
+  ],
+  "role_lock": {
+    "allowed_role": "multi_chemistry_development_candidate",
+    "lfp_main_campaign": false,
+    "provisionally_distinct_campaign": true,
+    "independent_source_family_from_uconn": false,
+    "requires_joint_family_holdout": true,
+    "confirmation_eligible_now": false,
+    "training_authorized": false
+  },
+  "next_access_policy": {
+    "documentation_and_code_bytes_may_be_downloaded_and_hashed": true,
+    "downloaded_code_execution_allowed": false,
+    "valid_cells_identity_only_parse_requires_schema_guard": true,
+    "capacity_fade_content_open_allowed": false,
+    "q_interpolated_content_open_allowed": false,
+    "rpt_or_cycling_download_before_docs_identity_storage_gate": false,
+    "individual_capacity_or_l80_access_allowed": false
+  }
+}

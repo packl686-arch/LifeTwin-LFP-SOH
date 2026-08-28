@@ -1,0 +1,18 @@
+{
+  "chain": [
+    {
+      "sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+      "stage": "A4_effective_parent"
+    },
+    {
+      "sha256": "b2fe06c875cff9814e92b65ea2cb35bf242fadc1bcf40309dc018c37977a4a3a",
+      "stage": "A5_custody_endpoint_sensitivity_erratum"
+    }
+  ],
+  "current_xjtu_primary_cohort": "55_cell_intent_to_evaluate",
+  "current_xjtu_sensitivity_cohort": "54_cell_proxy_exclusion",
+  "effective_protocol_chain_sha256": "32292c94d4a78e62cb08ec2acfa8ae456f46b170cd948b2673f6193532d89f6c",
+  "holdout_scoring_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A5_20260824",
+  "training_authorized": false
+}

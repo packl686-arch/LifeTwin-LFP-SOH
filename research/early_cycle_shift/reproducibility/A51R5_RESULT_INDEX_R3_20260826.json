@@ -1,0 +1,49 @@
+{
+  "schema_version": "lifetwin.a51.result_index.v3",
+  "supersedes": "research/early_cycle_shift/reproducibility/A51R5_RESULT_INDEX_R2_20260826.json",
+  "canonical_entry": {
+    "run_id": "A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+    "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826.json",
+    "protocol_sha256": "006d9e6be8e8c591ff784a0df546cb371d1b1caa230c06864dd63b5eac318232",
+    "execution_receipt_path": "research/early_cycle_shift/reproducibility/A51R5_EXECUTION_RECEIPT_R2_20260826.json",
+    "execution_receipt_sha256": "1e23d24fa2499d5f2dafb5ba6678383ee707a410201c9bcc3606fa2011d473bd",
+    "output_dir": "research/early_cycle_shift/q1_v2_outputs/a51r5_source_within_oof_uncertainty_a1",
+    "complete_sha256": "e042523464fc395f7059e2a52ac8c800e5ed42d137a72961b85bf2d30380344f",
+    "terminal_status": "completed_exploratory_diagnostic",
+    "scientific_evidence_increment": 0,
+    "current_state_pointer_effect": "none"
+  },
+  "semantic_audit": {
+    "path": "research/early_cycle_shift/reproducibility/A51R5_PAYLOAD_SEMANTIC_AUDIT_R2_20260826.json",
+    "sha256": "5c0866a565c4b9ca450e34cef6c92de84f2ba3c82f768227c507c77fb9f7df88",
+    "validator_path": "src/lifetwin/experiments/validate_a51r5_bundle_r2.py",
+    "validator_sha256": "18822f00a24ba0f6b1875dab741deb06985a5df6934b96d38e24014d655bb206",
+    "validation_status": "passed",
+    "command_exit_code": 0
+  },
+  "binding_regression": {
+    "path": "research/early_cycle_shift/reproducibility/A51R5_BINDING_REGRESSION_RECEIPT_20260826.json",
+    "sha256": "30190d18561eef5e2c13431fa4cb2c825fbe247c12f3540e5413c5b5c8859494",
+    "validation_status": "passed",
+    "mutations_failed_closed": 5
+  },
+  "parent_input": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/a47r14_source_within_finite_metric_diagnostic_a1/aggregate_source_within_censor_aware.json",
+    "sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2"
+  },
+  "payload": {
+    "run_started_sha256": "dc1a3fb3a51d14d387d841fc75a6103a8c865dd8117583b7059a2ea72485b08a",
+    "aggregate_sha256": "3620d2893bc23461dbbf7c384e840bc466828ba738875204a4b78d8f3b3efcf1",
+    "report_sha256": "13cfd9f2e0d448bc50adc3480bcfe063c7d8032de3449191a84800866d853e9d",
+    "payload_manifest_sha256": "0fded763ca4aa963369812e0b4130e4d0a9e5f1c51275d83918bb1bb6c4af800",
+    "complete_sha256": "e042523464fc395f7059e2a52ac8c800e5ed42d137a72961b85bf2d30380344f"
+  },
+  "superseded_attempts": [
+    {"run_id": "A51_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826", "reason": "incorrect delta sign description and model-better fraction direction"},
+    {"run_id": "A51R1_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826", "reason": "human-readable report direction did not match aggregate JSON"},
+    {"run_id": "A51R2_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826", "reason": "automatic report source labels were malformed"},
+    {"run_id": "A51R3_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826", "reason": "report retained a stale revision label"},
+    {"run_id": "A51R4_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826", "reason": "pre-read run reservation was not present"}
+  ],
+  "interpretation_boundary": "A51R5 is a post-result conditional fixed-OOF-row cell-bootstrap diagnostic within already exposed sources. It is not an algorithmic performance confidence interval, cross-source ranking, LODO, external validation, current comparable evidence, or model-ready evidence."
+}

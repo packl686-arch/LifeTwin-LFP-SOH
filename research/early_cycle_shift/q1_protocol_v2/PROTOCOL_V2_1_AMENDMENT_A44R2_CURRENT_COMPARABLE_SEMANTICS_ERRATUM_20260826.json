@@ -1,0 +1,19 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a44r2.current_comparable_semantics_erratum",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A44R2_20260826",
+  "status": "forward_current_state_semantics_erratum_frozen",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A44R1_20260826",
+  "purpose": "Separate historical analysis-eligible comparability from current analysis eligibility after A44R1 blocked measurement and inspection-process interchangeability.",
+  "source_of_truth": "research/early_cycle_shift/q1_v2_outputs/a44r1a1/comparability_aggregate.json",
+  "semantic_contract": {
+    "historical_analysis_eligible_comparable_development_families": 3,
+    "current_analysis_eligible_comparable_development_families": 0,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "a44r1_comparable_increment": 0,
+    "training_authorized": false,
+    "pooling_or_lodo_authorized": false
+  },
+  "interpretation_boundary": "The three historical candidates are retained for provenance only. A44R1 found blocked measurement/coordinate interchangeability and unresolved inspection process, so the current comparable set is empty until a new pre-model observation-model gate passes.",
+  "non_overwrite_rule": "A44R1 state files and A44R1 output remain immutable and are superseded only by this current semantic view."
+}

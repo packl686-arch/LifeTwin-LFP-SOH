@@ -1,0 +1,60 @@
+{
+  "feature_schema_version": "confirmation-feature-schema-v0.1",
+  "feature_schema_id": "TONGJI_RAW_CSV_PREFIX_FEATURE_SCHEMA_V1_20260823",
+  "file_format": "csv",
+  "encoding": "utf-8",
+  "layout": "long_one_row_per_cell_cycle",
+  "source_only_transform_fit": true,
+  "target_batch_statistics_included": false,
+  "columns": [
+    {
+      "name": "opaque_cell_id",
+      "dtype": "string",
+      "unit": null,
+      "role": "identifier",
+      "source_time_scope": "identifier"
+    },
+    {
+      "name": "cycle_index",
+      "dtype": "integer",
+      "unit": "cycle",
+      "role": "index",
+      "source_time_scope": "at_cycle"
+    },
+    {
+      "name": "prefix_p",
+      "dtype": "integer",
+      "unit": "cycle",
+      "role": "prefix_marker",
+      "source_time_scope": "at_or_before_cycle"
+    },
+    {
+      "name": "discharge_capacity_ah",
+      "dtype": "float",
+      "unit": "Ah",
+      "role": "feature",
+      "source_time_scope": "at_cycle"
+    },
+    {
+      "name": "q_ref_ah",
+      "dtype": "float",
+      "unit": "Ah",
+      "role": "metadata",
+      "source_time_scope": "static_known_at_landmark"
+    },
+    {
+      "name": "soh",
+      "dtype": "float",
+      "unit": "ratio",
+      "role": "feature",
+      "source_time_scope": "at_cycle"
+    },
+    {
+      "name": "chemistry_domain",
+      "dtype": "string",
+      "unit": null,
+      "role": "metadata",
+      "source_time_scope": "static_known_at_landmark"
+    }
+  ]
+}

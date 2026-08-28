@@ -1,0 +1,132 @@
+{
+  "rule_id": "LIFETWIN_Q1_V2_MICHIGAN_FORMATION_QUALIFICATION_20260823",
+  "freeze_time": "2026-08-23T22:58:00+08:00",
+  "amendment_a3_bundle_sha256": "4d17af9370600cda7626146d7d18513565fe881c5fff93c0599bce4793122af9",
+  "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+  "campaign_id": "MICH_FORMATION_PROTOCOL_40",
+  "role": "development_only_source_specific_qualification_candidate",
+  "can_be_holdout": false,
+  "known_information_at_rule_freeze": {
+    "readme_and_first_party_study_metadata_read": true,
+    "archive_central_directory_listed": true,
+    "all_40_pickle_members_static_opcode_audited": true,
+    "pickle_objects_deserialized": false,
+    "cycle_numbers_read": false,
+    "capacity_values_read": false,
+    "individual_l80_or_life_values_read": false,
+    "imported_batterylife_life_labels_read": false,
+    "literature_level_aggregate_outcome_statements_seen": true,
+    "aggregate_exposure_scope": "the original paper reports a 70_percent EOL analysis and qualitative_or_aggregate formation and temperature comparisons; these are not the V2 individual L80 outcomes",
+    "outcome_blind_holdout_claim_allowed": false
+  },
+  "snapshot": {
+    "record": "BatteryLife_Processed_v11_Zenodo_19688272",
+    "archive": "MICH.zip",
+    "archive_size_bytes": 120262152,
+    "archive_md5": "cc34ea7ed8edc6419cb30757548ca3da",
+    "archive_sha256": "cc1108acd1ffa6a1a5da5916ceb216da16cdcc0c01d19ff79dfbd932e539fdee",
+    "expected_pickle_member_count": 40,
+    "member_identity_sha256": "773fbc2b1504b3292dae68678859e061219a52fcc64f9760dfbe08b43a7542f1",
+    "expected_cell_id_prefix": "MICH_",
+    "allowed_member_root": "MICH/",
+    "pickle_protocol": 4
+  },
+  "provenance": {
+    "first_party_dataset_doi": "10.7302/pa3f-4w30",
+    "original_paper_doi": "10.1016/j.joule.2021.09.015",
+    "processed_dataset_doi": "10.5281/zenodo.19688272",
+    "batterylife_git_commit": "3b17bb53202e10711deae0448c91f84144bb3dd9",
+    "preprocess_mich_sha256": "84d887794dcb8c519333f064e2fc78c1f1ce938db9560ef0524ad3968bec4cba",
+    "data_structure_description_sha256": "edba506ecef6fa197ab12773198d455a50349f85269048f14e26e922082c94aa",
+    "capacity_format_description_sha256": "e99e48d0d58e7a0967e0f31c8faf24aeb6cddba0b56aecf5421229859b9b73be",
+    "chemistry": "NMC111_graphite",
+    "form_factor": "pouch",
+    "nominal_capacity_ah": 2.36,
+    "formation_protocol_count": 2,
+    "cycling_temperature_c": [25, 45]
+  },
+  "pickle_access_gate": {
+    "exact_archive_hash_required_before_deserialization": true,
+    "all_members_must_have_matching_documented_key_set": true,
+    "reconstruction_globals_allowed": false,
+    "disallowed_opcodes": [
+      "GLOBAL",
+      "STACK_GLOBAL",
+      "REDUCE",
+      "BUILD",
+      "PERSID",
+      "BINPERSID",
+      "EXT1",
+      "EXT2",
+      "EXT4",
+      "OBJ",
+      "INST",
+      "NEWOBJ",
+      "NEWOBJ_EX"
+    ],
+    "arbitrary_pickle_safety_claim": false
+  },
+  "cycle_coordinate": {
+    "field": "cycle_number",
+    "interpretation": "BatteryLife_v11_published_standardized_post_cleaning_cycle_coordinate",
+    "use_stored_value_exactly": true,
+    "list_position_fallback": false,
+    "renumber_missing_cycles": false,
+    "sort_or_reorder_cycles": false,
+    "require_positive_integer": true,
+    "require_strictly_increasing_in_stored_order": true,
+    "require_unique": true,
+    "raw_maccor_cycle_equivalence_assumed": false,
+    "measurement_boundary": "results are indexed by the published processed coordinate and must remain stratified from raw-operation cycle definitions"
+  },
+  "capacity_observation": {
+    "field": "discharge_capacity_in_Ah",
+    "published_format": "format_2_charge_then_discharge_zero_to_positive",
+    "statistic": "maximum_of_full_stored_cycle_array",
+    "minimum_samples": 2,
+    "require_all_numeric_finite": true,
+    "require_all_nonnegative": true,
+    "minimum_capacity_ah_exclusive": 0.0,
+    "maximum_capacity_ah_inclusive": 3.0,
+    "interpolation": false,
+    "extrapolation": false,
+    "smoothing": false,
+    "monotonic_repair": false,
+    "fallback_to_charge_or_imported_label": false
+  },
+  "endpoint": {
+    "reference_capacity": "median_of_qualifying_published_capacity_observations_at_stored_cycles_1_to_10_minimum_one",
+    "baseline_min5_sensitivity": true,
+    "primary_landmark": 100,
+    "secondary_landmark": 50,
+    "threshold_fraction": 0.8,
+    "at_risk": "exact_landmark_observation_and_no_observed_L80_crossing_by_landmark",
+    "event": "first_qualifying_stored_post_landmark_cycle_at_or_below_L80",
+    "right_censoring": "last_qualifying_stored_post_landmark_cycle",
+    "interpolation": false,
+    "extrapolation": false,
+    "imported_life_label": false
+  },
+  "family_gate": {
+    "minimum_at_risk_cells_p100": 25,
+    "minimum_observed_post_p100_events": 25,
+    "minimum_evaluable_development_families_total": 4,
+    "threshold_reduction_after_result_allowed": false,
+    "campaigns_or_protocol_groups_count_as_independent_families": false
+  },
+  "exclusions": {
+    "MICH_EXP_zip": "excluded_pending_authoritative_crosswalk_under_A3",
+    "Life_labels_zip": "forbidden_imported_or_extrapolated_life_labels",
+    "first_party_raw_archive": "not_used_in_this_processed_representation_qualification"
+  },
+  "rights_boundary": {
+    "first_party_record_access_status": "open_access_deposited",
+    "processed_zenodo_named_license_found": false,
+    "batteryarchive_citation_guidance_found": true,
+    "raw_or_processed_member_redistribution": false,
+    "public_release_scope": "code_rules_aggregate_counts_and_nonindividual_summaries_only_pending_final_institutional_review",
+    "final_rights_review_required": true
+  },
+  "training_authorized_by_this_rule": false,
+  "tongji_accessed_by_this_rule": false
+}

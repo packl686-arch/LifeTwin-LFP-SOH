@@ -1,0 +1,21 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T19:14:22.014283+08:00",
+  "finalized_at_utc": "2026-08-27T11:14:22.014283Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "failure_report.json",
+      "sha256": "d532e1d5b5ae144f60fd6b8b0a9cd91bfa1dc154714b1cd187d69eeaa9cfc64a",
+      "size_bytes": 325
+    }
+  ],
+  "payload_file_count": 1,
+  "payload_total_size_bytes": 325,
+  "relative_path_encoding": "posix",
+  "reservation_id": "61cd263577524879ad54e62042b6c8bb",
+  "run_basename": "a59r1_trajectory_source_within_efficacy_a1",
+  "run_id": "A59R1_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+  "schema_version": 1
+}

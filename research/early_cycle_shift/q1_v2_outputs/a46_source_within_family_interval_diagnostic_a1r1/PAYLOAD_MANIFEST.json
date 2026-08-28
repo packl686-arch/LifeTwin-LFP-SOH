@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.a46.diagnostic.payload_manifest.v0.1",
+  "run_id": "A46_SOURCE_WITHIN_FAMILY_INTERVAL_DIAGNOSTIC_A1",
+  "payloads": {
+    "aggregate_diagnostic.json": "908d7176b70e3684005b93c98963020e6b892509f7ced32c2189122422d63123",
+    "diagnostic_report.md": "b859df36a8c8591ca315b168b23512ef69878139948feed9b49dbc34e32598e4",
+    "protocol.json": "f7ee1be7229634d8fc894add39eadd8b343ea3a8db5f33ac092ce774fe444a31"
+  },
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true
+}

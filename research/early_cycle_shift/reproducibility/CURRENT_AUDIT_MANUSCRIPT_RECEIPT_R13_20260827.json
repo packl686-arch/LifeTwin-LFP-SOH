@@ -1,0 +1,58 @@
+{
+  "schema_version": "lifetwin.current_audit_manuscript.receipt.v1.0",
+  "receipt_id": "CURRENT_AUDIT_MANUSCRIPT_RECEIPT_R13_20260827",
+  "supersedes": {
+    "receipt_id": "CURRENT_AUDIT_MANUSCRIPT_RECEIPT_R12_20260827",
+    "sha256": "73314076a3ecdbda4eda074187f8cc0fe0645c59684f79c8e1eec39be8c55bca"
+  },
+  "written_at": "2026-08-27T17:05:23.8358994+08:00",
+  "time_provenance": "observed by Get-Date immediately before append-only receipt creation",
+  "role": "current evidence-audit draft; not a Q1 efficacy submission",
+  "files": {
+    "manuscript": {
+      "path": "research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_AUDIT_MANUSCRIPT_V0_20260826.md",
+      "sha256": "6762af8b328e9b5fe380ef73efb43c1924864e992062aee8226d9ebb43dd5785"
+    },
+    "post_a44r2_addendum_r5_json": {
+      "path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R5_20260827.json",
+      "sha256": "e6f887282545c99f0beee719aa54af094ff144c5bfc4bf17c0d6a064192e5508"
+    },
+    "post_a44r2_addendum_r5_markdown": {
+      "path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R5_20260827.md",
+      "sha256": "511fe27abccab5e4dfb5063c0e748909c0658c02b0b3793eb6f41746694ede4e"
+    },
+    "a54_result_index": {
+      "path": "research/early_cycle_shift/reproducibility/A54_SYNTHETIC_INSPECTION_SCHEDULE_RESULT_INDEX_20260827.json",
+      "sha256": "808435d2c6f6e42bbdd7738283fd8e31ec258f4119d508db66be131644b1ab6d"
+    },
+    "a55r2_result_index": {
+      "path": "research/early_cycle_shift/reproducibility/A55R2_SOURCE_SPECIFIC_COARSENING_RESULT_INDEX_20260827.json",
+      "sha256": "ecfae68570e931313f2f69d0a5d0225527dfef74cdef6412d3f267dce1e543ed"
+    },
+    "citation_test": {
+      "path": "tests/test_current_audit_manuscript_citations.py",
+      "sha256": "434417f7d861c3c5bc9e0f493a3ff454fe10d77c8f45d0105f1797e26ddd2bd1"
+    }
+  },
+  "validation": {
+    "citation_command": ".venv\\Scripts\\python.exe -m pytest -q tests/test_current_audit_manuscript_citations.py --basetemp .tmp-pytest-manuscript-a55",
+    "citation_result": "4 passed",
+    "a54_read_only_validation": "passed",
+    "a55r2_read_only_validation": "passed",
+    "current_state_consistency": "passed",
+    "git_diff_check": "passed",
+    "scientific_interpretation": "tests and hashes are engineering evidence only"
+  },
+  "scientific_counts": {
+    "current_comparable_development_families": 0,
+    "model_ready_development_families": 0,
+    "interval_holdout_families": 0,
+    "scientific_evidence_increment": 0
+  },
+  "boundary_notes": [
+    "A54 is synthetic mechanism evidence; it is not battery model performance.",
+    "A55R2 is source-specific numeric-coordinate sensitivity; it does not establish a shared physical schedule, CAR, or cross-source score comparability.",
+    "The four-family plus holdout target is LifeTwin's internal sufficiency rule, not a universal JCR Q1 rule.",
+    "A44R2 remains current and Tongji was not accessed."
+  ]
+}

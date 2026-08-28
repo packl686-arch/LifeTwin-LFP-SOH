@@ -1,0 +1,21 @@
+{
+  "schema_version": "lifetwin-development-label-schema-v0.1",
+  "columns": [
+    "source_family_id",
+    "campaign_id",
+    "snapshot_id",
+    "physical_cell_id",
+    "prefix_p",
+    "event_observed",
+    "is_right_censored",
+    "l80_cycle",
+    "followup_cycle",
+    "time_to_event_or_censor",
+    "l80_threshold",
+    "q_ref_rule_id",
+    "l80_rule_id"
+  ],
+  "outcome_table_physically_separate_from_prefix": true,
+  "right_censored_l80_is_null": true,
+  "l80_threshold": 0.8
+}

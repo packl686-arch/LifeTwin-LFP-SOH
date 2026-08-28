@@ -1,0 +1,30 @@
+{
+  "A10_failure_sha256": "a79432684b88be242c0b5915ef9afc4ba63c7dcde28b2588da01a25e5d47e51f",
+  "CSV_headers_or_rows_read": false,
+  "aggregate_qualification_seen": false,
+  "archive_size_bytes": 5444154862,
+  "computation_status": "completed",
+  "fixed_field_diagnostic": {
+    "central_directory_disk": 65535,
+    "central_directory_offset_32": 4294967295,
+    "central_directory_size_32": 4294967295,
+    "comment_length": 0,
+    "disk_count": 1,
+    "disk_number": 65535,
+    "entries_on_disk_16": 2,
+    "eocd_offset": 5444154840,
+    "total_entries_16": 2,
+    "zip64_disk": 0,
+    "zip64_eocd_offset": 5444154764,
+    "zip64_locator_offset": 5444154820
+  },
+  "individual_outcomes_seen": false,
+  "interpretation": "traditional EOCD uses ZIP64 sentinel values; ZIP64 locator declares one disk, so the A10 parser rejected before consulting authoritative ZIP64 fields",
+  "member_names_read_or_returned": false,
+  "member_payloads_read": false,
+  "numeric_values_seen": false,
+  "run_id": "RWTH_A10_POSTCLOSE_EOCD_FIXED_FIELD_DIAGNOSTIC_20260824",
+  "scientific_gate_count_increment": 0,
+  "timing": "post_A10_failed_run_pre_A11_correction",
+  "training_authorized": false
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "lifetwin.current_formal_reports_pointer.v1",
+  "status_time": "2026-08-24T21:40:27+08:00",
+  "pointer_scope": "opening_midterm_closeout_formal_delivery_chain_with_true_temporal_attributes",
+  "authoritative_scientific_status": {
+    "path": "research/early_cycle_shift/CURRENT_STATUS.md",
+    "research_state_pointer": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json",
+      "sha256_at_pointer_write": "83fdd29931c86f9ef1e8f1d057afd99a7ba9f21f190b5982f1a6b2dd51dcdcc5"
+    },
+    "state_at_report_validation": "A72R2_RWTH_prospective_internal_holdout_complete",
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 1,
+    "V2_model_or_strong_baseline_results_exist": true,
+    "JCR_Q1_readiness": "not_reached"
+  },
+  "reports": {
+    "opening": {
+      "role": "formal_opening_report_general_template_base",
+      "source_version": "R4_20260824",
+      "rendered_delivery_version": "R4R1_20260824",
+      "temporal_attribute": "retrospective_reconstruction_noncontemporaneous_not_backdated",
+      "true_generation_date": "2026-08-24",
+      "content_source": {
+        "path": "research/early_cycle_shift/formal_reports/LIFETWIN_FORMAL_OPENING_REPORT_RETROSPECTIVE_RECONSTRUCTION_R4_20260824.md",
+        "sha256": "23a6c53243036339dcdbde29b0fa47e7ce95cc7ea1c662d815d4c0a81a782c72",
+        "bytes": 14997
+      },
+      "docx": {
+        "path": "deliverables/research/LifeTwin_科研项目开题报告_回顾性重建稿_R4R1_20260824.docx",
+        "sha256": "1063b2a638ccda4d843743bb1fbed9eb2c4eab4b4ea227885b7698d6e1e12e7b",
+        "bytes": 42418,
+        "openxml_validation_errors": 0,
+        "docx_toolkit_business_validation": "passed",
+        "embedded_image_count": 0,
+        "absolute_local_user_path_count": 0
+      },
+      "pdf": {
+        "path": "deliverables/research/LifeTwin_科研项目开题报告_回顾性重建稿_R4R1_20260824.pdf",
+        "sha256": "417efad8f325b21ce31bac3f209ddd05b48f05aad28ec188a990971992b75343",
+        "bytes": 534051,
+        "page_count": 9,
+        "page_size": "A4",
+        "word_rendered": true,
+        "all_pages_visual_QA": true
+      },
+      "validation_record": {
+        "path": "deliverables/research/LifeTwin_科研项目开题报告_回顾性重建稿_R4R1_20260824_VALIDATION.md",
+        "sha256": "bd09ad1393fa8e2fde847bab4540849a9a4c583d1c648c75c16b9f2aa7243cdb",
+        "bytes": 3912
+      }
+    },
+    "midterm": {
+      "role": "formal_midterm_report_general_template_base",
+      "source_version": "R4_20260824",
+      "rendered_delivery_version": "R4R1_20260824",
+      "temporal_attribute": "retrospective_reconstruction_noncontemporaneous_not_backdated",
+      "true_generation_date": "2026-08-24",
+      "content_source": {
+        "path": "research/early_cycle_shift/formal_reports/LIFETWIN_FORMAL_MIDTERM_REPORT_RETROSPECTIVE_RECONSTRUCTION_R4_20260824.md",
+        "sha256": "cc1a292bc16b0b856f2cb279620be1f3aa5cd439c8c07ec02097d74a7bef277b",
+        "bytes": 10150
+      },
+      "docx": {
+        "path": "deliverables/research/LifeTwin_科研项目中期报告_回顾性重建稿_R4R1_20260824.docx",
+        "sha256": "fe85a87ada906fdf37aafea32190dddccc48fa66da3c112fcc2ea2ea41fba6ab",
+        "bytes": 38282,
+        "openxml_validation_errors": 0,
+        "docx_toolkit_business_validation": "passed",
+        "embedded_image_count": 0,
+        "absolute_local_user_path_count": 0
+      },
+      "pdf": {
+        "path": "deliverables/research/LifeTwin_科研项目中期报告_回顾性重建稿_R4R1_20260824.pdf",
+        "sha256": "b7b1a39a2431a9ef5093d97c4f6d08429a3ec5a86a28ba8b42976e977c9decec",
+        "bytes": 497418,
+        "page_count": 7,
+        "page_size": "A4",
+        "word_rendered": true,
+        "all_pages_visual_QA": true
+      },
+      "validation_record": {
+        "path": "deliverables/research/LifeTwin_科研项目中期报告_回顾性重建稿_R4R1_20260824_VALIDATION.md",
+        "sha256": "b59c3cc85fe46155648f7287acfc5af3da407f0bd3b53480c7c232307e617d7e",
+        "bytes": 3950
+      }
+    },
+    "closeout_learning_report": {
+      "role": "V1_historical_phase_closeout_and_beginner_learning_report",
+      "current_version": "V5R1_20260824",
+      "temporal_attribute": "V1_historical_phase_closeout_with_A33_boundary_snapshot_not_current_scientific_performance",
+      "subpointer": {
+        "path": "research/early_cycle_shift/CURRENT_DELIVERABLES_POINTER.json",
+        "sha256": "e1a940c20d90ebe9d6731a571c309578a9e735877aea3d7dc0276a7db98c80c9"
+      },
+      "docx": {
+        "path": "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V5R1_20260824.docx",
+        "sha256": "2fb572601a7585897b2e0d96245ec764d72c813aff030d31c0274a3a60947c37"
+      },
+      "pdf": {
+        "path": "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V5R1_20260824.pdf",
+        "sha256": "972abaae11ce39c2ee02c14e98ac9c6bb4339edd9115ff52f4f20f860eb00e4a",
+        "page_count": 62
+      },
+      "validation_record": {
+        "path": "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V5R1_20260824_VALIDATION.md",
+        "sha256": "da567ea3e4660dd35f886cad00503f69044a26a3233ba3e3997e2a12e62af948"
+      }
+    }
+  },
+  "superseded_rendered_artifacts": {
+    "opening_docx_pdf_versions": ["R1_20260824", "R2_20260824", "R3_20260824", "R4_20260824"],
+    "midterm_docx_pdf_versions": ["R1_20260824", "R2_20260824", "R3_20260824", "R4_20260824"],
+    "closeout_versions": ["V3_20260823", "V4_20260824", "V4R1_20260824", "V4R2_20260824", "V5_20260824"]
+  },
+  "active_content_sources_not_superseded": [
+    "research/early_cycle_shift/formal_reports/LIFETWIN_FORMAL_OPENING_REPORT_RETROSPECTIVE_RECONSTRUCTION_R4_20260824.md",
+    "research/early_cycle_shift/formal_reports/LIFETWIN_FORMAL_MIDTERM_REPORT_RETROSPECTIVE_RECONSTRUCTION_R4_20260824.md"
+  ],
+  "evidence_boundary": {
+    "opening_and_midterm_are_contemporaneous_submissions": false,
+    "A34_intermediate_progress_is_scientific_result": false,
+    "V1_historical_results_are_current_V2_performance": false,
+    "Tongji_is_external_blinded_or_independent_validation": false,
+    "document_validation_increases_scientific_evidence": false
+  }
+}

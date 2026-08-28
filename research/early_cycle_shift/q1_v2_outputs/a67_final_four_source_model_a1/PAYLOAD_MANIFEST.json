@@ -1,0 +1,31 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-28T09:34:02.418870+08:00",
+  "finalized_at_utc": "2026-08-28T01:34:02.418870Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "final_model_commitment.json",
+      "sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+      "size_bytes": 9773
+    },
+    {
+      "relative_path": "final_model_commitment.md",
+      "sha256": "aca56555bef23869f57547b4cee296c2c55a127308bc09b8cf68027a1cb2290b",
+      "size_bytes": 713
+    },
+    {
+      "relative_path": "final_random_forest_bundle.joblib",
+      "sha256": "e143bf9dc62e64b5dcc741f746aa054c6442a75bda9109ea76fc489b50a269c6",
+      "size_bytes": 505508
+    }
+  ],
+  "payload_file_count": 3,
+  "payload_total_size_bytes": 515994,
+  "relative_path_encoding": "posix",
+  "reservation_id": "5c665b887afa4dcc98eae63bcf0312ab",
+  "run_basename": "a67_final_four_source_model_a1",
+  "run_id": "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260828",
+  "schema_version": 1
+}

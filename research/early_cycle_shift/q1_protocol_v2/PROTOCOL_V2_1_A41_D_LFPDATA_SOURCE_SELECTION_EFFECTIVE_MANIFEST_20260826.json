@@ -1,0 +1,17 @@
+{
+  "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/d_lfpdata_selection_a41a1/d_lfpdata_selection_a41a1/source_selection_aggregate.json",
+  "aggregate_sha256": "3144a83b524c7eef9cb7097073ee9d5b94e68892914a3e86d97a9447e9aebbd2",
+  "complete_path": "research/early_cycle_shift/q1_v2_outputs/d_lfpdata_selection_a41a1/d_lfpdata_selection_a41a1/COMPLETE.json",
+  "complete_sha256": "41605bd0e792dcb9f866603454f771a2acb8b50f7dfdbdd2e3280049a5dc3001",
+  "holdout_access_authorized": false,
+  "overlay_id": "LIFETWIN_Q1_V2_1_A41_D_LFPDATA_SOURCE_SELECTION_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A41_D_LFPDATA_SOURCE_SELECTION_20260826",
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A41_D_LFPDATA_NASA_SOURCE_SELECTION_20260826.json",
+  "protocol_sha256": "0bb04059e2f59995694c6310cf07cc9fb89c771aea839de34efbba1b5cb95ef8",
+  "role": "metadata_only_family_crosswalk; no support/model/holdout increment",
+  "run_id": "D_LFPDATA_SOURCE_SELECTION_V2_1_A1",
+  "schema_version": "lifetwin.protocol.v2.1.a41.effective_manifest.v0.1",
+  "scientific_evidence_increased": false,
+  "status": "effective_source_selection_overlay_only",
+  "training_authorized": false
+}

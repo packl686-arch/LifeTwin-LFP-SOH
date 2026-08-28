@@ -1,0 +1,71 @@
+{
+  "schema_version": "lifetwin.farasis.a57.result_index.v1",
+  "index_id": "FARASIS_A57_RESULT_INDEX_20260827",
+  "status": "canonical_append_only_interpretation",
+  "generated_date": "2026-08-27",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "source_role": "post_result_development_only_candidate",
+  "protocol": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A57_FARASIS_RAW_COORDINATE_SCHEDULE_AUDIT_20260827.json",
+    "sha256": "ba2c55d51619112e9068cd64699f18c19136f2e9c019e6e1a9267d247ff57cb6"
+  },
+  "implementation_lock": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/FARASIS_A57_RAW_COORDINATE_SCHEDULE_IMPLEMENTATION_LOCK_20260827.json",
+    "sha256": "103b1b6028f1d651bf0d1f61d07d7173cd1df146a6a6f05968afed1afbbf5104"
+  },
+  "run": {
+    "run_id": "FARASIS_A57_RAW_COORDINATE_SCHEDULE_AUDIT_A1_20260827",
+    "run_basename": "farasis_a57_raw_coordinate_schedule_audit_a1",
+    "terminal_status": "COMPLETE",
+    "terminal_scope": "engineering_run_lifecycle_only_not_scientific_success",
+    "output_directory": "research/early_cycle_shift/q1_v2_outputs/farasis_a57_raw_coordinate_schedule_audit_a1",
+    "complete_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a57_raw_coordinate_schedule_audit_a1/COMPLETE.json",
+    "complete_sha256": "f65256a4a452c912a61ec9e2b14b9b870695c65198166dc8ceae7c76d37e875b",
+    "payload_manifest_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a57_raw_coordinate_schedule_audit_a1/PAYLOAD_MANIFEST.json",
+    "payload_manifest_sha256": "dcbbd1a60f5fea905a5323a154244fcd4f41784f31329201a95d4268f46b6068",
+    "started_at_local": "2026-08-27T18:22:26.193112+08:00",
+    "completed_at_local": "2026-08-27T18:28:01.730136+08:00",
+    "verify_finalized_run": "passed"
+  },
+  "payload": {
+    "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a57_raw_coordinate_schedule_audit_a1/aggregate_raw_coordinate_schedule.json",
+    "aggregate_sha256": "2b232cdac3bd3db40a0ad12e619403fa72e74e80639d430b4c95080d307f2240",
+    "anonymous_qc_jsonl_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a57_raw_coordinate_schedule_audit_a1/anonymous_raw_coordinate_qc.jsonl",
+    "anonymous_qc_jsonl_sha256": "4893644df5bfec66641f10589643209e93c82b4c763fafb2ed6d5bb06787d8e7"
+  },
+  "raw_coordinate_audit": {
+    "total_parquet_members": 123,
+    "unique_anonymous_cells": 123,
+    "official_cycle_field_present_cells": 0,
+    "official_cycle_field_absent_cells": 123,
+    "physical_cycle_mapping_established": false,
+    "coordinate_decision": "EFC_time_or_observation_route_only",
+    "planned_vs_realized_RPT_schedule_established": false,
+    "measurement_comparability_established": false,
+    "schema_variant_count": 4,
+    "schema_variant_member_counts": {"0": 13, "1": 30, "2": 37, "3": 43},
+    "raw_order_rpt_reversal_cells": 1,
+    "raw_order_step_reversal_cells": 123,
+    "numeric_capacity_values_exported": false,
+    "raw_curve_rows_exported": false,
+    "lifetime_or_imported_labels_accessed": false,
+    "tongji_accessed": false
+  },
+  "current_scientific_increments": {
+    "support_family": 0,
+    "analysis_eligible_comparable_family": 0,
+    "model_ready_family": 0,
+    "interval_holdout_family": 0,
+    "training_authorized": false
+  },
+  "interpretation": {
+    "claim": "The raw Parquet audit did not establish a defensible physical-cycle-100 coordinate or a planned-versus-realized RPT inspection process.",
+    "does_not_claim": [
+      "that all Farasis science is unusable",
+      "that an EFC/time or observation-order estimand is impossible",
+      "model efficacy, LODO performance, or external validation"
+    ],
+    "next_gate": "A new pre-result source-specific EFC/time or observation-coordinate protocol may be considered only after an explicit estimand and measurement-comparability decision; no silent p100 renaming is allowed.",
+    "current_scientific_state_pointer_remains": "A44R2"
+  }
+}

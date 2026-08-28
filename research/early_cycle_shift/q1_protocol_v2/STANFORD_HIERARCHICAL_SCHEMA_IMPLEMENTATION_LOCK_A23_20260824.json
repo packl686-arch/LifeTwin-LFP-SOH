@@ -1,0 +1,16 @@
+{
+  "A22_pathless_inventory_only": true,
+  "deserialization_or_numeric_semantic_access_authorized": false,
+  "freeze_time": "2026-08-24T10:02:15+08:00",
+  "hierarchical_path_proof_required": true,
+  "implementation_sha256": {
+    "scripts/audit_stanford_hierarchical_schema_a23.py": "33e8e0e84574fb6cab3ce3672f8c2657cb74975011a52310b48f1a99f1d77743",
+    "src/lifetwin/data/stanford_hierarchical_schema_a23.py": "df1b0a8d3cc50c2692028274e7c40804a0ceb755f5ab310e386dd0a2599f7fc1",
+    "tests/test_stanford_hierarchical_schema_a23.py": "39c73de1592679beee5eb596a53958e747d7043847e8e668fa35064b0544e7b3"
+  },
+  "protocol_effective_sha256": "511524c036d4c5b2df30f78bc2c5fd51639e040c5e929afb8ade5eb1f944d05a",
+  "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AUDIT_V2_1_A23_A1",
+  "source_count_increment": 0,
+  "timing_class": "post_A23_receipt_pre_A22_final_aggregate_and_pre_A23_hierarchical_scan",
+  "training_authorized": false
+}

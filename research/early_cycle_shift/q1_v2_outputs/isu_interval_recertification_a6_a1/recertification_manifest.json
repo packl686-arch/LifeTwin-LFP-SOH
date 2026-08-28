@@ -1,0 +1,30 @@
+{
+  "computation_status": "completed",
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "execution_status": "completed",
+  "files": {
+    "aggregate_recertification.json": {
+      "sha256": "bd7c12d9a4a21628217931833f111d0cfe594abef499dfb8d9d274ec83cbb185",
+      "size_bytes": 3267
+    },
+    "cell_interval_endpoints_development_only.jsonl": {
+      "sha256": "90ebd51f9d858c5ae627eecb505b4e9a1d061002c0fcd1d5b22e2aa9c88f6425",
+      "size_bytes": 662892
+    },
+    "recertification_report.md": {
+      "sha256": "035f4eb0cbeef1bd143acc518edd91bc9a0043431646b11f86b368f0db1f21fb",
+      "size_bytes": 408
+    }
+  },
+  "input_sha256": {
+    "inventory": "7d4ad57923a5099ab5176f16d0c53df4a713bcf405f1764972630c0f8d84352c",
+    "snapshot": "387931be96ac4835d12990284a507c57c5a501dd7539453101c137ec11b4b265"
+  },
+  "post_result_mechanical_recertification": true,
+  "run_id": "ISU_INTERVAL_RECERTIFICATION_A6_A1",
+  "same_run_id_retry_allowed": false,
+  "scientific_gate_status": "passed_support_gate",
+  "source_rule_bundle_sha256": "3f400ec3bd02fee734e6ecb2d076aa5c4493d4d853159a63b1e860834f753f59",
+  "support_status": "sufficient_25_25",
+  "training_authorized": false
+}

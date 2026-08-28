@@ -1,0 +1,20 @@
+{
+  "analysis_eligible_comparable_family_increment": 0,
+  "current_state_sha256": "06e03754a301b7b9a6ae8c9a8e8d193f3dd34efe8e56bb0d4f6d9fe4aaea31e6",
+  "effective_manifest_sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1",
+  "execution_A1_failure_preserved": true,
+  "execution_erratum_sha256": "0e5dd2ecab005aa6822b2eab6019eea0c4f2b9dbf61ce15e7a1d57ca26917eed",
+  "holdout_scoring_authorized": false,
+  "implementation_bundle_sha256": "6d5b67e35f30532084539a95676b03b31dd08a6bd73396dbe159c96da1ce530d",
+  "implementation_lock_receipt_sha256": "199ee1592542644f3aacaa297da9d4887672e117dd950012f895e6fb3374c640",
+  "implementation_lock_sha256": "62e07537d73d64aa69969ce8c13969158f5bbb22dfd98f9c3d4dbb336ba9eb89",
+  "inventory_sha256": "7d4ad57923a5099ab5176f16d0c53df4a713bcf405f1764972630c0f8d84352c",
+  "model_ready_family_increment": 0,
+  "parent_effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2R1",
+  "schema_version": "lifetwin.isu_a35r1_a2r1.recertification_manifest.v0.1",
+  "snapshot_sha256": "387931be96ac4835d12990284a507c57c5a501dd7539453101c137ec11b4b265",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "superseded_A2_candidate_preserved": true,
+  "training_authorized": false
+}

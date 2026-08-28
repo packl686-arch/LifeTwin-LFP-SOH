@@ -1,0 +1,40 @@
+{
+  "engineering_only_not_scientific_evidence": true,
+  "files": [
+    {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A74_ATTRIBUTION_ABLATION_20260828.json",
+      "sha256": "6244d1ec1c0e06551e0d6b67811d2d61c13e453cbc434a4c2fab980bf3a5a9b6",
+      "size_bytes": 7959
+    },
+    {
+      "path": "src/lifetwin/experiments/a74_attribution_ablation.py",
+      "sha256": "7c3c731e235ded7830175e54ebaf08f2e1e0213d47c8202bfe6be04461e73f4e",
+      "size_bytes": 33866
+    },
+    {
+      "path": "scripts/run_a74_attribution_ablation.py",
+      "sha256": "e4d692b30ca8310d7afa278a36f444de55471bc1882937c4c1e71f4e80235079",
+      "size_bytes": 10689
+    },
+    {
+      "path": "tests/test_a74_attribution_ablation.py",
+      "sha256": "69972d5f4b2cc36ec37aaedc897d2acc43af5f4e231a38812fd1acf3912b39c1",
+      "size_bytes": 4328
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    }
+  ],
+  "locked_at_utc": "2026-08-28T04:42:21.847348+00:00",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A74_ATTRIBUTION_ABLATION_20260828",
+  "python_executable": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+  "python_version": "3.12.13",
+  "ruff_command": ".venv/Scripts/python.exe -m ruff check src/lifetwin/experiments/a74_attribution_ablation.py scripts/run_a74_attribution_ablation.py tests/test_a74_attribution_ablation.py",
+  "ruff_result": "All checks passed",
+  "run_id": "A74_ATTRIBUTION_ABLATION_A1_20260828",
+  "schema_version": "lifetwin.a74.attribution_ablation.implementation_lock.v1",
+  "test_command": ".venv/Scripts/python.exe -m pytest tests/test_a74_attribution_ablation.py -q",
+  "test_result": "14 passed"
+}

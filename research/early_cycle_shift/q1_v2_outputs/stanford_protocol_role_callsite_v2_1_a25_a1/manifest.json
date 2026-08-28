@@ -1,0 +1,10 @@
+{
+  "A24_retired_without_execution": true,
+  "completion_marker_written_last": true,
+  "deserialization_or_numeric_semantics": false,
+  "implementation_lock_sha256": "8f3beaa59cec371b26bc054b8f1ff87281afb494e8a1f7baa73c8c77d0996207",
+  "protocol_effective_sha256": "b4191323b21fa6ff3520bd4a37835d7b7d52b2c74a3795ddca4c0aac4ff7d541",
+  "result_sha256": "e9e885fe176144966d48bd18db9c3b4a9d44ccfa1e7d06d7ba98ea87c19252f4",
+  "run_id": "STANFORD_HIERARCHICAL_SCHEMA_PROTOCOL_ROLE_AND_CALLSITE_AUDIT_V2_1_A25_A1",
+  "source_count_increment": 0
+}

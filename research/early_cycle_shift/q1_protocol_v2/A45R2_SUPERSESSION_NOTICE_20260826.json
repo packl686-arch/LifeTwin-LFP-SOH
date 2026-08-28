@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a45r2.supersession_notice",
+  "notice_id": "A45R2_SUPERSESSION_NOTICE_20260826",
+  "status": "forward_non_current_protocol_notice",
+  "superseded_protocol": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A45R1_SOURCE_SPECIFIC_OBSERVATION_MODEL_20260826.json",
+  "superseding_protocol": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A45R2_MODEL_AND_EVALUATION_LOCK_20260826.json",
+  "reason": "A45R2 closes the exact prefix matrix, nested outer/inner scoring, interval-censored baseline mathematics, coordinate transform, inference, and selective-prediction estimator gaps identified in review.",
+  "scientific_evidence_increment": 0,
+  "current_pointer_effect": "A44R2 remains current; A45R2 is preexecution only",
+  "non_overwrite_rule": "A45R1 remains immutable and historical; current claims must not parse it as the active model/evaluation lock."
+}

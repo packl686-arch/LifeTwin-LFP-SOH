@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.a47r9.complete.v0.1",
+  "run_id": "A47R14_SOURCE_WITHIN_FINITE_METRIC_DIAGNOSTIC_A1_20260826",
+  "terminal_status": "completed_source_within_censor_aware_diagnostic",
+  "aggregate_sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2",
+  "payload_manifest_sha256": "2310061cd51ef2da05fbcee3bc34898a2508b1fafaf41f78e506920e1dc6a470",
+  "scientific_evidence_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "tongji_accessed": false
+}

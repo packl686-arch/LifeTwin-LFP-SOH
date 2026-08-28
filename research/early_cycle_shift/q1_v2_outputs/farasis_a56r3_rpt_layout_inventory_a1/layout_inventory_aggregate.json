@@ -1,0 +1,62 @@
+{
+  "capacity_endpoint_or_label_values_read": false,
+  "layout_pattern_frequency": [
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}, {'sheet': 1, 'row': 14, 'count': 1}, {'sheet': 1, 'row': 15, 'count': 1}, {'sheet': 1, 'row': 16, 'count': 1}, {'sheet': 1, 'row': 17, 'count': 1}, {'sheet': 1, 'row': 18, 'count': 1}, {'sheet': 1, 'row': 19, 'count': 1}, {'sheet': 1, 'row': 20, 'count': 1}]), ('capacity_column', 2), ('capacity_label', 'discharge_ah'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 6), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 81
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}, {'sheet': 1, 'row': 14, 'count': 1}, {'sheet': 1, 'row': 15, 'count': 1}, {'sheet': 1, 'row': 16, 'count': 1}, {'sheet': 1, 'row': 17, 'count': 1}, {'sheet': 1, 'row': 18, 'count': 1}, {'sheet': 1, 'row': 19, 'count': 1}, {'sheet': 1, 'row': 20, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 16
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 5
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}, {'sheet': 1, 'row': 14, 'count': 1}, {'sheet': 1, 'row': 15, 'count': 1}, {'sheet': 1, 'row': 16, 'count': 1}, {'sheet': 1, 'row': 17, 'count': 1}, {'sheet': 1, 'row': 18, 'count': 1}, {'sheet': 1, 'row': 19, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 4
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}, {'sheet': 1, 'row': 14, 'count': 1}, {'sheet': 1, 'row': 15, 'count': 1}, {'sheet': 1, 'row': 16, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 4
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}, {'sheet': 1, 'row': 14, 'count': 1}, {'sheet': 1, 'row': 15, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 4
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}, {'sheet': 1, 'row': 14, 'count': 1}, {'sheet': 1, 'row': 15, 'count': 1}, {'sheet': 1, 'row': 16, 'count': 1}, {'sheet': 1, 'row': 17, 'count': 1}, {'sheet': 1, 'row': 18, 'count': 1}, {'sheet': 1, 'row': 19, 'count': 1}, {'sheet': 1, 'row': 20, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 2
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}, {'sheet': 1, 'row': 14, 'count': 1}, {'sheet': 1, 'row': 15, 'count': 1}, {'sheet': 1, 'row': 16, 'count': 1}, {'sheet': 1, 'row': 17, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 2
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}, {'sheet': 1, 'row': 14, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 1
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}, {'sheet': 1, 'row': 12, 'count': 1}, {'sheet': 1, 'row': 13, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 1
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}, {'sheet': 1, 'row': 10, 'count': 1}, {'sheet': 1, 'row': 11, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 1
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}, {'sheet': 1, 'row': 9, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 1
+    },
+    {
+      "layout_repr": "[('RPT_token_row_counts', [{'sheet': 1, 'row': 2, 'count': 1}, {'sheet': 1, 'row': 3, 'count': 1}, {'sheet': 1, 'row': 4, 'count': 1}, {'sheet': 1, 'row': 5, 'count': 1}, {'sheet': 1, 'row': 6, 'count': 1}, {'sheet': 1, 'row': 7, 'count': 1}, {'sheet': 1, 'row': 8, 'count': 1}]), ('capacity_column', 4), ('capacity_label', 'discharge_cap'), ('capacity_row', 1), ('capacity_sheet', 1), ('coordinate_column', 2), ('coordinate_label', 'rpt number'), ('coordinate_row', 1), ('coordinate_sheet', 1), ('same_column', False), ('same_row', True), ('same_sheet', True)]",
+      "workbook_count": 1
+    }
+  ],
+  "numeric_cell_values_read": false,
+  "raw_identity_or_member_path_exported": false,
+  "schema_version": "lifetwin.farasis_a56r3.layout_inventory.aggregate.v1",
+  "scientific_evidence_increment": 0,
+  "workbook_count": 123
+}

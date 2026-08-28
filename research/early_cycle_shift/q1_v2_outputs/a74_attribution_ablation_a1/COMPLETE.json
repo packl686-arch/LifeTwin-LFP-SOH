@@ -1,0 +1,11 @@
+{
+  "completed_at_utc": "2026-08-28T04:42:30.603758+00:00",
+  "implementation_lock_sha256": "6db8cffa2dbca06357175a8ed8f4123b131585f0cb7e4e0ab8f0f9bbf1efc14e",
+  "machine_readable_conclusion": "no_clear_general_holdout_value_add_over_direct_pos5",
+  "payload_manifest_sha256": "16e3987d51f15ec2ac3ec8e9f3a037f33a91fb41429066fca9d0033cd6131ad4",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A74_ATTRIBUTION_ABLATION_20260828",
+  "run_id": "A74_ATTRIBUTION_ABLATION_A1_20260828",
+  "schema_version": "lifetwin.a74.complete.v1",
+  "scientific_evidence_increment": 0,
+  "terminal_status": "completed_post_result_attribution"
+}

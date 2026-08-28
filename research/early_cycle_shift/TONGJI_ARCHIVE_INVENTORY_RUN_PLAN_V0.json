@@ -1,0 +1,53 @@
+{
+  "schema_version": "lifetwin.tongji_archive_inventory_run_plan.v0.1",
+  "generated_at_utc": "2026-08-22T22:24:20.214Z",
+  "plan_id": "TONGJI_CENTRAL_DIRECTORY_INVENTORY_A1_20260823",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "source_root": "D:/LFPData/TONGJI_Zenodo_6405084_raw",
+  "snapshot_file_sha256": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+  "inventory_rule_file_sha256": "83afb5d3ae391d4c3ab0b0f61d8984902e3fcc893df20847ad2a3e6589436995",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/data/tongji_archive_inventory.py",
+      "sha256": "424f079165bcd6cc794f2e97856d2017d7bc0eaf1535ade98f5d35e5312c4783"
+    },
+    {
+      "path": "scripts/inventory_tongji_raw_archives.py",
+      "sha256": "912043057ae634e2aba7b8aa1319e737bb1a1bd4bc0a53826fe5b0674af49775"
+    },
+    {
+      "path": "tests/test_tongji_archive_inventory.py",
+      "sha256": "6fd45f3447b37b24206b3bb6a0f4bcc3806fc6aaf96dea7908319fbec11b5a4a"
+    }
+  ],
+  "pre_run_verification": {
+    "synthetic_test_count": 5,
+    "synthetic_tests_passed": 5,
+    "ruff_passed": true,
+    "real_zip_central_directory_open_count_before_run": 0,
+    "real_zip_member_payload_open_count_before_run": 0
+  },
+  "execution": {
+    "full_snapshot_hash_verification_passes": 1,
+    "archive_order": [
+      "Dataset_1_NCA_battery.zip",
+      "Dataset_2_NCM_battery.zip",
+      "Dataset_3_NCM_NCA_battery.zip"
+    ],
+    "central_directory_read_only": true,
+    "member_payload_open": false,
+    "member_extraction": false,
+    "individual_member_names_exported": false,
+    "output_path": "research/early_cycle_shift/TONGJI_RAW_ARCHIVE_INVENTORY_V0.json",
+    "refuse_output_overwrite": true,
+    "run_count": 1
+  },
+  "authorization": {
+    "csv_payload_access_authorized": false,
+    "training_authorized": false,
+    "formal_lodo_authorized": false,
+    "confirmation_scoring_authorized": false
+  },
+  "plan_content_sha256": "01268c94a2846043dcbcb2cf049dd24afbb6cc5cf2fa3f3d61cc4aaee2769a1d"
+}

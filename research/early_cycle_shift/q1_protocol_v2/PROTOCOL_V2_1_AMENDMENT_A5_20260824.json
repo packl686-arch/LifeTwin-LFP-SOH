@@ -1,0 +1,85 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A5_20260824",
+  "freeze_time": "2026-08-24T00:27:43.806+08:00",
+  "timing_class": "post_xjtu_schema_proxy_exposure_while_a4_a1_qualification_in_progress_pre_xjtu_aggregate_result_pre_any_v2_prediction",
+  "parent_effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "known_at_freeze": {
+    "xjtu_archive_and_schema_known": true,
+    "xjtu_member_length_390_seen_for_one_cell": true,
+    "xjtu_a4_a1_in_progress": true,
+    "xjtu_a4_a1_aggregate_result_seen": false,
+    "xjtu_individual_capacity_or_L80_seen_by_primary_path": false,
+    "V2_model_prediction_seen": false,
+    "tongji_model_input_or_truth_or_score_seen": false,
+    "sdu_a1_execution_failure_known": true
+  },
+  "reason": "Excluding one XJTU cell because its follow-up length was exposed would make cohort membership depend on a strong outcome proxy. The original 55-cell physical cohort is restored as the intent-to-evaluate primary cohort, while the 54-cell exclusion remains a prespecified custody sensitivity.",
+  "xjtu_cohort_erratum": {
+    "original_physical_cohort_count": 55,
+    "primary_intent_to_evaluate_count": 55,
+    "proxy_exposed_member": "Battery Dataset/Batch-1/2C_battery-1.mat",
+    "proxy_exposure_flag": "custody_compromised_proxy_exposure",
+    "primary_member_included": true,
+    "primary_member_numeric_access": "automated_custody_guardian_only_after_A4_A1_closes",
+    "human_or_modeling_path_individual_truth_access": false,
+    "exclusion_sensitivity_count": 54,
+    "exclusion_sensitivity_is_primary": false,
+    "if_55_and_54_inferences_disagree": "downgrade_to_descriptive_process_specific_claim",
+    "whole_family_downgrade_if_custody_integrity_cannot_be_maintained": "exploratory_only",
+    "external_blinded_or_untouched_claim_allowed": false
+  },
+  "event_definition": {
+    "primary": {
+      "threshold_fraction": 0.8,
+      "rule": "first observed crossing interval retained",
+      "interval": "last qualifying visit above threshold to first qualifying visit at or below threshold"
+    },
+    "persistence_confirmed_sensitivity": {
+      "threshold_fraction": 0.8,
+      "confirmation": "the next qualifying capacity visit after a candidate first crossing must also be at or below threshold",
+      "confirmed_interval": "retain the candidate first-crossing interval once confirmed",
+      "candidate_followed_by_recovery": "candidate is not persistent; continue prospectively to the next crossing candidate",
+      "candidate_without_next_qualifying_visit": "not persistence-confirmed and right-censored at the last above-threshold visit for this sensitivity",
+      "select_sensitivity_if_more_favorable": false
+    },
+    "threshold_band_sensitivities": [
+      {"threshold_fraction": 0.79, "crossing_rule": "same first-crossing interval algorithm"},
+      {"threshold_fraction": 0.81, "crossing_rule": "same first-crossing interval algorithm"}
+    ],
+    "required_reporting": [
+      "post_event_recovery_fraction",
+      "primary_80_direction",
+      "persistence_confirmed_80_direction",
+      "threshold_79_direction",
+      "threshold_81_direction"
+    ],
+    "direction_disagreement_action": "downgrade_to_measurement_process_specific_description"
+  },
+  "status_vocabulary_erratum": {
+    "legacy_A4_status_field_preserved_historical": true,
+    "future_outputs_use_ambiguous_top_level_status": false,
+    "execution_fields": ["execution_status", "computation_status"],
+    "scientific_fields": ["scientific_gate_status", "support_status"],
+    "computation_success_value": "completed",
+    "passed_reserved_for_scientific_or_support_gate_only": true
+  },
+  "tongji_canonical_role": "process-sealed internal holdout with aggregate qualification exposure; individual labels inaccessible to modeling path",
+  "V1_and_A4_reporting_separation": {
+    "V1_section_name": "historical two-source operational first-recorded complete-case development audit",
+    "A4_section_name": "prospective interval-censored multi-source program",
+    "V1_negative_results_must_remain": true,
+    "A4_model_performance_numbers_currently_allowed": false,
+    "V1_robustness_may_rescue_H1_or_H2": false
+  },
+  "sdu_identity_audit": {
+    "same_run_id_retry_allowed": false,
+    "A1_failure_overwritten": false,
+    "future_identity_only_crosswalk_audit_allowed": true,
+    "fields": ["member_name", "Battery_ID", "Protocol_ID"],
+    "capacity_current_voltage_cycle_or_L80_access_allowed": false,
+    "new_numeric_qualification_requires_new_dated_protocol_after_crosswalk": true,
+    "minimum_25_25_gate_may_be_lowered": false
+  },
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": "lifetwin.a74.attribution_ablation.protocol.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A74_ATTRIBUTION_ABLATION_20260828",
+  "run_id": "A74_ATTRIBUTION_ABLATION_A1_20260828",
+  "status": "frozen_post_A72R2_result_pre_attribution_execution",
+  "frozen_at_utc": "2026-08-28T04:34:09Z",
+  "route_correction": "USER_ROUTE_CORRECTION_20260828_correction_3",
+  "disclosure": {
+    "A72R2_holdout_result_seen": true,
+    "A66_margin_0p10_was_post_result_development_selection": true,
+    "analysis_role": "post_result_attribution_and_ablation",
+    "confirmatory_or_external_validation": false,
+    "new_training_or_refit_authorized": false,
+    "new_holdout_or_truth_access_authorized": false,
+    "tongji_reopening_authorized": false,
+    "scientific_evidence_increment": 0
+  },
+  "frozen_inputs": [
+    {
+      "role": "four_source_development_same_pair_rows",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a66_pooled_confidence_selector_a1/pair_decisions.jsonl",
+      "sha256": "11605206e76a1a93a0350a7926de571deb90db341df150218d0f843c7a864fb0"
+    },
+    {
+      "role": "A66_frozen_selector_summary",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a66_pooled_confidence_selector_a1/aggregate_confidence_selector.json",
+      "sha256": "9081eee465640a17eb1b0058bfda8711bf761b0a9b83a7a77aa07ceff4bde954"
+    },
+    {
+      "role": "A67_final_model_definition",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json",
+      "sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e"
+    },
+    {
+      "role": "RWTH_all_pair_pretruth_scores",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/rwth_pairwise_prediction_commitment.jsonl",
+      "sha256": "a36310f0ec80e51bd0a5ceaf2e1408d63d92ed4719c67d33965d4816f1cdbce8"
+    },
+    {
+      "role": "RWTH_frozen_endpoint_ledger",
+      "path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_ledger.jsonl",
+      "sha256": "54fd8efad77ab49efb57ae7caccf6fb5c2ffd38995b606c332ed212218d8d9dd"
+    },
+    {
+      "role": "RWTH_A72R2_fixed_margin_same_pair_score",
+      "path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_accepted_pair_truth_and_scores.jsonl",
+      "sha256": "a032ed4d3d1a5f6360d48cb4e472b8bb534f436a153dee44468f210145133831"
+    },
+    {
+      "role": "RWTH_A72R2_aggregate",
+      "path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json",
+      "sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958"
+    },
+    {
+      "role": "Tongji_consumed_holdout_aggregate_only",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1/aggregate_pairwise_score.json",
+      "sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe"
+    },
+    {
+      "role": "Tongji_pretruth_model_definition",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1/locked_final_model.json",
+      "sha256": "a3d3bcb1dada4e43220ab368950ee4a14a7af0d7aa054ab95f59b8d106c60401"
+    },
+    {
+      "role": "three_source_development_selector_context",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a62_selective_pairwise_lodo_a1/aggregate_selective_pairwise_lodo.json",
+      "sha256": "2e34dc95523b74ff42d0b69d13f01ec6818bc0d8e86ed8b412f580f7ed302267"
+    },
+    {
+      "role": "development_observation_process_context",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a49_observation_process_audit_20260826/aggregate_observation_process_audit.json",
+      "sha256": "efaa72e19ee2cf48e3971e38ada955bb8c21f90f8f9cb4aaef07e28447b44655"
+    }
+  ],
+  "model_contract": {
+    "primary_score": "A67 family-equal pooled logistic probability",
+    "pooled_logistic_score": "identical to primary score on every compared pair",
+    "primary_vs_pooled_expected_probability_difference": 0.0,
+    "primary_selector": "accept iff abs(primary_probability-0.5)>=margin",
+    "comparators": [
+      "pooled_logistic",
+      "direct_pos5",
+      "random_forest"
+    ],
+    "same_pair_requirement": "within every dataset, source, margin and difficulty stratum, all models use the identical ordered pair identities and truth labels",
+    "no_model_specific_row_filtering": true
+  },
+  "margin_sensitivity": {
+    "margins": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.4
+    ],
+    "fixed_primary_margin": 0.1,
+    "fixed_primary_margin_is_post_result": true,
+    "acceptance_uses_truth": false,
+    "report_all_margins_without_selection": true
+  },
+  "difficulty_strata": {
+    "primary_confidence_margin_bins": [
+      "[0.00,0.05)",
+      "[0.05,0.10)",
+      "[0.10,0.20)",
+      "[0.20,0.30)",
+      "[0.30,0.50]"
+    ],
+    "development_pair_relation": "use the frozen A66 relation field without relabelling",
+    "RWTH_truth_ordinal_separation_bins": [
+      "0",
+      "1",
+      "2-3",
+      ">=4"
+    ],
+    "RWTH_interval_width_bins": [
+      "1",
+      "2-3",
+      ">=4"
+    ],
+    "empty_or_one_class_stratum_action": "report pair count and accuracy/log-loss when defined; AUC is null with a reason"
+  },
+  "metrics": {
+    "per_model": [
+      "pair_count",
+      "positive_label_count",
+      "accuracy",
+      "auc",
+      "log_loss",
+      "brier_score"
+    ],
+    "paired_comparisons": [
+      "primary_minus_comparator_accuracy",
+      "primary_minus_comparator_auc",
+      "comparator_minus_primary_log_loss",
+      "comparator_minus_primary_brier",
+      "primary_only_correct_count",
+      "comparator_only_correct_count",
+      "both_correct_count",
+      "both_wrong_count"
+    ],
+    "probability_clip_for_log_loss": 1e-15
+  },
+  "holdout_value_add_decision": {
+    "general_value_add_requires": "primary accuracy strictly exceeds direct_pos5 and primary AUC strictly exceeds direct_pos5 on the fixed-margin same accepted RWTH pairs",
+    "otherwise_label": "no_clear_general_holdout_value_add_over_direct_pos5",
+    "conditional_subgroup_label_requires": "a predeclared stratum with at least 25 pairs in which both primary accuracy and AUC exceed direct_pos5; all strata must still be reported",
+    "primary_vs_pooled_label": "no_scoring_value_add_by_construction",
+    "random_forest_interpretation": "same-pair comparator only; point differences are not significance claims"
+  },
+  "tongji_failure_attribution": {
+    "truth_access": "aggregate A64 only; no individual Tongji truth, capacity or pair payload access",
+    "hypotheses": [
+      "chemistry_mixture",
+      "endpoint_and_observation_coordinate_mismatch",
+      "prefix_information_or_probability_extrapolation_failure"
+    ],
+    "allowed_conclusions": [
+      "supported_as_plausible_mechanism_not_causally_identified",
+      "not_supported_by_available_development_side_evidence",
+      "unresolved"
+    ],
+    "forbidden_actions": [
+      "reopen_or_rescore_Tongji",
+      "reverse_prediction_sign_after_truth",
+      "use_A67_or_RWTH_results_to_rehabilitate_A63_A64",
+      "claim_chemistry_causality_from_aggregate_counts"
+    ]
+  },
+  "required_outputs": [
+    "attribution_ablation.json",
+    "same_pair_metrics.jsonl",
+    "margin_sensitivity.jsonl",
+    "pair_difficulty_metrics.jsonl",
+    "tongji_failure_attribution.json",
+    "attribution_ablation_report.md",
+    "PAYLOAD_MANIFEST.json",
+    "COMPLETE.json"
+  ],
+  "manuscript_sync": {
+    "required": true,
+    "path": "research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_EFFICACY_MANUSCRIPT_A72R2_20260828.md",
+    "must_report": [
+      "primary_equals_pooled_logistic_score",
+      "same_pair_source_stratified_results",
+      "difficulty_strata",
+      "all_frozen_margin_results",
+      "A66_margin_0p10_post_result_disclosure",
+      "Tongji_failure_attribution_boundary",
+      "machine_readable_holdout_value_add_conclusion"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "rule_id": "SDU_INTERVAL_QUALIFICATION_RULE_A6_20260824",
+  "run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A6_A2",
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "source_family_id": "SDU_MULTI_STAGE_NMC",
+  "role": "development_only",
+  "timing": {
+    "A1_execution_failure_known": true,
+    "A1_support_counts_available": false,
+    "outcome_free_identity_crosswalk_known": true,
+    "identity_crosswalk_one_to_one": true,
+    "A6_numeric_row_seen": false,
+    "A6_capacity_or_endpoint_seen": false,
+    "A5_model_prediction_seen": false
+  },
+  "archive": {
+    "path": "D:/LFPData/SDU_Zenodo_14859405_V1/Primary_use_phase.zip",
+    "size_bytes": 2694002794,
+    "md5": "15d94a62d47dd9036899889b3f36992d",
+    "sha256": "1424a2e3ce551ad79a44679e827f99ef13fa5fdb5f6eec4c4b65d5d0caa56c20",
+    "member_count": 86,
+    "member_identity_sha256": "0e678620b3166691cf917833b9eb0c9be458a8d2d1bf7df69df81f39a0a8cfcd",
+    "all_members_required": true,
+    "second_life_archive_included": false
+  },
+  "identity": {
+    "crosswalk_path": "research/early_cycle_shift/q1_v2_outputs/sdu_identity_crosswalk_a5_a1/member_identity_crosswalk.csv",
+    "crosswalk_sha256": "737bb69c1d71872f201cb70e73df7d02b96e26a1a18ab8a151de534ecfd9124a",
+    "physical_key": "Battery_ID",
+    "container_key": "member_name",
+    "member_name_must_equal_Battery_ID": false,
+    "Battery_ID_required_constant_across_entire_member": true,
+    "Protocol_ID_required_constant_across_entire_member": true,
+    "Battery_ID_must_equal_crosswalk_value": true,
+    "Protocol_ID_must_equal_crosswalk_value": true,
+    "unique_Battery_ID_count_required": 86,
+    "cross_member_Battery_ID_duplicates_allowed": false,
+    "missing_identity_allowed": false
+  },
+  "within_source_heterogeneity": {
+    "observed_Protocol_ID_count": 16,
+    "source_family_count": 1,
+    "protocols_may_be_counted_as_independent_source_families": false,
+    "future_model_handling": [
+      "categorical protocol covariate if present in every compared source contract",
+      "within-SDU protocol-stratified descriptive sensitivity",
+      "source-level split always keeps all 16 protocols inside the single SDU family"
+    ],
+    "protocol_strata_may_cross_source_split": false
+  },
+  "endpoint": {
+    "measurement_class": "routine_discharge_capacity outside the frozen -0.48A plus-or-minus 0.03A diagnostic band",
+    "coordinate_class": "raw routine Cycle_Index without sorting renumbering interpolation or repair",
+    "reference_capacity": "median of eligible routine capacities at exact raw cycles 1 through 10",
+    "minimum_reference_observations": 5,
+    "landmark": 100,
+    "exact_landmark_required": true,
+    "primary_threshold_fraction": 0.8,
+    "primary_event": "interval from last above-threshold routine observation to first at-or-below-threshold routine observation",
+    "right_censor": "last eligible routine observation when no event is recorded",
+    "sensitivities": ["persistence_80", "threshold_79", "threshold_81"],
+    "interpolation": false,
+    "extrapolation": false,
+    "imported_life_label": false
+  },
+  "scientific_gate": {
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "both_required": true,
+    "threshold_lowering_allowed": false,
+    "source_family_increment_if_pass": 1,
+    "source_family_increment_if_fail": 0
+  },
+  "implementation_sha256": {
+    "src/lifetwin/data/sdu_interval_qualification_a6.py": "e4bf0e5b07824a13f2118136ef3b67b0c8ef9918a9052888a673714d987ae633",
+    "tests/test_sdu_interval_qualification_a6.py": "373396aca62f9673b90ff5d9e2803cdcd8a6015a2403b5b7fe1363caacf372e6",
+    "scripts/qualify_sdu_interval_development_a6.py": "3859786b91f63134aa40f919dbd2875c9bdcabb5ef2d04946b1e239b9e6e4dcf"
+  },
+  "historical_A1_retried_or_overwritten": false,
+  "same_run_id_retry_allowed": false,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

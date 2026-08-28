@@ -1,0 +1,12 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a43r2r2r1.persistence_status_correction_erratum",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A43R2R2R1_20260826",
+  "status": "post_result_mechanical_erratum_frozen",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A43R2R2_20260826",
+  "parent_run_id": "NASA_AMES_ORDINARY_AGEING_PERSISTENCE_STATUS_CORRECTION_A43R2R2_V2_1_A1",
+  "run_id": "NASA_AMES_ORDINARY_AGEING_PERSISTENCE_STATUS_CORRECTION_A43R2R2R1_V2_1_A1",
+  "run_basename": "nasa_a43r2r2r1a1",
+  "purpose": "Forward-only correction of the aggregate flow wording; no raw values or scientific eligibility are changed.",
+  "required_flow_string": "34 = 4 first-crossing + 30 no-first-crossing; 4 = 3 confirmed_low + 0 confirmed_recovery + 1 no_next_valid_observation",
+  "scientific_gate": {"support_qualification_increment": 0, "analysis_eligible_comparable_family_increment": 0, "model_ready_family_increment": 0, "holdout_family_increment": 0, "physical_cycle_p100_claim": false, "endpoint_events_created": false}
+}

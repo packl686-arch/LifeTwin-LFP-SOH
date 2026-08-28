@@ -1,0 +1,96 @@
+{
+  "schema_version": "lifetwin.protocol.v2.1.a43r1.nasa.ordinary_ageing.numeric_qualification.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A43R1_NASA_ORDINARY_AGEING_NUMERIC_QUALIFICATION_20260826",
+  "status": "frozen_before_numeric_access",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A42R1_NASA_CROSSWALK_PATH_FIX_20260826",
+  "parent_run_id": "NASA_AMES_RANDOM_WALK_COORDINATE_ENDPOINT_A42R1_V2_1_A1",
+  "superseded_predeclared_run_id": "NASA_AMES_RANDOM_WALK_NUMERIC_QUALIFICATION_A43_V2_1_A1",
+  "run_id": "NASA_AMES_ORDINARY_AGEING_NUMERIC_QUALIFICATION_A43R1_V2_1_A1",
+  "run_basename": "nasa_a43r1a1",
+  "source_family_id": "NASA_AMES_18650",
+  "source_campaign_id": "NASA_AMES_ORDINARY_AGEING",
+  "role": "prior_exposed_development_only_numeric_qualification",
+  "data_root": "D:/LFPData/5. Battery Data Set",
+  "identity_contract": {
+    "physical_cell_key": "MAT_root_name_and_filename_Bxxxx_intersection",
+    "deduplicate_by": "Bxxxx physical cell id; keep one lexicographically first canonical path",
+    "expected_unique_cell_count": 34,
+    "duplicate_path_ids": ["B0025", "B0026", "B0027", "B0028"],
+    "random_walk_campaign_is_excluded": true,
+    "unresolved_identity_or_chemistry_is_not_imputed": true
+  },
+  "allowed_access": {
+    "directory_and_filename_metadata": true,
+    "canonical_mat_payload_deserialization": true,
+    "root_and_cycle_schema_fields": true,
+    "cycle_level_numeric_capacity_for_endpoint_audit": true,
+    "aggregate_per_cell_flow_counts": true,
+    "individual_prefix_feature_export": false,
+    "individual_event_or_capacity_row_export": false,
+    "rda_random_walk_payload": false,
+    "imported_life_labels_or_external_l80": false,
+    "training_prediction_or_holdout_scoring": false
+  },
+  "endpoint_estimand": {
+    "name": "observation_defined_discharge_capacity_threshold_crossing_interval",
+    "coordinate": "stored ordinary_ageing cycle sequence position; not asserted physical cycle equivalence",
+    "reference_rule": "median of first 10 valid discharge capacities at positions <= 10; fewer than 10 is reference_incomplete",
+    "threshold": "0.8 * cell_specific_pre_landmark_reference_capacity",
+    "landmark": "sequence position 100",
+    "pre_landmark_failure": "first valid capacity <= threshold at position <= 100 is already_failed_before_landmark",
+    "risk_entry": "position 100 valid capacity > threshold; no post-p100 delayed-entry claim in this dense ordinary-ageing route",
+    "event_interval": "(last valid above-threshold position, first valid at-or-below-threshold position] after landmark",
+    "right_censor": "risk-entry cell with no post-landmark threshold crossing and at least one valid post-landmark observation",
+    "no_followup": "risk-entry cell with no valid observation after position 100; not counted as right-censored",
+    "recovery": "later above-threshold observations retained in endpoint audit; they do not move the first observed crossing",
+    "post_landmark_reference_forbidden": true
+  },
+  "numeric_qc_contract": {
+    "mat_schema": "one root variable matching Bxxxx and a cycle sequence with type/data fields",
+    "accepted_cycle_type": "discharge only for capacity endpoint; charge/rest rows are counted as non_endpoint_cycle",
+    "capacity_field": "data.Capacity in Ah; finite strictly positive scalar",
+    "coordinate_rule": "stable source cycle order; stored cycle index is diagnostic and never silently substituted",
+    "nonfinite_or_nonpositive_capacity": "cycle_invalid_and_logged",
+    "missing_or_short_reference": "reference_incomplete",
+    "no_interpolation": true,
+    "no_external_life_label_join": true,
+    "flow_reasons_mutually_exclusive": true
+  },
+  "scientific_gate": {
+    "support_gate_min_at_risk": 25,
+    "support_gate_min_interval_events": 25,
+    "support_qualification_increment_if_pass": 1,
+    "analysis_eligible_comparable_increment_if_pass": 0,
+    "model_ready_family_increment_if_pass": 0,
+    "holdout_family_increment": 0,
+    "measurement_comparability": "blocked_until chemistry, measurement class, coordinate, schedule and censoring audit",
+    "planned_schedule_provenance": "not_established_before_A43",
+    "common_schedule_sensitivity": "required_before_comparable_or_model_ready",
+    "training_authorized": false,
+    "prediction_commitment_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "flow_conservation": {
+    "terminal_reasons": [
+      "mat_or_schema_failure",
+      "reference_incomplete",
+      "already_failed_before_landmark",
+      "landmark_unavailable",
+      "no_post_landmark_followup",
+      "interval_event",
+      "right_censored"
+    ],
+    "equations": [
+      "total_unique_cells = sum(terminal_reason_counts)",
+      "risk_entry = interval_event + right_censored + no_post_landmark_followup"
+    ],
+    "no_event_zero_is_not_physical_no_degradation": true
+  },
+  "disclosure": {
+    "prior_exposed_development_only": true,
+    "support_gate_is_not_model_performance": true,
+    "chemistry_unknown_until_first_party_evidence": true,
+    "a43r1_is_not_external_or_blinded_validation": true,
+    "a42_random_walk_route_remains_separate": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "lifetwin.interim_data_gate_status.v0.4",
+  "generated_at_utc": "2026-08-23T00:20:36.096Z",
+  "decision_id": "EARLY_CYCLE_DATA_GATE_INTERIM_20260823_A4",
+  "supersedes_decision_id": "EARLY_CYCLE_DATA_GATE_INTERIM_20260823_A3",
+  "status": "process_sealed_holdout_package_ready_development_release_pending",
+  "required_qualified_independent_source_families": 3,
+  "fully_qualified_original_campaigns": 3,
+  "qualified_development_source_families": 3,
+  "qualified_lfp_source_families": 1,
+  "additional_qualified_independent_families_required": 0,
+  "source_count_gate_passed": true,
+  "multi_chemistry_route_required": true,
+  "multi_chemistry_protocol_revision_frozen": true,
+  "family_lodo_split_frozen": true,
+  "process_sealed_holdout_role_locked": true,
+  "process_sealed_holdout_ready": true,
+  "process_sealed_holdout_ready_definition": "validated outcome-free prefix package plus external same-path opaque mapping custody; target input remains unopened by modeling pipeline and truth remains sealed",
+  "process_sealed_prediction_input_open_authorized": false,
+  "development_label_release_plan_frozen": true,
+  "development_label_release_ready": false,
+  "metrics_seeds_model_grid_frozen": false,
+  "protocol_freeze_record_issued": false,
+  "locked_external_confirmation_ready": 0,
+  "training_authorized": false,
+  "formal_lodo_authorized": false,
+  "holdout_truth_release_authorized": false,
+  "holdout_scoring_authorized": false,
+  "route_and_role_artifacts": {
+    "multi_chemistry_amendment_file_sha256": "f2e1885f2a341a2f6a950182da7688baf2a77927f2bdd19ab1fd6e58d7f0a9e5",
+    "source_family_role_lock_v1_file_sha256": "abfbbc2dab9c166f7ce3d7b99cbaee1a4f32a5ccbe7de96a25d15a1aebae2310",
+    "tongji_prefix_access_amendment_v1_file_sha256": "9779057bea0954d16f6af51054c684eb5ee63627ec67f7b198ed3b8e21fc956d"
+  },
+  "tongji_process_sealed_holdout": {
+    "campaign_id": "TONGJI_MULTI_CHEM_2022",
+    "source_family_id": "TONGJI_COMMERCIAL_18650",
+    "custody_mode": "process_sealed_same_path",
+    "package_id": "tongji_2022_process_sealed_v1_20260823",
+    "package_schema_version": "confirmation-prefix-v0.4",
+    "package_manifest_sha256": "0db51c07887a51497a914dfbfdcf553c216a8ecae089ee62f390adf04d7bb0bf",
+    "package_hashes_file_sha256": "43574072a92bbe235d06ff5d7497768ac5cff6359beee37381561ca4e26f8a57",
+    "audit_file_sha256": "b342d0d1e852c2847dbad8e4b328b0fa9cc29dee913899236b83f182b0bbd8c5",
+    "validation_file_sha256": "3dc86a9aa94f8f8c429c40f8899737b46e8df27c290f1532614955692292d261",
+    "release_policy_record_file_sha256": "0411dabddfa36ce0845f968fba38837315492dab7197aad46d6ae727fc8085b9",
+    "prefix_p50_cell_count": 100,
+    "prefix_p100_cell_count": 78,
+    "common_opaque_cell_count": 78,
+    "opaque_id_map_sha256": "1c4d67e84903fbebe211368d630c8d8477e62d950c044e1b4d0958078940e8e0",
+    "opaque_id_count_in_custody": 130,
+    "machine_package_valid": true,
+    "validation_status": "valid_pending_release_policy_gate",
+    "target_prefix_package_contains_individual_outcomes": false,
+    "target_may_fit_representation_scaler_model_threshold_or_selector": false,
+    "target_few_shot_calibration_allowed": false,
+    "target_input_open_authorized_now": false,
+    "target_truth_release_authorized_now": false,
+    "one_time_scoring_only": true,
+    "external_confirmation_claim_allowed": false
+  },
+  "v0_failure_history": {
+    "attempt_file_sha256": "e5045340d5d26b717bc1418e844d8f8cfc861794e042b098c66e6b366083a7aa",
+    "status": "failed_closed_before_package_creation",
+    "package_id_retired": true,
+    "failure_reason": "raw CSV positive cycle rows were not nondecreasing before the V0 stop cap",
+    "threshold_gate_or_source_role_changed_after_failure": false
+  },
+  "qualified_campaigns": [
+    {
+      "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "chemistry_domains": ["lfp"],
+      "project_role": "development",
+      "common_p50_p100_observed_l80_count": 83,
+      "qualification_summary_sha256": "0b308f59ad5fa00df84a20bc63251a9b251a5966bc948e5bb25abad61a95a259"
+    },
+    {
+      "campaign_id": "ISU_ILCC_2024",
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "chemistry_domains": ["nmc"],
+      "project_role": "development",
+      "common_p50_p100_observed_l80_count": 203,
+      "qualification_summary_sha256": "4754305ebf79dbff9d89656a73ab1a08630bf9550fb4b3681c8b9ca25f55b513"
+    },
+    {
+      "campaign_id": "TONGJI_MULTI_CHEM_2022",
+      "source_family_id": "TONGJI_COMMERCIAL_18650",
+      "chemistry_domains": ["nca", "ncm", "ncm_nca_blend"],
+      "project_role": "process_sealed_same_path_holdout",
+      "common_p50_p100_observed_l80_count": 63,
+      "qualification_summary_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9"
+    }
+  ],
+  "remaining_training_prerequisites": [
+    "freeze MATR and ISU development-release generators and exact output-manifest plans without releasing individual labels",
+    "freeze metrics random seeds model candidate grid and success or failure criteria",
+    "freeze protocol code environment and exact source-family split hashes",
+    "pass automated leakage lineage count and future-label firewall checks",
+    "issue separate machine-readable PROTOCOL_FREEZE_RECORD and TRAIN_AUTHORIZATION artifacts"
+  ],
+  "allowed_next_actions": [
+    "implement and test MATR and ISU development-release generators without running them",
+    "freeze exact development package manifest plans",
+    "freeze metrics seeds model grid success and failure criteria",
+    "run synthetic governance leakage lineage and environment tests"
+  ],
+  "prohibited_actions": [
+    "open the Tongji prefix package as a model input before separate prediction-input authorization",
+    "release Tongji individual outcomes before prediction commitment",
+    "use Tongji prefixes outcomes or batch statistics for model development or selection",
+    "release individual MATR or ISU development labels before separate TRAIN_AUTHORIZATION",
+    "train or tune any lifetime or abstention model before separate TRAIN_AUTHORIZATION",
+    "run formal LODO H1 H2 H3 or holdout scoring",
+    "lower the frozen minimum-25 event gate or split Tongji chemistry strata into independent families"
+  ],
+  "status_content_sha256": "8a8e3b3fc62819241e32e0c9f923cac672e96062eb789da7a18e25c7300909bd"
+}

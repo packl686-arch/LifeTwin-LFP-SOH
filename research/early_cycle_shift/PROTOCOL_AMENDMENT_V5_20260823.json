@@ -1,0 +1,91 @@
+{
+  "schema_version": "lifetwin.early_cycle_protocol_amendment.v0.5",
+  "amendment_id": "FROZEN_PREDICTION_CSV_ROUND_TRIP_AMENDMENT_V5_20260823",
+  "generated_at_utc": "2026-08-23T11:12:04.184Z",
+  "status": "serialization_only_correction_after_lodo_before_first_h1_h2_result",
+  "upstream_protocol_amendment_v4_file": "PROTOCOL_AMENDMENT_V4_20260823.json",
+  "upstream_protocol_amendment_v4_file_sha256": "d8e80046e1d0b9f43db358b1b59a12a3f32bed74fa82fec5fbe8414a40f72d0f",
+  "trigger_attempt_file": "FORMAL_H1_H2_ATTEMPT_20260823_A1.json",
+  "trigger_attempt_file_sha256": "f137ab7546a8f62bb240efcc60b14afe8e026ea2c7264566d2acc995d6f73b1b",
+  "trigger_attempt_content_sha256": "d36ac2ecfdaee847954d2d4cb893fac4aba0abfa9811e7061511224921ecf31c",
+  "reason_for_amendment": "the default pandas CSV float parser did not reproduce the exact binary float values originally serialized from the frozen in-memory source cross-fitted prediction frame, so the fail-closed receipt validator correctly rejected the reload",
+  "diagnosis": {
+    "trigger_expected_content_sha256": "afd4e07d30f4474b877efa103d7654558893eb96a95a5ee5b7fa3236b36c2c0a",
+    "default_parser_content_sha256": "52fde76840ff552708f2db77885304423ff76d659364f9741e00973c3f026ee9",
+    "round_trip_parser_content_sha256": "afd4e07d30f4474b877efa103d7654558893eb96a95a5ee5b7fa3236b36c2c0a",
+    "round_trip_parser_exactly_matches_frozen_receipt": true,
+    "all_frozen_source_crossfit_receipts_checked": 20,
+    "all_frozen_source_crossfit_receipts_exactly_match_with_round_trip": true,
+    "frozen_csv_file_bytes_changed": false,
+    "individual_outcome_values_used_to_choose_correction": false,
+    "h1_or_h2_result_used_to_choose_correction": false
+  },
+  "result_exposure_state": {
+    "train_authorization_exists": true,
+    "real_development_packages_exist": true,
+    "individual_development_labels_released": true,
+    "formal_lodo_performed": true,
+    "formal_lodo_selection_results_exposed": true,
+    "formal_h1_result_produced": false,
+    "formal_h2_result_produced": false,
+    "real_robustness_result_produced": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "frozen_lodo_binding": {
+    "lodo_manifest_file": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/lodo_manifest.json",
+    "lodo_manifest_file_sha256": "c8e8f996374f846dd3bd0f233882f262ddfc67dfba20028ec9b47eb64f92f5a1",
+    "lodo_manifest_content_sha256": "c38c6e2f0d8950f2c2e2284bbfc454d1f14a8e216ae0164b505bbac69779426c",
+    "selection_record_file_sha256": "c25be457bcaa442f81047f8c9d711c0cb41df7ac5be66827016755df907e7692",
+    "selection_record_content_sha256": "0421ffed1fcb517fdda6f40cce14424aaf4bb61839163d1ec8c19bd68bc0ce44",
+    "lodo_rerun_allowed": false,
+    "lodo_artifact_rewrite_allowed": false
+  },
+  "corrected_implementation_rule": {
+    "scope": "frozen LODO prediction CSV and frozen source crossfit CSV reload only",
+    "pandas_option": "float_precision=round_trip",
+    "prepared_feature_csv_reading_changed": false,
+    "prepared_outcome_csv_reading_changed": false,
+    "raw_source_data_reading_changed": false,
+    "saved_prediction_csv_bytes_changed": false,
+    "source_receipt_semantics_changed": false,
+    "canonical_hash_function_changed": false,
+    "scientific_value_transformation_added": false
+  },
+  "unchanged_frozen_elements": {
+    "development_source_family_ids_changed": false,
+    "primary_landmarks_changed": false,
+    "feature_columns_or_transform_changed": false,
+    "model_inventory_or_hyperparameters_changed": false,
+    "selected_models_changed": false,
+    "model_seeds_changed": false,
+    "split_seeds_changed": false,
+    "selective_score_grid_changed": false,
+    "h1_formula_or_success_rule_changed": false,
+    "h2_threshold_or_success_rule_changed": false,
+    "robustness_scenarios_changed": false,
+    "tongji_role_or_sequence_changed": false
+  },
+  "implementation": {
+    "authorized_run_code": "src/lifetwin/experiments/early_cycle_authorized_run.py",
+    "authorized_run_code_sha256": "6ab9e3a44d83b8ea9821f77291c299577857bad3044e5e7c0def8eecf4b1a753",
+    "authorized_run_tests": "tests/test_early_cycle_authorized_run.py",
+    "authorized_run_tests_sha256": "4390d8bb45b8ce97249fea6f68ee8699f97e3a260176cfef1fa7e8539349232e",
+    "targeted_tests_passed": 4,
+    "targeted_tests_failed": 0,
+    "all_frozen_receipt_checks_passed": 20,
+    "ruff_status": "passed",
+    "model_fit_during_correction_validation": false
+  },
+  "next_execution_boundary": {
+    "new_execution_supplement_lock_required": true,
+    "analysis_attempt_must_use_new_output_directory": true,
+    "required_new_output_directory_name": "analysis_v2",
+    "formal_lodo_may_be_reused_read_only": true,
+    "formal_lodo_may_be_rerun": false,
+    "process_sealed_input_may_open": false,
+    "process_sealed_truth_or_scoring_may_open": false
+  },
+  "amendment_content_sha256": "4bd87a7809886d04f70eac02895258a3ce859a41bbc0506394d14d4c1ce477cf"
+}

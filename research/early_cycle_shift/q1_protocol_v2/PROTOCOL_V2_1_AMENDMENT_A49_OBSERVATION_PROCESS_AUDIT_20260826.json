@@ -1,0 +1,30 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a49.observation_process_audit",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A49_20260826",
+  "status": "effective_development_only_observation_audit",
+  "amendment_timing": "post_result diagnostic; no model selection or source-gate transition",
+  "sources": ["MATR_A123_FASTCHARGE", "UCONN_ISU_ILCC_AGING", "MICHIGAN_BATTERY_LAB_NMC"],
+  "inputs": {
+    "prefix_release": "A35R1 development-only prefix JSONL",
+    "endpoint_release": "A35R1 development-only endpoint JSONL, primary_80 only",
+    "raw_payload_access": false,
+    "holdout_access": false,
+    "tongji_access": false
+  },
+  "audit_fields": ["measurement_class", "coordinate_class", "landmark_mode", "entry_mode", "interval_width", "post_landmark_observation_count", "terminal_reason", "high_level_group_fields"],
+  "inspection_process": {
+    "planned_schedule_provenance": "not_established",
+    "CAR_or_noninformative_inspection": "not_assessed",
+    "common_schedule_sensitivity": "not_executed",
+    "missing_visit_vs_early_termination": "not_identifiable_from_release"
+  },
+  "scientific_scope": {
+    "pooled_model": false,
+    "LODO": false,
+    "support_increment": 0,
+    "analysis_eligible_increment": 0,
+    "model_ready_increment": 0,
+    "scientific_evidence_increment": 0
+  },
+  "result_boundary": "descriptive observation-process audit; cannot establish measurement comparability or model performance"
+}

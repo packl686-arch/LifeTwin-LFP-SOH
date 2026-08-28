@@ -1,0 +1,73 @@
+{
+  "schema_version": "lifetwin.s3.public_release_candidate_manifest.v2",
+  "manifest_id": "S3_PUBLIC_RELEASE_CANDIDATE_MANIFEST_A74R2_R1_20260828",
+  "status": "candidate_ready_for_publication_confirmation_not_published",
+  "supersedes": "S3_PUBLIC_RELEASE_CANDIDATE_MANIFEST_A74R2_20260828",
+  "archive": {
+    "path": "research/early_cycle_shift/reproducibility/LIFETWIN_S3_PUBLIC_RELEASE_CANDIDATE_A74R2_20260828.zip",
+    "size_bytes": 3609587,
+    "sha256": "e6a21ce4cb61f5337d2f3034f12d9ad3d0fc96ab120f3bc31f070d2ebc3ccef2",
+    "format": "deterministic_zip_deflated",
+    "member_count": 86
+  },
+  "internal_payload_manifest": {
+    "path": "release_metadata/PAYLOAD_MANIFEST.json",
+    "sha256": "9b5ec12a8f59f11e02578eb7a8d47a9584d39cbae68e3d0fc6b3fa89aed98dff",
+    "payload_file_count": 85
+  },
+  "clean_extract_replay": {
+    "run_id": "S3_CLEAN_EXTRACT_REPLAY_A1_20260828",
+    "run_root": "research/early_cycle_shift/reproducibility/S3_CLEAN_EXTRACT_REPLAY_A1_20260828",
+    "status": "completed_clean_extract_replay",
+    "archive_sha256_rechecked": "e6a21ce4cb61f5337d2f3034f12d9ad3d0fc96ab120f3bc31f070d2ebc3ccef2",
+    "run_started_sha256": "0ea4666ce6ff0e06d0d88772b611d82105d1695761e3684c0ba878d746bdd06b",
+    "complete_sha256": "81d373caf2ab89b8f856dcb54a760ea20ad81c2241dbdb44f970f0def423e70d",
+    "replay_receipt_sha256": "938fb921630e64c99ec2210adfccdddc9b3250e32f816cd90f8b36099633bcda",
+    "stdout_sha256": "2049b0050c89715a05a7d1fe05b6a02cdf4ca5cf63115850273ba672c9d659b9",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "a74_exact_recomputation": "passed",
+    "s2_claim_package": "passed_23_claims_46_evidence_checks",
+    "failure_lineage": "passed_10_immutable_markers",
+    "data_access_and_licence": "passed_6_source_families",
+    "publication_authorized": false,
+    "repository_push_authorized": false,
+    "doi_registration_authorized": false
+  },
+  "engineering_quality": {
+    "s3_targeted_preflight": "passed_6_tests",
+    "full_ruff": {
+      "command": ".venv/Scripts/python.exe -m ruff check src scripts tests",
+      "status": "passed_with_explicit_historical_frozen_file_exceptions",
+      "exception_policy": "33 byte-bound historical A-number files are listed individually in pyproject.toml; current S3 code/tests have no Ruff findings.",
+      "initial_unfiltered_failure": "research/early_cycle_shift/reproducibility/S3_FULL_RUFF_A1_FAILED_ISSUES_20260828.json"
+    },
+    "full_pytest": {
+      "command": ".venv/Scripts/python.exe -m pytest -q --basetemp C:/lts3_full_a1",
+      "status": "failed_65_historical_suite_tests",
+      "summary": "2803 passed, 65 failed, 7 skipped, 1 warning; failure receipt preserved.",
+      "failure_receipt": "research/early_cycle_shift/reproducibility/S3_FULL_PYTEST_A1_FAILED_20260828.json"
+    },
+    "cross_platform": {
+      "current_windows_clean_extract": "passed",
+      "current_linux_replay": "not_run",
+      "historical_ci": "not used as evidence for this candidate"
+    }
+  },
+  "scientific_boundary": {
+    "scientific_evidence_increment": 0,
+    "new_model_fit_or_statistical_test": false,
+    "current_claims": "A74 source-reversal attribution and A72R2/A64 holdout chronology only; no new result is created by S3 replay.",
+    "model_superiority_claim": false,
+    "raw_or_custody_archives_included": false,
+    "individual_tongji_truth_included": false
+  },
+  "authorization_boundary": {
+    "candidate_prepared_locally": true,
+    "external_publish_requires_explicit_user_confirmation": true,
+    "repository_push_requires_explicit_user_confirmation": true,
+    "doi_registration_requires_explicit_user_confirmation": true
+  },
+  "archive_hash_before_formal_replay": true,
+  "archive_hash_after_formal_replay": true,
+  "interpretation_boundary": "Ready for a user decision about publication mechanics, not itself a publication, push, DOI registration, or claim of universal reproducibility."
+}

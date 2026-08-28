@@ -1,0 +1,214 @@
+{
+  "access_assertions": {
+    "global_import_performed": false,
+    "individual_capacity_or_rul_exported": false,
+    "member_values_interpreted": false,
+    "model_training_performed": false,
+    "pickle_object_reconstruction_performed": false,
+    "training_authorized": false
+  },
+  "aggregate_opcode_counts": [
+    {
+      "count": 146122,
+      "opcode": "APPEND"
+    },
+    {
+      "count": 1168977,
+      "opcode": "APPENDS"
+    },
+    {
+      "count": 292244,
+      "opcode": "BINBYTES"
+    },
+    {
+      "count": 438982,
+      "opcode": "BINGET"
+    },
+    {
+      "count": 924,
+      "opcode": "BININT"
+    },
+    {
+      "count": 4735733,
+      "opcode": "BININT1"
+    },
+    {
+      "count": 963949,
+      "opcode": "BININT2"
+    },
+    {
+      "count": 1315560,
+      "opcode": "BUILD"
+    },
+    {
+      "count": 1899971,
+      "opcode": "EMPTY_DICT"
+    },
+    {
+      "count": 1315175,
+      "opcode": "EMPTY_LIST"
+    },
+    {
+      "count": 292244,
+      "opcode": "EMPTY_TUPLE"
+    },
+    {
+      "count": 59559,
+      "opcode": "FRAME"
+    },
+    {
+      "count": 104738360,
+      "opcode": "LONG_BINGET"
+    },
+    {
+      "count": 3800261,
+      "opcode": "MARK"
+    },
+    {
+      "count": 12281332,
+      "opcode": "MEMOIZE"
+    },
+    {
+      "count": 1023316,
+      "opcode": "NEWFALSE"
+    },
+    {
+      "count": 292244,
+      "opcode": "NEWOBJ"
+    },
+    {
+      "count": 146584,
+      "opcode": "NEWTRUE"
+    },
+    {
+      "count": 731996,
+      "opcode": "NONE"
+    },
+    {
+      "count": 77,
+      "opcode": "PROTO"
+    },
+    {
+      "count": 2484536,
+      "opcode": "REDUCE"
+    },
+    {
+      "count": 292321,
+      "opcode": "SETITEM"
+    },
+    {
+      "count": 1461846,
+      "opcode": "SETITEMS"
+    },
+    {
+      "count": 292321,
+      "opcode": "SHORT_BINBYTES"
+    },
+    {
+      "count": 4389,
+      "opcode": "SHORT_BINUNICODE"
+    },
+    {
+      "count": 770,
+      "opcode": "STACK_GLOBAL"
+    },
+    {
+      "count": 77,
+      "opcode": "STOP"
+    },
+    {
+      "count": 1169438,
+      "opcode": "TUPLE"
+    },
+    {
+      "count": 1607342,
+      "opcode": "TUPLE1"
+    },
+    {
+      "count": 1461220,
+      "opcode": "TUPLE2"
+    },
+    {
+      "count": 1461682,
+      "opcode": "TUPLE3"
+    }
+  ],
+  "archive_sha256": "071d24617153693b0d29059568525e620f6af6512acc9d00c98c7adcf15125db",
+  "campaign_id": "HUST_DEEP_TRANSFER_2022",
+  "coverage": {
+    "maximum_uncompressed_entry_bytes": 90000000,
+    "pkl_entry_count": 77,
+    "protocol_file_counts": [
+      {
+        "physical_cell_count": 77,
+        "protocol": 4
+      }
+    ],
+    "total_opcode_count": 145879552
+  },
+  "remaining_gate": "freeze an exact global allowlist and aggregate-only schema contract before any restricted object reconstruction",
+  "risk_opcodes": {
+    "build_count": 1315560,
+    "extension_count": 0,
+    "out_of_band_buffer_count": 0,
+    "persistent_reference_count": 0,
+    "reduce_count": 2484536,
+    "trailing_entry_count": 0
+  },
+  "schema_version": "lifetwin.hust_original_static_pickle_probe.v0.1",
+  "snapshot_id": "MENDELEY_V2_HUST_SHA256_071D24617153693B0D29059568525E620F6AF6512ACC9D00C98C7ADCF15125DB",
+  "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS",
+  "static_global_inventory": [
+    {
+      "module": "builtins",
+      "name": "slice",
+      "physical_cell_count": 77
+    },
+    {
+      "module": "numpy",
+      "name": "dtype",
+      "physical_cell_count": 77
+    },
+    {
+      "module": "numpy",
+      "name": "ndarray",
+      "physical_cell_count": 77
+    },
+    {
+      "module": "numpy.core.multiarray",
+      "name": "_reconstruct",
+      "physical_cell_count": 77
+    },
+    {
+      "module": "numpy.core.multiarray",
+      "name": "scalar",
+      "physical_cell_count": 77
+    },
+    {
+      "module": "pandas.core.frame",
+      "name": "DataFrame",
+      "physical_cell_count": 77
+    },
+    {
+      "module": "pandas.core.indexes.base",
+      "name": "Index",
+      "physical_cell_count": 77
+    },
+    {
+      "module": "pandas.core.indexes.base",
+      "name": "_new_Index",
+      "physical_cell_count": 77
+    },
+    {
+      "module": "pandas.core.indexes.range",
+      "name": "RangeIndex",
+      "physical_cell_count": 77
+    },
+    {
+      "module": "pandas.core.internals.managers",
+      "name": "BlockManager",
+      "physical_cell_count": 77
+    }
+  ],
+  "status": "passed_static_opcode_inventory"
+}

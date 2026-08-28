@@ -1,0 +1,97 @@
+{
+  "archive_identity": {
+    "path": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "payload_hash_reverified_only_after_RUN_STARTED": true,
+    "sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+    "size_bytes": 5444154862
+  },
+  "bindings": {
+    "a67_complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/COMPLETE.json",
+      "sha256": "7eb2d04a9fd055934fbf423f5c3a37fda903438badac5671e438c5777c8aac54",
+      "size_bytes": 3787
+    },
+    "a68_inventory_module": {
+      "path": "src/lifetwin/data/rwth_member_schema_a68.py",
+      "sha256": "75315c867a407af6b9fc4c979ebed525cf7fd96253cd1d4f8537ddd077738be9",
+      "size_bytes": 4387
+    },
+    "a69_complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a69_rwth_nested_schema_inventory_a1/COMPLETE.json",
+      "sha256": "101b1d6a2afc97f79ec133ea5729fc8de4f3666124a3eed521b42eb5dbc58b94",
+      "size_bytes": 3835
+    },
+    "a69_inventory_module": {
+      "path": "src/lifetwin/data/rwth_nested_schema_a69.py",
+      "sha256": "99f8e634a8c3167f3ad2d915cf2e292bd8c6995a037df5a2d5db82a8d82c1077",
+      "size_bytes": 8564
+    },
+    "a69_lock": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/A69_RWTH_NESTED_SCHEMA_INVENTORY_IMPLEMENTATION_LOCK_20260828.json",
+      "sha256": "01350b1eb50817e64cb8f4071892ec20dd9f435428fde863ad6149b8937c0a99",
+      "size_bytes": 3910
+    },
+    "a69_manifest": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a69_rwth_nested_schema_inventory_a1/PAYLOAD_MANIFEST.json",
+      "sha256": "331233579df3d638c13b4b3672d8ebecc52a01d905c627a4b65fd889973a752e",
+      "size_bytes": 939
+    },
+    "a69_result": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a69_rwth_nested_schema_inventory_a1/rwth_nested_schema_inventory.json",
+      "sha256": "e51cdf63fcfa5e7e73c50f9a490403f292de397e1d9134dc3b16c0ae9bcc29b5",
+      "size_bytes": 1879578
+    },
+    "environment": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    "freezer": {
+      "path": "scripts/freeze_a70_rwth_session_leaf_schema.py",
+      "sha256": "fa3703a044b0b4870c711a0d31dbba48225ff131fcc1c90a8e47a46868c20f3c",
+      "size_bytes": 7370
+    },
+    "leaf_inventory_module": {
+      "path": "src/lifetwin/data/rwth_leaf_schema_a70.py",
+      "sha256": "3a7a96c5234702878c1547e2367235fb2535f80452949cbbad2590aab6f567ac",
+      "size_bytes": 11450
+    },
+    "run_reservation": {
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+      "size_bytes": 26111
+    },
+    "runner": {
+      "path": "scripts/run_a70_rwth_session_leaf_schema.py",
+      "sha256": "151e40485ba98c9c99e154ded2630c76816d5fa7a984a5bdc373dc56060993c1",
+      "size_bytes": 9511
+    },
+    "tests": {
+      "path": "tests/test_rwth_leaf_schema_a70.py",
+      "sha256": "b8313aa672adf4276d53491800b243239f8920e5b16c7a84044732ca37c505a0",
+      "size_bytes": 3257
+    }
+  },
+  "execution_boundary": {
+    "A67_model_sealed_before_access": true,
+    "capacity_or_endpoint_values_read": false,
+    "current_pointer_unchanged": true,
+    "leaf_member_names_or_payload_access_during_freeze": false,
+    "numeric_rows_read": false,
+    "prediction_commitment_created": false,
+    "qualification_counts_computed": false,
+    "scientific_evidence_increment": 0
+  },
+  "implementation_bundle_sha256": "d2ab72b4ca2208c97a06145e32059901abc1a060caa7bc62bfcfc6b2844a3b93",
+  "lock_type": "A70_RWTH_SESSION_LEAF_SCHEMA_IMPLEMENTATION_LOCK",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A70_RWTH_SESSION_LEAF_SCHEMA_20260828",
+  "protocol_sha256": "e21617afe3e1edea1388885c964902a5fef2e5d5cf4d9b1bfc28a52aee4407cd",
+  "runtime": {
+    "python": "3.12.13",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "zipfile_module": "stdlib"
+  },
+  "schema_version": 1,
+  "written_at_local": "2026-08-28T09:55:43.410658+08:00"
+}

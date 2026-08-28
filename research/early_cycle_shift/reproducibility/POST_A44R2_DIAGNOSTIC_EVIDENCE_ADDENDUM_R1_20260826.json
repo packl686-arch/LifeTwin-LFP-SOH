@@ -1,0 +1,22 @@
+{
+  "schema_version": "lifetwin.post_a44r2.diagnostic_evidence_addendum.r1",
+  "current_pointer_unchanged": true,
+  "current_analysis_eligible_comparable_development_families": 0,
+  "model_ready_development_families": 0,
+  "interval_holdout_families": 0,
+  "a47r13": {
+    "role": "post_result_exploratory_source_within_diagnostic",
+    "no_lodo": true,
+    "no_external_validation": true,
+    "no_tongji_access": true,
+    "source_gate_increment": 0,
+    "results": {
+      "MATR_A123_FASTCHARGE": {"n_at_risk": 134, "events": 83, "right_censored": 51, "lognormal_delta_nll": -0.4732567987253393, "weibull_delta_nll": -0.546133537699176},
+      "UCONN_ISU_ILCC_AGING": {"n_at_risk": 189, "events": 174, "right_censored": 15, "lognormal_delta_nll": -0.7904668291480221, "weibull_delta_nll": -0.7563992677362372},
+      "MICHIGAN_BATTERY_LAB_NMC": {"n_at_risk": 40, "events": 40, "right_censored": 0, "lognormal_delta_nll": 0.17317425220415839, "weibull_status": "NA", "weibull_failure_reason": "no finite inner NLL"}
+    },
+    "canonical_notice": "A47R13_RESULT_BOUNDARY_NOTICE_20260826.json"
+  },
+  "a50r2": {"role": "processed_181_capacity_only_sensitivity", "n_processed": 181, "at_risk": 181, "interval_events": 181, "right_censored": 0, "scientific_increment": 0, "current_pointer_unchanged": true, "physical_cycle_l80_established": false},
+  "claims_forbidden": ["cross_source_NLL_ranking", "LODO", "external_validation", "model_ready", "physical_cycle_L80", "algorithm_superiority"]
+}

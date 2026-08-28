@@ -1,0 +1,9 @@
+{
+  "computation_status": "failed_closed",
+  "current_state_unchanged": true,
+  "exception_message": "module 'lifetwin.experiments.a59r2_trajectory_source_within_efficacy' has no attribute 'feature_records'",
+  "exception_type": "AttributeError",
+  "run_id": "A59R2_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+  "schema_version": 1,
+  "scientific_evidence_increment": 0
+}

@@ -1,0 +1,228 @@
+{
+  "authenticated_activation_tooling_files": {
+    "scripts/freeze_protocol_a35r1.py": {
+      "sha256": "1fec4ca168fc67af184cefb623622d9e178a2221d2d3c36a5bc0fbb2a5459c0f",
+      "size_bytes": 1481
+    },
+    "src/lifetwin/experiments/a35r1_effective_builder.py": {
+      "sha256": "6e783442f33862b8c8876de5f0db82a8f7b3be43e7677e6675567b2212b6cb60",
+      "size_bytes": 48192
+    },
+    "src/lifetwin/experiments/q1_protocol_v2_a35_candidate.py": {
+      "sha256": "68717ba33ebfdefc66eef1e66b0a87bf907ee2094ef08440b9df6b36fc723011",
+      "size_bytes": 22893
+    },
+    "src/lifetwin/experiments/q1_protocol_v2_a35r1.py": {
+      "sha256": "ad6a4612e0d1ce172e0ff0d02a91b7831ae00fb48841593048a9828c00343275",
+      "size_bytes": 33488
+    },
+    "src/lifetwin/experiments/q1_protocol_v2_a35r1_candidate.py": {
+      "sha256": "da033bfab575896d4236ffb158c070865d8ff278d14658938ae4631f76088974",
+      "size_bytes": 18297
+    },
+    "src/lifetwin/experiments/run_reservation.py": {
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+      "size_bytes": 26111
+    },
+    "tests/test_q1_protocol_v2_a35_candidate.py": {
+      "sha256": "a7d198b804bcf1654ddeb70bf2a1b3fd2554cc3a0b3ca5a88ea8f7a5980e8269",
+      "size_bytes": 9679
+    },
+    "tests/test_q1_protocol_v2_a35r1_candidate.py": {
+      "sha256": "2ad1971cad6fe5b02cf90f03d49cafbee1c4ec85b34e2b8e4cb7234da0e08762",
+      "size_bytes": 8818
+    },
+    "tests/test_q1_protocol_v2_a35r1_effective.py": {
+      "sha256": "87bfaddf768eaeb6d8f72c1a74576837798c956d6ee9fdc43546483298bd96c1",
+      "size_bytes": 26331
+    },
+    "tests/test_run_reservation.py": {
+      "sha256": "d593ea74541abdec09290793cc63a38fc81249c7cdb585a667f7acd0ab19130b",
+      "size_bytes": 15616
+    },
+    "tests/test_v2_measurement_construct_harmonization_gate_plan.py": {
+      "sha256": "bd3cf73ee5a8db8046903a1059bf7f8755342af7176d8a6d94b4405820bbdb8e",
+      "size_bytes": 3079
+    }
+  },
+  "authenticated_method_and_test_files": {
+    "src/lifetwin/data/multi_source_left_truncation.py": {
+      "sha256": "6d7d79ffadcd0c9c32ef052bf4f4b332cc69156e169ad479d06ab1d63b6e8ecf",
+      "size_bytes": 38820
+    },
+    "src/lifetwin/evaluation/interval_survival_scoring.py": {
+      "sha256": "9a1bcbd672300e5c11ffdef48cd7237ae111bd87402809a8b320cd312b3c3e87",
+      "size_bytes": 35581
+    },
+    "src/lifetwin/evaluation/interval_time_origin.py": {
+      "sha256": "17d21a1196b3c7e4eef5372e27268e3e5bc7121688e0bda5b5b32bd593f042b8",
+      "size_bytes": 18089
+    },
+    "src/lifetwin/models/interval_discrete_time.py": {
+      "sha256": "49929216da127c59c2a99625930b03235169ada85097a679479f06c248f48cba",
+      "size_bytes": 26078
+    },
+    "src/lifetwin/models/survival_baselines_v2.py": {
+      "sha256": "480789350e63ad860a98a82498b65d2e599c49ece655f59215a2ddcee24640ec",
+      "size_bytes": 61401
+    },
+    "tests/test_interval_discrete_time.py": {
+      "sha256": "06b186286794b8a7e744975dfa78e89b48a42caa7e2e3afd7f30ec5a7009403f",
+      "size_bytes": 11907
+    },
+    "tests/test_interval_survival_scoring.py": {
+      "sha256": "b922731fa1cbbd69bfa31c7f1eec15329b57a067b183dd9665cb0af5c499f0d0",
+      "size_bytes": 23703
+    },
+    "tests/test_interval_time_origin.py": {
+      "sha256": "97c709ee0cd2a4e39373b274b69ef5247d865c795b5bd874df80cc5ee54e007c",
+      "size_bytes": 7523
+    },
+    "tests/test_multi_source_left_truncation.py": {
+      "sha256": "c31d0690dc2e6d2cfa474e392b1333402e0b88df026567469718db932b008c3c",
+      "size_bytes": 16082
+    },
+    "tests/test_survival_baselines_v2_a4.py": {
+      "sha256": "cb9b7e312ea9c8e4547bcf4e27bea0335c2772c3aecdd9af97a0fa0f47d37de9",
+      "size_bytes": 20128
+    }
+  },
+  "authenticated_protocol_ancestry_planning_and_receipt_files": {
+    "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.json": {
+      "sha256": "075d64dd2ffd5710fbd6d8f567d01a12269ff7b7fe89de3dd0813d47f2bcdcda",
+      "size_bytes": 3511
+    },
+    "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.md": {
+      "sha256": "f008627e1468650235e7a014e9d6fdbf3f02ee1a524e1011df46996c1b0b3343",
+      "size_bytes": 5846
+    },
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A34_EFFECTIVE_MANIFEST.json": {
+      "sha256": "f394e308f84eb5997758a0da8a762bf9ff8c4e7752b71bd6b94cf863a6637052",
+      "size_bytes": 861
+    },
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.json": {
+      "sha256": "65255442122ab8e68a69f662b44df971e8ab536e34c9d837207ca0537c07d649",
+      "size_bytes": 9954
+    },
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.md": {
+      "sha256": "495f01af7e0f7bdc63b3c8ce3543e54328a76187f78a3db507d8980be4cd9371",
+      "size_bytes": 5370
+    },
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.json": {
+      "sha256": "9545a0333feb2dba481d5528825e3eae54a842a9ccc17896610ed2e97027cfd6",
+      "size_bytes": 13470
+    },
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.md": {
+      "sha256": "50e8dc304c923fc325b042bc1381d74fa4e9691157f07449caa9463fea6ceb9d",
+      "size_bytes": 5936
+    },
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.json": {
+      "sha256": "49c89f6247ebe8629c5ec715578652817ba6d806e40ef0aae87c78bf2278304e",
+      "size_bytes": 13123
+    },
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.md": {
+      "sha256": "680863f70e91c5347784642f3a4b8193cf6625ef07e393bc001e524e91d48893",
+      "size_bytes": 5985
+    },
+    "research/early_cycle_shift/q1_v2_outputs/A34_TERMINAL_CLOSEOUT_TRANSACTION_FAILED_20260824.json": {
+      "sha256": "e6fb76392f9ee5f7bbb4e22174f80a4524c3849c2faeb7bdaf72a62f481f4b13",
+      "size_bytes": 6750
+    },
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATE_TRANSACTION_POINTER.json": {
+      "sha256": "48a995808c8e1e7f6dba55914361f0dfc86d317ed5b3208f915983d4312b288c",
+      "size_bytes": 1487
+    },
+    "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.json": {
+      "sha256": "d4381171e1aac88ebb59b3edf454b2d619523f98c223ee6563a6be91c01e2a0c",
+      "size_bytes": 16795
+    },
+    "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.md": {
+      "sha256": "844c5779aae3a808d14591092cdb1e8d1f5f3da3c598e2caad7ca537d30fae7b",
+      "size_bytes": 7122
+    },
+    "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_CURRENT_POINTER.json": {
+      "sha256": "31a95d7609fcf640d4a27630f9a037090c3ef62e23cd59c3059af4c600c8deed",
+      "size_bytes": 799
+    },
+    "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_TRUST_ANCHOR_V2_20260824.json": {
+      "sha256": "b7b132e8b3948164ab5cc549701bf41176db7eb46cd08d3663639d972815ebf1",
+      "size_bytes": 1160
+    },
+    "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_V2_20260824.json": {
+      "sha256": "9aeba4991da264030f0d95868ddeb707b41f90181bce53f36969ed5c06424b2a",
+      "size_bytes": 7044
+    },
+    "research/early_cycle_shift/q1_v2_outputs/stanford_positional_prefix_suffix_firewall_interval_support_v2_1_a34_a1/FAILED.json": {
+      "sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8",
+      "size_bytes": 981
+    }
+  },
+  "classification": "engineering_implementation_lock_not_scientific_evidence",
+  "content_time_basis": "2026-08-25T01:51:00+08:00",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "engineering_check_input_sha256": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.json": "9545a0333feb2dba481d5528825e3eae54a842a9ccc17896610ed2e97027cfd6",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.md": "50e8dc304c923fc325b042bc1381d74fa4e9691157f07449caa9463fea6ceb9d",
+    "scripts/freeze_protocol_a35r1.py": "1fec4ca168fc67af184cefb623622d9e178a2221d2d3c36a5bc0fbb2a5459c0f",
+    "src/lifetwin/data/multi_source_left_truncation.py": "6d7d79ffadcd0c9c32ef052bf4f4b332cc69156e169ad479d06ab1d63b6e8ecf",
+    "src/lifetwin/evaluation/interval_survival_scoring.py": "9a1bcbd672300e5c11ffdef48cd7237ae111bd87402809a8b320cd312b3c3e87",
+    "src/lifetwin/evaluation/interval_time_origin.py": "17d21a1196b3c7e4eef5372e27268e3e5bc7121688e0bda5b5b32bd593f042b8",
+    "src/lifetwin/experiments/a35r1_effective_builder.py": "6e783442f33862b8c8876de5f0db82a8f7b3be43e7677e6675567b2212b6cb60",
+    "src/lifetwin/experiments/q1_protocol_v2_a35_candidate.py": "68717ba33ebfdefc66eef1e66b0a87bf907ee2094ef08440b9df6b36fc723011",
+    "src/lifetwin/experiments/q1_protocol_v2_a35r1.py": "ad6a4612e0d1ce172e0ff0d02a91b7831ae00fb48841593048a9828c00343275",
+    "src/lifetwin/experiments/q1_protocol_v2_a35r1_candidate.py": "da033bfab575896d4236ffb158c070865d8ff278d14658938ae4631f76088974",
+    "src/lifetwin/experiments/run_reservation.py": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+    "src/lifetwin/models/interval_discrete_time.py": "49929216da127c59c2a99625930b03235169ada85097a679479f06c248f48cba",
+    "src/lifetwin/models/survival_baselines_v2.py": "480789350e63ad860a98a82498b65d2e599c49ece655f59215a2ddcee24640ec",
+    "tests/test_interval_discrete_time.py": "06b186286794b8a7e744975dfa78e89b48a42caa7e2e3afd7f30ec5a7009403f",
+    "tests/test_interval_survival_scoring.py": "b922731fa1cbbd69bfa31c7f1eec15329b57a067b183dd9665cb0af5c499f0d0",
+    "tests/test_interval_time_origin.py": "97c709ee0cd2a4e39373b274b69ef5247d865c795b5bd874df80cc5ee54e007c",
+    "tests/test_multi_source_left_truncation.py": "c31d0690dc2e6d2cfa474e392b1333402e0b88df026567469718db932b008c3c",
+    "tests/test_q1_protocol_v2_a35_candidate.py": "a7d198b804bcf1654ddeb70bf2a1b3fd2554cc3a0b3ca5a88ea8f7a5980e8269",
+    "tests/test_q1_protocol_v2_a35r1_candidate.py": "2ad1971cad6fe5b02cf90f03d49cafbee1c4ec85b34e2b8e4cb7234da0e08762",
+    "tests/test_q1_protocol_v2_a35r1_effective.py": "87bfaddf768eaeb6d8f72c1a74576837798c956d6ee9fdc43546483298bd96c1",
+    "tests/test_run_reservation.py": "d593ea74541abdec09290793cc63a38fc81249c7cdb585a667f7acd0ab19130b",
+    "tests/test_survival_baselines_v2_a4.py": "cb9b7e312ea9c8e4547bcf4e27bea0335c2772c3aecdd9af97a0fa0f47d37de9",
+    "tests/test_v2_measurement_construct_harmonization_gate_plan.py": "bd3cf73ee5a8db8046903a1059bf7f8755342af7176d8a6d94b4405820bbdb8e"
+  },
+  "engineering_inputs_unchanged_from_pretest_snapshot_through_lock_build": true,
+  "holdout_access_or_scoring_authorized": false,
+  "method_implementation_bundle_sha256": "7195767ba137f3258db6914b7bb0b77e29e4c541be09c3a30425db58ca7c1c55",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "schema_version": "lifetwin.a35r1.implementation_lock.v1",
+  "scientific_evidence_increased": false,
+  "source_adapter_runner_or_real_data_execution_locked_here": false,
+  "source_specific_adapter_lock_required_before_each_source_execution": true,
+  "targeted_checks": {
+    "pytest_command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_q1_protocol_v2_a35_candidate.py",
+      "tests/test_q1_protocol_v2_a35r1_candidate.py",
+      "tests/test_q1_protocol_v2_a35r1_effective.py",
+      "tests/test_multi_source_left_truncation.py",
+      "tests/test_interval_time_origin.py",
+      "tests/test_interval_survival_scoring.py",
+      "tests/test_survival_baselines_v2_a4.py",
+      "tests/test_interval_discrete_time.py",
+      "tests/test_v2_measurement_construct_harmonization_gate_plan.py",
+      "tests/test_run_reservation.py"
+    ],
+    "pytest_exit_code": 0,
+    "pytest_passed_count": 317,
+    "ruff_command": [
+      "python",
+      "-m",
+      "ruff",
+      "check",
+      "src/lifetwin/experiments/q1_protocol_v2_a35r1.py",
+      "src/lifetwin/experiments/a35r1_effective_builder.py",
+      "scripts/freeze_protocol_a35r1.py",
+      "tests/test_q1_protocol_v2_a35r1_effective.py"
+    ],
+    "ruff_exit_code": 0
+  },
+  "training_authorized": false
+}

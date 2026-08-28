@@ -1,0 +1,11 @@
+{
+  "A22_pathless_inventory_only": true,
+  "amendment_a23_bundle_sha256": "5bbcd8f5e4fb469447cae01dfcbfd0b593b880998b4b60e18128a320ea8f8a14",
+  "effective_protocol_chain_sha256": "511524c036d4c5b2df30f78bc2c5fd51639e040c5e929afb8ade5eb1f944d05a",
+  "numeric_semantic_access_authorized": false,
+  "parent_effective_protocol_chain_sha256": "622f47121e3cab3522feb42748c39c3614ae7e6b481264fa14852a363682e66e",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A23_20260824",
+  "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AUDIT_V2_1_A23_A1",
+  "source_count_increment": 0,
+  "training_authorized": false
+}

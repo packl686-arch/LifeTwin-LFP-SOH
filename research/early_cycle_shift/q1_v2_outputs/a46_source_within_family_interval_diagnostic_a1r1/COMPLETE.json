@@ -1,0 +1,14 @@
+{
+  "schema_version": "lifetwin.a46.diagnostic.complete.v0.1",
+  "run_id": "A46_SOURCE_WITHIN_FAMILY_INTERVAL_DIAGNOSTIC_A1",
+  "terminal_status": "completed_source_within_family_diagnostic",
+  "aggregate_path": "research\\early_cycle_shift\\q1_v2_outputs\\a46_source_within_family_interval_diagnostic_a1r1\\aggregate_diagnostic.json",
+  "aggregate_sha256": "908d7176b70e3684005b93c98963020e6b892509f7ced32c2189122422d63123",
+  "payload_manifest_path": "research\\early_cycle_shift\\q1_v2_outputs\\a46_source_within_family_interval_diagnostic_a1r1\\PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "ebb2ff745cfe00188348276719732f00ff292fa23cdd1e439a87b596187eff1b",
+  "scientific_evidence_increment": 0,
+  "source_gate_or_model_ready_increment": 0,
+  "training_current_pointer_changed": false,
+  "holdout_accessed": false,
+  "tongji_accessed": false
+}

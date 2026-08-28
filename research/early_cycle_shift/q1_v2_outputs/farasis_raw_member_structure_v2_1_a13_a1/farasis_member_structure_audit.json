@@ -1,0 +1,53 @@
+{
+  "Farasis_development_family_count_increment": 0,
+  "archive_identity": {
+    "leading_magic_hex": "504b0304",
+    "md5": "f52a422126fd80c6722eb6e05508f4e1",
+    "sha256": "12f5dbbc4c00196c23c3b5d1a3df58c9681b1918e1b04253d24f5c6c8811b2e0",
+    "size_bytes": 8988222015
+  },
+  "byte_identity_reverified": true,
+  "execution_status": "completed",
+  "implementation_lock": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/FARASIS_MEMBER_STRUCTURE_IMPLEMENTATION_LOCK_A13_20260824.json",
+    "sha256": "a3fca9e4faca95b0e4817848501715f8f5c9b07acbdffba6b6af4e849fc55e3b"
+  },
+  "interpretation": "aggregate member metadata and compressed bounds audited; member payloads CRC schemas rows and scientific support remain unevaluated",
+  "run_id": "FARASIS_RAW_MEMBER_STRUCTURE_V2_1_A13_A1",
+  "structure": {
+    "CRC_verified": false,
+    "Parquet_footer_schema_or_rows_read": false,
+    "aggregate_L80_support_seen": false,
+    "casefold_duplicate_count": 0,
+    "central_directory_entry_count": 140,
+    "compression_method_counts": {
+      "0": 17,
+      "8": 123
+    },
+    "computation_status": "completed",
+    "container_metadata_scope": "EOCD_ZIP64_locator_ZIP64_EOCD_and_central_directory_fixed_structure; member_payload_CRC_and_local_header_consistency_not_tested",
+    "container_type": "zip64",
+    "development_family_count_increment": 0,
+    "directory_count": 17,
+    "encrypted_member_count": 0,
+    "extension_counts": {
+      ".parquet": 123,
+      "<directory>": 17
+    },
+    "file_count": 123,
+    "individual_member_names_exported": false,
+    "local_header_or_compressed_bound_issue_count": 0,
+    "member_count": 140,
+    "member_names_decoded_in_restricted_process": true,
+    "member_payloads_decompressed_or_read": false,
+    "normalized_member_name_set_sha256": "8781b5a415a2fb6027d3cd41264465b99e60a8deb9da2764fa325d06aa91f7b4",
+    "numeric_or_outcome_values_seen": false,
+    "scientific_gate_status": "not_evaluated",
+    "spreadsheet_XML_or_values_read": false,
+    "top_level_component_count": 1,
+    "top_level_component_set_sha256": "4bcfdc8b5add53baf67883801ce9bde244dae833ecf0151e54f20eff95c80a57",
+    "training_authorized": false,
+    "unsafe_path_count": 0
+  },
+  "training_authorized": false
+}

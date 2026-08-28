@@ -1,0 +1,10 @@
+{
+  "implementation_bundle_sha256": "aeb40b399794243e312a401b531e795196af35fb188f587c08b1b7a297409f2e",
+  "parent_failure_preserved": true,
+  "row_values_read_before_r2": false,
+  "run_id": "FARASIS_A37R2_STRUCTURE_AUDIT_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a37r2.structure_audit_lock_receipt.v0.1",
+  "source_implementation_lock_sha256": "b2e91ff5e441bf9382281489d6f70a9ed671d7e29c1d9d0d39ac82a3374fe317",
+  "status": "source_specific_forward_lock_ready",
+  "support_or_model_count_increment": 0
+}

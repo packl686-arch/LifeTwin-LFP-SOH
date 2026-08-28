@@ -1,0 +1,19 @@
+{
+  "Farasis_member_structure_run_id": "FARASIS_RAW_MEMBER_STRUCTURE_V2_1_A13_A1",
+  "chain": [
+    {
+      "sha256": "f0593eca7fef906b7f50ec8aa921ea07b5fe2d1e49b71977172d1a5b9549e220",
+      "stage": "A12_effective_parent"
+    },
+    {
+      "sha256": "a0f22035fda1b1914762be6446ba7f0e32e50dd6f5539930e16136d12e32fb48",
+      "stage": "A13_Farasis_outcome_free_member_metadata_audit"
+    }
+  ],
+  "effective_protocol_chain_sha256": "eb973861b4894536f88bd0175af4c22ba232f0bc90e2aa314f0589199d4ebbb1",
+  "member_payload_access_authorized": false,
+  "numeric_access_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A13_20260824",
+  "source_count_increment": 0,
+  "training_authorized": false
+}

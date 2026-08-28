@@ -1,0 +1,19 @@
+{
+  "archive_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\reproducibility\\LIFETWIN_S3_PUBLIC_RELEASE_CANDIDATE_A74R2_20260828.zip",
+  "archive_sha256": "e6a21ce4cb61f5337d2f3034f12d9ad3d0fc96ab120f3bc31f070d2ebc3ccef2",
+  "command": [
+    "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+    "C:\\LTS3A1\\clean_extract\\scripts\\replay_lifetwin_s3_release.py",
+    "--root",
+    "C:\\LTS3A1\\clean_extract",
+    "--receipt",
+    "C:\\LTS3A1\\replay_receipt.json"
+  ],
+  "publication_authorized": false,
+  "python_executable": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+  "run_id": "S3_CLEAN_EXTRACT_REPLAY_A1_20260828",
+  "schema_version": "lifetwin.s3.clean_extract_run_started.v1",
+  "silent_retry_authorized": false,
+  "started_at_utc": "2026-08-28T09:18:52.924202+00:00",
+  "status": "running"
+}

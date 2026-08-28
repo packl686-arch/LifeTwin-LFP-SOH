@@ -1,0 +1,23 @@
+{
+  "assertions": {
+    "A4_A1_aggregate_unseen_at_rule_freeze": true,
+    "aggregate_only_repository_output": true,
+    "four_endpoint_variants_locked": true,
+    "holdout_scoring_authorized": false,
+    "primary_55_cell_ITT": true,
+    "sensitivity_54_cell_exclusion": true,
+    "training_authorized": false
+  },
+  "decision": "xjtu_A5_A2_may_run_once_after_A4_A1_closes_aggregate_only",
+  "effective_A5_protocol_chain_sha256": "32292c94d4a78e62cb08ec2acfa8ae456f46b170cd948b2673f6193532d89f6c",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/XJTU_A5_ITT_AND_SENSITIVITY_RULE_20260824.json": "ec8ba0dea71d11b2245d70edb270f4065c6038fb68c14768f26a66e3f1906099",
+    "research/early_cycle_shift/q1_protocol_v2/XJTU_A5_ITT_AND_SENSITIVITY_RULE_20260824.md": "495f8f37da1f14c0214fda86f7938b4f8d997d025b2cc7b8210201e5036e7659",
+    "scripts/qualify_xjtu_interval_holdout_a5.py": "650e19edd86af1ef06ea786757020637621cc53a9df9bf729bfc896bceb2e09a",
+    "src/lifetwin/data/xjtu_interval_qualification_a5.py": "7a4de717b56b130c3c6daeb818694d03ac83dc46840ac2eff8a25b9eb6c74436",
+    "src/lifetwin/data/xjtu_interval_qualification_v2.py": "43a118491ebf9beaa6659698228c3ef0546e4c1ecde8f9112db5fc99d9df3ad1",
+    "tests/test_xjtu_interval_qualification_a5.py": "dbb35c8b1ffee4398ee557337312b304e8cc2d43494bcc62a4ae94d1ca3a27b4"
+  },
+  "rule_bundle_sha256": "4049934097eace533854e236736a6578bc1269e2038722a11f1d591cdbd278b6",
+  "rule_id": "XJTU_A5_ITT_AND_SENSITIVITY_RULE_20260824"
+}

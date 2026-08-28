@@ -1,0 +1,74 @@
+{
+  "schema_version": "lifetwin.protocol.v2.1.a42.nasa.random_walk.crosswalk_endpoint_candidate.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A42_NASA_RANDOM_WALK_CROSSWALK_ENDPOINT_CANDIDATE_20260826",
+  "status": "candidate_locked_pre_numeric_access_not_effective",
+  "parent_selection_run_id": "D_LFPDATA_SOURCE_SELECTION_V2_1_A1",
+  "source_family_id": "NASA_AMES_18650",
+  "candidate_role": "prior_exposed_development_only",
+  "campaigns": [
+    {
+      "campaign_id": "NASA_AMES_RANDOM_WALK",
+      "path": "D:/LFPData/11. Randomized Battery Usage Data Set",
+      "filename_identity_count": 28,
+      "representation_mirror": "MAT_and_RDA_are_mirrors_not_independent_cells",
+      "experiment_description_source": "README metadata describes random-walk load periods and reference benchmarks",
+      "chemistry_status": "unknown_li_ion_not_lfp_confirmed",
+      "coordinate_status": "reference_benchmark_schedule_not_physical_cycle_100_proven",
+      "endpoint_status": "not_yet_constructed",
+      "measurement_class_status": "not_yet_harmonized",
+      "planned_schedule_status": "described_in_README_but_not_yet_audited_against_records"
+    },
+    {
+      "campaign_id": "NASA_AMES_ORDINARY_AGEING",
+      "path": "D:/LFPData/5. Battery Data Set",
+      "filename_identity_count": 34,
+      "representation_mirror": "B0025_B0028_duplicate_paths_deduplicated",
+      "experiment_description_source": "workspace NASA qualification rule and local README metadata",
+      "chemistry_status": "unknown_li_ion_not_lfp_confirmed",
+      "coordinate_status": "stored_cycle_operation_coordinate_requires_source_adapter_audit",
+      "endpoint_status": "historical_development_diagnostic_exists_but_not_reused_as_A42_result",
+      "measurement_class_status": "2.7V_discharge_capacity_rule_requires_new_contract_if_reused",
+      "planned_schedule_status": "not_established_for_A42"
+    }
+  ],
+  "crosswalk_requirements_before_numeric_access": [
+    "physical_cell_id_and_duplicate_path_map",
+    "campaign_specific_chemistry_or_unknown_status",
+    "campaign_specific_coordinate_and_schedule",
+    "capacity_measurement_class_and_reference_rule",
+    "endpoint_and_censoring_contract",
+    "license_and_provenance_path",
+    "prefix_1_to_100_future_leakage_firewall",
+    "random_walk_and_ordinary_ageing_must_be_audited_separately"
+  ],
+  "reference_rule": {
+    "post_landmark_reference_forbidden": true,
+    "minimum_reference_observations": 5,
+    "reference_coordinate_must_be_pre_landmark": true,
+    "if_coordinate_not_equivalent_to_p100": "separate_estimand_or_exclude_from_p100_main_analysis"
+  },
+  "allowed_before_numeric_access": {
+    "workspace_readme_and_prior_audit_documents": true,
+    "directory_and_filename_metadata": true,
+    "raw_payload_bytes": false,
+    "matlab_or_r_deserialization": false,
+    "numeric_rows_capacity_or_life_labels": false,
+    "individual_endpoint_or_event_rows": false
+  },
+  "scientific_gate": {
+    "support_gate_status": "not_evaluated",
+    "measurement_comparability_status": "blocked_until_campaign_crosswalk_and_coordinate_audit",
+    "analysis_eligible_comparable_family_increment": 0,
+    "model_ready_family_increment": 0,
+    "holdout_family_increment": 0,
+    "training_authorized": false,
+    "prediction_commitment_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "known_information": {
+    "prior_numeric_exposure": true,
+    "family_can_ever_be_holdout": false,
+    "A41_selection_result_seen": true,
+    "A42_is_not_preregistration": true
+  }
+}

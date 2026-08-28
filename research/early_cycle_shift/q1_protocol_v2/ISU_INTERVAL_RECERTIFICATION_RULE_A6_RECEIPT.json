@@ -1,0 +1,20 @@
+{
+  "decision": "ISU_A6_sparse_RPT_interval_recertification_may_run_development_only",
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "files": {
+    "research/early_cycle_shift/ISU_ILCC_QUALIFICATION_RULE_V0.json": "7810cb6377f5f3970bc69ab74d3d4c89d0dac237502d978a9a8984d6e0b127a8",
+    "research/early_cycle_shift/ISU_ILCC_RAW_ARCHIVE_INVENTORY_V1.json": "7d4ad57923a5099ab5176f16d0c53df4a713bcf405f1764972630c0f8d84352c",
+    "research/early_cycle_shift/ISU_ILCC_RAW_ARCHIVE_SNAPSHOT_V0.json": "387931be96ac4835d12990284a507c57c5a501dd7539453101c137ec11b4b265",
+    "research/early_cycle_shift/ISU_ILCC_STREAMING_ACCESS_RULE_V0.json": "f9660ea88b0eef5869d42343bff801fd9648b11bd70b4890f9a43d423d416bd4",
+    "research/early_cycle_shift/q1_protocol_v2/ISU_INTERVAL_RECERTIFICATION_RULE_A6_20260824.json": "804d15f86aa0884e21b74f93d184e43965764d8dd7c3658ad1d7aa71a66641fb",
+    "research/early_cycle_shift/q1_protocol_v2/ISU_INTERVAL_RECERTIFICATION_RULE_A6_20260824.md": "1b8741c18b9cc8c490382981b7830337bb3f65788e72bbd44a07c599a58a8911",
+    "scripts/recertify_isu_interval_a6.py": "3ca1edaa1ae95fc3949ba78a4162243e348f6e0fb8f54c3f33380de1e7f9b7ea",
+    "src/lifetwin/data/isu_ilcc_qualification.py": "182e0f338cf28abdf5c3ce6f8a8f7d87d4e570b7f30e82743258eaf45ef43890",
+    "src/lifetwin/data/isu_ilcc_qualification_run.py": "7fc11f4f8dbf50a9a06a7ebb58967dac27c3a2bfd7f47859319ee0e072e3b33a",
+    "src/lifetwin/data/isu_ilcc_streaming_reader.py": "aa313f0e7d2fde3afe671a3879de14df8ae2d1b84c19cc30e06fc07dfa779a78",
+    "src/lifetwin/data/isu_interval_recertification_a6.py": "3b8bd0a9985152eaf70a40b6117036ad3077a25b0187be8439f1ac43955b7a0b",
+    "tests/test_isu_interval_recertification_a6.py": "c751cdcae57d3f0c37e259da33499b6cc19a1ec121c82a8615c0d337a1434d17"
+  },
+  "rule_bundle_sha256": "3f400ec3bd02fee734e6ecb2d076aa5c4493d4d853159a63b1e860834f753f59",
+  "training_authorized": false
+}

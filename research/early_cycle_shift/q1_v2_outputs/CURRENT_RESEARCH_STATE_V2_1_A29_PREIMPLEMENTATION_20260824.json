@@ -1,0 +1,75 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a29.preimplementation",
+  "status_time": "2026-08-24T12:45:55+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A29_20260824",
+    "effective_protocol_chain_sha256": "8413ec0f9a727285d28a6ed6943164e03eb36e79bd7154f9abba5d53f2384b86",
+    "protocol_pointer_sha256": "61d642c67427de388263b4d1ff5a717a3d9fbb42075d770cb9eeb017cd3c5c40",
+    "implementation_lock_exists": false,
+    "execution_status": "preimplementation_after_A26_atomic_pass"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "execution_status": "completed_181_of_181",
+    "result_sha256": "f55de41202cf0c14330ec89febd40075b42989673e718009f78441cdf78ac066",
+    "manifest_sha256": "40429eb7cb4097b5ab1a0018dcaabc02b04db9463b55007e2f4222c7d62d69c4",
+    "completion_marker_sha256": "9f56a595745f715f390b8322b327a2b8466eb4d970d652b772cb1be45b13c3a4",
+    "evidence_role": "completed_static_edge_path_schema_pass_only",
+    "numeric_semantics_endpoint_support_or_measurement_comparability_evaluated": false
+  },
+  "A28_status": {
+    "protocol_was_effective": true,
+    "initial_pure_endpoint_source_created_before_A29": true,
+    "implementation_lock_or_test_receipt_exists": false,
+    "numeric_execution_started": false,
+    "run_id_retired_without_execution": true,
+    "forward_superseded_only_for": [
+      "overlapping_terminal_flow_fields",
+      "missing_already_spent_cycles_semantics"
+    ]
+  },
+  "A29_frozen_scope": {
+    "mutually_exclusive_terminal_flow_per_variant": true,
+    "two_flow_conservation_equations_required": true,
+    "main_coordinate": "processed_sequence_position",
+    "main_landmark": "processed_sequence_position_100",
+    "already_spent_cycles_may_shift_main_coordinate": false,
+    "already_spent_cycles_numeric_values_seen": false,
+    "support_increment_if_future_pass": 1,
+    "comparable_increment_under_A29": 0,
+    "implementation_status": "not_locked",
+    "numeric_access_started": false,
+    "training_authorized": false
+  },
+  "endpoint_recertification_status": {
+    "historical_A5_A6_A7_outputs_preserved": true,
+    "historical_endpoint_tables_current_model_ready": false,
+    "sources_pending_hashed_variant_recertification": [
+      "Michigan",
+      "MATR",
+      "ISU-ILCC",
+      "Stanford"
+    ],
+    "A29_corrected_endpoint_model_ready_family_count": 0
+  },
+  "scientific_source_gate": {
+    "historical_snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "historical_snapshot_sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "support_qualified_development_families": 4,
+    "measurement_comparable_provisional_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "evidence_boundaries": {
+    "Stanford_pickle_object_deserialization": false,
+    "Stanford_numeric_semantic_access": false,
+    "Stanford_endpoint_support_or_measurement_comparability_evaluated": false,
+    "Stanford_source_count_increment": 0,
+    "V2_interval_model_results_exist": false,
+    "new_strong_baseline_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

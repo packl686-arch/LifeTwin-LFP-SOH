@@ -1,0 +1,12 @@
+{
+  "schema_version": "lifetwin.engineering_receipt_pointer.v1",
+  "updated_at": "2026-08-25T01:28:19.753454+08:00",
+  "current_receipt_status": "authenticated_replacement",
+  "supersession_record": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_SUPERSESSION_20260824.json",
+  "superseded_receipt": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_20260824.json",
+  "replacement_receipt": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_V2_20260824.json",
+    "sha256": "9aeba4991da264030f0d95868ddeb707b41f90181bce53f36969ed5c06424b2a"
+  },
+  "mandatory_interpretation": "The authenticated replacement establishes engineering traceability only and is not scientific evidence."
+}

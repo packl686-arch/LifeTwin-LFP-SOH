@@ -1,0 +1,15 @@
+{
+  "artifact_id": "FORMAL_ROBUSTNESS_REPLAY_FAILURE_20260826",
+  "replay_role": "independent_replay_attempt_of_historical_week13_robustness",
+  "started_at": "2026-08-26T12:00:00+08:00",
+  "ended_at": "2026-08-26T12:00:01+08:00",
+  "exit_code": 1,
+  "terminal_status": "failed_closed",
+  "exception_type": "KeyError",
+  "exception_key_repr": "('MATR_A123_FASTCHARGE', 'MATR_SEVERSON_FASTCHARGE_2019', 50)",
+  "sealed_holdout_opened": false,
+  "model_refit_or_reselection": false,
+  "historical_formal_result": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1",
+  "historical_result_is_not_overwritten": true,
+  "interpretation": "The 2026-08-26 replay is a failed reproduction attempt, not a replacement for the historical 2026-08-23 robustness artifact and not a scientific null result."
+}

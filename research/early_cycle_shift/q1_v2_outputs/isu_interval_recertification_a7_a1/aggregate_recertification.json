@@ -1,0 +1,89 @@
+{
+  "computation_status": "completed",
+  "estimand": "observation_defined_capacity_threshold_crossing_interval",
+  "execution_status": "completed",
+  "model_performance_evidence": false,
+  "physical_cell_count": 251,
+  "post_result_forward_landmark_risk_correction": true,
+  "role": "development_only",
+  "run_id": "ISU_INTERVAL_RECERTIFICATION_A7_A1",
+  "scientific_gate_status": "passed_support_gate_post_result_forward_correction",
+  "source_family_count_increment": 1,
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "support_status": "sufficient_25_25",
+  "training_authorized": false,
+  "variants": {
+    "persistence_80": {
+      "interval_width_max": 1190.0,
+      "interval_width_median": 142.0,
+      "interval_width_q90": 442.2000000000001,
+      "p100_at_risk_count": 242,
+      "p100_interval_event_count": 183,
+      "p100_right_censor_count": 59,
+      "retained_crossing_landmark_interval_count": 0,
+      "risk_confirmation_flow_count_sum": 251,
+      "risk_confirmation_flow_counts": {
+        "exact_p100_above_confirmed": 8,
+        "no_post_landmark_followup": 4,
+        "post_p100_above_confirmed": 234,
+        "prefix_incomplete": 4,
+        "unresolved_pre_p100_left_bound": 1
+      },
+      "support_status": "sufficient_25_25"
+    },
+    "primary_80": {
+      "interval_width_max": 1190.0,
+      "interval_width_median": 135.5,
+      "interval_width_q90": 434.20000000000005,
+      "p100_at_risk_count": 242,
+      "p100_interval_event_count": 202,
+      "p100_right_censor_count": 40,
+      "retained_crossing_landmark_interval_count": 0,
+      "risk_confirmation_flow_count_sum": 251,
+      "risk_confirmation_flow_counts": {
+        "crossing_landmark_ambiguous": 1,
+        "exact_p100_above_confirmed": 8,
+        "no_post_landmark_followup": 4,
+        "post_p100_above_confirmed": 234,
+        "prefix_incomplete": 4
+      },
+      "support_status": "sufficient_25_25"
+    },
+    "threshold_79": {
+      "interval_width_max": 1190.0,
+      "interval_width_median": 136.5,
+      "interval_width_q90": 434.20000000000005,
+      "p100_at_risk_count": 242,
+      "p100_interval_event_count": 202,
+      "p100_right_censor_count": 40,
+      "retained_crossing_landmark_interval_count": 0,
+      "risk_confirmation_flow_count_sum": 251,
+      "risk_confirmation_flow_counts": {
+        "crossing_landmark_ambiguous": 1,
+        "exact_p100_above_confirmed": 8,
+        "no_post_landmark_followup": 4,
+        "post_p100_above_confirmed": 234,
+        "prefix_incomplete": 4
+      },
+      "support_status": "sufficient_25_25"
+    },
+    "threshold_81": {
+      "interval_width_max": 952.0,
+      "interval_width_median": 134.0,
+      "interval_width_q90": 423.0000000000002,
+      "p100_at_risk_count": 241,
+      "p100_interval_event_count": 203,
+      "p100_right_censor_count": 38,
+      "retained_crossing_landmark_interval_count": 0,
+      "risk_confirmation_flow_count_sum": 251,
+      "risk_confirmation_flow_counts": {
+        "crossing_landmark_ambiguous": 2,
+        "exact_p100_above_confirmed": 8,
+        "no_post_landmark_followup": 4,
+        "post_p100_above_confirmed": 233,
+        "prefix_incomplete": 4
+      },
+      "support_status": "sufficient_25_25"
+    }
+  }
+}

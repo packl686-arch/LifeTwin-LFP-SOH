@@ -1,0 +1,21 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T20:04:24.933783+08:00",
+  "finalized_at_utc": "2026-08-27T12:04:24.933783Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "failure_report.json",
+      "sha256": "69335095cdee866aaf1a1a413ae05c8186d6844898ca3f6df58bc54aa5ae0dfe",
+      "size_bytes": 389
+    }
+  ],
+  "payload_file_count": 1,
+  "payload_total_size_bytes": 389,
+  "relative_path_encoding": "posix",
+  "reservation_id": "30c4670dc17f42d2ac4f86048525a3b3",
+  "run_basename": "a61_interval_pairwise_lodo_a1",
+  "run_id": "A61_INTERVAL_PAIRWISE_LODO_A1_20260827",
+  "schema_version": 1
+}

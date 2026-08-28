@@ -1,0 +1,24 @@
+{
+  "amendment_a1_bundle_sha256": "01c2a689271290ef507e5b978448999257c88673881f8c1f4e9ed86425a56c02",
+  "assertions": {
+    "common_2p7v_raw_trace_endpoint": true,
+    "nasa_development_only": true,
+    "no_crossing_interpolation": true,
+    "no_source_capacity_fallback": true,
+    "ordinary_ageing_numeric_unopened_at_rule_freeze": true,
+    "p100_primary": true,
+    "prior_four_cell_exposure_disclosed": true,
+    "random_walk_excluded_from_this_rule": true,
+    "random_walk_schema_access_disclosed": true,
+    "raw_cycle_index_preserved": true
+  },
+  "base_protocol_bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+  "decision": "nasa_ageing_rule_frozen_numeric_qualification_may_start_development_only",
+  "files": {
+    "NASA_AMES_AGING_QUALIFICATION_RULE_V2_0_20260823.json": "a4cf1c4588ee4f8c5a0e16ca41ce64adb1cdcf754426fbf7e1c74f6448de004f",
+    "NASA_AMES_AGING_QUALIFICATION_RULE_V2_0_20260823.md": "3152900312bcfdebc5ba2a8b875988a4b7b857c5ba9273fed1b7056cec811a61",
+    "NASA_AMES_AGING_RULE_KNOWN_INFORMATION_20260823.md": "2ae09c47d72e4fc2e0d176d0c160eb76e8c014f330a3456579090a3a74d223bd"
+  },
+  "rule_bundle_sha256": "03d94d57511ca2b93321193195734a57b6c2875083db6b1267d74fe0ad08e0df",
+  "rule_id": "LIFETWIN_Q1_V2_NASA_AMES_AGING_QUALIFICATION_20260823"
+}

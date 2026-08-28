@@ -1,0 +1,18 @@
+{
+  "SDU_A1_preserved": true,
+  "SDU_A6_new_run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A6_A2",
+  "chain": [
+    {
+      "sha256": "32292c94d4a78e62cb08ec2acfa8ae456f46b170cd948b2673f6193532d89f6c",
+      "stage": "A5_effective_parent"
+    },
+    {
+      "sha256": "de7a93bc1bca3e0784d03bec4425f9c04dc47f00243d1092ba76300ff711b676",
+      "stage": "A6_SDU_identity_forward_correction"
+    }
+  ],
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "holdout_scoring_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A6_20260824",
+  "training_authorized": false
+}

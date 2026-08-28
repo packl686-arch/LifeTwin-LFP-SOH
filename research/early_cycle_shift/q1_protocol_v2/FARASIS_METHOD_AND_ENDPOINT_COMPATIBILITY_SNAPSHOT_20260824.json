@@ -1,0 +1,84 @@
+{
+  "snapshot_id": "FARASIS_METHOD_AND_ENDPOINT_COMPATIBILITY_SNAPSHOT_20260824",
+  "created_time": "2026-08-24T04:42:30+08:00",
+  "evidence_role": "first_party_metadata_and_published_method_snapshot_not_LifeTwin_numeric_result",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "source_family_count": 1,
+  "official_record": {
+    "zenodo_record": 17654407,
+    "doi": "10.5281/zenodo.17654407",
+    "license": "CC_BY_4_0"
+  },
+  "frozen_local_evidence": {
+    "readme.txt": {
+      "sha256": "b515699ac44e3b5bc81b9b60a6b78ed4b2afc8811f5a1dc4f2a7362097867ef7",
+      "size_bytes": 1760
+    },
+    "Parquet_analysis.py": {
+      "sha256": "b5528ca27867dc9adfc0ae3604333c76dbdf4c0c6917a7af0979bf5599d75c7c",
+      "size_bytes": 771
+    },
+    "Nature_2026_supplementary.pdf": {
+      "sha256": "430bba9558f3097492eda63f780c585a5f8a4f3392458813a31ebbf8e7e274c1",
+      "size_bytes": 9461874
+    },
+    "rpt_data.zip": {
+      "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "size_bytes": 1728551,
+      "numeric_capacity_rows_seen": false
+    },
+    "number_relationship.xlsx": {
+      "sha256": "3274c77e71ef5dd42436e9d09ac08108154b3b87ace6059b7ff985f320cb3086",
+      "size_bytes": 17446,
+      "opened": false,
+      "future_use_allowed": false
+    }
+  },
+  "published_design_facts": {
+    "physical_cell_count": 123,
+    "cell_group_count": 37,
+    "cell_type_count": 8,
+    "RPT_measurement": "periodic_C_over_3_constant_current_discharge_capacity",
+    "published_cycle_life_threshold_fraction": 0.9,
+    "published_cycle_life_range_cycles": [250, 1700],
+    "RPT_period_is_cell_type_dependent": true,
+    "example_RPT_period_cycles": {
+      "PA": 70,
+      "PD": 50
+    },
+    "published_EFC50_feature_rule": "generally_interpolated_between_nearest_RPTs",
+    "raw_representation": "one_second_Parquet_current_voltage_temperature_and_other_cycling_fields",
+    "mission_profile_cycling_removed_cell_count": 7,
+    "mission_profile_removed_cells_retain_RPT_only": true
+  },
+  "LifeTwin_current_primary_contract": {
+    "landmark_coordinate": 100,
+    "endpoint_threshold_fraction": 0.8,
+    "estimand": "observation_defined_capacity_threshold_crossing_interval",
+    "interpolation_allowed": false,
+    "minimum_at_risk": 25,
+    "minimum_interval_events": 25
+  },
+  "compatibility_assessment_before_raw_member_access": {
+    "RPT_capacity_measurement_conceptually_relevant": true,
+    "exact_common_coordinate_established": false,
+    "current_L80_followup_support_established": false,
+    "measurement_and_coordinate_comparability_established": false,
+    "small_RPT_package_countable_under_current_primary_contract": false,
+    "raw_archive_may_resolve_structure_and_coordinate_questions": true,
+    "raw_archive_acquisition_or_25_25_support_alone_makes_family_analysis_eligible": false,
+    "published_L90_or_interpolated_EFC50_may_replace_current_primary_endpoint_without_new_protocol": false
+  },
+  "required_future_separation": {
+    "support_countability": "p100_at_risk_and_L80_interval_event_gate",
+    "measurement_comparability": "C_over_3_RPT_reference_and_capacity_segment_consistency",
+    "coordinate_comparability": "noninterpolated_cycle_or_EFC_mapping_with_p100_risk_confirmation",
+    "observation_process": "cell_type_specific_RPT_period_and_common_sparsity_sensitivity",
+    "representation_completeness": "seven_RPT_only_mission_profile_cells_reported_separately"
+  },
+  "raw_member_names_seen": false,
+  "raw_headers_or_rows_seen": false,
+  "raw_numeric_or_outcome_values_seen": false,
+  "Farasis_development_family_count_increment": 0,
+  "training_authorized": false
+}

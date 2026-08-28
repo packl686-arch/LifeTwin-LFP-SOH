@@ -1,0 +1,47 @@
+{
+  "access_contract": {
+    "Battery_ID_and_Protocol_ID_must_match_frozen_crosswalk": true,
+    "L80_or_imported_lifetime_selected": false,
+    "all_86_primary_use_members_required": true,
+    "capacity_current_voltage_energy_resistance_temperature_selected": false,
+    "full_file_Battery_ID_constancy_required": true,
+    "full_file_Protocol_ID_constancy_required": true,
+    "second_life_archive_accessed": false,
+    "selected_columns": [
+      "Test_Time(s)",
+      "Cycle_Index",
+      "Battery_ID",
+      "Protocol_ID"
+    ]
+  },
+  "effect": {
+    "SDU_A6_retried_or_overwritten": false,
+    "development_family_count_incremented": false,
+    "future_clock_segmentation_requires_new_dated_protocol": true,
+    "numeric_endpoint_qualification_authorized": false,
+    "training_authorized": false
+  },
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "implementation_sha256": {
+    "scripts/audit_sdu_fullfile_structure_a6.py": "4f6cdc3ee13a0dcf93ee8b28152f3965cddade8ee2197697957d86aeb725719f",
+    "src/lifetwin/data/sdu_fullfile_structure_a6.py": "b79229e67d29c0618663feec56349a4b4be01718f46306fbeb3e7d37f973cbc3",
+    "tests/test_sdu_fullfile_structure_a6.py": "283cf3693cc103150991e9f891fa7ae603930f8225ad16951600e8b084004781"
+  },
+  "role": "development_only_post_A6_structure_audit",
+  "rule_id": "SDU_FULLFILE_STRUCTURE_RULE_A6_20260824",
+  "run_id": "SDU_FULLFILE_IDENTITY_CLOCK_A6_POSTCLOSE_A1",
+  "source_family_id": "SDU_MULTI_STAGE_NMC",
+  "structural_outputs": {
+    "aggregate_reset_counts": true,
+    "capacity_trajectory_or_endpoint_output": false,
+    "per_member_identity_and_reset_counts": true,
+    "scientific_25_25_gate_evaluated": false
+  },
+  "timing": {
+    "SDU_A1_identity_failure_known": true,
+    "SDU_A5_identity_crosswalk_known": true,
+    "SDU_A6_execution_failure_known": true,
+    "SDU_A6_model_results_seen": false,
+    "SDU_A6_support_counts_available": false
+  }
+}

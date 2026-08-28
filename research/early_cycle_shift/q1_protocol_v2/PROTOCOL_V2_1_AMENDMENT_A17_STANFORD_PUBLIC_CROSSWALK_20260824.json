@@ -1,0 +1,86 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A17_STANFORD_PUBLIC_CROSSWALK_20260824",
+  "freeze_time": "2026-08-24T08:28:41+08:00",
+  "timing_class": "post_A16_38_of_41_identity_overlap_result_pre_public_code_retrieval_pre_any_member_payload_access",
+  "classification": "post_result_outcome_free_public_identity_crosswalk_mechanism_audit_not_A16_retry_not_endpoint_or_model_preregistration",
+  "parent_effective_protocol_chain_sha256": "ff3568c8f69735bca25399b8889e270c54de26be58fe283430c89d73741d7e48",
+  "known_at_freeze": {
+    "A16_run_id": "STANFORD_181_MEMBER_IDENTITY_V2_1_A16_A1",
+    "A16_result_sha256": "1f02962d0a2dfbb1f8e3416f880c657a4d17368bb4c1372e7d58cbb6d013f129",
+    "A16_primary_unique_identity_tokens": 181,
+    "A16_reference_unique_identity_tokens": 41,
+    "A16_anonymous_overlap_count": 38,
+    "A16_all_41_reference_tokens_present_in_181": false,
+    "A16_combined_representation_metadata_gate": "failed",
+    "A16_scientific_support_status": "not_evaluated",
+    "Stanford_member_payloads_or_pickle_opcodes_seen": false,
+    "Stanford_numeric_or_outcome_values_seen": false,
+    "public_GitHub_search_after_A16_exposed_Stanford_filename_lists": true,
+    "public_search_exposure_was_source_code_metadata_not_local_outcome_data": true,
+    "first_party_activity_cell_count": 186,
+    "processed_wrapper_advertised_cell_count": 181,
+    "analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0
+  },
+  "public_source_lock": {
+    "repository": "https://github.com/Ruifeng-Tan/BatteryLife",
+    "commit": "3b17bb53202e10711deae0448c91f84144bb3dd9",
+    "tree_API_url": "https://api.github.com/repos/Ruifeng-Tan/BatteryLife/git/trees/3b17bb53202e10711deae0448c91f84144bb3dd9?recursive=1",
+    "aging_conditions_raw_url": "https://raw.githubusercontent.com/Ruifeng-Tan/BatteryLife/3b17bb53202e10711deae0448c91f84144bb3dd9/aging_conditions.py",
+    "additional_blob_fetches_authorized": false,
+    "Life_Labels_or_dataset_payload_fetch_authorized": false
+  },
+  "crosswalk_audit_contract": {
+    "run_id": "STANFORD_PUBLIC_IDENTITY_CROSSWALK_V2_1_A17_A1",
+    "allowed_reads": [
+      "HTTPS GET of the exact pinned Git tree API URL",
+      "HTTPS GET of the exact pinned aging_conditions.py raw URL",
+      "parse Git tree path type and object SHA metadata without fetching additional blobs",
+      "parse Python AST string-list assignments named Stanford_train_files Stanford_val_files and Stanford_test_files",
+      "decode local 181-wrapper and 41-wrapper member paths inside the restricted process for anonymous token comparison",
+      "classify anonymous tokens as regular when containing _regular_ reference when containing _ref_ and other otherwise"
+    ],
+    "allowed_aggregate_outputs": [
+      "HTTP status final URL response byte count and SHA256 for the two pinned public text responses",
+      "Git tree entry count and Stanford-related candidate path count plus path-set SHA256 without paths",
+      "official train validation test list counts unique-token count and token-set SHA256 without filenames",
+      "official-list to 181-wrapper anonymous overlap count and equality boolean",
+      "181-wrapper and 41-wrapper regular reference and other category counts",
+      "41-to-181 overlap counts stratified by regular reference and other category",
+      "mechanism interpretation limited to list-version or reference-cell representation mismatch",
+      "unresolved first-party 186 to processed 181 exclusion count"
+    ],
+    "forbidden_reads_or_outputs": [
+      "fetch any Git blob other than the exact aging_conditions.py URL",
+      "fetch or open Life Labels dataset archives or Pickle payloads",
+      "run pickletools or deserialize local members",
+      "output individual public filenames local member paths or identity tokens",
+      "read local schema coordinates capacities currents temperatures lifetimes or endpoints",
+      "derive individual or aggregate L80 support",
+      "infer exclusion reasons from file size follow-up length or lifetime",
+      "rewrite A16 representation gate as passed"
+    ],
+    "allow_and_forbid_sets_must_be_disjoint": true,
+    "unlisted_reads_or_outputs_are_forbidden": true,
+    "identity_token_normalization": "casefolded PurePosixPath basename stem",
+    "category_precedence": [
+      "reference_if_token_contains__ref_",
+      "regular_if_token_contains__regular_",
+      "other"
+    ]
+  },
+  "post_audit_decision_rule": {
+    "A16_failure_is_immutable": true,
+    "official_list_exactly_matching_181_may_support_processed_list_provenance_only": true,
+    "reference_category_explaining_three_mismatches_may_not_convert_A16_to_pass": true,
+    "first_party_186_to_processed_181_exclusion_crosswalk_remains_required": true,
+    "additional_candidate_source_files_require_a_new_protocol_before_content_fetch": true,
+    "crosswalk_mechanism_result_does_not_increment_source_count": true,
+    "payload_schema_coordinate_endpoint_or_support_access_authorized": false
+  },
+  "Stanford_development_family_count_increment": 0,
+  "numeric_access_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

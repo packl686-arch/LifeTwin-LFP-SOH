@@ -1,0 +1,9 @@
+{
+  "schema_version": "lifetwin.a43r2r2r1.persistence_status_metadata_erratum.v1",
+  "status": "current_metadata_erratum",
+  "superseded_engineering_output": "research/early_cycle_shift/q1_v2_outputs/nasa_a43r2r2a1/persistence_status_aggregate.json",
+  "superseded_report_title": "A43R2R2 persistence-status correction",
+  "current_report": "research/early_cycle_shift/reproducibility/A43R2R2R1_PERSISTENCE_STATUS_REPORT_CURRENT_20260826.md",
+  "scientific_evidence_increased": false,
+  "current_parser_entry": "A43R2R2R1 only"
+}

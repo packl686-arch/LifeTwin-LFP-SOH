@@ -1,0 +1,72 @@
+{
+  "schema_version": "lifetwin.formal_h1_h2_attempt.v0.2",
+  "attempt_id": "FORMAL_H1_H2_20260823_A2",
+  "executed_at_utc": "2026-08-23T11:20:22.291Z",
+  "status": "failed_closed_after_truth_free_export_before_h1_h2_reports",
+  "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+  "execution_lock_file": "AUTHORIZED_EXECUTION_SUPPLEMENT_LOCK_V2_20260823.json",
+  "execution_lock_file_sha256": "a3887d9b09aabda9d149dfb3ad9aaad663dca0e57c31fd6145024676f4b43e54",
+  "execution_lock_content_sha256": "38ba11db2e5df213b67b36efd50562154c710bb54291ac0469d2a6b63e44c108",
+  "failed_stage": "h1_primary_unit_spearman_identifiability",
+  "error": "H1 Spearman is not identifiable in a primary unit",
+  "root_cause": "every target-domain joint risk score was constant within every frozen family-campaign-prefix-seed primary unit because cross-family support was absent: ambiguity was not identifiable, domain percentiles saturated, and the remaining frozen uncertainty contribution could not create target ranking",
+  "aggregate_diagnostic": {
+    "primary_unit_definition": "source_family_id x campaign_id x prefix_p x model_seed",
+    "p50": {
+      "primary_unit_count": 10,
+      "spearman_identifiable_unit_count": 0,
+      "minimum_and_maximum_unique_joint_risk_values_per_unit": [1, 1],
+      "observed_event_rows_across_five_seeds": 1430,
+      "target_score_rows_across_five_seeds": 1915,
+      "ambiguity_identifiable_target_score_rows": 0
+    },
+    "p100": {
+      "primary_unit_count": 10,
+      "spearman_identifiable_unit_count": 0,
+      "minimum_and_maximum_unique_joint_risk_values_per_unit": [1, 1],
+      "observed_event_rows_across_five_seeds": 1430,
+      "target_score_rows_across_five_seeds": 1885,
+      "ambiguity_identifiable_target_score_rows": 0
+    },
+    "individual_cell_identities_exported": false,
+    "individual_outcome_values_exported": false
+  },
+  "truth_free_partial_output": {
+    "directory": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v2/truth_free",
+    "manifest_file_sha256": "d531cac4082b6a81d51f40ecabc62864725edc5cd8868b651ebe6ff422c31d5a",
+    "manifest_content_sha256": "a1469dbcd7a2d5e53c3397515bc0af447882a1b02436cdf52577cb1820ad4e78",
+    "files_sha256": {
+      "h1_risk_scores.csv": "6e2bba0eab689ba4343419dba3b78df2607b40126edca74f91bfd848b3757352",
+      "h2_risk_scores.csv": "9e33687782fda49e1f809404e8fa52717af067b98fa41ba45e0dceaaab4269ab",
+      "h2_source_thresholds.csv": "2354dd3f435b666eb922c168e4fbf1afb1efa4baec51d2bbc57dbac434e69907",
+      "lodo_predictions.csv": "5be901bdfc92ad2d0e7b90bafe44c7e4d879d3c3ff06fcaa7336e88341c05610",
+      "source_cross_fitted_scores.csv": "f9628363539a3596950b03d666d9b5a508685646363fa7fc24e71b8350c8ddb1",
+      "target_selective_scores.csv": "b02d970ca3f5faa234b1a2c6d1e6bac0278ff92645f4be5778b71f7c5df4485d"
+    },
+    "parent_attempt_completed": false,
+    "must_not_be_promoted_as_completed_analysis": true
+  },
+  "result_exposure_state": {
+    "formal_lodo_already_completed": true,
+    "truth_free_risk_scores_produced": true,
+    "aggregate_h1_nonidentifiability_diagnostic_exposed": true,
+    "formal_h1_report_produced": false,
+    "formal_h2_report_produced": false,
+    "real_robustness_result_produced": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "required_conservative_action": {
+    "undefined_spearman_may_be_coerced_to_zero": false,
+    "undefined_primary_units_may_be_dropped": false,
+    "risk_score_or_support_rule_may_be_changed": false,
+    "h1_may_be_rescued_by_retuning": false,
+    "nonidentifiable_prefix_must_have_h1_supported_false": true,
+    "h2_may_continue_independently_after_explicit_h1_not_estimable_report": true,
+    "new_protocol_amendment_required": true,
+    "new_execution_lock_required": true,
+    "next_attempt_must_use_new_output_directory": true
+  },
+  "attempt_content_sha256": "ed921ada203f8d5e9d97ebfd231429cff7f35f487cd1daa95fde91cd22f6d7df"
+}

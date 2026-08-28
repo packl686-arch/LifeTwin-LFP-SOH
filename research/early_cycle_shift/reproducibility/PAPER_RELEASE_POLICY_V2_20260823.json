@@ -1,0 +1,604 @@
+{
+  "schema_version": "lifetwin.paper_release_policy.v2",
+  "policy_id": "EARLY_CYCLE_PAPER_RELEASE_CANDIDATE_V2_20260823",
+  "purpose": "Build a stable-membership, content-checked hash inventory; do not copy, publish, stage, commit, or upload files.",
+  "default_action": "exclude_unless_explicitly_allowlisted",
+  "source_revision_contract": {
+    "required_for_public_release": "clean committed revision plus independent clean-environment rebuild",
+    "current_allowed_state": "uncommitted_workspace_hash_bound_only",
+    "policy_binding": "policy SHA-256, exact member hashes, locked path-set hashes, content-tree hash, and current git HEAD are recorded",
+    "doi_or_public_release_authorized": false
+  },
+  "groups": [
+    {
+      "group_id": "canonical_paper",
+      "evidence_role": "current manuscript supplement comparison and machine audit",
+      "canonicality": "canonical",
+      "rules": [
+        {
+          "rule_id": "manuscript_v3",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V3_20260823.md",
+          "content_profile": "manuscript"
+        },
+        {
+          "rule_id": "supplement_v0",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/manuscript/LIFETWIN_SUPPLEMENTARY_INFORMATION_V0_20260823.md",
+          "content_profile": "supplement"
+        },
+        {
+          "rule_id": "competitor_matrix_v1",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_MATRIX_V1_20260823.csv",
+          "content_profile": "competitor_csv"
+        },
+        {
+          "rule_id": "manuscript_audit_v2",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/week20_outputs/manuscript_audit_v2_a1.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "q1_readiness",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/manuscript/WEEK20_Q1_SUBMISSION_READINESS_20260823.md",
+          "content_profile": "text"
+        }
+      ]
+    },
+    {
+      "group_id": "current_claim_governance",
+      "evidence_role": "current state claim boundaries and prospective design status",
+      "canonicality": "canonical",
+      "rules": [
+        {
+          "rule_id": "current_status",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/CURRENT_STATUS.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "claims_register",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/CLAIMS_REGISTER_V0.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "figure_v4_qa",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/WEEK16_CORE_FIGURES_V4_QA_20260823.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "prospective_source_precision",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/PROSPECTIVE_SOURCE_LEVEL_ESTIMAND_AND_PRECISION_V0_20260823.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "source_precision_attempt_a1",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/WEEK20_SOURCE_LEVEL_PRECISION_ATTEMPT_20260823_A1.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "source_precision_attempt_a2",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/WEEK20_SOURCE_LEVEL_PRECISION_ATTEMPT_20260823_A2.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "public_reproducibility_readme",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/reproducibility/PUBLIC_REPRODUCIBILITY_README_V0_20260823.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "figure_table_evidence_map",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/reproducibility/FIGURE_TABLE_EVIDENCE_MAP_V1_20260823.csv",
+          "content_profile": "aggregate_csv"
+        },
+        {
+          "rule_id": "release_policy_v2",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/reproducibility/PAPER_RELEASE_POLICY_V2_20260823.json",
+          "content_profile": "aggregate_json"
+        }
+      ]
+    },
+    {
+      "group_id": "protocol_and_failure_lineage",
+      "evidence_role": "design timing amendments and retained fail-closed attempts",
+      "canonicality": "historical_lineage_required",
+      "rules": [
+        {
+          "rule_id": "experiment_design_lock_json",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/EXPERIMENT_DESIGN_LOCK_V0.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "experiment_design_lock_md",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/EXPERIMENT_DESIGN_LOCK_V0.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "protocol_freeze_json",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/PROTOCOL_FREEZE_RECORD_V1_20260823.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "protocol_freeze_md",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/PROTOCOL_FREEZE_RECORD_V1_20260823.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "protocol_amendments_locked",
+          "rule_type": "glob_locked",
+          "pattern": "research/early_cycle_shift/PROTOCOL_AMENDMENT_V?_20260823.*",
+          "expected_match_count": 16,
+          "expected_path_set_sha256": "1D37311088F00FB83D3BBC317BF5D4D6AD2543D02CE2F4F333B35DA151C7D995",
+          "content_profile_by_suffix": {
+            ".json": "aggregate_json",
+            ".md": "text"
+          }
+        },
+        {
+          "rule_id": "formal_attempts_locked",
+          "rule_type": "glob_locked",
+          "pattern": "research/early_cycle_shift/FORMAL_*_20260823_A?.*",
+          "expected_match_count": 10,
+          "expected_path_set_sha256": "47BDF83F5EB8C65D519751444652A5C868543134A6081D1A9F26B8E144ADAA8D",
+          "content_profile_by_suffix": {
+            ".json": "aggregate_json",
+            ".md": "text"
+          }
+        },
+        {
+          "rule_id": "environment_lock_json",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/ENVIRONMENT_LOCK_V1_20260823.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "environment_lock_md",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/ENVIRONMENT_LOCK_V1_20260823.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "robustness_plan",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/ROBUSTNESS_ANALYSIS_PLAN_V0.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "decision_stability_plan",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/POST_RESULT_DECISION_STABILITY_PLAN_V1_20260823.md",
+          "content_profile": "text"
+        }
+      ]
+    },
+    {
+      "group_id": "aggregate_machine_evidence",
+      "evidence_role": "aggregate development reports and manifests without individual outcome rows",
+      "canonicality": "canonical",
+      "rules": [
+        {
+          "rule_id": "matr_release_manifest",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_matr_severson_fastcharge_2019_v0/package_manifest.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "isu_release_manifest",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_isu_ilcc_2024_v0/package_manifest.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "prepare_manifest",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/prepared_inputs_v1/prepare_manifest.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "selection_record",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/selection_record.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "lodo_manifest",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/lodo_manifest.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "analysis_manifest",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/analysis_manifest.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "h1_report",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h1_report.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "h2_report",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h2_development_report.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "robustness_report",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_report.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "robustness_manifest",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_manifest.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "stability_report",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_report.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "stability_manifest",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_manifest.json",
+          "content_profile": "aggregate_json"
+        },
+        {
+          "rule_id": "stability_summary",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_summary.csv",
+          "content_profile": "aggregate_csv"
+        }
+      ]
+    },
+    {
+      "group_id": "canonical_figures",
+      "evidence_role": "six journal figures vector variants and aggregate plot data",
+      "canonicality": "canonical",
+      "rules": [
+        {
+          "rule_id": "figure_v4_locked_set",
+          "rule_type": "glob_locked",
+          "pattern": "research/early_cycle_shift/week16_outputs/core_figures_v4_a1/**/*",
+          "expected_match_count": 27,
+          "expected_path_set_sha256": "A31F889BA5EBE451AF7D27F6722CA1E197B7C956A70BE9941770B06A691B636E",
+          "content_profile_by_suffix": {
+            ".csv": "figure_csv",
+            ".json": "aggregate_json",
+            ".png": "binary",
+            ".svg": "binary",
+            ".pdf": "binary"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "prospective_precision_package",
+      "evidence_role": "illustrative source-level design sensitivity only",
+      "canonicality": "prospective_not_empirical_evidence",
+      "rules": [
+        {
+          "rule_id": "source_precision_a3_locked_set",
+          "rule_type": "glob_locked",
+          "pattern": "research/early_cycle_shift/week20_outputs/source_level_precision_v1_a3/*",
+          "expected_match_count": 6,
+          "expected_path_set_sha256": "37109690C28FA83D39F44D9ADA49349345339DCF6102318EE6B6FB5783CF7DCF",
+          "content_profile_by_suffix": {
+            ".csv": "simulation_csv",
+            ".json": "aggregate_json",
+            ".png": "binary",
+            ".svg": "binary",
+            ".pdf": "binary"
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "literature_evidence",
+      "evidence_role": "reference and search lineage",
+      "canonicality": "canonical",
+      "rules": [
+        {
+          "rule_id": "references_bib",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/literature/references.bib",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "literature_matrix",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/literature/literature_matrix.csv",
+          "content_profile": "aggregate_csv"
+        },
+        {
+          "rule_id": "search_log",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/literature/SEARCH_LOG_20260822.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "selective_trace",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/literature/SELECTIVE_PREDICTION_TRACE_V0.md",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "conformal_assumptions",
+          "rule_type": "exact",
+          "path": "research/early_cycle_shift/literature/CONFORMAL_TRANSFER_ASSUMPTIONS_V0.md",
+          "content_profile": "text"
+        }
+      ]
+    },
+    {
+      "group_id": "analysis_source_code",
+      "evidence_role": "executable analysis implementation without data",
+      "canonicality": "canonical",
+      "rules": [
+        {
+          "rule_id": "experiment_modules_locked",
+          "rule_type": "glob_locked",
+          "pattern": "src/lifetwin/experiments/early_cycle_*.py",
+          "expected_match_count": 22,
+          "expected_path_set_sha256": "2F73FA2F8BE88F845C4AB77BE9F9B5297B15161A49613DBA71C64DE7E6DE7AFC",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "landmark_features",
+          "rule_type": "exact",
+          "path": "src/lifetwin/features/early_cycle_landmark.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "retention_features",
+          "rule_type": "exact",
+          "path": "src/lifetwin/features/early_cycle_relative_retention.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "selective_metrics",
+          "rule_type": "exact",
+          "path": "src/lifetwin/evaluation/selective.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "development_release",
+          "rule_type": "exact",
+          "path": "src/lifetwin/data/development_release.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "integrity",
+          "rule_type": "exact",
+          "path": "src/lifetwin/data/integrity.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "l80_labels",
+          "rule_type": "exact",
+          "path": "src/lifetwin/data/l80_labels.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "matr_release_code",
+          "rule_type": "exact",
+          "path": "src/lifetwin/data/matr_development_release.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "isu_release_code",
+          "rule_type": "exact",
+          "path": "src/lifetwin/data/isu_ilcc_development_release.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "authorized_run_script",
+          "rule_type": "exact",
+          "path": "scripts/run_authorized_early_cycle_development.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "robustness_script",
+          "rule_type": "exact",
+          "path": "scripts/resume_authorized_early_cycle_robustness_scoring.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "figure_script",
+          "rule_type": "exact",
+          "path": "scripts/generate_week16_core_figures.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "stability_script",
+          "rule_type": "exact",
+          "path": "scripts/generate_week16_decision_stability.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "assemble_manuscript_script",
+          "rule_type": "exact",
+          "path": "scripts/assemble_early_cycle_manuscript.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "revise_manuscript_v2_script",
+          "rule_type": "exact",
+          "path": "scripts/revise_week19_manuscript.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "revise_manuscript_v3_script",
+          "rule_type": "exact",
+          "path": "scripts/revise_week20_manuscript.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "manuscript_validator",
+          "rule_type": "exact",
+          "path": "scripts/validate_early_cycle_manuscript.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "release_manifest_builder_v2",
+          "rule_type": "exact",
+          "path": "scripts/build_week20_reproducibility_manifest.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "source_precision_script",
+          "rule_type": "exact",
+          "path": "scripts/simulate_source_level_precision.py",
+          "content_profile": "code"
+        }
+      ]
+    },
+    {
+      "group_id": "verification_and_environment",
+      "evidence_role": "automated tests and dependency declaration",
+      "canonicality": "canonical",
+      "rules": [
+        {
+          "rule_id": "early_cycle_tests_locked",
+          "rule_type": "glob_locked",
+          "pattern": "tests/test_early_cycle_*.py",
+          "expected_match_count": 28,
+          "expected_path_set_sha256": "19CC1BEF08CAFC7AB309825186E46AE501B3E84136E35BCDA4979C5E00F72D8B",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "selective_test",
+          "rule_type": "exact",
+          "path": "tests/test_selective_evaluation.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "stability_test",
+          "rule_type": "exact",
+          "path": "tests/test_week16_decision_stability.py",
+          "content_profile": "code"
+        },
+        {
+          "rule_id": "pyproject",
+          "rule_type": "exact",
+          "path": "pyproject.toml",
+          "content_profile": "text"
+        },
+        {
+          "rule_id": "uv_lock",
+          "rule_type": "exact",
+          "path": "uv.lock",
+          "content_profile": "text"
+        }
+      ]
+    }
+  ],
+  "sensitive_individual_keys": [
+    "physical_cell_id",
+    "cell_id",
+    "l80_cycle",
+    "event_observed",
+    "event_time",
+    "censor_time",
+    "truth",
+    "target_l80",
+    "prediction",
+    "absolute_log_error"
+  ],
+  "forbidden_path_markers": [
+    ".venv/",
+    ".tmp",
+    ".pytest",
+    "competition/",
+    "deliverables/",
+    "confirmation_prefix",
+    "tongji_",
+    "prefix_p050.csv",
+    "prefix_p100.csv",
+    "labels_p050.csv",
+    "labels_p100.csv",
+    "features_matr.csv",
+    "features_isu_ilcc.csv",
+    "labels_matr.csv",
+    "labels_isu_ilcc.csv",
+    "outcomes.csv",
+    "lodo_predictions.csv",
+    "risk_scores.csv",
+    "robustness_predictions.csv",
+    ".joblib",
+    ".pkl",
+    ".pickle",
+    ".zip"
+  ],
+  "explicit_exclusions": [
+    {
+      "category": "sealed_holdout",
+      "examples": [
+        "all Tongji prefix, truth, and scoring packages"
+      ],
+      "reason": "untouched scientific role and no public-release decision"
+    },
+    {
+      "category": "individual_level_derived_data",
+      "examples": [
+        "prefix rows",
+        "individual labels",
+        "outcomes",
+        "fold predictions",
+        "risk-score rows"
+      ],
+      "reason": "licence and redistribution review pending; aggregate evidence is sufficient for this candidate"
+    },
+    {
+      "category": "superseded_paper_drafts",
+      "examples": [
+        "manuscript V1/V2 and component drafts"
+      ],
+      "reason": "exact canonical membership prevents manuscript-directory drift"
+    },
+    {
+      "category": "failed_or_superseded_outputs",
+      "examples": [
+        "figure V1-V3 directories, Week19 manifest V1, source-precision A1 partial output"
+      ],
+      "reason": "failure records may be cited, but superseded or partial machine packages are not canonical release members"
+    },
+    {
+      "category": "large_intermediate_models",
+      "examples": [
+        "joblib models",
+        "152000-row robustness prediction table"
+      ],
+      "reason": "large local intermediates are separated from the lightweight paper package"
+    },
+    {
+      "category": "unrelated_workspace_content",
+      "examples": [
+        "competition artefacts",
+        "deliverables",
+        "temporary pytest directories",
+        ".venv"
+      ],
+      "reason": "not part of the paper reproduction contract"
+    }
+  ]
+}

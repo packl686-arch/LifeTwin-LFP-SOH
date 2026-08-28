@@ -1,0 +1,511 @@
+{
+  "baseline_nll": 1.8751323030186724,
+  "current_scientific_increments": {
+    "analysis_eligible_comparable_family": 0,
+    "interval_holdout_family": 0,
+    "model_ready_family": 0,
+    "support_family": 0
+  },
+  "delta_nll_model_minus_baseline": 0.2583886101510331,
+  "event_count": 58,
+  "feature_names": [
+    "rpt_capacity_norm_pos_01",
+    "rpt_capacity_norm_pos_02",
+    "rpt_capacity_norm_pos_03",
+    "rpt_capacity_norm_pos_04",
+    "rpt_capacity_norm_pos_05",
+    "rpt_capacity_delta_pos_01_to_05",
+    "rpt_capacity_slope_pos_01_to_05",
+    "rpt_capacity_iqr_pos_01_to_05",
+    "rpt_capacity_valid_count_pos_01_to_05"
+  ],
+  "folds": [
+    {
+      "baseline_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 14,
+        "l2_penalty": 0.0,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 177.08505792343752,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 8.526512880940836e-06,
+        "selected_start_index": 0,
+        "sigma": 0.7783585621190703,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        ],
+        "start_objectives": [
+          177.08505792343752,
+          177.08505792343794,
+          177.08505792343763
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 93.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 93.0
+      },
+      "baseline_nll": 1.6437343850631472,
+      "baseline_selected_penalty": 0.0,
+      "delta_nll_model_minus_baseline": -0.00604057893814236,
+      "inner_baseline_nll_by_penalty": {
+        "0.0": 1.9198303757459836,
+        "0.001": 1.9198303757459836,
+        "0.01": 1.9198303757459836
+      },
+      "inner_model_nll_by_penalty": {
+        "0.0": 2.498418269951761,
+        "0.001": 2.498067153574224,
+        "0.01": 2.2623256883367495
+      },
+      "model_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 27,
+        "l2_penalty": 0.01,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 154.37401399574426,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 7.10542740078403e-05,
+        "selected_start_index": 2,
+        "sigma": 0.5181097705314593,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        ],
+        "start_objectives": [
+          154.37401399623832,
+          154.3740146558106,
+          154.37401399574426
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 93.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 93.0
+      },
+      "model_nll": 1.6376938061250048,
+      "outer_fold": 0,
+      "selected_penalty": 0.01,
+      "test_n": 24,
+      "train_n": 93
+    },
+    {
+      "baseline_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 10,
+        "l2_penalty": 0.0,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 171.84011174633943,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 5.684341920627225e-06,
+        "selected_start_index": 1,
+        "sigma": 0.7437738169070329,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        ],
+        "start_objectives": [
+          171.84011174634034,
+          171.84011174633943,
+          171.84011174633955
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 93.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 93.0
+      },
+      "baseline_nll": 1.8442624914142047,
+      "baseline_selected_penalty": 0.0,
+      "delta_nll_model_minus_baseline": -0.23124735604597557,
+      "inner_baseline_nll_by_penalty": {
+        "0.0": 1.8746789507675723,
+        "0.001": 1.8746789507675723,
+        "0.01": 1.8746789507675723
+      },
+      "inner_model_nll_by_penalty": {
+        "0.0": 19.140217760301965,
+        "0.001": 18.83691099606634,
+        "0.01": 17.351755302694496
+      },
+      "model_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 23,
+        "l2_penalty": 0.01,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 153.81334745291565,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 5.1159077001655096e-05,
+        "selected_start_index": 2,
+        "sigma": 0.5328042095200495,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        ],
+        "start_objectives": [
+          153.81334745312688,
+          153.8133476577967,
+          153.81334745291565
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 93.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 93.0
+      },
+      "model_nll": 1.6130151353682292,
+      "outer_fold": 1,
+      "selected_penalty": 0.01,
+      "test_n": 24,
+      "train_n": 93
+    },
+    {
+      "baseline_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 14,
+        "l2_penalty": 0.0,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 175.42053563651203,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 5.684341920627225e-06,
+        "selected_start_index": 0,
+        "sigma": 0.7279782700908067,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        ],
+        "start_objectives": [
+          175.42053563651203,
+          175.4205356365128,
+          175.4205356365125
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 94.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 94.0
+      },
+      "baseline_nll": 1.7678621273568533,
+      "baseline_selected_penalty": 0.0,
+      "delta_nll_model_minus_baseline": -0.18527865702611068,
+      "inner_baseline_nll_by_penalty": {
+        "0.0": 1.900717082231728,
+        "0.001": 1.900717082231728,
+        "0.01": 1.900717082231728
+      },
+      "inner_model_nll_by_penalty": {
+        "0.0": 2.48949556966657,
+        "0.001": 2.489766992318723,
+        "0.01": 2.3721031948570683
+      },
+      "model_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 33,
+        "l2_penalty": 0.01,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 156.22905750195645,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 1.9895196611754758e-05,
+        "selected_start_index": 0,
+        "sigma": 0.5161984529047025,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        ],
+        "start_objectives": [
+          156.22905750195645,
+          156.22905750196747,
+          156.22905750196622
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 94.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 94.0
+      },
+      "model_nll": 1.5825834703307426,
+      "outer_fold": 2,
+      "selected_penalty": 0.01,
+      "test_n": 23,
+      "train_n": 94
+    },
+    {
+      "baseline_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 8,
+        "l2_penalty": 0.0,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 170.10217966264338,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 5.684341889072788e-06,
+        "selected_start_index": 2,
+        "sigma": 0.6659482742178257,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        ],
+        "start_objectives": [
+          170.1021796626434,
+          170.10217966264372,
+          170.10217966264338
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 94.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 94.0
+      },
+      "baseline_nll": 2.0541958553593895,
+      "baseline_selected_penalty": 0.0,
+      "delta_nll_model_minus_baseline": 1.9069075377817577,
+      "inner_baseline_nll_by_penalty": {
+        "0.0": 1.8359411443615783,
+        "0.001": 1.8359411443615783,
+        "0.01": 1.8359411443615783
+      },
+      "inner_model_nll_by_penalty": {
+        "0.0": 1.9079072793450211,
+        "0.001": 1.7830414130520256,
+        "0.01": 1.7820792830505858
+      },
+      "model_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 50,
+        "l2_penalty": 0.01,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 152.72027638518784,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 2.5579538500827548e-05,
+        "selected_start_index": 2,
+        "sigma": 0.4965176722887029,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        ],
+        "start_objectives": [
+          152.7202763853743,
+          152.7202763853253,
+          152.72027638518784
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 94.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 94.0
+      },
+      "model_nll": 3.9611033931411472,
+      "outer_fold": 3,
+      "selected_penalty": 0.01,
+      "test_n": 23,
+      "train_n": 94
+    },
+    {
+      "baseline_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 15,
+        "l2_penalty": 0.0,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 168.45246329781497,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 1.136868384125445e-05,
+        "selected_start_index": 0,
+        "sigma": 0.7146281653143112,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        ],
+        "start_objectives": [
+          168.45246329781497,
+          168.45246329781565,
+          168.45246329781503
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 94.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 94.0
+      },
+      "baseline_nll": 2.0770096006632452,
+      "baseline_selected_penalty": 0.0,
+      "delta_nll_model_minus_baseline": -0.15961245348218145,
+      "inner_baseline_nll_by_penalty": {
+        "0.0": 1.821600772112665,
+        "0.001": 1.821600772112665,
+        "0.01": 1.821600772112665
+      },
+      "inner_model_nll_by_penalty": {
+        "0.0": 2.387342485846312,
+        "0.001": 2.3898690496639903,
+        "0.01": 2.11416831373577
+      },
+      "model_fit_diagnostics": {
+        "delayed_entry_count": 0,
+        "deterministic_start_count": 3,
+        "entry_conditioning": "subtract_log_survival_at_entry",
+        "iterations": 28,
+        "l2_penalty": 0.01,
+        "maximum_entry_coordinate": 0.0,
+        "objective": 148.60802980232407,
+        "optimizer_diagnostics_are_not_identifiability_proof": true,
+        "optimizer_gradient_infinity_norm": 4.263256393138764e-05,
+        "selected_start_index": 2,
+        "sigma": 0.4936347719159696,
+        "sigma_at_optimizer_boundary": false,
+        "sigma_optimizer_boundary": "none",
+        "start_messages": [
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        ],
+        "start_objectives": [
+          148.6080299375287,
+          148.608029872956,
+          148.60802980232407
+        ],
+        "start_success": [
+          true,
+          true,
+          true
+        ],
+        "successful_start_count": 3,
+        "training_probability_floor": 1e-15,
+        "training_weight_effective_sample_size": 94.0,
+        "training_weight_maximum": 1.0,
+        "training_weight_minimum": 1.0,
+        "training_weight_mode": "uniform_cells",
+        "training_weight_sum": 94.0
+      },
+      "model_nll": 1.9173971471810638,
+      "outer_fold": 4,
+      "selected_penalty": 0.01,
+      "test_n": 23,
+      "train_n": 94
+    }
+  ],
+  "input_archive_sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+  "interpretation": "post-result source-within-family diagnostic only; not pooled, LODO, holdout, external validation, or current model-ready evidence",
+  "model_better_fraction": 0.6581196581196581,
+  "model_nll": 2.1335209131697055,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A58_FARASIS_SOURCE_WITHIN_RPT_AFT_20260827",
+  "right_censored_count": 59,
+  "row_count": 117,
+  "run_id": "FARASIS_A58R1_SOURCE_WITHIN_RPT_AFT_A1_20260827",
+  "scientific_evidence_increment": 0,
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "status": "complete",
+  "terminal_flow": {
+    "already_failed_at_or_before_RPT5": 6,
+    "at_risk": 117
+  },
+  "tongji_accessed": false,
+  "training_authorized": false
+}

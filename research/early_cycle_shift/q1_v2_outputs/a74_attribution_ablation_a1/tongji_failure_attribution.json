@@ -1,0 +1,105 @@
+{
+  "A63_model_id": "A63_THREE_SOURCE_EARLY10_PAIRWISE_EXPERT_ENSEMBLE",
+  "A63_training_sources": [
+    "MATR_A123_FASTCHARGE",
+    "MICHIGAN_BATTERY_LAB_NMC",
+    "UCONN_ISU_ILCC_AGING"
+  ],
+  "A64_observed_failure": {
+    "accepted_truth_identifiable_pair_count": 533,
+    "committed_pair_count": 3003,
+    "risk_improvement": -0.18050242440486342,
+    "selective_accuracy": 0.11819887429643527,
+    "selective_auc": 0.1106018727436823,
+    "truth_identifiable_pair_count": 2156,
+    "unselective_accuracy": 0.2987012987012987,
+    "unselective_auc": 0.18733736059479553
+  },
+  "analysis_role": "aggregate_only_post_failure_attribution_without_Tongji_reopening",
+  "hypotheses": [
+    {
+      "assessment": "unresolved",
+      "available_evidence": {
+        "A63_training_sources": [
+          "MATR_A123_FASTCHARGE",
+          "MICHIGAN_BATTERY_LAB_NMC",
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "Tongji_aggregate_chemistry_counts": {
+          "nca": 37,
+          "ncm": 32,
+          "ncm_nca_blend": 9
+        },
+        "chemistry_stratified_Tongji_score_available": false
+      },
+      "hypothesis": "chemistry_mixture",
+      "reason": "The target mixed NCA, NCM and blend cells, but the sealed aggregate has no chemistry-stratified pair score. Aggregate composition cannot identify chemistry as the cause."
+    },
+    {
+      "assessment": "supported_as_plausible_mechanism_not_causally_identified",
+      "available_evidence": {
+        "CAR_supported": false,
+        "Tongji_observed_positive_cycle_gap_count": 0,
+        "common_schedule_sensitivity_executed": false,
+        "development_observation_classes": {
+          "MATR_A123_FASTCHARGE": {
+            "coordinate_classes": [
+              "one_based_concatenated_BEEP_summary_position"
+            ],
+            "delayed_entry_count": 0,
+            "interval_width_median": 1.0,
+            "measurement_classes": [
+              "BEEP_summary_discharge_capacity_per_recorded_cycle"
+            ]
+          },
+          "MICHIGAN_BATTERY_LAB_NMC": {
+            "coordinate_classes": [
+              "BatteryLife_v11_published_standardized_post_cleaning_cycle_coordinate"
+            ],
+            "delayed_entry_count": 0,
+            "interval_width_median": 1.0,
+            "measurement_classes": [
+              "BatteryLife_v11_published_standardized_discharge_capacity"
+            ]
+          },
+          "UCONN_ISU_ILCC_AGING": {
+            "coordinate_classes": [
+              "RPT_timestamp_mapped_to_documented_raw_cycling_position"
+            ],
+            "delayed_entry_count": 181,
+            "interval_width_median": 118.0,
+            "measurement_classes": [
+              "raw_sparse_RPT_C5_discharge_capacity_Ah"
+            ]
+          }
+        },
+        "planned_schedule_provenance_established": false
+      },
+      "hypothesis": "endpoint_and_observation_coordinate_mismatch",
+      "reason": "A49 documents incompatible measurement classes, coordinate systems and inspection widths across development sources. A64 used a different dense cycle-based target process, so transport of the ranking score is not identified."
+    },
+    {
+      "assessment": "supported_as_plausible_mechanism_not_causally_identified",
+      "available_evidence": {
+        "Tongji_risk_improvement": -0.18050242440486342,
+        "Tongji_selective_accuracy": 0.11819887429643527,
+        "Tongji_selective_log_loss": 8.406916711056784,
+        "Tongji_unselective_accuracy": 0.2987012987012987,
+        "development_source_decisions_A62": {
+          "MATR_A123_FASTCHARGE": "issue_selected_pairs",
+          "MICHIGAN_BATTERY_LAB_NMC": "reject_entire_source_family",
+          "UCONN_ISU_ILCC_AGING": "issue_selected_pairs"
+        }
+      },
+      "hypothesis": "prefix_information_or_probability_extrapolation_failure",
+      "reason": "A62 already rejected Michigan under the early-10 selector, while A64 was directionally worse than chance and selection increased risk. This supports an unsupported-transfer or extrapolation mechanism, but aggregate-only evidence cannot separate weak prefix information from scale or sign transport failure."
+    }
+  ],
+  "ruled_out_or_forbidden_interpretations": [
+    "No prediction sign was reversed after truth.",
+    "A67 and A72R2 cannot retroactively rehabilitate the different A63 model.",
+    "No chemistry-specific causal claim is made.",
+    "Tongji remains a consumed failed process-sealed internal holdout."
+  ],
+  "tongji_individual_truth_or_pair_payload_read": false
+}

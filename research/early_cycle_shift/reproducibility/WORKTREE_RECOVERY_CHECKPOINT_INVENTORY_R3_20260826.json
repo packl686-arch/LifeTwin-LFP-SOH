@@ -1,0 +1,1078 @@
+{
+  "schema_version": "lifetwin.worktree_recovery_inventory.v1.r1",
+  "snapshot_time": "2026-08-26T01:49:07.222034+08:00",
+  "snapshot_time_source": "program_clock_after_read_only_inventory_before_exclusive_write",
+  "classification": "read_only_inventory_not_release_not_git_checkpoint",
+  "forward_snapshot_lineage": {
+    "supersedes_without_overwriting": [
+      "research/early_cycle_shift/reproducibility/WORKTREE_RECOVERY_CHECKPOINT_INVENTORY_20260825.json",
+      "research/early_cycle_shift/reproducibility/WORKTREE_RECOVERY_CHECKPOINT_INVENTORY_20260825.md"
+    ],
+    "reason": "The legacy 02:43 snapshot postdated its file write time and omitted the already-sealed Michigan terminal. It remains immutable history."
+  },
+  "workspace_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace",
+  "git": {
+    "branch": "lifetwin/public-docs-zh-cn-20260808",
+    "head": "7bd6efaa67dfeeefb6bbf2cb8f3d28dd85b45766",
+    "tracked_file_count": 376,
+    "tracked_changed_count": 2,
+    "tracked_changed_paths": [
+      ".gitignore",
+      "pyproject.toml"
+    ],
+    "untracked_file_count_excluding_this_snapshot_pair": 2136,
+    "collapsed_status_entry_count": 599,
+    "permission_or_status_warnings": [],
+    "untracked_categories": {
+      "canonical_source_or_test_candidate": {
+        "file_count": 683,
+        "bytes": 32554102
+      },
+      "current_state_or_index_candidate": {
+        "file_count": 5,
+        "bytes": 25605
+      },
+      "formal_deliverable_candidate_not_paper_release_member": {
+        "file_count": 141,
+        "bytes": 47593715
+      },
+      "historical_or_reproducibility_evidence": {
+        "file_count": 309,
+        "bytes": 89096915
+      },
+      "machine_result_or_state_candidate_requires_exact_allowlist": {
+        "file_count": 439,
+        "bytes": 16819199
+      },
+      "other_research_requires_role_review": {
+        "file_count": 272,
+        "bytes": 1616718
+      },
+      "protocol_candidate": {
+        "file_count": 287,
+        "bytes": 747879
+      }
+    }
+  },
+  "scratch_hygiene": {
+    "required_rules_present": [
+      ".pytest_*/",
+      ".review_tmp_*/",
+      ".tmp_pytest_*/",
+      ".tmp_submission_builder_*/",
+      ".tmp_uv_cache_*/",
+      ".tmp_v*_supervisor_review/"
+    ],
+    "required_rules_missing": [],
+    "present_root_scratch_directory_count": 92,
+    "present_root_scratch_directories": [
+      ".pytest-tmp-data-intake-final",
+      ".pytest-tmp-data-intake-full",
+      ".pytest-tmp-data-intake-full-staged",
+      ".pytest-tmp-data-intake-targeted",
+      ".pytest-tmp-data-intake-targeted-2",
+      ".pytest_m35",
+      ".pytest_m35_parent_reproduction_with_long_reasonable_basetemp_0123456789",
+      ".pytest_m35b",
+      ".pytest_m35c",
+      ".pytest_m35d",
+      ".pytest_m35e",
+      ".pytest_m35r1_lock",
+      ".pytest_tmp_isu_archive_20260823_01",
+      ".pytest_tmp_isu_archive_20260823_02",
+      ".pytest_tmp_isu_governance_20260823",
+      ".pytest_tmp_isu_postrun_20260823",
+      ".pytest_tmp_tongji_header_20260823",
+      ".pytest_tmp_tongji_header_r1_20260823",
+      ".pytest_tmp_tongji_inventory_20260823",
+      ".pytest_tmp_week34_isu_meta_20260823_01",
+      ".review_tmp_pdf_20260824_1345",
+      ".tmp_pytest_analysis_lock_20260823_001",
+      ".tmp_pytest_analysis_lock_v2_20260823_001",
+      ".tmp_pytest_analysis_lock_v2_final_20260823_001",
+      ".tmp_pytest_commitment_20260823_001",
+      ".tmp_pytest_development_release_20260823_001",
+      ".tmp_pytest_development_release_20260823_002",
+      ".tmp_pytest_development_source_20260823_001",
+      ".tmp_pytest_development_source_20260823_002",
+      ".tmp_pytest_early_cycle_20260822_2145",
+      ".tmp_pytest_environment_20260823_001",
+      ".tmp_pytest_execution_lock_20260823_0810",
+      ".tmp_pytest_execution_lock_final_20260823_0815",
+      ".tmp_pytest_execution_v2_postfreeze_20260823_1122",
+      ".tmp_pytest_execution_v2_prefreeze_20260823_1118",
+      ".tmp_pytest_execution_v3_postfreeze_20260823_1145",
+      ".tmp_pytest_execution_v3_prefreeze_20260823_1140",
+      ".tmp_pytest_execution_v4_prefreeze_20260823_001",
+      ".tmp_pytest_execution_v5_postfreeze_20260823_001",
+      ".tmp_pytest_experiment_design_20260823_001",
+      ".tmp_pytest_feature_design_20260823_002",
+      ".tmp_pytest_h1_a2_recovery_20260823_1134",
+      ".tmp_pytest_h2_export_lock_integrated_20260823_001",
+      ".tmp_pytest_h2_integrated_refactor_20260823_001",
+      ".tmp_pytest_h2_sealed_20260823_001",
+      ".tmp_pytest_hust_closeout_20260822_2335",
+      ".tmp_pytest_hust_release_20260822_2325",
+      ".tmp_pytest_hust_release_20260822_2328",
+      ".tmp_pytest_hust_schema_20260822_2310",
+      ".tmp_pytest_hust_schema_closeout_20260822_2312",
+      ".tmp_pytest_isu_continue_20260823_0310",
+      ".tmp_pytest_isu_full_guardian_20260823_0420",
+      ".tmp_pytest_isu_guardian_script_20260823_0435",
+      ".tmp_pytest_isu_identity_commitment_20260823_0320",
+      ".tmp_pytest_isu_inventory_guard_20260823_0315",
+      ".tmp_pytest_isu_inventory_v1_20260823_0325",
+      ".tmp_pytest_isu_member_probe_20260823_0405",
+      ".tmp_pytest_isu_preinventory_20260823_0317",
+      ".tmp_pytest_lfp_asset_20260822_2253",
+      ".tmp_pytest_lfp_hust_closeout_20260822_2257",
+      ".tmp_pytest_matr_prefix_20260823_0005",
+      ".tmp_pytest_prefit_full_20260823_0820",
+      ".tmp_pytest_protocol_freeze_20260823_001",
+      ".tmp_pytest_roundtrip_20260823_1112",
+      ".tmp_pytest_sealed_scoring_20260823_001",
+      ".tmp_pytest_snl_closeout_20260823_0225",
+      ".tmp_pytest_snl_pair_20260823_0105",
+      ".tmp_pytest_snl_pair_20260823_0110",
+      ".tmp_pytest_tongji_freeze_20260823_2310",
+      ".tmp_pytest_tongji_prefix_closeout_20260823_007",
+      ".tmp_pytest_tongji_prefix_closeout_20260823_008",
+      ".tmp_pytest_tongji_prefix_freeze_20260823_003",
+      ".tmp_pytest_tongji_prefix_package_20260823_001",
+      ".tmp_pytest_tongji_prefix_package_20260823_002",
+      ".tmp_pytest_tongji_prefix_v1_20260823_004",
+      ".tmp_pytest_tongji_prefix_v1_20260823_005",
+      ".tmp_pytest_tongji_prefix_v1_freeze_20260823_006",
+      ".tmp_pytest_tongji_qualification_20260823_2300",
+      ".tmp_pytest_v2_export_final_integrated_20260823_001",
+      ".tmp_pytest_v2_final_integrated_20260823_001",
+      ".tmp_pytest_v2_prelock_integrated_20260823_001",
+      ".tmp_pytest_week10_12_integrated_20260823_001",
+      ".tmp_pytest_week13_integrated_20260823_001",
+      ".tmp_pytest_week34_closeout_20260822_2355",
+      ".tmp_pytest_week34_matr_closeout_20260823_0025",
+      ".tmp_pytest_week56_integrated_20260823_001",
+      ".tmp_pytest_week78_frozen_20260823_001",
+      ".tmp_pytest_week78_integrated_20260823_001",
+      ".tmp_pytest_week9_integrated_20260823_001",
+      ".tmp_submission_builder_20260816",
+      ".tmp_uv_cache_v014",
+      ".tmp_v06_supervisor_review"
+    ],
+    "directories_enumerated_recursively": false,
+    "scientific_inprogress_directories_ignored": false
+  },
+  "minimum_A35R1_recovery_checkpoint": {
+    "scope": "minimum A35R1 current protocol/state/method chain plus immutable Michigan aggregate terminal; not a model-run or public release package",
+    "path_count": 82,
+    "paths": [
+      {
+        "path": ".gitignore",
+        "exists": true,
+        "git_role": "tracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 993,
+        "sha256": "e385a18af8577edee839ce3d48013f741d1fdcef674f0fb18d9da83ffb599104"
+      },
+      {
+        "path": "pyproject.toml",
+        "exists": true,
+        "git_role": "tracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 896,
+        "sha256": "a6942fb2612aac4cee5f244e3707cf7b8362b243ba09ffa3c080e76e250bc848"
+      },
+      {
+        "path": "research/early_cycle_shift/CURRENT_STATUS.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 1626,
+        "sha256": "291e7ff0d786bc206fb37c7f09f96e58555ad21cccf9d24f30dc575ddc2aa276"
+      },
+      {
+        "path": "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 3511,
+        "sha256": "075d64dd2ffd5710fbd6d8f567d01a12269ff7b7fe89de3dd0813d47f2bcdcda"
+      },
+      {
+        "path": "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 5846,
+        "sha256": "f008627e1468650235e7a014e9d6fdbf3f02ee1a524e1011df46996c1b0b3343"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 12629,
+        "sha256": "3e0f9e6933bdb11e79e3ff500401c260c9ba04abf723cd3195cf1e01f5d80f0b"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "aggregate_or_lifecycle_candidate_requires_license_and_content_review",
+        "size_bytes": 5739,
+        "sha256": "f9bac6ba870618ff99eb72141ff673ff128fef6e44e5d230068d3846f3ce64d7"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_RECEIPT_20260825.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "aggregate_or_lifecycle_candidate_requires_license_and_content_review",
+        "size_bytes": 6439,
+        "sha256": "3a66ea35bece69768a6994decdcd5f8981772304c91e358fc673ffa9c8a85da7"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 2488,
+        "sha256": "d3ad1cfd77c170f8a09640817c0fdc4171aab91a7db461ae60d2a1cb112cbf97"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A34_EFFECTIVE_MANIFEST.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 861,
+        "sha256": "f394e308f84eb5997758a0da8a762bf9ff8c4e7752b71bd6b94cf863a6637052"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A35R1_EFFECTIVE_MANIFEST.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 2608,
+        "sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 9954,
+        "sha256": "65255442122ab8e68a69f662b44df971e8ab536e34c9d837207ca0537c07d649"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 5370,
+        "sha256": "495f01af7e0f7bdc63b3c8ce3543e54328a76187f78a3db507d8980be4cd9371"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 13470,
+        "sha256": "9545a0333feb2dba481d5528825e3eae54a842a9ccc17896610ed2e97027cfd6"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 5936,
+        "sha256": "50e8dc304c923fc325b042bc1381d74fa4e9691157f07449caa9463fea6ceb9d"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_RECEIPT.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 3649,
+        "sha256": "afc1e1affb0db3dbc08a02d99ec731d1af8fbab5017ba9047bc8dd31deafe4fe"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 13123,
+        "sha256": "49c89f6247ebe8629c5ec715578652817ba6d806e40ef0aae87c78bf2278304e"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 5985,
+        "sha256": "680863f70e91c5347784642f3a4b8193cf6625ef07e393bc001e524e91d48893"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/A34_TERMINAL_CLOSEOUT_TRANSACTION_FAILED_20260824.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 6750,
+        "sha256": "e6fb76392f9ee5f7bbb4e22174f80a4524c3849c2faeb7bdaf72a62f481f4b13"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826_CURRENT_STATE_TRANSACTION.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 3215,
+        "sha256": "f41f041383d9aee836be612769d8bb48a67af1145daad0ce92d266f11490b30f"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_CURRENT_STATE_TRANSACTION_20260825.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 5120,
+        "sha256": "69a9f54d7148e90b1a0c491da7c2d26274952c9a40f645bbcf63b1d3c92d8fa5"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_PREIMAGE_JOURNAL_20260825.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 90490,
+        "sha256": "e779f38d35f5071e00659c0453f3547bbbfb0265e21219fd0a33db6bc345cadd"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 2878,
+        "sha256": "80857c14149c6e7409fa9244027bcafee9c79744e553a368e4a7758cbc18bde5"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 120,
+        "sha256": "a6cc6fe9f3350ea5770fc528dd259eb4d9fcb3e3b070e5f26a2085f79e87c9ec"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 5620,
+        "sha256": "3e5f0c46f61db4fb56aa834f02bb30b11f016c22a2dec49217dac5644bbdba46"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 144,
+        "sha256": "e196c77666197ddffffb417e0177ac82710a6f6263019cecf1514d014fb9015d"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 1215,
+        "sha256": "873f4f206ad1776a8d51481214817dbe416f22cfe5767d6534eafc970249fe8d"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 7257,
+        "sha256": "5537feae14bce08fd678b2f3e7379e7a0b9f3ece84cd6985f4bcce97516e3b99"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 206,
+        "sha256": "479e0b2950e693cbd5738cdbffa3b4eb23fab2210d744e4400ef793e5738a32f"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 7431,
+        "sha256": "c597319f6f1d2c7f0548d8c77622c96d7fea96a94b7b204aa65434aba79e9ec8"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 167,
+        "sha256": "bd838174da7438ac71fe38663532ec10426029564964d678c06253e25a236af4"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATE_TRANSACTION_POINTER.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 4414,
+        "sha256": "13b7daa1948c9f2f28ca0b902d232b81c88a079f9e577e0d2cecb06f0ccb9ff5"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 16795,
+        "sha256": "d4381171e1aac88ebb59b3edf454b2d619523f98c223ee6563a6be91c01e2a0c"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.md",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 7122,
+        "sha256": "844c5779aae3a808d14591092cdb1e8d1f5f3da3c598e2caad7ca537d30fae7b"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 1173,
+        "sha256": "bb5d55496e3af3fb7bdbf2c05044af90833d5d639e66c418f3127dfe57fea4f1"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 1118,
+        "sha256": "3ab77b421619609b4b0260e35fd832fdc4d82744c47719d7595a7c783ae516d0"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 1862,
+        "sha256": "bb2cf28eb39626f2bf059561cc6ff43fd4975dc4662906c680219b46c3ccf5f9"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 799,
+        "sha256": "31a95d7609fcf640d4a27630f9a037090c3ef62e23cd59c3059af4c600c8deed"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_TRUST_ANCHOR_V2_20260824.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 1160,
+        "sha256": "b7b132e8b3948164ab5cc549701bf41176db7eb46cd08d3663639d972815ebf1"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_V2_20260824.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 7044,
+        "sha256": "9aeba4991da264030f0d95868ddeb707b41f90181bce53f36969ed5c06424b2a"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1.reservation/RUN_STARTED.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "aggregate_or_lifecycle_candidate_requires_license_and_content_review",
+        "size_bytes": 2546,
+        "sha256": "38ad0ba44b4ba7608ad8091bff5b86e20cabdd857e1f60efda2ead3a64f2a9c2"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1.reservation/RUN_STARTED.sha256",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "aggregate_or_lifecycle_candidate_requires_license_and_content_review",
+        "size_bytes": 65,
+        "sha256": "fa496a08df3a6ac47cf98df4d56333b6fac0a7b238ddc111369af7960b42bccc"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/COMPLETE.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "aggregate_or_lifecycle_candidate_requires_license_and_content_review",
+        "size_bytes": 4315,
+        "sha256": "5ba66d2ac10d347df26091ecf258133ed596153ac78f7aa9b603cb4e5a2fbbde"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/FINALIZE_STARTED.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "aggregate_or_lifecycle_candidate_requires_license_and_content_review",
+        "size_bytes": 495,
+        "sha256": "f0f6f4b3db31c3394037efe49669d215835b315687a9d797715132b48f8d6ade"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/PAYLOAD_MANIFEST.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "aggregate_or_lifecycle_candidate_requires_license_and_content_review",
+        "size_bytes": 1474,
+        "sha256": "0f478d33318faa007c7da6ec2c9921cc09c7840782d84831765b8a614c47db70"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/aggregate_recertification.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "aggregate_or_lifecycle_candidate_requires_license_and_content_review",
+        "size_bytes": 41812,
+        "sha256": "1419c582ffe783e0ed60b96488f149bd0931ad3530d9938eb4b4406e05df77e4"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/recertification_manifest.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "aggregate_or_lifecycle_candidate_requires_license_and_content_review",
+        "size_bytes": 3197,
+        "sha256": "e1898fcdab953d5240dbe86877ad4f1883b8a8fcfc07801b2d8ba65971cfb9fb"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/stanford_positional_prefix_suffix_firewall_interval_support_v2_1_a34_a1/FAILED.json",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 981,
+        "sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8"
+      },
+      {
+        "path": "scripts/audit_reproducibility_checkpoint.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 1805,
+        "sha256": "ae12611b2461a6e81ac1c72d113b1df0927181bb097c90436eafd3ae14cb73ad"
+      },
+      {
+        "path": "scripts/freeze_michigan_a35r1_source_implementation.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 2440,
+        "sha256": "fdf8407761fd1dab6bf411cf2ee91b1cd26092f6012305c50475ab4aae0f5cf7"
+      },
+      {
+        "path": "scripts/freeze_protocol_a35r1.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 1481,
+        "sha256": "1fec4ca168fc67af184cefb623622d9e178a2221d2d3c36a5bc0fbb2a5459c0f"
+      },
+      {
+        "path": "scripts/recertify_michigan_p100_a35r1_candidate.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 1111,
+        "sha256": "26c272b43b8d0d98fcca64dbe36afb8037da9f2eddbca123b3631414fdab0e9b"
+      },
+      {
+        "path": "src/lifetwin/data/michigan_formation_qualification_v2.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 27805,
+        "sha256": "8712a48f84162886b48c3e970218385cff08e252165a4e50007e87e1b417eef1"
+      },
+      {
+        "path": "src/lifetwin/data/michigan_p100_recertification_a35r1_candidate.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 47332,
+        "sha256": "85de65fe53fb9ad0a7ab3b05a0c237468d23773bf346074c68b1176c0c23e2ad"
+      },
+      {
+        "path": "src/lifetwin/data/multi_source_left_truncation.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 38820,
+        "sha256": "6d7d79ffadcd0c9c32ef052bf4f4b332cc69156e169ad479d06ab1d63b6e8ecf"
+      },
+      {
+        "path": "src/lifetwin/evaluation/interval_survival_scoring.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 35581,
+        "sha256": "9a1bcbd672300e5c11ffdef48cd7237ae111bd87402809a8b320cd312b3c3e87"
+      },
+      {
+        "path": "src/lifetwin/evaluation/interval_time_origin.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 18089,
+        "sha256": "17d21a1196b3c7e4eef5372e27268e3e5bc7121688e0bda5b5b32bd593f042b8"
+      },
+      {
+        "path": "src/lifetwin/experiments/a35r1_effective_builder.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 48192,
+        "sha256": "6e783442f33862b8c8876de5f0db82a8f7b3be43e7677e6675567b2212b6cb60"
+      },
+      {
+        "path": "src/lifetwin/experiments/michigan_a35r1_source_lock.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 29523,
+        "sha256": "b04be1ec3f0faf478878fa4e129bf6014c9d0ee21c4b2b5fd51b71473eb27054"
+      },
+      {
+        "path": "src/lifetwin/experiments/michigan_p100_recertification_a35r1_candidate_run.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 52623,
+        "sha256": "c82b936558d4c93a3d7af58c4a5a47532dff0237184ce4bdc016ce326bea4628"
+      },
+      {
+        "path": "src/lifetwin/experiments/q1_protocol_v2_a35_candidate.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 22893,
+        "sha256": "68717ba33ebfdefc66eef1e66b0a87bf907ee2094ef08440b9df6b36fc723011"
+      },
+      {
+        "path": "src/lifetwin/experiments/q1_protocol_v2_a35r1.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 33488,
+        "sha256": "ad6a4612e0d1ce172e0ff0d02a91b7831ae00fb48841593048a9828c00343275"
+      },
+      {
+        "path": "src/lifetwin/experiments/q1_protocol_v2_a35r1_candidate.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 18297,
+        "sha256": "da033bfab575896d4236ffb158c070865d8ff278d14658938ae4631f76088974"
+      },
+      {
+        "path": "src/lifetwin/experiments/reproducibility_checkpoint.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 29281,
+        "sha256": "3ab8b8921f87eb52aea7bb102d3e45e81e96bcb4beca3b3500e088b48df91e99"
+      },
+      {
+        "path": "src/lifetwin/experiments/run_reservation.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 26111,
+        "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609"
+      },
+      {
+        "path": "src/lifetwin/models/interval_discrete_time.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 26078,
+        "sha256": "49929216da127c59c2a99625930b03235169ada85097a679479f06c248f48cba"
+      },
+      {
+        "path": "src/lifetwin/models/survival_baselines_v2.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 61401,
+        "sha256": "480789350e63ad860a98a82498b65d2e599c49ece655f59215a2ddcee24640ec"
+      },
+      {
+        "path": "tests/test_interval_discrete_time.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 11907,
+        "sha256": "06b186286794b8a7e744975dfa78e89b48a42caa7e2e3afd7f30ec5a7009403f"
+      },
+      {
+        "path": "tests/test_interval_survival_scoring.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 23703,
+        "sha256": "b922731fa1cbbd69bfa31c7f1eec15329b57a067b183dd9665cb0af5c499f0d0"
+      },
+      {
+        "path": "tests/test_interval_time_origin.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 7523,
+        "sha256": "97c709ee0cd2a4e39373b274b69ef5247d865c795b5bd874df80cc5ee54e007c"
+      },
+      {
+        "path": "tests/test_michigan_a35r1_source_lock.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 7144,
+        "sha256": "4fed541f6914a3a13574df75bd1cc078ba2608baa79a976a5688f17cf88e78bf"
+      },
+      {
+        "path": "tests/test_michigan_p100_recertification_a35r1_candidate.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 24257,
+        "sha256": "e10cef125da0da01f201cc18f792a2e4759116fb7e5594e27be3c6f24f82cd72"
+      },
+      {
+        "path": "tests/test_michigan_p100_recertification_a35r1_candidate_run.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 32506,
+        "sha256": "d48e032f6d2b9dc39fecf463791784478868b5436a19ee761079f0a2ee85e7c4"
+      },
+      {
+        "path": "tests/test_multi_source_left_truncation.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 16082,
+        "sha256": "c31d0690dc2e6d2cfa474e392b1333402e0b88df026567469718db932b008c3c"
+      },
+      {
+        "path": "tests/test_q1_protocol_v2_a35_candidate.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 9679,
+        "sha256": "a7d198b804bcf1654ddeb70bf2a1b3fd2554cc3a0b3ca5a88ea8f7a5980e8269"
+      },
+      {
+        "path": "tests/test_q1_protocol_v2_a35r1_candidate.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 8818,
+        "sha256": "2ad1971cad6fe5b02cf90f03d49cafbee1c4ec85b34e2b8e4cb7234da0e08762"
+      },
+      {
+        "path": "tests/test_q1_protocol_v2_a35r1_effective.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 28177,
+        "sha256": "37cbf496cddb89c6bb581083458aa2c136a4c858ae6c91b337907e74dcd97e9d"
+      },
+      {
+        "path": "tests/test_reproducibility_checkpoint.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 6879,
+        "sha256": "4a92bde6404f6a808d94ae7e0be4d707f2066fa77eec246c9b03b60093af28da"
+      },
+      {
+        "path": "tests/test_run_reservation.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 15616,
+        "sha256": "d593ea74541abdec09290793cc63a38fc81249c7cdb585a667f7acd0ab19130b"
+      },
+      {
+        "path": "tests/test_survival_baselines_v2_a4.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 20128,
+        "sha256": "cb9b7e312ea9c8e4547bcf4e27bea0335c2772c3aecdd9af97a0fa0f47d37de9"
+      },
+      {
+        "path": "tests/test_v2_measurement_construct_harmonization_gate_plan.py",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 3079,
+        "sha256": "bd3cf73ee5a8db8046903a1059bf7f8755342af7176d8a6d94b4405820bbdb8e"
+      },
+      {
+        "path": "uv.lock",
+        "exists": true,
+        "git_role": "untracked",
+        "release_role": "internal_recovery_candidate",
+        "size_bytes": 303285,
+        "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+      }
+    ],
+    "blanket_q1_output_directory_add_forbidden": true
+  },
+  "michigan_A35R1_terminal": {
+    "terminal_available": true,
+    "run_id": "MICHIGAN_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+    "run_basename": "m35r1a1",
+    "finalized_at_local": "2026-08-25T02:41:39.370859+08:00",
+    "computation_status": "completed",
+    "terminal_scope": "engineering_run_lifecycle_only_not_scientific_success",
+    "scientific_support_gate_status": "passed_support_gate",
+    "ITT_cell_count": 40,
+    "primary_at_risk": 40,
+    "primary_interval_events": 40,
+    "analysis_eligible_comparable_family_increment": 0,
+    "model_ready_family_increment": 0,
+    "source_count_increment": 0,
+    "planned_inspection_schedule_provenance": "not_established_by_candidate_adapter",
+    "common_schedule_sensitivity_executed": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "terminal_chain_checks_without_individual_payload_read": {
+      "source_receipt_binds_actual_source_lock": true,
+      "run_started_hash_record_matches": true,
+      "COMPLETE_binds_payload_manifest": true,
+      "payload_manifest_binds_aggregate": true,
+      "payload_manifest_binds_recertification_manifest": true,
+      "run_id_consistent_across_allowed_records": true
+    },
+    "all_terminal_chain_checks_passed": true,
+    "current_pointer_mentions_run_id": {
+      "research/early_cycle_shift/CURRENT_STATUS.md": false,
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": false,
+      "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": false,
+      "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": false,
+      "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json": false
+    },
+    "current_pointer_set_fully_reflects_terminal": false,
+    "current_pointer_interpretation": "A dated recovery snapshot may include the immutable terminal chain even when the authoritative current-state transaction has not yet advanced; the snapshot does not itself update those pointers.",
+    "public_or_internal_aggregate_candidate_records": [
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+        "exists": true,
+        "size_bytes": 5739,
+        "sha256": "f9bac6ba870618ff99eb72141ff673ff128fef6e44e5d230068d3846f3ce64d7"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_RECEIPT_20260825.json",
+        "exists": true,
+        "size_bytes": 6439,
+        "sha256": "3a66ea35bece69768a6994decdcd5f8981772304c91e358fc673ffa9c8a85da7"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1.reservation/RUN_STARTED.json",
+        "exists": true,
+        "size_bytes": 2546,
+        "sha256": "38ad0ba44b4ba7608ad8091bff5b86e20cabdd857e1f60efda2ead3a64f2a9c2"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1.reservation/RUN_STARTED.sha256",
+        "exists": true,
+        "size_bytes": 65,
+        "sha256": "fa496a08df3a6ac47cf98df4d56333b6fac0a7b238ddc111369af7960b42bccc"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/COMPLETE.json",
+        "exists": true,
+        "size_bytes": 4315,
+        "sha256": "5ba66d2ac10d347df26091ecf258133ed596153ac78f7aa9b603cb4e5a2fbbde"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/FINALIZE_STARTED.json",
+        "exists": true,
+        "size_bytes": 495,
+        "sha256": "f0f6f4b3db31c3394037efe49669d215835b315687a9d797715132b48f8d6ade"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/PAYLOAD_MANIFEST.json",
+        "exists": true,
+        "size_bytes": 1474,
+        "sha256": "0f478d33318faa007c7da6ec2c9921cc09c7840782d84831765b8a614c47db70"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/aggregate_recertification.json",
+        "exists": true,
+        "size_bytes": 41812,
+        "sha256": "1419c582ffe783e0ed60b96488f149bd0931ad3530d9938eb4b4406e05df77e4"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/recertification_manifest.json",
+        "exists": true,
+        "size_bytes": 3197,
+        "sha256": "e1898fcdab953d5240dbe86877ad4f1883b8a8fcfc07801b2d8ba65971cfb9fb"
+      }
+    ],
+    "public_release_forbidden_individual_records": [
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+        "exists": true,
+        "content_read_by_inventory": false,
+        "hash_included_in_public_candidate": false
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+        "exists": true,
+        "content_read_by_inventory": false,
+        "hash_included_in_public_candidate": false
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/michigan_formation_qualification_v2_a1/capacity_observations_development_only.csv",
+        "exists": true,
+        "content_read_by_inventory": false,
+        "hash_included_in_public_candidate": false
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/michigan_formation_qualification_v2_a1/cell_qualification_development_only.csv",
+        "exists": true,
+        "content_read_by_inventory": false,
+        "hash_included_in_public_candidate": false
+      }
+    ],
+    "individual_artifact_content_read_by_inventory": false,
+    "raw_D_drive_data_read_by_inventory": false,
+    "scientific_interpretation": "Michigan passed the frozen numeric support gate (40 at risk, 40 interval events), but planned inspection provenance and common-schedule sensitivity remain unresolved; comparable/model-ready increment stays 0."
+  },
+  "release_manifest_drift": {
+    "available": true,
+    "policy_path": "research/early_cycle_shift/reproducibility/PAPER_RELEASE_POLICY_V2_20260823.json",
+    "manifest_path": "research/early_cycle_shift/week20_outputs/reproducibility_manifest_v2_a6/paper_release_candidate_manifest.json",
+    "manifest_schema_version": "lifetwin.paper_release_candidate_manifest.v2",
+    "manifest_file_count": 171,
+    "manifest_action": "hash_only_inventory_no_copy_no_publish_no_git_stage",
+    "public_release_authorized": false,
+    "policy_sha256_matches": true,
+    "inventory_sha256_matches": true,
+    "inventory_member_mismatches": [
+      {
+        "kind": "hash_mismatch",
+        "path": "pyproject.toml"
+      },
+      {
+        "kind": "hash_mismatch",
+        "path": "research/early_cycle_shift/CURRENT_STATUS.md"
+      },
+      {
+        "kind": "hash_mismatch",
+        "path": "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V3_20260823.md"
+      }
+    ],
+    "recorded_untracked_file_count": 6739,
+    "current_untracked_file_count": 2136,
+    "minimum_current_checkpoint_paths_absent_from_A6_inventory": [
+      ".gitignore",
+      "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.json",
+      "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.md",
+      "research/early_cycle_shift/q1_protocol_v2/DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+      "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+      "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_RECEIPT_20260825.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A34_EFFECTIVE_MANIFEST.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A35R1_EFFECTIVE_MANIFEST.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.md",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.md",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_RECEIPT.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.md",
+      "research/early_cycle_shift/q1_v2_outputs/A34_TERMINAL_CLOSEOUT_TRANSACTION_FAILED_20260824.json",
+      "research/early_cycle_shift/q1_v2_outputs/A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826_CURRENT_STATE_TRANSACTION.json",
+      "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_CURRENT_STATE_TRANSACTION_20260825.json",
+      "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_PREIMAGE_JOURNAL_20260825.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.md",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.md",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.md",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A35R1_D_LFPDATA_INVENTORY_COMPLETE_20260826.md",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATE_TRANSACTION_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.json",
+      "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.md",
+      "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_TRUST_ANCHOR_V2_20260824.json",
+      "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_V2_20260824.json",
+      "research/early_cycle_shift/q1_v2_outputs/m35r1a1.reservation/RUN_STARTED.json",
+      "research/early_cycle_shift/q1_v2_outputs/m35r1a1.reservation/RUN_STARTED.sha256",
+      "research/early_cycle_shift/q1_v2_outputs/m35r1a1/COMPLETE.json",
+      "research/early_cycle_shift/q1_v2_outputs/m35r1a1/FINALIZE_STARTED.json",
+      "research/early_cycle_shift/q1_v2_outputs/m35r1a1/PAYLOAD_MANIFEST.json",
+      "research/early_cycle_shift/q1_v2_outputs/m35r1a1/aggregate_recertification.json",
+      "research/early_cycle_shift/q1_v2_outputs/m35r1a1/recertification_manifest.json",
+      "research/early_cycle_shift/q1_v2_outputs/stanford_positional_prefix_suffix_firewall_interval_support_v2_1_a34_a1/FAILED.json",
+      "scripts/audit_reproducibility_checkpoint.py",
+      "scripts/freeze_michigan_a35r1_source_implementation.py",
+      "scripts/freeze_protocol_a35r1.py",
+      "scripts/recertify_michigan_p100_a35r1_candidate.py",
+      "src/lifetwin/data/michigan_formation_qualification_v2.py",
+      "src/lifetwin/data/michigan_p100_recertification_a35r1_candidate.py",
+      "src/lifetwin/data/multi_source_left_truncation.py",
+      "src/lifetwin/evaluation/interval_survival_scoring.py",
+      "src/lifetwin/evaluation/interval_time_origin.py",
+      "src/lifetwin/experiments/a35r1_effective_builder.py",
+      "src/lifetwin/experiments/michigan_a35r1_source_lock.py",
+      "src/lifetwin/experiments/michigan_p100_recertification_a35r1_candidate_run.py",
+      "src/lifetwin/experiments/q1_protocol_v2_a35_candidate.py",
+      "src/lifetwin/experiments/q1_protocol_v2_a35r1.py",
+      "src/lifetwin/experiments/q1_protocol_v2_a35r1_candidate.py",
+      "src/lifetwin/experiments/reproducibility_checkpoint.py",
+      "src/lifetwin/experiments/run_reservation.py",
+      "src/lifetwin/models/interval_discrete_time.py",
+      "src/lifetwin/models/survival_baselines_v2.py",
+      "tests/test_interval_discrete_time.py",
+      "tests/test_interval_survival_scoring.py",
+      "tests/test_interval_time_origin.py",
+      "tests/test_michigan_a35r1_source_lock.py",
+      "tests/test_michigan_p100_recertification_a35r1_candidate.py",
+      "tests/test_michigan_p100_recertification_a35r1_candidate_run.py",
+      "tests/test_multi_source_left_truncation.py",
+      "tests/test_q1_protocol_v2_a35_candidate.py",
+      "tests/test_q1_protocol_v2_a35r1_candidate.py",
+      "tests/test_q1_protocol_v2_a35r1_effective.py",
+      "tests/test_reproducibility_checkpoint.py",
+      "tests/test_run_reservation.py",
+      "tests/test_survival_baselines_v2_a4.py",
+      "tests/test_v2_measurement_construct_harmonization_gate_plan.py"
+    ],
+    "current_for_A35R1": false,
+    "interpretation": "A6 remains an internally self-bound historical V1 paper inventory, but it predates the A35R1 current protocol/state and cannot serve as the current recovery or publication manifest."
+  },
+  "external_data_boundary": {
+    "configured": true,
+    "recursive_enumeration_performed_by_inventory_script": false,
+    "top_level_enumeration_performed_by_inventory_script": false,
+    "eligible_for_git_or_public_release": false,
+    "classification": "large_raw_or_private_local_data_excluded",
+    "path": "D:\\LFPData",
+    "exists": true,
+    "inside_workspace": false
+  },
+  "actions_performed_by_inventory_script": {
+    "files_deleted": false,
+    "files_moved": false,
+    "git_staged": false,
+    "git_committed": false,
+    "git_pushed": false,
+    "external_data_recursively_enumerated": false
+  }
+}

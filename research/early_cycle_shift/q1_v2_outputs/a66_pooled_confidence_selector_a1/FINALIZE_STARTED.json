@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-28T09:27:52.088569+08:00",
+  "finalized_at_utc": "2026-08-28T01:27:52.088569Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "59cb87232fff47cd87ceb321ac630bb8",
+  "reservation_sha256": "43f03f49d409c4de740e33f633f189ccc1d4605c9ec67ff00ed4f04ad03ba74f",
+  "run_basename": "a66_pooled_confidence_selector_a1",
+  "run_id": "A66_POOLED_CONFIDENCE_SELECTOR_A1_20260828",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

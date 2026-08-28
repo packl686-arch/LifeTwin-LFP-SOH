@@ -1,0 +1,17 @@
+{
+  "schema_version": "lifetwin.matr_a35r1.source_lock_cli_erratum.v0.1",
+  "status": "forward_erratum_before_source_access",
+  "generated_at": "2026-08-26T00:26:40.2740449+08:00",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "superseded_lock_path": "research/early_cycle_shift/q1_protocol_v2/MATR_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260826.json",
+  "superseded_lock_sha256": "c2b4116ad52fc68e836c24e974ed24a5e5da32986850a978e73bc22aec1a468c",
+  "execution_cli_path": "scripts/recertify_matr_p100_a35r1_candidate.py",
+  "execution_cli_sha256": "1f6b2ad1c5d89b9b0f298e0f82d77ee4796b4e2eb8790452e6504da2b6e8eebc",
+  "runner_path": "src/lifetwin/experiments/matr_p100_recertification_a35r1_candidate_run.py",
+  "runner_sha256": "63eefead41c9b2186b5cb59c8b74473f54c0d19857a724f0a58c58ecdb0ddaaf",
+  "reason": "The immutable metadata-only lock was applied before the final CLI wrapper was added. This forward erratum binds the exact execution CLI before any MATR bytes are opened; no source bytes have been read by this erratum.",
+  "scientific_evidence_increased": false,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "lifetwin.current_endpoint_recertification_status.v2.1.a31",
+  "status_time": "2026-08-24T13:24:30+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A31_20260824",
+  "effective_protocol_chain_sha256": "101598b623e406e22f7cc72135f7fe7b674508796fdb8f26ab6b51aeb4a848dc",
+  "inherited_endpoint_contract": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A29_20260824",
+    "status_json": "CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A29_20260824.json",
+    "status_json_sha256": "bdc5f9e4ebe4a33a6f70e367283e2dd34f4f97d25956b7b14db0d0f00cac24fc",
+    "p100_left_truncation_and_mutually_exclusive_flow_remain_in_force": true,
+    "historical_endpoint_outputs_remain_pending_recertification": true
+  },
+  "A31_prefix_selection_firewall": {
+    "defect": "post_position_100_QC_can_change_A30_prefix_membership",
+    "A30_run_status": "running_to_natural_atomic_close_diagnostic_only",
+    "A30_prefix_current_model_ready": false,
+    "A31_prefix_eligibility_scope": "identity_plus_positions_1_to_100_only",
+    "A31_suffix_invariance_tests_required": true,
+    "A31_implementation_status": "not_started",
+    "A31_execution_status": "not_started_waiting_for_A30_atomic_close"
+  },
+  "source_status": {
+    "Michigan": "pending_hashed_all_variant_left_truncation_recertification",
+    "MATR": "pending_hashed_all_variant_left_truncation_recertification",
+    "ISU-ILCC": "pending_hashed_all_variant_left_truncation_recertification",
+    "Stanford": "A30_diagnostic_running_A31_prefix_firewall_preimplementation"
+  },
+  "historical_measurement_comparable_provisional_family_count": 3,
+  "A31_corrected_endpoint_model_ready_family_count": 0,
+  "interval_internal_holdout_family_count": 0,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "lifetwin.a47.result_index.v0.1",
+  "current_state_unchanged": true,
+  "current_protocol": "A44R2",
+  "results": [
+    {
+      "run_id": "A47_INTERVAL_AFT_BASELINE_COMPARISON_A1",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a47_interval_aft_baseline_comparison_a1r1",
+      "status": "completed_exploratory_intermediate",
+      "evidence_role": "source_within_family_diagnostic_only",
+      "superseded_by": "A47R2_INTERVAL_AFT_BASELINE_COMPARISON_20260826",
+      "source_gate_increment": 0,
+      "model_ready_increment": 0,
+      "holdout_accessed": false,
+      "tongji_accessed": false,
+      "cross_source_ranking_allowed": false
+      ,"aggregate_sha256": "c457dad3f9f43b57d4bed06bfa43f76ccce75bf8ccdad05d63d5d23aef3fde50"
+      ,"complete_sha256": "d8f8e3a5220ab131aa7f8e99471065e1b4ed5c45da935869a5338c39a82259cb"
+    }
+  ],
+  "boundary_notice": "A47_RESULT_BOUNDARY_NOTICE_20260826.md"
+}

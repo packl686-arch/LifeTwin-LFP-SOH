@@ -1,0 +1,89 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a47r4.source_within_aft_lock",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R4_SOURCE_WITHIN_AFT_LOCK_20260826",
+  "status": "forward_correction_candidate_preexecution",
+  "amendment_timing": "post_result correction after A47R2; not a preregistration or confirmation",
+  "supersedes": "LIFETWIN_Q1_V2_1_A47R3_SOURCE_WITHIN_AFT_LOCK_20260826",
+  "current_pointer_effect": "non_current; A44R2 remains current",
+  "execution": {
+    "development_only": true,
+    "execution_authorized": false,
+    "source_gate_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_access": false,
+    "tongji_access": false,
+    "required_preflight": "runtime self-verification and input binding must pass before any input JSONL is opened"
+  },
+  "implementation_bindings": {
+    "runner_path": "src/lifetwin/experiments/a47r4_source_within_aft_runner.py",
+    "runner_sha256": "67fe2bfa0430e39ef9b983b96f0c6f36c076d8522c72a6ea59faa8401ceac63c",
+    "environment_path": ".venv/pyvenv.cfg",
+    "environment_sha256": "768ea33323f51d7a07adc601e14350307556e1a6b6637dd2197f387d9e81590c"
+  },
+  "run_identity": {
+    "run_id": "A47R4_SOURCE_WITHIN_AFT_BASELINE_DIAGNOSTIC_20260826",
+    "output_dir": "research/early_cycle_shift/q1_v2_outputs/a47r4_source_within_aft_diagnostic_20260826",
+    "same_run_id_retry": false,
+    "overwrite_existing_output": false
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "feature_contract": {
+    "base_features": ["feature_0", "feature_1", "feature_2", "feature_3", "feature_4"],
+    "derived_features": "exactly five A46 features from prefix positions 1..10; no suffix access",
+    "model_columns": ["feature_0", "feature_1", "feature_2", "feature_3", "feature_4", "feature_0__missing", "feature_1__missing", "feature_2__missing", "feature_3__missing", "feature_4__missing"],
+    "missing_policy": "outer-training median per feature plus one missing indicator; all-missing training feature makes source-model estimand NA",
+    "identity_binding": "source_family_id and anonymous_cell_key remain attached to every transformed row",
+    "digest": "sha256(source_family_id|anonymous_cell_key|feature_schema|values|missing_indicators)"
+  },
+  "cv_and_tuning": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "fold_algorithm": "A46 SHA-256 key sort followed by sorted-index modulo; input order invariant",
+    "grouping": "cell-wise only; campaign/protocol/batch metadata unavailable, therefore source-within diagnostic only",
+    "penalties": [0.0, 0.01, 0.1, 1.0],
+    "tie_tolerance": 1e-12,
+    "selection": "minimum finite inner row-pooled NLL; only within tolerance choose smallest penalty",
+    "starts": [
+      "intercept=log(lower quartile of training endpoint), log_scale=0",
+      "intercept=log(median of training endpoint), log_scale=0",
+      "intercept=log(upper quartile of training endpoint), log_scale=0"
+    ],
+    "acceptance": {
+      "gradient_norm_max": 0.001,
+      "scale_log_bounds": [-5.0, 5.0],
+      "scale_boundary_hit": false,
+      "all_convergence_fields_present": true
+    }
+  },
+  "oof_contract": {
+    "one_row_per_cell_per_model": true,
+    "paired_model_and_intercept_keys_required": true,
+    "aggregation": "row-pooled OOF NLL within source; no equal-fold mean",
+    "nonfinite_or_fit_failure": "source-model estimand NA with failure_reason; no silent row filtering",
+    "cross_source_ranking": false
+  },
+  "interpretation_boundary": "source-within-family engineering diagnostic only; no pooled, LODO, holdout, model-ready, or external-validation claim",
+  "prior_result_boundary": {
+    "A47R2_aggregate_sha256": "15e27188e793f4711f307321ba645f770f1aafe9edeb9ab0815a5a6f3c0b6627",
+    "A47R2_role": "post_result_exploratory_only"
+  }
+}

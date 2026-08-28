@@ -1,0 +1,33 @@
+{
+  "schema_version": "early-cycle-qualification-v0.2",
+  "minimum_sample_gate_id": "MAIN_LODO_MIN25_V0_20260822",
+  "minimum_scoreable_cells": 25,
+  "status": "declared_qualified_pending_train_policy_gate",
+  "input_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\ISU_ILCC_QUALIFICATION_SUMMARY_V0.csv",
+  "input_sha256": "4754305ebf79dbff9d89656a73ab1a08630bf9550fb4b3681c8b9ca25f55b513",
+  "reads_individual_outcomes": false,
+  "training_authorized": false,
+  "formal_lodo_authorized": false,
+  "confirmation_scoring_authorized": false,
+  "rows_checked": 2,
+  "campaign_snapshots": [
+    {
+      "campaign_id": "ISU_ILCC_2024",
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+      "intended_role": "development",
+      "prefixes_present": [
+        50,
+        100
+      ],
+      "missing_prefixes": [],
+      "common_p50_p100_observed_l80_count": 203,
+      "count_gate_pass": true,
+      "gate_executor_declared_qualification_pass": true,
+      "blocking_reasons": []
+    }
+  ],
+  "all_count_gates_pass": true,
+  "all_gate_executor_declarations_pass": true,
+  "issues": []
+}

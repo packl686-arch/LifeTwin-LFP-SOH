@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "e6a21ce4cb61f5337d2f3034f12d9ad3d0fc96ab120f3bc31f070d2ebc3ccef2",
+  "ended_at_utc": "2026-08-28T09:18:55.347380+00:00",
+  "exit_code": 0,
+  "publication_authorized": false,
+  "replay_receipt_sha256": "938fb921630e64c99ec2210adfccdddc9b3250e32f816cd90f8b36099633bcda",
+  "run_id": "S3_CLEAN_EXTRACT_REPLAY_A1_20260828",
+  "schema_version": "lifetwin.s3.clean_extract_complete.v1",
+  "status": "completed_clean_extract_replay",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "2049b0050c89715a05a7d1fe05b6a02cdf4ca5cf63115850273ba672c9d659b9"
+}

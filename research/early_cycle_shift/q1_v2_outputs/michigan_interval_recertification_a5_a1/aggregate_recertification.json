@@ -1,0 +1,62 @@
+{
+  "cell_count": 40,
+  "computation_status": "completed",
+  "execution_status": "completed",
+  "post_result_mechanical_recertification": true,
+  "role": "development_only",
+  "run_id": "MICHIGAN_INTERVAL_RECERTIFICATION_A5_A1",
+  "scientific_gate_status": "passed_support_gate",
+  "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+  "support_status": "sufficient_25_25",
+  "training_authorized": false,
+  "variants": {
+    "persistence_80": {
+      "endpoint_id": "sensitivity_persistence_confirmed_80",
+      "first_crossing_recovery_count": 7,
+      "first_crossing_recovery_fraction_among_at_risk": 0.175,
+      "interval_width_max": 1.0,
+      "interval_width_median": 1.0,
+      "interval_width_q90": 1.0,
+      "p100_at_risk_count": 40,
+      "p100_interval_event_count": 40,
+      "p100_right_censor_count": 0,
+      "support_status": "sufficient_25_25"
+    },
+    "primary_80": {
+      "endpoint_id": "primary_first_crossing_80",
+      "first_crossing_recovery_count": 7,
+      "first_crossing_recovery_fraction_among_at_risk": 0.175,
+      "interval_width_max": 1.0,
+      "interval_width_median": 1.0,
+      "interval_width_q90": 1.0,
+      "p100_at_risk_count": 40,
+      "p100_interval_event_count": 40,
+      "p100_right_censor_count": 0,
+      "support_status": "sufficient_25_25"
+    },
+    "threshold_79": {
+      "endpoint_id": "sensitivity_first_crossing_79",
+      "first_crossing_recovery_count": 8,
+      "first_crossing_recovery_fraction_among_at_risk": 0.2,
+      "interval_width_max": 1.0,
+      "interval_width_median": 1.0,
+      "interval_width_q90": 1.0,
+      "p100_at_risk_count": 40,
+      "p100_interval_event_count": 40,
+      "p100_right_censor_count": 0,
+      "support_status": "sufficient_25_25"
+    },
+    "threshold_81": {
+      "endpoint_id": "sensitivity_first_crossing_81",
+      "first_crossing_recovery_count": 6,
+      "first_crossing_recovery_fraction_among_at_risk": 0.15,
+      "interval_width_max": 1.0,
+      "interval_width_median": 1.0,
+      "interval_width_q90": 1.0,
+      "p100_at_risk_count": 40,
+      "p100_interval_event_count": 40,
+      "p100_right_censor_count": 0,
+      "support_status": "sufficient_25_25"
+    }
+  }
+}

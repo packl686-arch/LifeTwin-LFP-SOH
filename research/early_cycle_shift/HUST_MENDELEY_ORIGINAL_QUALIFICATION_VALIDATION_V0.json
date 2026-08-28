@@ -1,0 +1,37 @@
+{
+  "schema_version": "early-cycle-qualification-v0.2",
+  "minimum_sample_gate_id": "MAIN_LODO_MIN25_V0_20260822",
+  "minimum_scoreable_cells": 25,
+  "status": "blocked_as_designed",
+  "input_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\HUST_MENDELEY_ORIGINAL_QUALIFICATION_SUMMARY_V0.csv",
+  "input_sha256": "85e4281f3cd1955ffd032d301d7b9747282c742a9171429573be8a3b9764faec",
+  "reads_individual_outcomes": false,
+  "training_authorized": false,
+  "formal_lodo_authorized": false,
+  "confirmation_scoring_authorized": false,
+  "rows_checked": 2,
+  "campaign_snapshots": [
+    {
+      "campaign_id": "HUST_DEEP_TRANSFER_2022",
+      "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS",
+      "snapshot_id": "MENDELEY_V2_HUST_SHA256_071D24617153693B0D29059568525E620F6AF6512ACC9D00C98C7ADCF15125DB",
+      "intended_role": "development",
+      "prefixes_present": [
+        50,
+        100
+      ],
+      "missing_prefixes": [],
+      "common_p50_p100_observed_l80_count": 0,
+      "count_gate_pass": false,
+      "gate_executor_declared_qualification_pass": false,
+      "blocking_reasons": [
+        "per_prefix_minimum_25_not_met",
+        "common_cohort_minimum_25_not_met",
+        "gate_executor_did_not_declare_qualification_pass"
+      ]
+    }
+  ],
+  "all_count_gates_pass": false,
+  "all_gate_executor_declarations_pass": false,
+  "issues": []
+}

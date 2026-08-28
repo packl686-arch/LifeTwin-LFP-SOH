@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "relative_path": "coordinate_qc_aggregate.json",
+      "sha256": "c74112084bc670c82e13ad0bea81acdf6c4afae803c4ff0fa982b72fe773d665",
+      "size_bytes": 1571
+    },
+    {
+      "relative_path": "coordinate_qc_report.md",
+      "sha256": "295f755bdbd6e04caed36b26f8da5f1aa79c41530d276f088a1841df27f7a05e",
+      "size_bytes": 559
+    },
+    {
+      "relative_path": "per_cell_coordinate_qc.json",
+      "sha256": "9e6b3bcf340b914413073be3cc70866b0e8f5247df4f4efef9d5aa7509a320be",
+      "size_bytes": 33498
+    },
+    {
+      "relative_path": "raw_to_discharge_index_mapping.json",
+      "sha256": "9fd94f5b9d89b87634cd4831bfd90cff1223b00083557875f75db2a3e102e24d",
+      "size_bytes": 2137725
+    }
+  ],
+  "run_id": "NASA_AMES_ORDINARY_AGEING_COORDINATE_QC_A43R2R1_V2_1_A1",
+  "schema_version": "lifetwin.payload_manifest.v1.a43r2r1"
+}

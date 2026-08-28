@@ -1,0 +1,58 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a17.complete",
+  "status_time": "2026-08-24T08:43:00+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A17_20260824",
+  "effective_protocol_chain_sha256": "d9663c1eda7c139d63b59b6a2f0e9a9c19c126e6a7a7bb66e428cc2942488d97",
+  "source_gate_snapshot": {
+    "path": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "counts": {
+      "support_qualified_development": 4,
+      "analysis_eligible_comparable_development": 3,
+      "interval_internal_holdout": 0
+    }
+  },
+  "A16_historical_result": {
+    "run_id": "STANFORD_181_MEMBER_IDENTITY_V2_1_A16_A1",
+    "anonymous_identity_overlap_count": 38,
+    "all_41_reference_tokens_present_in_181": false,
+    "combined_representation_metadata_gate": "failed_immutable",
+    "scientific_support_status": "not_evaluated"
+  },
+  "A17": {
+    "run_id": "STANFORD_PUBLIC_IDENTITY_CROSSWALK_V2_1_A17_A1",
+    "execution_status": "completed",
+    "implementation_lock_sha256": "a8571da14b7444a46832e6d1a503d3571b13a9a56306f7ac6ec32da332884f6e",
+    "result_sha256": "dea6ca24ab3ae008ee9185e8a8c21c9378c32454959060b0401f3e04922191c2",
+    "manifest_sha256": "e8d1a15d942ccefc32014b4f9cf1853b1114907514a7a4cf9e25859a82bf899d",
+    "completion_marker_sha256": "f8e631108b0dabee160688822bc2aff13abd0e2ab6ccb11341a8341405bd130b",
+    "official_split_counts": {
+      "train": 109,
+      "validation": 36,
+      "test": 36,
+      "unique_total": 181
+    },
+    "official_list_exactly_matches_181_wrapper": true,
+    "reference_41_category_counts": {
+      "regular": 38,
+      "reference": 3,
+      "other": 0
+    },
+    "A16_three_mismatches_all_reference_category": true,
+    "mechanism_interpretation": "pinned official split-list provenance supports the 181 processed representation; the three A16 mismatches are reference-category identities, consistent with a representation-version difference",
+    "first_party_186_to_processed_181_exclusion_status": "unresolved_five_cells",
+    "individual_names_paths_or_tokens_exported": false,
+    "additional_blobs_or_dataset_payloads_fetched": false,
+    "member_payloads_or_pickle_opcodes_read": false,
+    "numeric_or_outcome_values_seen": false,
+    "scientific_support_status": "not_evaluated",
+    "measurement_comparability_status": "not_evaluated",
+    "development_family_count_increment": 0
+  },
+  "interpretation": "A17 explains the A16 38/41 identity mismatch as a public-list/processed-representation version difference, but it cannot convert A16 to a pass and does not establish Stanford endpoint support, measurement comparability, or model performance.",
+  "source_gate_passed": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

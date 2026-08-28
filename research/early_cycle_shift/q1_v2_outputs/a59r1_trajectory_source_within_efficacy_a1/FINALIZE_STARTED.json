@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T19:14:22.008113+08:00",
+  "finalized_at_utc": "2026-08-27T11:14:22.008113Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "61cd263577524879ad54e62042b6c8bb",
+  "reservation_sha256": "31e2efb73a6306f5e1e83e15aa255f9ea7a1aa8716c2948f6acda0d5bbfd1d73",
+  "run_basename": "a59r1_trajectory_source_within_efficacy_a1",
+  "run_id": "A59R1_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "FAILED"
+}

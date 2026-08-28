@@ -1,0 +1,10 @@
+{
+  "activated_at": "2026-08-26T02:40:36.881613+08:00",
+  "effective_overlay_id": "LIFETWIN_Q1_V2_1_A40_FARASIS_MEASUREMENT_CONSTRUCT_GATE_20260826",
+  "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A40_FARASIS_MEASUREMENT_CONSTRUCT_EFFECTIVE_MANIFEST_20260826.json",
+  "manifest_sha256": "2bf423ee8877d8ea1271fdce566d6052af72fcdcf030c6f36b105be37f25e8be",
+  "payload_access_before_audit": false,
+  "schema_version": "lifetwin.q1_protocol_v2_1.a40_farasis_measurement_construct_receipt.v0.1",
+  "status": "effective_metadata_construct_audit_activated",
+  "support_or_model_count_increment": 0
+}

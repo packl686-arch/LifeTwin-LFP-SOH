@@ -1,0 +1,38 @@
+{
+  "lock_id": "STANFORD_181_ACQUISITION_IMPLEMENTATION_LOCK_A14_20260824",
+  "freeze_time": "2026-08-24T05:22:10+08:00",
+  "timing_class": "post_A14_effective_receipt_post_implementation_tests_pre_first_fresh_Stanford_181_download_request",
+  "protocol_effective_sha256": "100e40b6e77a94af130b92729eed648d4a38a1f7cfe226d684ed85ee86e1a4dd",
+  "protocol_receipt_sha256": "01af2a62824023b9cbac2756191dfce28fb3bb77ec9baceb6fb5cfd332d001b9",
+  "protocol_manifest_sha256": "86eebee8783eeebdd9eccc5b6b263db7120c2a459e4d4fdc175ca04914438d7c",
+  "run_id": "STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1",
+  "implementation_sha256": {
+    "src/lifetwin/data/byte_custody.py": "5e45ae35fa08fcca03fc28833c79c587270d580dcb092d15c26d5288f6bfac0d",
+    "scripts/acquire_stanford_181_a14.py": "cfba84d97ee44ebe9734bb7bc5a250a1092bf1497410510330ff5833cb05290b",
+    "tests/test_byte_custody.py": "4cdab13bdab486c41c2b1758e68fe9bbd60ce3eb32062314c7390b78de41ea52",
+    "tests/test_q1_protocol_v2_a14.py": "0bc24b1ce47b706a50eb13e01317712daa435abdc370d145d666e1c793470984"
+  },
+  "pre_execution_test_evidence": {
+    "command": ".venv/Scripts/python.exe -m pytest tests/test_q1_protocol_v2_a14.py tests/test_byte_custody.py -q --basetemp D:/LFPData/_lifetwin_pytest/a14_acquisition",
+    "result": "23 passed",
+    "ruff_result": "passed",
+    "covered_cases": [
+      "official size MD5 URL and path mutation rejection",
+      "new exclusive target requirement",
+      "historical partial identity preservation and resume prohibition",
+      "free-space guard",
+      "single-pass byte count MD5 SHA256 and ZIP magic verification",
+      "existing-partial refusal"
+    ]
+  },
+  "historical_partial_path": "D:/LFPData/BatteryLife_v11_Stanford2_processed/Stanford_2.zip.part",
+  "historical_partial_size_bytes": 5890048,
+  "historical_partial_sha256": "3cdd7b2d80f023cf65cde6d05849fd7bfc2c073dac19d267453f2b53c7b7cabf",
+  "historical_partial_resume_authorized": false,
+  "fresh_partial_exists_before_execution": false,
+  "fresh_completed_archive_exists_before_execution": false,
+  "member_listing_authorized": false,
+  "pickle_access_authorized": false,
+  "numeric_access_authorized": false,
+  "training_authorized": false
+}

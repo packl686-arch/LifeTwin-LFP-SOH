@@ -1,0 +1,20 @@
+{
+  "A39_aggregate_sha256": "e22c3b3b113d595d85ef890e3de5aeae2dcf0b6c617a211c7be564cfef747534",
+  "computation_status": "completed",
+  "decision": {
+    "basis": "A39 selected representatives expose no explicit cycle-index field in the frozen footer schema and all eight candidate coordinate diagnostics are blocked; net_thrgh_ah is signed/nonmonotonic and step_no/time_stamp are not proven physical cycle indices.",
+    "blocked_representative_count": 8,
+    "efc_time_route": "separate_future_route_not_activated",
+    "endpoint_events_created": false,
+    "individual_rows_persisted": false,
+    "physical_cycle_route": "excluded_from_current_p100_main_analysis",
+    "raw_archive_payload_opened_by_A40": false,
+    "support_or_model_count_increment": 0,
+    "training_authorized": false,
+    "workbook_opened_by_A40": false
+  },
+  "interpretation": "metadata construct decision only; Farasis is excluded from current physical-cycle/p100 main analysis and no EFC/time route is activated",
+  "run_id": "FARASIS_A40_MEASUREMENT_CONSTRUCT_GATE_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a40.measurement_construct.aggregate.v0.1",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "lifetwin.a46.diagnostic.result_index.v0.1",
+  "result_role": "completed_development_only_source_within_family_diagnostic",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A46_20260826",
+  "run_id": "A46_SOURCE_WITHIN_FAMILY_INTERVAL_DIAGNOSTIC_A1",
+  "output_directory": "research/early_cycle_shift/q1_v2_outputs/a46_source_within_family_interval_diagnostic_a1r1",
+  "complete_path": "research/early_cycle_shift/q1_v2_outputs/a46_source_within_family_interval_diagnostic_a1r1/COMPLETE.json",
+  "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/a46_source_within_family_interval_diagnostic_a1r1/aggregate_diagnostic.json",
+  "report_path": "research/early_cycle_shift/q1_v2_outputs/a46_source_within_family_interval_diagnostic_a1r1/diagnostic_report.md",
+  "source_families": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING",
+    "MICHIGAN_BATTERY_LAB_NMC"
+  ],
+  "current_state_transition": "none; A44R2 remains current",
+  "pooled_or_lodo": false,
+  "holdout_accessed": false,
+  "tongji_accessed": false,
+  "source_gate_increment": 0,
+  "model_ready_increment": 0,
+  "interpretation_boundary": "diagnostic outer-fold NLL within each source family; not cross-source comparability, pooled performance, LODO, external validation, or Q1 evidence"
+}

@@ -1,0 +1,21 @@
+{
+  "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/nasa_a43r2r1a1/coordinate_qc_aggregate.json",
+  "aggregate_sha256": "c74112084bc670c82e13ad0bea81acdf6c4afae803c4ff0fa982b72fe773d665",
+  "comparable_increment": 0,
+  "complete_path": "research/early_cycle_shift/q1_v2_outputs/nasa_a43r2r1a1/COMPLETE.json",
+  "complete_sha256": "31a49d18f5e7948bdf2ce96e6fb7bd602c7b0f03e64db66305599a43bb5777e3",
+  "effective_at": "2026-08-26T06:13:44.423823+08:00",
+  "holdout_increment": 0,
+  "individual_capacity_or_endpoint_rows_exported": false,
+  "model_ready_increment": 0,
+  "overlay_id": "LIFETWIN_Q1_V2_1_A43R2R1_COORDINATE_QC_COMPLETE_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A43R2R1_COORDINATE_QC_AUDIT_20260826.json",
+  "protocol_sha256": "7f6ac2fbefaa0c45109550eca93ce06b103e93c2c320db1a1dca265828580b5d",
+  "role": "post_result_coordinate_qc_complete_no_scientific_increment",
+  "schema_version": "lifetwin.source_overlay_manifest.v1.a43r2r1.complete",
+  "scientific_evidence_increased": false,
+  "source_campaign_id": "NASA_AMES_ORDINARY_AGEING",
+  "source_family_id": "NASA_AMES_18650",
+  "support_increment": 0
+}

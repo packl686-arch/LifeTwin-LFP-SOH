@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "byte_count": 3844,
+      "relative_path": "aggregate_qualification.json",
+      "sha256": "aa11f3507774780b3d2ce8135e9d55b305613b2d26804c64b550531f1901d9f7"
+    },
+    {
+      "byte_count": 4069,
+      "relative_path": "canonical_source_snapshot.csv",
+      "sha256": "ffd0a70c60c0f8c5cbffb413c643c782976cd64c1772046d146adf339078adce"
+    },
+    {
+      "byte_count": 292678,
+      "relative_path": "capacity_operation_audit_development_only.csv",
+      "sha256": "509694c2290ddbf4075b87100ddbd6af494780463bf350194796a08e42a048cf"
+    },
+    {
+      "byte_count": 10965,
+      "relative_path": "cell_qualification_development_only.csv",
+      "sha256": "6e956683d08c2505bfbeca3255aa31f98f08ff44955c5d8111c32686f467c342"
+    },
+    {
+      "byte_count": 943,
+      "relative_path": "qualification_report.md",
+      "sha256": "4d8d92e6d68e6f321978602daaf92e01e2d9d89f24cbf675ee9ce111964d0d8f"
+    }
+  ],
+  "manifest_self_hash_excluded": true,
+  "rule_id": "LIFETWIN_Q1_V2_NASA_AMES_AGING_QUALIFICATION_20260823",
+  "source_snapshot_sha256": "1fe9c48f46f762f1859c9632a41ad2e36cc1620caace6b6d935c58bcd42d4267"
+}

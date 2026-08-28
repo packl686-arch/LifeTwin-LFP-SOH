@@ -1,0 +1,55 @@
+{
+  "schema_version": "lifetwin.s3.full_pytest_failure.v1",
+  "run_id": "S3_FULL_PYTEST_A1_20260828",
+  "status": "failed_full_suite_preserved",
+  "observed_recorded_at_utc": "2026-08-28T09:17:40.412965+00:00",
+  "command": ".venv/Scripts/python.exe -m pytest -q --basetemp C:/lts3_full_a1",
+  "exit_code": 1,
+  "summary": {
+    "passed": 2803,
+    "failed": 65,
+    "skipped": 7,
+    "warnings": 1,
+    "duration_seconds": 1689.70
+  },
+  "failure_clusters": [
+    {
+      "cluster": "historical_current_state_and_receipt_hash_drift",
+      "examples": [
+        "tests/test_a35r1_postactivation_reconciliation.py",
+        "tests/test_current_state_consistency.py",
+        "tests/test_michigan_a35r1_state_transition.py",
+        "tests/test_stanford_a34_closeout.py",
+        "tests/test_q1_protocol_v2_a35r1_effective.py"
+      ],
+      "observed_pattern": "Frozen tests expect earlier A35/A44 current pointers or hashes; the current authoritative state is A72R2 after the user-approved route corrections.",
+      "action": "Preserved. No historical result, pointer, or receipt was rewritten."
+    },
+    {
+      "cluster": "historical_environment_freeze_mismatch",
+      "examples": [
+        "tests/test_early_cycle_environment.py",
+        "tests/test_v015_environment.py",
+        "tests/test_v015_training.py",
+        "tests/test_v016_state.py"
+      ],
+      "observed_pattern": "Frozen V0.15/V0.16 expectations include numpy 2.5.1 and earlier committed artifacts, while the mandated workspace .venv reports numpy 2.5.2 and later project state.",
+      "action": "Preserved. No dependency downgrade or historical artifact rewrite was performed."
+    },
+    {
+      "cluster": "historical_release_and_protocol_snapshots",
+      "examples": [
+        "tests/test_public_release.py",
+        "tests/test_release_candidate_manifest.py",
+        "tests/test_early_cycle_execution_lock.py",
+        "tests/test_early_cycle_protocol_freeze.py"
+      ],
+      "observed_pattern": "Tests assert older release, execution-lock, or protocol-freeze snapshots rather than the A74R2 S3 candidate.",
+      "action": "Preserved. S3 candidate has its own targeted closure tests and does not claim the obsolete snapshots are current."
+    }
+  ],
+  "s3_targeted_status": "passed_6_tests",
+  "scientific_result_or_failure": false,
+  "scientific_evidence_increment": 0,
+  "interpretation_boundary": "This is a full repository engineering-suite failure, not a battery-science result and not a clean-extract replay result. The formal S3 replay had not started when this record was written."
+}

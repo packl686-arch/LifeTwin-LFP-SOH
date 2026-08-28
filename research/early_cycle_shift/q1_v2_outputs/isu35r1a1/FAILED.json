@@ -1,0 +1,61 @@
+{
+  "details": {
+    "computation_status": "failed",
+    "exception_type": "SnapshotManifestError",
+    "scientific_support_gate_status": "not_evaluable_execution_failure"
+  },
+  "event": "FAILED",
+  "finalized_at_local": "2026-08-26T00:52:57.256249+08:00",
+  "finalized_at_utc": "2026-08-25T16:52:57.256249Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 1,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "25ba2d65ee13780505c73c326942b4ed11c6b9832a09bc8928d5cffecf5a52a3",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\isu35r1a1.reservation",
+    "reservation_id": "68f673a3b72447be9837e7b537a4c580",
+    "run_started": {
+      "argv": [
+        "scripts/recertify_isu_p100_a35r1_candidate.py",
+        "--workspace-root",
+        ".",
+        "--output-root",
+        "research/early_cycle_shift/q1_v2_outputs",
+        "--stdout-path",
+        "research/early_cycle_shift/q1_v2_outputs/isu35r1a1.stdout.log",
+        "--stderr-path",
+        "research/early_cycle_shift/q1_v2_outputs/isu35r1a1.stderr.log"
+      ],
+      "command": "scripts/recertify_isu_p100_a35r1_candidate.py --workspace-root . --output-root research/early_cycle_shift/q1_v2_outputs --stdout-path research/early_cycle_shift/q1_v2_outputs/isu35r1a1.stdout.log --stderr-path research/early_cycle_shift/q1_v2_outputs/isu35r1a1.stderr.log",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\isu35r1a1",
+      "implementation_sha256": "f35c4aa2a1064129dd5834e436412e472920f4f4a6af15358535eec82f827ad1",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\isu35r1a1.inprogress-68f673a3b72447be9837e7b537a4c580",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 291060,
+      "protocol_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\isu35r1a1.reservation",
+      "reservation_id": "68f673a3b72447be9837e7b537a4c580",
+      "run_basename": "isu35r1a1",
+      "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+      "schema_version": 1,
+      "started_at_local": "2026-08-26T00:52:57.226475+08:00",
+      "started_at_utc": "2026-08-25T16:52:57.226475Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\isu35r1a1.stderr.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\isu35r1a1.stdout.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\isu35r1a1.reservation\\RUN_STARTED.json",
+    "sha256": "6f895d311b9da94604ca76a67d69b5e400d400ce839c542d004bdea9b176292d"
+  },
+  "reservation_id": "68f673a3b72447be9837e7b537a4c580",
+  "reservation_integrity_verified": true,
+  "run_basename": "isu35r1a1",
+  "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

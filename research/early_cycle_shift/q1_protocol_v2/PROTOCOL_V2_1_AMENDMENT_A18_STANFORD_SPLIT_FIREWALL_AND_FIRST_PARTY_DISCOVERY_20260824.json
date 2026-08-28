@@ -1,0 +1,91 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A18_STANFORD_SPLIT_FIREWALL_AND_FIRST_PARTY_DISCOVERY_20260824",
+  "freeze_time": "2026-08-24T08:47:00+08:00",
+  "timing_class": "post_A17_processed_list_match_pre_any_Stanford_payload_schema_numeric_endpoint_or_support_access_pre_data_matr_io_8_GET",
+  "classification": "forward_third_party_split_firewall_and_outcome_free_first_party_landing_page_discovery_not_endpoint_or_model_preregistration",
+  "parent_effective_protocol_chain_sha256": "d9663c1eda7c139d63b59b6a2f0e9a9c19c126e6a7a7bb66e428cc2942488d97",
+  "known_at_freeze": {
+    "A17_run_id": "STANFORD_PUBLIC_IDENTITY_CROSSWALK_V2_1_A17_A1",
+    "A17_result_sha256": "dea6ca24ab3ae008ee9185e8a8c21c9378c32454959060b0401f3e04922191c2",
+    "pinned_BatteryLife_processed_split_counts": {
+      "train": 109,
+      "validation": 36,
+      "test": 36,
+      "unique_total": 181
+    },
+    "pinned_BatteryLife_processed_list_matches_181_wrapper": true,
+    "A16_representation_gate_remains_failed": true,
+    "first_party_activity_count": 186,
+    "processed_wrapper_count": 181,
+    "unresolved_difference": 5,
+    "Stanford_payload_schema_numeric_endpoint_or_support_seen": false,
+    "data_matr_io_8_URL_supplied_by_peer_review": true,
+    "data_matr_io_8_page_content_newly_opened_in_A17": false
+  },
+  "third_party_split_firewall": {
+    "metadata_source_role": "pinned_BatteryLife_third_party_processed_wrapper_provenance_only",
+    "forbidden_future_uses": [
+      "feature_input",
+      "outer_fold_assignment",
+      "inner_fold_assignment",
+      "model_or_hyperparameter_selection",
+      "abstention_or_threshold_selection",
+      "calibration_partition",
+      "evaluation_grouping_or_claim_unit"
+    ],
+    "forbidden_field_markers": [
+      "BatteryLife_split",
+      "BatteryLife_train",
+      "BatteryLife_validation",
+      "BatteryLife_test",
+      "Stanford_train_files",
+      "Stanford_val_files",
+      "Stanford_test_files",
+      "third_party_split_label"
+    ],
+    "standardized_release_must_drop_third_party_split_fields": true,
+    "outer_evaluation_unit": "source_family_id",
+    "Stanford_source_family_count": 1,
+    "inner_CV_may_reuse_BatteryLife_split": false,
+    "unknown_third_party_split_alias_policy": "fail_closed"
+  },
+  "first_party_discovery_contract": {
+    "run_id": "STANFORD_FIRST_PARTY_LANDING_DISCOVERY_V2_1_A18_A1",
+    "exact_URL": "https://data.matr.io/8/",
+    "allowed_reads": [
+      "one HTTPS GET of the exact data.matr.io/8 landing URL",
+      "parse HTML title visible aggregate text and hyperlink attributes in memory",
+      "classify hyperlinks by scheme host and suffix without following them"
+    ],
+    "allowed_aggregate_outputs": [
+      "HTTP status final URL response byte count content type and SHA256",
+      "HTML title and page language when present",
+      "total hyperlink count unique hyperlink count same-host count and suffix counts",
+      "sorted hyperlink-set SHA256 without URLs",
+      "up to 100 total words of public aggregate statements containing Stanford and 181 or 186 after rejecting identity-like tokens",
+      "whether a first-party paper documentation or supplementary link candidate exists without following it"
+    ],
+    "forbidden_reads_or_outputs": [
+      "follow any hyperlink or fetch any archive paper supplement API or dataset payload",
+      "open local Stanford ZIP members or Pickle payloads",
+      "output individual cell filenames identity tokens or imported Life Labels",
+      "read schema coordinates capacities currents temperatures lifetimes endpoints or support counts",
+      "infer exclusions from file size follow-up length or outcome proxies",
+      "treat the BatteryLife processed split as a Stanford first-party split",
+      "increment Stanford source count or authorize training"
+    ],
+    "unlisted_reads_or_outputs_are_forbidden": true,
+    "maximum_response_bytes": 5000000
+  },
+  "post_discovery_rule": {
+    "follow_candidate_links_requires_new_protocol": true,
+    "unresolved_186_to_181_boundary_keeps_processed_selected_cohort_wording": true,
+    "A16_failure_is_immutable": true,
+    "A17_is_third_party_processed_provenance_only": true,
+    "Stanford_development_family_count_increment": 0
+  },
+  "numeric_access_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

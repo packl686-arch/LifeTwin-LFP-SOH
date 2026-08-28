@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A64_TONGJI_CUSTODY_PAIRWISE_SCORE_20260827",
+  "status": "one_time_process_sealed_truth_score_lock_preaccess",
+  "date_local": "2026-08-27",
+  "supersedes": null,
+  "purpose": "Perform the one permitted aggregate score of the immutable A63 Tongji pair commitment without returning individual truth to the modeling workspace.",
+  "article_goal": "positive_JCR_Q1_efficacy_evidence_if_and_only_if_the_frozen_gate_passes",
+  "evidence_role": {
+    "source_family_id": "TONGJI_COMMERCIAL_18650",
+    "role": "process_sealed_same_path_internal_holdout_with_prior_aggregate_qualification_exposure",
+    "independent_external_validation": false,
+    "external_validation_wording_allowed": false,
+    "blinded_or_independent_custodian_wording_allowed": false,
+    "development_training_or_model_selection_use": false,
+    "truth_access_before_A63_prediction_commitment": false,
+    "one_time_scoring_only": true
+  },
+  "execution_authorization": {
+    "standing_user_autonomous_research_authorization": true,
+    "A64_execution_authorized_after_implementation_lock_and_RUN_STARTED": true,
+    "additional_user_permission_required": false,
+    "truth_open_before_A64_RUN_STARTED": false,
+    "truth_open_if_A63_family_decision_is_not_issue": false
+  },
+  "immutable_A63_commitment": {
+    "run_id": "A63_TONGJI_PAIRWISE_PREDICTION_COMMITMENT_A1_20260827",
+    "directory": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1",
+    "complete_path": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1/COMPLETE.json",
+    "complete_sha256": "15970a8137b35c8bc8baedce965f4540aea4326ae64b6a86a9f84f1a060abfcd",
+    "payload_manifest_path": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1/PAYLOAD_MANIFEST.json",
+    "payload_manifest_sha256": "76cfd47c9a60cf3e568662bba0db27d76921a68464f224a2f2b60c72da7a9902",
+    "commitment_summary_path": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1/prediction_commitment.json",
+    "commitment_summary_sha256": "6f652d15369a5bdfaf911d0a098c031a443d1714a58ecaf2104e9340fa709979",
+    "pair_commitment_path": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1/pairwise_prediction_commitment.jsonl",
+    "pair_commitment_sha256": "c00bc713b9cee10eb4a17c96c828932b5a6c3c165235e68c43bb2957e5a8c5c4",
+    "target_cell_count": 78,
+    "all_unordered_pair_count": 3003,
+    "accepted_pair_count": 1018,
+    "prefix_only_pair_coverage": 0.338994338994339,
+    "required_family_decision": "issue_selected_pairs",
+    "model_or_threshold_change_after_A63": false
+  },
+  "frozen_truth_sources": {
+    "raw_root": "D:/LFPData/TONGJI_Zenodo_6405084_raw",
+    "snapshot_path": "research/early_cycle_shift/TONGJI_RAW_ARCHIVE_SNAPSHOT_V0.json",
+    "snapshot_sha256": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+    "qualification_rule_path": "research/early_cycle_shift/TONGJI_QUALIFICATION_RULE_V0.json",
+    "qualification_rule_sha256": "6ad3ac6d7ffdc5cb7e57f51d3ac7c85547b1b64fda594e7cce1c21a291418636",
+    "prior_aggregate_qualification_path": "research/early_cycle_shift/TONGJI_QUALIFICATION_SUMMARY_V0.csv",
+    "prior_aggregate_qualification_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+    "custody_directory": "D:/LFPData/LifeTwin_process_custody/TONGJI_2022_PREFIX_V1_20260823",
+    "custody_manifest_path": "D:/LFPData/LifeTwin_process_custody/TONGJI_2022_PREFIX_V1_20260823/custody_manifest.json",
+    "custody_manifest_sha256": "b830d7821fa306e52c2b25e993e14a9377164e8018d1950f8d98d614394b0711",
+    "opaque_map_filename": "opaque_id_map.csv",
+    "opaque_map_expected_sha256": "1c4d67e84903fbebe211368d630c8d8477e62d950c044e1b4d0958078940e8e0",
+    "restricted_truth_output_directory": "D:/LFPData/LifeTwin_process_custody/TONGJI_A64_PAIRWISE_TRUTH_A1_20260827",
+    "raw_archive_or_opaque_map_payload_read_during_protocol_freeze": false,
+    "known_prior_aggregate_exposure": {
+      "p100_at_risk_cells": 78,
+      "p100_observed_events": 63,
+      "p100_right_censored": 15
+    }
+  },
+  "truth_estimand": {
+    "name": "observation_defined_nominal_capacity_80_percent_first_crossing_after_exact_raw_cycle_100",
+    "physical_degradation_first_crossing_claim": false,
+    "landmark": 100,
+    "coordinate": "exact_positive_raw_cycle_number",
+    "reference": "published_nominal_capacity_by_Tongji_archive_stratum",
+    "capacity_measurement": "maximum positive finite Q discharge mAh within exact raw cycle number",
+    "threshold": "inclusive capacity <= 0.8 * stratum nominal capacity",
+    "interpolation": false,
+    "extrapolation": false,
+    "monotonic_repair": false,
+    "event": "minimum exact raw cycle greater than 100 meeting the inclusive threshold",
+    "right_censor": "last valid post-landmark raw cycle when no crossing is observed",
+    "risk_set": "the exact 78 opaque cells committed by A63 and reverified as complete and above threshold through cycle 100"
+  },
+  "pair_truth_contract": {
+    "prediction_label": "first_cell_has_later_threshold_crossing",
+    "event_event": "identified by strict l80 order; exact ties unidentified",
+    "first_event_second_censored": "identified as first earlier only when first l80 <= second followup; otherwise unidentified",
+    "first_censored_second_event": "identified as first later only when second l80 <= first followup; otherwise unidentified",
+    "censor_censor": "unidentified",
+    "unidentified_pairs_excluded_from_both_primary_and_unselective_metrics": true,
+    "accepted_population": "truth-identifiable pairs with immutable A63 accepted_at_margin_0p10=true",
+    "unselective_comparator": "all truth-identifiable pairs from the same immutable A63 ensemble",
+    "accuracy_threshold": 0.5,
+    "primary_metrics": [
+      "pair accuracy",
+      "pair AUC",
+      "pair log loss",
+      "coverage among truth-identifiable pairs",
+      "selective risk improvement versus unselective"
+    ]
+  },
+  "advance_gate": {
+    "all_conditions_required": true,
+    "conditions": {
+      "A63_prefix_only_family_decision": "issue_selected_pairs",
+      "minimum_accepted_truth_identifiable_pairs": 25,
+      "minimum_truth_identifiable_pair_coverage": 0.2,
+      "minimum_selective_accuracy": 0.8,
+      "minimum_selective_auc": 0.9,
+      "minimum_selective_risk_improvement_vs_unselective": 0.05,
+      "commitment_identity_truth_schema_and_numeric_contract": "passed"
+    },
+    "failure_action": "preserve_score_and_classify_as_process_sealed_internal_holdout_gate_failure_without_model_or_threshold_revision",
+    "pass_action": "record_one_truth_scored_process_sealed_internal_holdout_family_while_retaining_no_external_validation_claim"
+  },
+  "uncertainty_contract": {
+    "role": "secondary_descriptive_uncertainty_not_gate",
+    "method": "conditional physical-cell cluster bootstrap on immutable A63 pair predictions with cell multiplicity product pair weights",
+    "replicates": 2000,
+    "seed": 20260827,
+    "interval": "2.5 and 97.5 percentile",
+    "reported_for": [
+      "selective accuracy",
+      "selective AUC",
+      "selective log loss",
+      "risk improvement"
+    ],
+    "does_not_include": [
+      "model refit uncertainty",
+      "hyperparameter selection uncertainty",
+      "development source sampling uncertainty",
+      "new source sampling uncertainty"
+    ],
+    "significance_claim_allowed": false
+  },
+  "firewall_and_outputs": {
+    "required_sequence": [
+      "implementation lock",
+      "RUN_STARTED",
+      "A63 finalized-run verification",
+      "raw snapshot and custody hash verification",
+      "custody map and raw value access",
+      "restricted truth package write outside workspace",
+      "aggregate score",
+      "payload manifest",
+      "COMPLETE or FAILED"
+    ],
+    "workspace_outputs_allowed": [
+      "aggregate counts and metrics",
+      "gate conditions and decision",
+      "conditional bootstrap intervals",
+      "hash-only truth custody receipt",
+      "human-readable aggregate report"
+    ],
+    "workspace_outputs_forbidden": [
+      "raw cell identifiers",
+      "opaque-to-raw mapping",
+      "individual L80 or followup",
+      "individual event or censor labels",
+      "individual pair truth labels",
+      "truth-conditioned model parameters",
+      "post-truth threshold or model changes"
+    ],
+    "model_training_or_reselection_in_A64": false,
+    "truth_feedback_to_modeling_path": false
+  },
+  "interpretation_boundary": {
+    "pass_is": "a positive one-time process-sealed internal source-family validation of the frozen pairwise selective decision rule under an aggregate-exposed retrospective holdout process",
+    "pass_is_not": [
+      "independent external validation",
+      "blinded third-party validation",
+      "physical L80 proof",
+      "multi-LFP-family validation",
+      "permission to tune after truth"
+    ],
+    "scientific_current_before_score": "A44R2: current comparable=0, model-ready=0, interval holdout=0",
+    "current_state_change_depends_only_on_frozen_gate": true
+  }
+}

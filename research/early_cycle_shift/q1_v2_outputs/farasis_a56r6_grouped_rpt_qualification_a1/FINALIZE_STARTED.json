@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T18:02:36.423835+08:00",
+  "finalized_at_utc": "2026-08-27T10:02:36.423835Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "40fd5a31486644c68e0c469cc629449a",
+  "reservation_sha256": "82124b3f51ea9928b4df830ce7934785356caed1f85934b663337c175e6c9090",
+  "run_basename": "farasis_a56r6_grouped_rpt_qualification_a1",
+  "run_id": "FARASIS_A56R6_GROUPED_RPT_QUALIFICATION_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

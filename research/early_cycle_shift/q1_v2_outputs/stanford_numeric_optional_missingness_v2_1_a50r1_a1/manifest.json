@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+  "completion_marker_written_last": true,
+  "current_pointer_updated": false,
+  "endpoint_release_sha256": "9e5e4abcb1d117013a6ebf46c8e6889851508b5cc209d3368b4c19f05f8581a0",
+  "endpoint_row_count": 181,
+  "implementation_bindings": {
+    "data_module": "ef7ef46d49c2d3b5d7015f84736119784b7937c8d013c17e2ad6426243c08536",
+    "environment": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "runner": "2b3cdefdbbf578fc44818167fe9702c4c84a2facc8b467f255e1b384a9644ecb",
+    "test_module": "61ceef4f6a1200e7003088b3003c330b12ee5e3a77f7c91685be884a6bf12de7"
+  },
+  "prefix_release_sha256": "5ef5b17767217dd94e907622b81fe4f04ec050c6d62506e95fe1a9eed3700154",
+  "prefix_row_count": 181,
+  "protocol_sha256": "0a2f0d0590175cb2eb5f8b5297b2d2f18504a03bd8514841457bb3aa8f8869cc",
+  "result_sha256": "074c445b8377b88bba97243a3761f9e745d829e5938403892a82d763f68112b0",
+  "run_id": "STANFORD_NUMERIC_OPTIONAL_MISSINGNESS_V2_1_A50R1_A1"
+}

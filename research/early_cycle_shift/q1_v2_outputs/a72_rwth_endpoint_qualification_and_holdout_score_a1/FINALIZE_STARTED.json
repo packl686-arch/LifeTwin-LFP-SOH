@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-28T10:46:57.943062+08:00",
+  "finalized_at_utc": "2026-08-28T02:46:57.943062Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "6b2a38a32a644170b1da004be97d1b8e",
+  "reservation_sha256": "7f6cb80b351022ccfb86081c77033f69c04da9642d02a0836235d1cd33e78251",
+  "run_basename": "a72_rwth_endpoint_qualification_and_holdout_score_a1",
+  "run_id": "A72_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_A1_20260828",
+  "schema_version": 1,
+  "terminal_status": "FAILED"
+}

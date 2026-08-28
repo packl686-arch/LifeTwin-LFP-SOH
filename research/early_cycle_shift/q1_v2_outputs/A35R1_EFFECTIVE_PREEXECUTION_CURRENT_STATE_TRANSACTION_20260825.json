@@ -1,0 +1,50 @@
+{
+  "activation_commit_token": "5d00751b5028688b5ca49e691d43e5699a1fd8895a981bfc44e7a54f831f4b37",
+  "activation_lock_must_be_absent_for_effective_evidence_or_source_execution": true,
+  "activation_lock_path": "research/early_cycle_shift/q1_v2_outputs/.A35R1_EFFECTIVE_ACTIVATION_TRANSACTION.lock",
+  "commit_pointer_must_be_written_last": true,
+  "content_time_basis": "2026-08-25T01:51:00+08:00",
+  "current_counts": {
+    "corrected_endpoint_model_ready_development_families": 0,
+    "historical_interval_analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0,
+    "source_count_increment_from_protocol_activation": 0,
+    "support_qualified_development_families": 4
+  },
+  "current_pointer_candidate_sha256": {
+    "research/early_cycle_shift/CURRENT_STATUS.md": "c16f63ac1d71c9c6b0478df71656016d9fd47a1ea264edeeccd5d412e9c04e07",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json": "912008e6a9495e83aa031a68381a90ff183464f80ef393f23ebebb5ea927eebc",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": "0df5a29650e97d74a91437269b92166ab10b4d4da56c749b8585b9ba079d9c77",
+    "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": "c7b93d442120c2e5fb832b77f8e552f7c681cdadfd2ffaad215ac8aaef77adf5",
+    "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": "b2a70e95fd8c89df676f26155c798a58a56ceecf1cd0fc485f8aec0241a046f5"
+  },
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "immutable_output_sha256": {
+    "research/early_cycle_shift/q1_protocol_v2/DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json": "3e0f9e6933bdb11e79e3ff500401c260c9ba04abf723cd3195cf1e01f5d80f0b",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A35R1_EFFECTIVE_MANIFEST.json": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_RECEIPT.json": "afc1e1affb0db3dbc08a02d99ec731d1af8fbab5017ba9047bc8dd31deafe4fe",
+    "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_PREIMAGE_JOURNAL_20260825.json": "e779f38d35f5071e00659c0453f3547bbbfb0265e21219fd0a33db6bc345cadd",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.json": "826b30a6f934b42a54b9aa3c89dcd0d6c1852487524e4ac1f63b560b1ca2e5fb",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.md": "b97a0dac2ffae23402d803f3f910729a2ea2256ecf092a6a015639f3ab4afae1",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.json": "f8ca3c81b69c4a57b88b68225409ee946c58014987ff31e18d00e8dfd93fa6d6",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.md": "bdaef0dd7f63a6b2dfb80c703ac4b15aa4bdacda4878a98ffeea6237de4a7c3e",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.json": "59c0e789e8fc1625bbf1635057562fa417883efd421eb4352a1688e857823c28",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.md": "5c3bb351b28529e62dc88ff53ea21c974817c7e628eaa62c83efd85e68dbdbf4",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATUS_A35R1_EFFECTIVE_PREEXECUTION_20260825.md": "c16f63ac1d71c9c6b0478df71656016d9fd47a1ea264edeeccd5d412e9c04e07"
+  },
+  "pre_update_sha256": {
+    "research/early_cycle_shift/CURRENT_STATUS.md": "3b78bc080ec5b6046c3b5d685bf0002cd93baadb4deef025d50aa032c0d537cb",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json": "2a21fe4b0ba97ba58a07137f54832ec05dd9624941a567df419b3c318b9a6aeb",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": "b10d705e05acc98a880da88c0af5c1b002a0b7bb246c0cd57fd14638e3201dc7",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATE_TRANSACTION_POINTER.json": "48a995808c8e1e7f6dba55914361f0dfc86d317ed5b3208f915983d4312b288c",
+    "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": "d8158556cbb7afaadb10a24a6dacea20c648f92990a456c25f8668b703e9361a",
+    "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": "9dc16bc932be2977c7b211c45c0d6317d87eac44352027a765069a21f0505d30",
+    "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json": "4ca312b6123536d020cd6b9f0b35554e5931d447443310cb51bd6fc2ed2c2e8b"
+  },
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "schema_version": "lifetwin.a35r1.current_state_transaction.v1",
+  "scientific_evidence_increased_by_transaction": false,
+  "source_gate_pointer_content_changes": false,
+  "source_gate_pointer_sha256": "4ca312b6123536d020cd6b9f0b35554e5931d447443310cb51bd6fc2ed2c2e8b",
+  "transaction_status": "prepared_payload_not_commit_marker"
+}

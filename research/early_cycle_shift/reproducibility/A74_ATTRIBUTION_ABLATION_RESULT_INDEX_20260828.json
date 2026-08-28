@@ -1,0 +1,66 @@
+{
+  "schema_version": "lifetwin.a74.attribution_ablation.result_index.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A74_ATTRIBUTION_ABLATION_20260828",
+  "run_id": "A74_ATTRIBUTION_ABLATION_A1_20260828",
+  "terminal_status": "completed_post_result_attribution",
+  "analysis_role": "post_A72R2_same_pair_attribution_not_new_validation",
+  "machine_readable_conclusion": "no_clear_general_holdout_value_add_over_direct_pos5",
+  "scientific_evidence_increment": 0,
+  "new_training_performed": false,
+  "new_holdout_or_truth_access": false,
+  "Tongji_reopened": false,
+  "canonical_artifacts": [
+    {
+      "role": "protocol",
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A74_ATTRIBUTION_ABLATION_20260828.json",
+      "sha256": "6244d1ec1c0e06551e0d6b67811d2d61c13e453cbc434a4c2fab980bf3a5a9b6"
+    },
+    {
+      "role": "implementation_lock",
+      "path": "research/early_cycle_shift/q1_protocol_v2/A74_ATTRIBUTION_ABLATION_IMPLEMENTATION_LOCK_RECEIPT_20260828.json",
+      "sha256": "6db8cffa2dbca06357175a8ed8f4123b131585f0cb7e4e0ab8f0f9bbf1efc14e"
+    },
+    {
+      "role": "terminal_marker",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/COMPLETE.json",
+      "sha256": "e6f5b9d2c09844845875a0d43b0a6402c90c08576c25dfe0dd0a1fea64d22895"
+    },
+    {
+      "role": "machine_result",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+      "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308"
+    },
+    {
+      "role": "read_only_exact_recomputation",
+      "path": "research/early_cycle_shift/reproducibility/A74_ATTRIBUTION_ABLATION_SEMANTIC_VALIDATION_20260828.json",
+      "sha256": "7dcb861b42428da5c007ad223dca10165db2b19128f14e1aaf695032a391a8be"
+    },
+    {
+      "role": "current_manuscript",
+      "path": "research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_EFFICACY_MANUSCRIPT_A72R2_20260828.md",
+      "sha256": "8c331fa742ac8992ceadb9f6a9a34cda0d6b76385afffa78adaff0e0dd350e57"
+    },
+    {
+      "role": "result_manuscript_sync_validation",
+      "path": "research/early_cycle_shift/reproducibility/A74_ATTRIBUTION_ABLATION_MANUSCRIPT_SYNC_20260828.json",
+      "sha256": "00a9833a59dcb9700278f7db83db5c529e43ed3f9295e2290fdf6e107e4e3a6d"
+    }
+  ],
+  "fixed_margin_RWTH": {
+    "margin": 0.1,
+    "margin_is_post_result": true,
+    "same_identifiable_accepted_pair_count": 603,
+    "primary_minus_direct_accuracy": 0.0,
+    "primary_minus_direct_auc": 0.0022921120490160263,
+    "direct_minus_primary_log_loss": -0.012168282336546682,
+    "direct_minus_primary_brier": -0.0022694388885250716,
+    "primary_vs_pooled_logistic": "no_scoring_value_add_by_construction"
+  },
+  "all_margin_and_stratum_reporting": {
+    "margin_count": 8,
+    "margins": [0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.4],
+    "predeclared_RWTH_strata_n_at_least_25_with_accuracy_and_auc_gain": 0,
+    "all_rows_path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/"
+  },
+  "interpretation_boundary": "A72R2 proves that the frozen task and prediction-before-truth process were feasible on one process-sealed internal holdout. A74 does not establish general model-specific value over direct_pos5; source-specific development effects are heterogeneous and all unfavorable results are retained."
+}

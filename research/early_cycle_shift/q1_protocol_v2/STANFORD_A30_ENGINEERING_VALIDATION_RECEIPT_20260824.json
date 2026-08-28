@@ -1,0 +1,69 @@
+{
+  "engineering_validation_passed": true,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "pytest_version": "9.1.1",
+    "python_executable": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+    "python_version": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+    "ruff_version": "0.12.12"
+  },
+  "implementation_lock_sha256": "1d58ada1f68b6ea77f29ee98ab2cb786151b3194c7b75c40af1aa0c2e4777a77",
+  "locked_file_sha256": {
+    "scripts/audit_stanford_numeric_interval_a30.py": "ac8acef2c4f074ffebd9c989b94b0b39c38d1ed8a4df852ca97b4b6ea39805c4",
+    "scripts/freeze_stanford_a30_implementation.py": "601e59962ed562df1ced2c97c13e2e7cfecf33976dbca2cbb08269ad6c02d14e",
+    "scripts/validate_stanford_a30_engineering.py": "1598e815aea46c8615fdd4343cb9109156b582364080f521d6b8e176bf29427a",
+    "src/lifetwin/data/interval_endpoint_left_truncation_a30.py": "6648efbdda4efc488c77cd058eeaadf6cbec9dd4b06064f05ddf8d14f877e01d",
+    "src/lifetwin/data/stanford_numeric_interval_a30.py": "38186510778f1f2f5a41f688ac8bea98e7d3bb5759a9571d57465016b1c58b49",
+    "src/lifetwin/experiments/q1_protocol_v2_a29.py": "057f78fcf2e482a69e8f431e315d3ea4938b0c6045a26a54dd3ed8532e673e3e",
+    "src/lifetwin/experiments/q1_protocol_v2_a30.py": "37854b7d9415823b643d2d6ac5045776369fe147be9317704222699c19955c69",
+    "tests/test_interval_endpoint_left_truncation_a30.py": "554657f97e7c952875dec8f4d142cca071a581b3ebb5b6f65fa703bd910cf4d6",
+    "tests/test_q1_protocol_v2_a29.py": "df6920b3bcf7ff04a27301dd3dc9cae3083809c5715e3fc6b13b3c9fd618a101",
+    "tests/test_q1_protocol_v2_a30.py": "2ebf29ea3459fb4e6a99fc09ad7f0d65be7a5060e07087cb332c282884172e45",
+    "tests/test_stanford_numeric_interval_a30.py": "e9b1f472919f940cbf4678564dcc271dc8d2d1cdb745351641a766549d85410e"
+  },
+  "protocol_effective_sha256": "3bee706436a5bc689faebd81a880bc44fa6026dd0dbf4163a1b64062bf35a543",
+  "pytest": {
+    "argv": [
+      "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "tests/test_q1_protocol_v2_a29.py",
+      "tests/test_q1_protocol_v2_a30.py",
+      "tests/test_interval_endpoint_left_truncation_a30.py",
+      "tests/test_stanford_numeric_interval_a30.py",
+      "--basetemp",
+      "D:/LFPData/_lifetwin_pytest/a30_engineering_receipt",
+      "-q"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "...............................................................          [100%]\n63 passed in 0.72s\n"
+  },
+  "real_archive_member_or_numeric_access_performed": false,
+  "receipt_id": "STANFORD_A30_ENGINEERING_VALIDATION_20260824",
+  "ruff": {
+    "argv": [
+      "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "src/lifetwin/experiments/q1_protocol_v2_a29.py",
+      "src/lifetwin/experiments/q1_protocol_v2_a30.py",
+      "src/lifetwin/data/interval_endpoint_left_truncation_a30.py",
+      "src/lifetwin/data/stanford_numeric_interval_a30.py",
+      "scripts/audit_stanford_numeric_interval_a30.py",
+      "scripts/freeze_stanford_a30_implementation.py",
+      "scripts/validate_stanford_a30_engineering.py",
+      "tests/test_q1_protocol_v2_a29.py",
+      "tests/test_q1_protocol_v2_a30.py",
+      "tests/test_interval_endpoint_left_truncation_a30.py",
+      "tests/test_stanford_numeric_interval_a30.py"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "All checks passed!\n"
+  },
+  "tests_passed_does_not_mean_numeric_science_model_or_Q1_passed": true,
+  "training_or_holdout_access_performed": false,
+  "validation_time": "2026-08-24T13:08:45+08:00"
+}

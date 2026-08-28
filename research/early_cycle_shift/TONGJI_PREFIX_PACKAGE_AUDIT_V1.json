@@ -1,0 +1,92 @@
+{
+  "schema_version": "lifetwin.tongji_prefix_package_build.v0.1",
+  "status": "package_built_pending_machine_validation_and_release_gate",
+  "package_id": "tongji_2022_process_sealed_v1_20260823",
+  "package_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\confirmation_prefix_tongji_2022_process_sealed_v1_20260823",
+  "package_manifest_sha256": "0db51c07887a51497a914dfbfdcf553c216a8ecae089ee62f390adf04d7bb0bf",
+  "hashes_file_sha256": "43574072a92bbe235d06ff5d7497768ac5cff6359beee37381561ca4e26f8a57",
+  "qualification_summary_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+  "prefix_passes": {
+    "50": {
+      "landmark_cycle": 50,
+      "physical_cells_total": 130,
+      "prefix_complete_count": 118,
+      "prefix_incomplete_count": 12,
+      "at_risk_count": 100,
+      "not_at_risk_count": 18,
+      "released_row_count": 5000,
+      "audit": {
+        "member_count_by_archive": {
+          "Dataset_1_NCA_battery.zip": 66,
+          "Dataset_2_NCM_battery.zip": 55,
+          "Dataset_3_NCM_NCA_battery.zip": 9
+        },
+        "member_count": 130,
+        "members_with_post_prefix_control_row": 119,
+        "members_drained_to_eof": 130,
+        "all_members_drained_to_eof": true,
+        "parsed_at_or_before_prefix_data_row_count": 5348204,
+        "ignored_nonpositive_cycle_row_count": 0,
+        "ignored_invalid_capacity_row_count": 3327557,
+        "post_prefix_capacity_or_other_numeric_value_parsed": false,
+        "full_member_byte_stream_scanned_for_cycle_control_only": true,
+        "member_drained_to_eof_required": true,
+        "full_archive_hash_verified_before_pass": true
+      }
+    },
+    "100": {
+      "landmark_cycle": 100,
+      "physical_cells_total": 130,
+      "prefix_complete_count": 117,
+      "prefix_incomplete_count": 13,
+      "at_risk_count": 78,
+      "not_at_risk_count": 39,
+      "released_row_count": 7800,
+      "audit": {
+        "member_count_by_archive": {
+          "Dataset_1_NCA_battery.zip": 66,
+          "Dataset_2_NCM_battery.zip": 55,
+          "Dataset_3_NCM_NCA_battery.zip": 9
+        },
+        "member_count": 130,
+        "members_with_post_prefix_control_row": 119,
+        "members_drained_to_eof": 130,
+        "all_members_drained_to_eof": true,
+        "parsed_at_or_before_prefix_data_row_count": 10686093,
+        "ignored_nonpositive_cycle_row_count": 0,
+        "ignored_invalid_capacity_row_count": 6772752,
+        "post_prefix_capacity_or_other_numeric_value_parsed": false,
+        "full_member_byte_stream_scanned_for_cycle_control_only": true,
+        "member_drained_to_eof_required": true,
+        "full_archive_hash_verified_before_pass": true
+      }
+    }
+  },
+  "common_opaque_cell_count": 78,
+  "custody_receipt": {
+    "opaque_id_key_sha256": "e25b8a07e8ce104216debbb9ac5b9ef7f11f6d89b8485e6895243006d4084c82",
+    "opaque_id_map_sha256": "1c4d67e84903fbebe211368d630c8d8477e62d950c044e1b4d0958078940e8e0",
+    "custody_manifest_sha256": "b830d7821fa306e52c2b25e993e14a9377164e8018d1950f8d98d614394b0711",
+    "custody_manifest_content_sha256": "14eeb995efe14e1e5f5514834297724051cb0e44fee372db8067ed241f04829e",
+    "opaque_id_count": 130
+  },
+  "assertions": {
+    "p50_and_p100_independent_source_passes": true,
+    "p50_derived_from_p100": false,
+    "individual_raw_identity_in_package": false,
+    "individual_outcome_in_package": false,
+    "post_prefix_capacity_or_other_numeric_value_parsed": false,
+    "opaque_mapping_stored_outside_package": true,
+    "model_training_performed": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "run_plan_file_sha256": "aa14123782802b809f97f10706b394605f245fc9d48199d4795ed41e4be881a2",
+  "run_plan_content_sha256": "cd345dbe9391dd598912d42b016f3c67282d9f95054cf58aa4a907617588881b",
+  "machine_validation_status": "valid_pending_release_policy_gate",
+  "machine_package_valid": true,
+  "confirmation_prefix_release_authorized": false,
+  "training_authorized": false,
+  "confirmation_scoring_authorized": false,
+  "audit_content_sha256": "5fb7b4bb394dad2ee3089335e5563ad51451b89f487365236f651df4515aff1c"
+}

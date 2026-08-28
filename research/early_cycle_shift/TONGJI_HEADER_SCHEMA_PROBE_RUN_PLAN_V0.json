@@ -1,0 +1,45 @@
+{
+  "schema_version": "lifetwin.tongji_header_schema_probe_run_plan.v0.1",
+  "generated_at_utc": "2026-08-22T22:31:02.298Z",
+  "plan_id": "TONGJI_THREE_HEADER_PROBE_A1_20260823",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "inventory_file_sha256": "ef3ea0212ee0fb3ac73aac6e859aec4b153765111b432741b7cdd480959ebe0d",
+  "probe_rule_file_sha256": "b38d538de360333d401d9b62cb9b26c12e8899c6325b35be8f1909617a6c37bb",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/data/tongji_header_probe.py",
+      "sha256": "9f04832141679ac0cc939b544c3730ddbcb4c16f4a332e9d79edf28e8d182229"
+    },
+    {
+      "path": "scripts/probe_tongji_header_schema.py",
+      "sha256": "75f231854d3c05e2619a667526b13b1adc8fab86dc1265cadc4db339380e4975"
+    },
+    {
+      "path": "tests/test_tongji_header_probe.py",
+      "sha256": "33ab822d9467f9b88db0ac9e24ddf93f8934ab28feef4f3d10251d61bb74edca"
+    }
+  ],
+  "pre_run_verification": {
+    "tongji_inventory_and_header_test_count": 8,
+    "tests_passed": 8,
+    "ruff_passed": true,
+    "csv_member_open_count_before_run": 0
+  },
+  "execution": {
+    "full_snapshot_hash_verification_passes": 1,
+    "selected_member_count": 3,
+    "maximum_header_bytes_per_member": 16384,
+    "data_rows_read": 0,
+    "member_names_exported": false,
+    "output_path": "research/early_cycle_shift/TONGJI_HEADER_SCHEMA_PROBE_V0.json",
+    "refuse_output_overwrite": true,
+    "run_count": 1
+  },
+  "authorization": {
+    "numeric_csv_row_access_authorized": false,
+    "qualification_claimed": false,
+    "training_authorized": false
+  },
+  "plan_content_sha256": "ce2cbec661ef7f0b51c4ac03cfd1ff89a3db9df0d03aa447851e5220a7322418"
+}

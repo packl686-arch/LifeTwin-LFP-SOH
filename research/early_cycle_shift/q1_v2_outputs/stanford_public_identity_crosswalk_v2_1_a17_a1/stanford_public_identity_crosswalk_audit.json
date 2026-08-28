@@ -1,0 +1,106 @@
+{
+  "A16_failure_immutable": true,
+  "additional_blobs_or_dataset_payloads_fetched": false,
+  "crosswalk_audit": {
+    "A16_representation_metadata_gate_remains": "failed",
+    "A16_three_mismatches_all_reference_category": true,
+    "aggregate_L80_support_seen": false,
+    "computation_status": "completed",
+    "development_family_count_increment": 0,
+    "first_party_activity_cell_count": 186,
+    "git_tree_aggregate": {
+      "entry_count": 185,
+      "individual_paths_exported": false,
+      "stanford_related_candidate_path_count": 1,
+      "stanford_related_candidate_path_set_sha256": "a6d85e2786fefb25874fac6a39328e8a4affda38954bf06969cfdac2daa00b8c",
+      "tree_metadata_sha256": "61efff57d92615e479d02805d76889599ec82901e96f9802fd8dad1249c28bb5"
+    },
+    "individual_public_filenames_local_member_paths_or_tokens_exported": false,
+    "measurement_comparability_status": "not_evaluated",
+    "mechanism_interpretation": "pinned_official_split_list_matches_181_wrapper_and_A16_three_missing_reference_tokens_are_consistent_with_reference_cell_representation_mismatch",
+    "member_payloads_or_pickle_opcodes_read": false,
+    "numeric_or_outcome_values_seen": false,
+    "official_list_exactly_matches_181_wrapper": true,
+    "official_split_aggregate": {
+      "category_counts": {
+        "regular": 181
+      },
+      "duplicate_token_count": 0,
+      "individual_filenames_or_tokens_exported": false,
+      "listed_token_count": 181,
+      "source_executed": false,
+      "split_counts": {
+        "test": 36,
+        "train": 109,
+        "validation": 36
+      },
+      "token_set_sha256": "4a23ba13b2a85f3a5ebc8e6ac4c21b2981723f50aa4ac37d904043c59fd7d244",
+      "unique_token_count": 181
+    },
+    "official_to_primary_overlap_count": 181,
+    "official_tokens_not_in_primary_count": 0,
+    "primary_181_category_counts": {
+      "other": 0,
+      "reference": 0,
+      "regular": 181
+    },
+    "primary_tokens_not_in_official_count": 0,
+    "processed_wrapper_advertised_cell_count": 181,
+    "reference_41_category_counts": {
+      "other": 0,
+      "reference": 3,
+      "regular": 38
+    },
+    "reference_41_to_primary_overlap_by_category": {
+      "other": {
+        "overlap_count": 0,
+        "primary_181_count": 0,
+        "reference_41_count": 0,
+        "reference_not_in_primary_count": 0
+      },
+      "reference": {
+        "overlap_count": 0,
+        "primary_181_count": 0,
+        "reference_41_count": 3,
+        "reference_not_in_primary_count": 3
+      },
+      "regular": {
+        "overlap_count": 38,
+        "primary_181_count": 181,
+        "reference_41_count": 38,
+        "reference_not_in_primary_count": 0
+      }
+    },
+    "reference_41_to_primary_overlap_count": 38,
+    "scientific_support_status": "not_evaluated",
+    "training_authorized": false,
+    "unresolved_first_party_minus_processed_count": 5
+  },
+  "development_family_count_increment": 0,
+  "execution_status": "completed",
+  "implementation_lock": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/STANFORD_PUBLIC_IDENTITY_CROSSWALK_IMPLEMENTATION_LOCK_A17_20260824.json",
+    "sha256": "a8571da14b7444a46832e6d1a503d3571b13a9a56306f7ac6ec32da332884f6e"
+  },
+  "individual_public_filenames_local_member_paths_or_tokens_exported": false,
+  "member_payloads_or_pickle_opcodes_read": false,
+  "numeric_or_outcome_values_seen": false,
+  "public_response_receipts": {
+    "pinned_aging_conditions_source": {
+      "final_url": "https://raw.githubusercontent.com/Ruifeng-Tan/BatteryLife/3b17bb53202e10711deae0448c91f84144bb3dd9/aging_conditions.py",
+      "http_status": 200,
+      "requested_url": "https://raw.githubusercontent.com/Ruifeng-Tan/BatteryLife/3b17bb53202e10711deae0448c91f84144bb3dd9/aging_conditions.py",
+      "response_byte_count": 82496,
+      "response_sha256": "a30cb0389f0e99baffe60341d3b90bdfaa9ac09bf29ffaf38c17a42189517272"
+    },
+    "pinned_git_tree": {
+      "final_url": "https://api.github.com/repos/Ruifeng-Tan/BatteryLife/git/trees/3b17bb53202e10711deae0448c91f84144bb3dd9?recursive=1",
+      "http_status": 200,
+      "requested_url": "https://api.github.com/repos/Ruifeng-Tan/BatteryLife/git/trees/3b17bb53202e10711deae0448c91f84144bb3dd9?recursive=1",
+      "response_byte_count": 44847,
+      "response_sha256": "0b58aa335467fe0c21621ce57509134a2d7e8ae469cfec2422f483966a495b1c"
+    }
+  },
+  "run_id": "STANFORD_PUBLIC_IDENTITY_CROSSWALK_V2_1_A17_A1",
+  "training_authorized": false
+}

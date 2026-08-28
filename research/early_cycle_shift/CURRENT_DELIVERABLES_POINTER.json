@@ -1,0 +1,54 @@
+{
+  "schema_version": "lifetwin.current_deliverables_pointer.v1",
+  "status_time": "2026-08-24T14:53:02+08:00",
+  "pointer_scope": "current_boundary_safe_A72R2_overlay_historical_closeout_learning_report_with_positive_internal_holdout",
+  "current_report_version": "V5R1_20260824",
+  "artifacts": {
+    "source_markdown": {
+      "path": "research/early_cycle_shift/LIFETWIN_20_WEEK_BEGINNER_LEARNING_REPORT_20260823.md",
+      "sha256": "af6e2f8b06b60755d9cb17d98f177d2c1b8d1003af568bf471db1c91d092545e"
+    },
+    "docx": {
+      "path": "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V5R1_20260824.docx",
+      "sha256": "2fb572601a7585897b2e0d96245ec764d72c813aff030d31c0274a3a60947c37",
+      "openxml_validation_errors": 0,
+      "docx_toolkit_validation": "passed",
+      "embedded_image_count": 6,
+      "raw_latex_control_string_count": 0,
+      "A31_current_label_count": 0
+    },
+    "pdf": {
+      "path": "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V5R1_20260824.pdf",
+      "sha256": "972abaae11ce39c2ee02c14e98ac9c6bb4339edd9115ff52f4f20f860eb00e4a",
+      "page_count": 62,
+      "page_size": "A4",
+      "word_rendered_and_all_pages_contact_sheet_QA": true,
+      "six_core_figure_pages_original_size_QA": true
+    },
+    "validation_record": {
+      "path": "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V5R1_20260824_VALIDATION.md",
+      "sha256": "da567ea3e4660dd35f886cad00503f69044a26a3233ba3e3997e2a12e62af948"
+    }
+  },
+  "evidence_boundary": {
+    "V1_historical_exploratory_illustrated_edition": true,
+    "A30_completed_diagnostic_scientific_support_failure": true,
+    "A30_zero_prefix_rows_mean_zero_events": false,
+    "A32_failed_before_main_and_archive_access": true,
+    "A33_status_at_report_generation": "historical_interrupted_not_current",
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 1,
+    "V2_model_or_strong_baseline_results_exist": true,
+    "JCR_Q1_readiness": "not_reached",
+    "six_core_figures_embedded": true,
+    "illustrated_successor_pending": false
+  },
+  "superseded_historical_report_artifacts": [
+    "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V3_20260823.docx",
+    "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V4_20260824.docx",
+    "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V4R1_20260824.docx",
+    "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V4R2_20260824.docx",
+    "deliverables/research/LifeTwin_20周科研项目结题与学习报告_V5_20260824.docx"
+  ],
+  "scientific_evidence_increased_by_pointer_or_document_validation": false
+}

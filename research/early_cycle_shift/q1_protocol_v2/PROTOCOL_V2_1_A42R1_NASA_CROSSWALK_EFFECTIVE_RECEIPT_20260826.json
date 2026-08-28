@@ -1,0 +1,10 @@
+{
+  "crosswalk_sha256": "3256f94e127ffe8e05da5e614f0065a57eae5f87a89af4bc74f96a614ee0eb99",
+  "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A42R1_NASA_CROSSWALK_EFFECTIVE_MANIFEST_20260826.json",
+  "manifest_sha256": "e3fdc596499113dc9e175cdc88b1c45c7b254786515295229c69e480bb13fc2b",
+  "numeric_values_opened": false,
+  "overlay_id": "LIFETWIN_Q1_V2_1_A42R1_NASA_CROSSWALK_20260826",
+  "receipt_time": "2026-08-26T03:10:19.914680+08:00",
+  "schema_version": "lifetwin.source_overlay_receipt.v1.a42r1",
+  "scientific_evidence_increased": false
+}

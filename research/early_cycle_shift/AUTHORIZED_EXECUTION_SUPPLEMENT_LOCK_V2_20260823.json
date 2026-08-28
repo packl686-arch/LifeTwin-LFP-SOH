@@ -1,0 +1,233 @@
+{
+  "schema_version": "lifetwin.authorized_execution_supplement_lock.v0.2",
+  "lock_id": "AUTHORIZED_EARLY_CYCLE_EXECUTION_SUPPLEMENT_V2_20260823",
+  "generated_at_utc": "2026-08-23T11:14:38.621Z",
+  "status": "frozen_authorized_for_post_lodo_development_execution",
+  "artifacts": [
+    {
+      "artifact_id": "previous_execution_lock_v1",
+      "relative_path": "research/early_cycle_shift/AUTHORIZED_EXECUTION_SUPPLEMENT_LOCK_V1_20260823.json",
+      "file_sha256": "ecf06a9b34a615d70e4ca6efee30f87100fe88221c00d5b82cf2f44f9915565c"
+    },
+    {
+      "artifact_id": "base_protocol_freeze",
+      "relative_path": "research/early_cycle_shift/PROTOCOL_FREEZE_RECORD_V1_20260823.json",
+      "file_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f"
+    },
+    {
+      "artifact_id": "analysis_lock_v2",
+      "relative_path": "research/early_cycle_shift/ANALYSIS_CODE_SUPPLEMENT_LOCK_V2_20260823.json",
+      "file_sha256": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e"
+    },
+    {
+      "artifact_id": "protocol_amendment_v4",
+      "relative_path": "research/early_cycle_shift/PROTOCOL_AMENDMENT_V4_20260823.json",
+      "file_sha256": "d8e80046e1d0b9f43db358b1b59a12a3f32bed74fa82fec5fbe8414a40f72d0f"
+    },
+    {
+      "artifact_id": "protocol_amendment_v5",
+      "relative_path": "research/early_cycle_shift/PROTOCOL_AMENDMENT_V5_20260823.json",
+      "file_sha256": "89b3b50f3d8d24c5cba3002846ca33675f373dd8a425db7f3f084c65141751ed"
+    },
+    {
+      "artifact_id": "formal_h1_h2_attempt_a1",
+      "relative_path": "research/early_cycle_shift/FORMAL_H1_H2_ATTEMPT_20260823_A1.json",
+      "file_sha256": "f137ab7546a8f62bb240efcc60b14afe8e026ea2c7264566d2acc995d6f73b1b"
+    },
+    {
+      "artifact_id": "train_authorization",
+      "relative_path": "research/early_cycle_shift/TRAIN_AUTHORIZATION.json",
+      "file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9"
+    },
+    {
+      "artifact_id": "development_release_plan",
+      "relative_path": "research/early_cycle_shift/DEVELOPMENT_RELEASE_MANIFEST_PLAN_V0.json",
+      "file_sha256": "c9ef4f5e66c6a48285045ba23be77a05b41363116a423f8318b99f21232a8ed6"
+    },
+    {
+      "artifact_id": "development_release_record",
+      "relative_path": "research/early_cycle_shift/AUTHORIZED_DEVELOPMENT_RELEASE_RECORD_20260823.json",
+      "file_sha256": "922e20283fb7beb2dc9319a678e672cd96253262946d3edf2a14514cf969cf8b"
+    },
+    {
+      "artifact_id": "experiment_design_lock",
+      "relative_path": "research/early_cycle_shift/EXPERIMENT_DESIGN_LOCK_V0.json",
+      "file_sha256": "cea2ed0411c072885e1d795b5159862449c81e71c7d0e5ae75149653be337583"
+    },
+    {
+      "artifact_id": "prepared_input_manifest",
+      "relative_path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/prepared_inputs_v1/prepare_manifest.json",
+      "file_sha256": "069b2bb122b0095361fe1e3060d01e0f773a921dd81d7f4cabbff28d67d86b7e"
+    },
+    {
+      "artifact_id": "frozen_lodo_manifest",
+      "relative_path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/lodo_manifest.json",
+      "file_sha256": "c8e8f996374f846dd3bd0f233882f262ddfc67dfba20028ec9b47eb64f92f5a1"
+    },
+    {
+      "artifact_id": "frozen_lodo_selection_record",
+      "relative_path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/selection_record.json",
+      "file_sha256": "c25be457bcaa442f81047f8c9d711c0cb41df7ac5be66827016755df907e7692"
+    },
+    {
+      "artifact_id": "relative_retention_feature_code",
+      "relative_path": "src/lifetwin/features/early_cycle_relative_retention.py",
+      "file_sha256": "fe44d771202d09ff7eaa1db2e8ac7adbcc65d3e6bcc3541422252750e76f4ac2"
+    },
+    {
+      "artifact_id": "relative_retention_feature_tests",
+      "relative_path": "tests/test_early_cycle_relative_retention.py",
+      "file_sha256": "1c725a92ae8587a418053ec0f7490ca26b346993ec2c45d2207596872c59e4fc"
+    },
+    {
+      "artifact_id": "authorized_run_code",
+      "relative_path": "src/lifetwin/experiments/early_cycle_authorized_run.py",
+      "file_sha256": "6ab9e3a44d83b8ea9821f77291c299577857bad3044e5e7c0def8eecf4b1a753"
+    },
+    {
+      "artifact_id": "authorized_run_tests",
+      "relative_path": "tests/test_early_cycle_authorized_run.py",
+      "file_sha256": "4390d8bb45b8ce97249fea6f68ee8699f97e3a260176cfef1fa7e8539349232e"
+    },
+    {
+      "artifact_id": "authorized_robustness_code",
+      "relative_path": "src/lifetwin/experiments/early_cycle_robustness_authorized.py",
+      "file_sha256": "baa4a36a5d0fcce2f807758284e22cc7ffe18bcb76ae40e917302ca183e00eff"
+    },
+    {
+      "artifact_id": "authorized_robustness_tests",
+      "relative_path": "tests/test_early_cycle_robustness_authorized.py",
+      "file_sha256": "6ea096836f533f34427d80068ec649eef7b81c4a21aedd5c513f931cea4bf4a4"
+    },
+    {
+      "artifact_id": "authorized_runner_script",
+      "relative_path": "scripts/run_authorized_early_cycle_development.py",
+      "file_sha256": "0b794ea2795f27d120acd56c63d285c64e2e272189987ec39e52b652ab5fe61f"
+    },
+    {
+      "artifact_id": "execution_lock_validator_code",
+      "relative_path": "src/lifetwin/experiments/early_cycle_execution_lock.py",
+      "file_sha256": "235dd59dd34fc8ce2f66b2a23268e6c567ae6a8493703e0ebdef4caaf5e88f21"
+    },
+    {
+      "artifact_id": "execution_lock_validator_tests",
+      "relative_path": "tests/test_early_cycle_execution_lock.py",
+      "file_sha256": "88f7cef0546d18668c77da1590eededde63e1e81290fa1b964278de0a9751975"
+    }
+  ],
+  "upstream_content_sha256": {
+    "previous_execution_lock_v1_content_sha256": "a211cd6aa3fec989c3e0d3b721746f8f27ef583c21c7252cfb53b20ce622f142",
+    "base_protocol_freeze_content_sha256": "623f62a817c96e6abc71124df4d6273f81a6519b314736021518fbe1f8ee2ecd",
+    "analysis_lock_v2_content_sha256": "e1e1386f1f23c3ab95f04a36446475b11946ba451746bef34dd2c72736ba4ed7",
+    "protocol_amendment_v4_content_sha256": "40e8aa0e993112fbd5097796b142f2d0155c659aa5dab9a9dc4670b3a9126b45",
+    "protocol_amendment_v5_content_sha256": "4bd87a7809886d04f70eac02895258a3ce859a41bbc0506394d14d4c1ce477cf",
+    "formal_h1_h2_attempt_a1_content_sha256": "d36ac2ecfdaee847954d2d4cb893fac4aba0abfa9811e7061511224921ecf31c",
+    "train_authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+    "development_release_record_content_sha256": "2cc88f9f0a76bb51a6a0bfcf21dc1588501d4b905ca163ca41c2281c6a70f27c",
+    "experiment_design_content_sha256": "30d8a967c01bdf68c39ea4163bee4d92d45bdd02242471c096909d06fc139752",
+    "prepared_manifest_content_sha256": "bf2371e0efc1eb69754dca352ea8f46b09790cf6d0f1bf1c5c1f709f9f115e70",
+    "frozen_lodo_manifest_content_sha256": "c38c6e2f0d8950f2c2e2284bbfc454d1f14a8e216ae0164b505bbac69779426c",
+    "frozen_lodo_selection_record_content_sha256": "0421ffed1fcb517fdda6f40cce14424aaf4bb61839163d1ec8c19bd68bc0ce44"
+  },
+  "frozen_execution_design": {
+    "development_source_family_ids": [
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "primary_landmarks": [50, 100],
+    "feature_proxy_rule_id": "EARLY_CYCLE_DISCHARGE_CAPACITY_RELATIVE_TO_CYCLE1_V0_20260823",
+    "feature_proxy_interpretation": "per_cell_discharge_capacity_relative_to_cycle_1_not_laboratory_soh",
+    "model_order": [
+      "source_observed_median",
+      "ridge_early_features",
+      "elastic_net_early_features",
+      "random_forest_early_features",
+      "hist_gradient_boosting_early_features",
+      "gaussian_process_early_features",
+      "lognormal_aft_early_features"
+    ],
+    "candidate_count_by_model": {
+      "source_observed_median": 1,
+      "ridge_early_features": 6,
+      "elastic_net_early_features": 9,
+      "random_forest_early_features": 18,
+      "hist_gradient_boosting_early_features": 12,
+      "gaussian_process_early_features": 6,
+      "lognormal_aft_early_features": 5
+    },
+    "candidate_grid_content_sha256": "755fe8a735438aa714d17fd47e54c9b43b46fc18fe8d987457e518079998583e",
+    "model_seeds": [2026082311, 2026082312, 2026082313, 2026082314, 2026082315],
+    "inner_split_seeds": [2026082321, 2026082322, 2026082323, 2026082324, 2026082325],
+    "tie_break_seed": 2026082391,
+    "neighbor_k_grid": [5, 10, 20],
+    "ambiguity_dispersion_grid": [
+      "median_absolute_deviation",
+      "interquartile_range"
+    ],
+    "nominal_interval_coverage": 0.9,
+    "h1_risk_without_ambiguity_formula": "beta_times_domain_percentile_plus_gamma_times_uncertainty_percentile_without_renormalization",
+    "fixed_predictor_persisted_after_formal_lodo": true,
+    "source_crossfit_persisted_after_formal_lodo": true,
+    "frozen_prediction_csv_float_precision": "round_trip",
+    "formal_lodo_rerun_allowed": false,
+    "robustness_scenarios": {
+      "baseline_unperturbed": {"noise_sigma_soh": 0.0, "missing_fraction": 0.0},
+      "noise_sigma_soh_0p0025": {"noise_sigma_soh": 0.0025, "missing_fraction": 0.0},
+      "noise_sigma_soh_0p005": {"noise_sigma_soh": 0.005, "missing_fraction": 0.0},
+      "noise_sigma_soh_0p01": {"noise_sigma_soh": 0.01, "missing_fraction": 0.0},
+      "missing_internal_cycles_0p05": {"noise_sigma_soh": 0.0, "missing_fraction": 0.05},
+      "missing_internal_cycles_0p10": {"noise_sigma_soh": 0.0, "missing_fraction": 0.1},
+      "missing_internal_cycles_0p20": {"noise_sigma_soh": 0.0, "missing_fraction": 0.2},
+      "combined_noise_0p005_missing_0p10": {"noise_sigma_soh": 0.005, "missing_fraction": 0.1}
+    },
+    "robustness_seeds": [2026082411, 2026082412, 2026082413, 2026082414, 2026082415],
+    "robustness_perturbs_target_prefix_only": true,
+    "robustness_model_refit_or_reselection_allowed": false,
+    "robustness_invalid_cell_replacement_allowed": false,
+    "robustness_role": "descriptive_only_cannot_rescue_failed_h1_or_h2"
+  },
+  "result_exposure_state_at_lock": {
+    "real_development_packages_exist": true,
+    "individual_development_labels_released": true,
+    "prepared_development_inputs_exist": true,
+    "real_model_fit_performed": true,
+    "formal_lodo_performed": true,
+    "formal_lodo_selection_results_exposed": true,
+    "failed_h1_h2_attempt_recorded": true,
+    "formal_h1_result_produced": false,
+    "formal_h2_result_produced": false,
+    "real_robustness_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "authorization_boundary": {
+    "user_authorized_weeks_1_through_20": true,
+    "exact_train_authorization_bound": true,
+    "development_model_training_authorized": true,
+    "formal_development_lodo_authorized": true,
+    "formal_development_h1_h2_authorized": true,
+    "formal_development_robustness_authorized": true,
+    "team_member_review_required": false,
+    "process_sealed_input_open_authorized_by_this_artifact": false,
+    "process_sealed_truth_open_authorized_by_this_artifact": false,
+    "process_sealed_scoring_authorized_by_this_artifact": false,
+    "process_sealed_sequence": "development_result_freeze_then_final_model_lock_then_input_open_then_prediction_commitment_then_one_time_truth_scoring"
+  },
+  "validation_evidence": {
+    "targeted_test_files": [
+      "tests/test_early_cycle_authorized_run.py",
+      "tests/test_early_cycle_robustness_authorized.py"
+    ],
+    "targeted_tests_passed": 8,
+    "targeted_tests_failed": 0,
+    "pytest_basetemp": ".tmp_pytest_execution_v2_prefreeze_20260823_1118",
+    "frozen_source_crossfit_receipts_checked": 20,
+    "frozen_source_crossfit_receipts_failed": 0,
+    "ruff_checked_files": 6,
+    "ruff_status": "passed",
+    "real_model_fit_during_validation": false,
+    "lodo_rerun_during_validation": false
+  },
+  "lock_content_sha256": "38ba11db2e5df213b67b36efd50562154c710bb54291ac0469d2a6b63e44c108"
+}

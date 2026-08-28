@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T20:52:12.685719+08:00",
+  "finalized_at_utc": "2026-08-27T12:52:12.685719Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "1aa4ec21902b47fb88556937af47eb6d",
+  "reservation_sha256": "aed80ada71613bdf4a84da64dfb8c7f2de6830a320913c74e01bfb58d624d533",
+  "run_basename": "a64_tongji_custody_pairwise_score_a1",
+  "run_id": "A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

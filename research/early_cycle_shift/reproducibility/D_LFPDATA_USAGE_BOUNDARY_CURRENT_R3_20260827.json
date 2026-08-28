@@ -1,0 +1,70 @@
+{
+  "schema_version": "lifetwin.d_lfpdata.usage_boundary.v3",
+  "boundary_id": "D_LFPDATA_USAGE_BOUNDARY_CURRENT_R3_20260827",
+  "status": "current_usage_index_with_lineage_erratum",
+  "generated_date": "2026-08-27",
+  "supersedes": "D_LFPDATA_USAGE_BOUNDARY_CURRENT_R2_20260827",
+  "source_root": "D:/LFPData",
+  "historical_v1_training": [
+    {
+      "object": "FastCharge",
+      "bytes": 27946112408,
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "package_manifest": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_matr_severson_fastcharge_2019_v0/package_manifest.json",
+      "historical_p100_analysis_rows": 134,
+      "historical_observed_events": 83,
+      "historical_right_censored": 51,
+      "entered_historical_v1_training_and_lodo": true,
+      "entered_current_v2_training": false
+    },
+    {
+      "object": "ISU_ILCC_Figshare_v2_raw",
+      "bytes": 11137495369,
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "package_manifest": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_isu_ilcc_2024_v0/package_manifest.json",
+      "historical_p100_analysis_rows": 243,
+      "historical_observed_events": 203,
+      "historical_right_censored": 40,
+      "entered_historical_v1_training_and_lodo": true,
+      "entered_current_v2_training": false
+    }
+  ],
+  "lineage_erratum": "research/early_cycle_shift/reproducibility/D_LFPDATA_LINEAGE_ERRATUM_R1_20260827.json",
+  "roadmap": "research/early_cycle_shift/reproducibility/D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V1_20260827.json",
+  "corrected_root_matlab_role": {
+    "source_family_id": "MATR_A123_FASTCHARGE",
+    "role": "historical_family_representation_not_new_candidate",
+    "file_count": 5,
+    "payload_values_read": false,
+    "source_family_increment": 0,
+    "scientific_increment": 0
+  },
+  "current_scientific_state": {
+    "pointer": "A44R2",
+    "current_analysis_eligible_comparable_families": 0,
+    "current_model_ready_families": 0,
+    "interval_holdout_families": 0,
+    "training_authorized": false,
+    "lodo_authorized": false,
+    "holdout_scoring_authorized": false,
+    "jcr_q1_reached": false
+  },
+  "role_rules": {
+    "custody_bytes_are_not_new_families": true,
+    "wrappers_are_provenance_only": true,
+    "tongji_is_never_training": true,
+    "root_matlab_files_deduplicate_to_matr": true,
+    "one_shot_40gb_training": false
+  },
+  "future_numeric_access_contract": [
+    "new append-only source-specific protocol",
+    "protocol/runner/test/input/environment hashes",
+    "pre-read RUN_STARTED reservation",
+    "identity and physical-cell crosswalk",
+    "license and measurement-construct audit",
+    "coordinate/reference/interval-censoring rule",
+    "prefix-suffix firewall and no result-driven role change",
+    "COMPLETE or FAILED plus payload manifest"
+  ],
+  "scientific_increment": 0
+}

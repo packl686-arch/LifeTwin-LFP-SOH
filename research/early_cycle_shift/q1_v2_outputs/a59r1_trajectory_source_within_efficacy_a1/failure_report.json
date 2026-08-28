@@ -1,0 +1,9 @@
+{
+  "computation_status": "failed_closed",
+  "current_state_unchanged": true,
+  "exception_message": "prefix must contain exactly positions 1 through 100",
+  "exception_type": "A59ContractError",
+  "run_id": "A59R1_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+  "schema_version": 1,
+  "scientific_evidence_increment": 0
+}

@@ -1,0 +1,78 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A25_STANFORD_PROTOCOL_ENTRY_ROLE_CORRECTION_20260824",
+  "freeze_time": "2026-08-24T11:02:06+08:00",
+  "timing_class": "during_A23_execution_after_member160_progress_pre_A23_final_aggregate_pre_A24_execution_pre_A25_implementation",
+  "classification": "forward_pre_A23_result_role_correction_using_preexisting_HUST_schema_and_A22_anonymous_hashes_not_result_driven_allowlist_expansion",
+  "parent_effective_protocol_chain_sha256": "526a7304b959cae1f38b2073440dfee56000a72c7a027a855766cbe17d976db6",
+  "known_at_freeze": {
+    "A22_execution_completed": true,
+    "A22_six_unknown_key_hashes_seen_in_all_181_members": true,
+    "A23_execution_started": true,
+    "A23_last_seen_completed_member_ordinal": 160,
+    "A23_final_aggregate_seen": false,
+    "A24_effective_and_implementation_locked": true,
+    "A24_execution_started": false,
+    "A23_and_A24_hierarchy_omits_charge_and_discharge_protocol_entry_roles": true,
+    "preexisting_HUST_schema_path": "research/early_cycle_shift/HUST_RESTRICTED_SCHEMA_PROBE_V0.json",
+    "preexisting_HUST_schema_sha256": "ee82b784c6500209d183514065b3d6ff2fac231fde198bd792ffc3f6f90216f7",
+    "preexisting_HUST_schema_last_write_time": "2026-08-22T23:09:52+08:00",
+    "preexisting_HUST_schema_predates_A23_and_A24": true,
+    "Stanford_numeric_semantics_endpoint_or_support_seen": false
+  },
+  "anonymous_hash_to_preexisting_protocol_field_receipt": {
+    "33e66b6aa8c388f383447fe896578a336b6b80a5c183dc6e3a703657af9f374c": "end_voltage_in_V",
+    "357c8cc8c3e62e70d16d3380058739155a76d1ee7eba0d77e7716f3106b8dc37": "power_in_W",
+    "5b87e1c87dd4371440179a4c49959db1c0d97ef63402a0e81426ed2cc01cf5f6": "end_soc",
+    "62b04e1fa2cc6cd7eaae101d4b5cc31e243f8236156fee2ac4e7abcd27b8b1e0": "start_voltage_in_V",
+    "8e71080a033c407b96b31e56651ccba1e38cf7b39fc3930c4b9ac474a0c3091f": "start_soc",
+    "fb16a3bb91d67d27b7c95f208b171beec2b4e6776226832c37a41859c0e95a2c": "rate_in_C"
+  },
+  "protocol_entry_hierarchy_contract": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_PROTOCOL_ROLE_AND_CALLSITE_AUDIT_V2_1_A25_A1",
+    "inherits_A23_root_and_cycle_record_contract": true,
+    "inherits_A24_per_callsite_provenance_contract": true,
+    "protocol_root_keys": [
+      "charge_protocol",
+      "discharge_protocol"
+    ],
+    "protocol_root_keys_remain_optional_but_if_present_must_satisfy_full_role_contract": true,
+    "protocol_container_must_be_direct_root_value": true,
+    "protocol_container_type": "list",
+    "protocol_container_must_be_nonempty": true,
+    "every_direct_protocol_element_must_be_mapping": true,
+    "protocol_entry_required_mapping_keys": [
+      "current_in_A",
+      "end_soc",
+      "end_voltage_in_V",
+      "power_in_W",
+      "rate_in_C",
+      "start_soc",
+      "start_voltage_in_V",
+      "voltage_in_V"
+    ],
+    "protocol_entry_optional_allowed_mapping_keys": [],
+    "current_and_voltage_in_protocol_entry_do_not_satisfy_cycle_record": true,
+    "six_condition_fields_are_legal_only_in_protocol_entry": true,
+    "protocol_field_at_root_cycle_record_or_auxiliary_action": "fail_as_misplaced_role",
+    "unknown_key_not_matching_preexisting_exact_vocabulary_action": "fail_closed",
+    "forbidden_outcome_or_split_key_at_any_depth_action": "fail_closed",
+    "A24_run_id_action": "retired_without_execution_due_to_known_preexecution_hierarchy_role_omission",
+    "unlisted_reads_or_outputs_are_forbidden": true
+  },
+  "post_audit_rule": {
+    "A23_files_and_result_remain_immutable": true,
+    "A23_hierarchy_is_superseded_for_protocol_role_completeness": true,
+    "A23_reconstruction_result_is_inventory_only": true,
+    "A24_files_and_engineering_receipt_remain_immutable": true,
+    "A24_run_must_not_execute": true,
+    "A25_schema_or_callsite_pass_does_not_imply_safe_deserialization_numeric_semantics_endpoint_support_or_measurement_comparability": true,
+    "deserialization_or_numeric_access_requires_new_protocol": true,
+    "processed_selected_181_cell_cohort_wording_persists": true,
+    "third_party_split_firewall_persists": true,
+    "Stanford_development_family_count_increment": 0
+  },
+  "numeric_semantic_access_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

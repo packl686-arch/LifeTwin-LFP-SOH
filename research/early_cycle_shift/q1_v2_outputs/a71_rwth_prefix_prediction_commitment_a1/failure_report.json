@@ -1,0 +1,10 @@
+{
+  "computation_status": "failed_closed",
+  "endpoint_or_truth_accessed": false,
+  "exception_message": "RWTH session identity is not parseable",
+  "exception_type": "A71ContractError",
+  "qualification_counts_computed": false,
+  "run_id": "A71_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828",
+  "schema_version": 1,
+  "scientific_evidence_increment": 0
+}

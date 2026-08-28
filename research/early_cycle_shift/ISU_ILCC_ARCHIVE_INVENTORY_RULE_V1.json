@@ -1,0 +1,55 @@
+{
+  "schema_version": "lifetwin.isu_ilcc_archive_inventory_rule.v0.1",
+  "generated_at_utc": "2026-08-22T19:23:10.483Z",
+  "rule_id": "ISU_ILCC_ARCHIVE_IDENTITY_AND_SUPPLEMENT_V1_20260823",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+  "revision_trigger": {
+    "prior_inventory_file": "ISU_ILCC_RAW_ARCHIVE_INVENTORY_V0.json",
+    "prior_inventory_file_sha256": "0836bbb5d1d45486dadc761630ad4d75d7388dbf8430b456478f025a3771ade7",
+    "prior_inventory_content_sha256": "5f994d00ec4f434dc62054118a33315b5c4118862ced1e66af6353e293526361",
+    "prior_gate_status": "failed_closed",
+    "aggregate_structure_observed": "RPT contains 251 JSON files plus one non-JSON .m file; Cycling contains 251 JSON files",
+    "individual_member_names_exported": false,
+    "member_payload_opened": false,
+    "individual_capacity_or_l80_accessed": false
+  },
+  "identity_rules": {
+    "identity_member_extension": ".json",
+    "physical_cell_id_definition": "case-insensitive basename without .json extension",
+    "expected_identity_count_per_archive": 251,
+    "exact_official_valid_cells_commitment_required": true,
+    "exact_rpt_cycling_identity_set_match_required": true,
+    "duplicate_normalized_identity_forbidden": true,
+    "duplicate_normalized_member_path_forbidden": true
+  },
+  "supplemental_member_rules": {
+    "supplemental_members_contribute_physical_identities": false,
+    "allowed_extensions": [
+      ".m"
+    ],
+    "maximum_total_count_across_archives": 1,
+    "maximum_uncompressed_bytes_per_supplemental_member": 1048576,
+    "maximum_total_uncompressed_supplemental_bytes": 1048576,
+    "payload_open_allowed": false,
+    "extraction_allowed": false,
+    "execution_allowed": false,
+    "individual_names_exported": false,
+    "other_extensions_allowed": false
+  },
+  "archive_security_rules": {
+    "unsafe_paths_forbidden": true,
+    "encrypted_members_forbidden": true,
+    "symbolic_links_forbidden": true,
+    "zip_member_payload_open_before_identity_gate": false,
+    "directory_entries_may_be_ignored_for_identity_counts": true
+  },
+  "revision_discipline": {
+    "v0_failure_artifact_preserved": true,
+    "revision_is_central_directory_structure_only": true,
+    "revision_used_capacity_or_l80_values": false,
+    "thresholds_or_sample_gates_changed": false,
+    "qualification_rule_v0_changed": false,
+    "training_authorized": false
+  }
+}

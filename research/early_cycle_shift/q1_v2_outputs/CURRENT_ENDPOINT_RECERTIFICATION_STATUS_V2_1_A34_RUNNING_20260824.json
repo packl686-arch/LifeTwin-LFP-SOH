@@ -1,0 +1,26 @@
+{
+  "schema_version": "lifetwin.current_endpoint_recertification_status.v2.1.a34.running",
+  "status_time": "2026-08-24T20:59:00+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824",
+  "effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+  "Stanford": {
+    "A30_status": "completed_diagnostic_scientific_support_failed",
+    "A30_prefix_model_eligible": false,
+    "A33_status": "interrupted_scientific_gate_not_evaluated",
+    "A33_source_increment": 0,
+    "A34_status": "running_no_final_aggregate",
+    "A34_last_public_progress_ordinal_at_status_write": 0,
+    "A34_support_increment_before_atomic_close": 0,
+    "A34_comparable_increment_under_protocol": 0
+  },
+  "source_status": {
+    "Michigan": "pending_hashed_all_variant_left_truncation_recertification",
+    "MATR": "pending_hashed_all_variant_left_truncation_recertification",
+    "ISU-ILCC": "pending_hashed_all_variant_left_truncation_recertification",
+    "Stanford": "A34_running_intermediate_not_scientific_result"
+  },
+  "corrected_endpoint_model_ready_family_count": 0,
+  "interval_internal_holdout_family_count": 0,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

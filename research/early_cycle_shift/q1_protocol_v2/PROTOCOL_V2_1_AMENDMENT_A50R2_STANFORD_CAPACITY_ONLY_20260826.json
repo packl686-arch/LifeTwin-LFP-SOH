@@ -1,0 +1,66 @@
+{
+  "protocol_id": "LIFETWIN_Q1_V2_1_A50R2_STANFORD_CAPACITY_ONLY_20260826",
+  "status": "post_result_development_only_forward_correction",
+  "supersedes": "LIFETWIN_Q1_V2_1_A50R1_STANFORD_FAST_RESTRICTED_NUMERIC_20260826",
+  "current_pointer_effect": "non_current_a44r2_remains_current",
+  "execution_authorized": true,
+  "evidence_role": "processed_selected_181_cell_development_sensitivity",
+  "authorization_boundary": {
+    "development_only": true,
+    "training_or_model_selection": false,
+    "holdout_prediction_or_scoring": false,
+    "Tongji_individual_truth_or_score_access": false,
+    "third_party_split_labels_used": false,
+    "support_gate_does_not_equal_measurement_comparability": true,
+    "scientific_increment_if_support_pass": 0
+  },
+  "archive_identity": {
+    "path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+    "size_bytes": 6534047028,
+    "sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "expected_pickle_members": 181
+  },
+  "static_safety_prerequisite": {
+    "A26_manifest_sha256": "40429eb7cb4097b5ab1a0018dcaabc02b04db9463b55007e2f4222c7d62d69c4",
+    "A26_audit_sha256": "f55de41202cf0c14330ec89febd40075b42989673e718009f78441cdf78ac066",
+    "A26_complete_marker_sha256": "9f56a595745f715f390b8322b327a2b8466eb4d970d652b772cb1be45b13c3a4",
+    "all_members_had_no_reconstruction_opcodes": true,
+    "restricted_reader_find_class_always_fails": true
+  },
+  "capacity_observation_contract": {
+    "valid_observation_rule": "finite_positive_maximum_discharge_capacity_at_most_2x_nominal",
+    "only_discharge_capacity_can_exclude_an_observation": true,
+    "current_voltage_charge_time_and_temperature_are_qc_metadata_only": true,
+    "noncapacity_qc_failures_do_not_delete_capacity_observation": true,
+    "invalid_capacity_records_are_retained_in_ledger": true,
+    "coordinate_class": "BatteryLife_v11_processed_valid_discharge_observation_index",
+    "coordinate_is_physical_cycle_number": false,
+    "landmark": 100,
+    "reference_rule": "median_of_first_10_valid_discharge_observations_at_or_before_landmark",
+    "reference_post_landmark_observations_forbidden": true,
+    "endpoint_rule": "observation_defined_capacity_threshold_crossing_interval"
+  },
+  "prefix_suffix_firewall": {
+    "prefix_uses_only_first_100_valid_discharge_observations": true,
+    "post_landmark_noncapacity_changes_cannot_change_prefix": true,
+    "prefix_and_endpoint_rows_are_physically_separate": true,
+    "suffix_attack_tests_required": true
+  },
+  "implementation_binding": {
+    "runner": "scripts/audit_stanford_numeric_interval_a50r2.py",
+    "data_module": "src/lifetwin/data/stanford_numeric_interval_a50r2.py",
+    "test_module": "tests/test_stanford_numeric_interval_a50r2.py",
+    "environment": "uv.lock",
+    "runner_sha256": "f0100e071c5adef85aecf9a99d7cb545069c23b2df58e85c49e053dcf1ac3ed0",
+    "data_module_sha256": "2ee96636c23aee5cda33a44dd2be2357f036521a5edb196ba364bd51cd85d3c2",
+    "test_module_sha256": "e5bac8cc8c72d8d851570c20ee555ccbcf8c2179a2f6f3560d9af5e89ad84e91",
+    "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+  },
+  "result_boundary": {
+    "no_lodo_or_external_validation": true,
+    "no_cross_source_nll_ranking": true,
+    "no_claim_of_physical_l80_or_lfp_generalization": true,
+    "measurement_comparability": "blocked_observation_sequence_not_physical_cycle_and_schedule_unestablished",
+    "source_or_model_ready_increment": 0
+  }
+}

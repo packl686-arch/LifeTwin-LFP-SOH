@@ -1,0 +1,22 @@
+{
+  "amendment_a12_bundle_sha256": "d8f31e47a8582060e5f8760865f2b04bffa42bd73d79e3bc1f24ea9beeac84f1",
+  "assertions": {
+    "Farasis_development_role_frozen": true,
+    "byte_custody_only": true,
+    "completed_archive_absent_before_effective_receipt": true,
+    "holdout_scoring_authorized": false,
+    "numeric_access_authorized": false,
+    "partial_archive_absent_before_effective_receipt": true,
+    "pre_acquisition_timing_disclosed": true,
+    "small_RPT_incompatibility_preserved": true,
+    "training_authorized": false
+  },
+  "decision": "Farasis_first_party_raw_archive_may_be_acquired_into_byte_custody_only",
+  "effective_protocol_chain_sha256": "f0593eca7fef906b7f50ec8aa921ea07b5fe2d1e49b71977172d1a5b9549e220",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A12_FARASIS_RAW_CUSTODY_20260824.json": "bec7db82af239ecf8a92b31bdbb6a0df1f4efc28a1fbb07d77bdd4665481c4c4",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A12_FARASIS_RAW_CUSTODY_20260824.md": "71de8edeb3e6c6ca07c0e778948b1ef23772a8110f52bf3129e44b7c5cdf2b20"
+  },
+  "parent_effective_protocol_chain_sha256": "af8cbe0de26200651fd2a448ae586572fe7f739acae76be172594e5f37b91c20",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A12_20260824"
+}

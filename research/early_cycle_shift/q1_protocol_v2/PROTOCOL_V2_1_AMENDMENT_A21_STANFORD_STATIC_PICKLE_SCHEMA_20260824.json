@@ -1,0 +1,65 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A21_STANFORD_STATIC_PICKLE_SCHEMA_20260824",
+  "freeze_time": "2026-08-24T09:04:00+08:00",
+  "timing_class": "post_A20_unresolved_186_to_181_lineage_pre_first_Stanford_181_member_payload_or_opcode_access_pre_numeric_semantic_access",
+  "classification": "forward_development_only_static_Pickle_safety_and_schema_audit_not_endpoint_support_model_or_confirmation",
+  "parent_effective_protocol_chain_sha256": "6b72f2898a4b185228b7eb7677c42e34d99fe9472e38f0db01e75bfad59c8323",
+  "known_at_freeze": {
+    "A20_run_id": "STANFORD_EXTERNAL_HTML_LINEAGE_V2_1_A20_A1",
+    "A20_result_sha256": "cefdd00f9f5f7f3443df0686803c5b7cbd7641863436b91c0694738a9e9762a3",
+    "first_party_publication_PII": "S2542435124003532",
+    "first_party_186_to_processed_181_boundary": "unresolved",
+    "cohort_wording": "processed_selected_181_cell_cohort",
+    "A14_archive_size_bytes": 6534047028,
+    "A14_archive_sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "A16_unique_Pickle_member_count": 181,
+    "A17_BatteryLife_list_role": "third_party_processed_wrapper_provenance_only",
+    "Stanford_181_payload_or_opcode_seen": false,
+    "Stanford_schema_numeric_endpoint_or_support_seen": false
+  },
+  "static_audit_contract": {
+    "run_id": "STANFORD_STATIC_PICKLE_SCHEMA_V2_1_A21_A1",
+    "allowed_reads": [
+      "revalidate exact A14 archive size and SHA256",
+      "decode all 181 central-directory member paths inside restricted process for deterministic ordering without export",
+      "decompress each Pickle payload as a stream and parse pickletools opcodes without executing reconstruction",
+      "inspect opcode names string schema keys protocol and statically resolvable reconstruction-global names",
+      "consume each stream to EOF to trigger ZIP CRC verification"
+    ],
+    "allowed_aggregate_outputs": [
+      "member count completed count protocol counts and aggregate opcode-name counts",
+      "documented schema-key union intersection and anonymous key-set-signature counts",
+      "aggregate reconstruction-global names and member count with any global reference",
+      "aggregate counts of REDUCE BUILD persistent extension object new-object and out-of-band buffer opcodes",
+      "malformed trailing-byte CRC or static-safety failure counts without member identities",
+      "whether all 181 streams share one documented key set and pass the frozen static safety gate"
+    ],
+    "forbidden_reads_or_outputs": [
+      "execute pickle.load pickle.loads or any reconstruction callable",
+      "interpret or output numeric opcode arguments arrays cycle coordinates capacities currents temperatures lifetimes endpoints or support counts",
+      "output individual member paths identity tokens sizes CRCs schema variants or failure rows",
+      "derive follow-up length L80 censoring at-risk events reference capacity or measurement comparability",
+      "use BatteryLife train validation or test labels in ordering grouping selection or reporting",
+      "split Stanford into more than one source family",
+      "increment source count authorize training or score any holdout"
+    ],
+    "expected_Pickle_member_count": 181,
+    "required_protocol": 4,
+    "reconstruction_globals_allowed": false,
+    "persistent_extension_object_newobject_or_out_of_band_opcodes_allowed": false,
+    "unknown_documented_key_set_policy": "fail_closed_before_deserialization",
+    "unlisted_reads_or_outputs_are_forbidden": true
+  },
+  "post_audit_rule": {
+    "static_gate_pass_does_not_establish_endpoint_support_or_measurement_comparability": true,
+    "numeric_semantic_access_requires_new_protocol": true,
+    "processed_selected_cohort_wording_persists": true,
+    "third_party_split_firewall_persists": true,
+    "A16_and_A19_failures_are_immutable": true,
+    "Stanford_development_family_count_increment": 0
+  },
+  "numeric_semantic_access_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

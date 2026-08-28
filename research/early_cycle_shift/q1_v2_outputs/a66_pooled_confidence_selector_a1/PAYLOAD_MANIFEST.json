@@ -1,0 +1,31 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-28T09:27:52.119419+08:00",
+  "finalized_at_utc": "2026-08-28T01:27:52.119419Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_confidence_selector.json",
+      "sha256": "9081eee465640a17eb1b0058bfda8711bf761b0a9b83a7a77aa07ceff4bde954",
+      "size_bytes": 7753
+    },
+    {
+      "relative_path": "confidence_selector_report.md",
+      "sha256": "fb3fb4d3ffe6c5c532681e3de1a20ab7bd97b7d5cba110363296816e1b8c8e08",
+      "size_bytes": 1555
+    },
+    {
+      "relative_path": "pair_decisions.jsonl",
+      "sha256": "11605206e76a1a93a0350a7926de571deb90db341df150218d0f843c7a864fb0",
+      "size_bytes": 13061444
+    }
+  ],
+  "payload_file_count": 3,
+  "payload_total_size_bytes": 13070752,
+  "relative_path_encoding": "posix",
+  "reservation_id": "59cb87232fff47cd87ceb321ac630bb8",
+  "run_basename": "a66_pooled_confidence_selector_a1",
+  "run_id": "A66_POOLED_CONFIDENCE_SELECTOR_A1_20260828",
+  "schema_version": 1
+}

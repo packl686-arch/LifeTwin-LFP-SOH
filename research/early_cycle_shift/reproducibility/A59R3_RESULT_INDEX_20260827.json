@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "result_index_id": "A59R3_RESULT_INDEX_20260827",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A59R3_TRAJECTORY_SOURCE_WITHIN_EFFICACY_20260827",
+  "run_id": "A59R3_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+  "run_directory": "research/early_cycle_shift/q1_v2_outputs/a59r3_trajectory_source_within_efficacy_a1",
+  "payload_manifest_sha256": "edbc273093e31d5b5a695fb75f88d7ac77121bbc02d51991ae145119af948bce",
+  "payload_hashes": {
+    "COMPLETE.json": "e91298a7f7549af03c937c0591ce91dee17ce9f8abeabc2712f4688bde032187",
+    "aggregate_trajectory_efficacy.json": "eefb5da0cb8f387b3c4de0916b9abc5e5f45211c3540adde27d14abb5ee7b545",
+    "source_specific_oof_rows.jsonl": "386abfe9c0f2ad339e7e3b4d15f4d455b2e49d88eec93e66ee679d87867b5c11",
+    "feature_records.jsonl": "24991bb120c4e9b194a9c77ae2a840a9cd2e5f4c245c59c223a3e23c9987a74d",
+    "trajectory_efficacy_report.md": "1fd2aa9ad6d2f6e927fd9b43c87fb9620e131133167318187415da6543f4bd46"
+  },
+  "execution_status": "completed_post_result_source_within_family_diagnostic",
+  "scientific_evidence_status": "exploratory_only; no current scientific increment",
+  "current_scientific_pointer": "A44R2",
+  "superseded_attempts": [
+    {
+      "run_id": "A59R1_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+      "status": "FAILED",
+      "reason": "strict complete-prefix contract encountered released prefix records shorter than 100 positions"
+    },
+    {
+      "run_id": "A59R2_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+      "status": "FAILED",
+      "reason": "feature_records output interface was missing after model computation"
+    }
+  ],
+  "source_results": [
+    {
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_total": 135,
+      "complete_prefix": 134,
+      "incomplete_prefix_excluded": 1,
+      "fit_rows": 134,
+      "interval_events": 83,
+      "right_censored": 51,
+      "trajectory_oof_nll": 4.251335600930307,
+      "early10_oof_nll": 4.370918159591693,
+      "intercept_oof_nll": 4.892252671359248,
+      "trajectory_minus_early10_delta_nll": -0.1195825586613859,
+      "trajectory_minus_intercept_delta_nll": -0.6409170704289409,
+      "trajectory_better_fraction_vs_early10": 0.6567164179104478
+    },
+    {
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_total": 251,
+      "complete_prefix": 247,
+      "incomplete_prefix_excluded": 4,
+      "fit_rows": 189,
+      "interval_events": 174,
+      "right_censored": 15,
+      "trajectory_oof_nll": 2.2464910480054074,
+      "early10_oof_nll": 2.274555979626063,
+      "intercept_oof_nll": 3.068004318542049,
+      "trajectory_minus_early10_delta_nll": -0.028064931620655376,
+      "trajectory_minus_intercept_delta_nll": -0.8215132705366415,
+      "trajectory_better_fraction_vs_early10": 0.6349206349206349
+    },
+    {
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "prefix_total": 40,
+      "complete_prefix": 40,
+      "incomplete_prefix_excluded": 0,
+      "fit_rows": 40,
+      "interval_events": 40,
+      "right_censored": 0,
+      "trajectory_oof_nll": 5.679038213992802,
+      "early10_oof_nll": 5.720774714766466,
+      "intercept_oof_nll": 5.5911890537700035,
+      "trajectory_minus_early10_delta_nll": -0.04173650077366364,
+      "trajectory_minus_intercept_delta_nll": 0.08784916022279887,
+      "trajectory_better_fraction_vs_early10": 0.575
+    }
+  ],
+  "interpretation": {
+    "positive_signal": "complete 1-100 trajectory features improve paired source-within OOF NLL versus early10 features in all three sources",
+    "qualification": "Michigan trajectory is worse than intercept; source-specific signals are not cross-source rankings",
+    "limitations": [
+      "post-result forward diagnostic",
+      "cell-wise source-within folds because campaign/protocol grouping is unavailable",
+      "inspection-process CAR and cross-source measurement comparability remain unproven",
+      "no LODO, holdout, external validation, model-ready increment, or Tongji access"
+    ]
+  },
+  "scientific_increments": {
+    "source_family_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "training_current_pointer_changed": false,
+    "tongji_accessed": false
+  },
+  "machine_evidence": [
+    "research/early_cycle_shift/q1_v2_outputs/a59r3_trajectory_source_within_efficacy_a1/COMPLETE.json",
+    "research/early_cycle_shift/q1_v2_outputs/a59r3_trajectory_source_within_efficacy_a1/PAYLOAD_MANIFEST.json",
+    "research/early_cycle_shift/q1_v2_outputs/a59r3_trajectory_source_within_efficacy_a1/aggregate_trajectory_efficacy.json",
+    "research/early_cycle_shift/q1_v2_outputs/a59r3_trajectory_source_within_efficacy_a1/source_specific_oof_rows.jsonl",
+    "research/early_cycle_shift/q1_v2_outputs/a59r3_trajectory_source_within_efficacy_a1/feature_records.jsonl",
+    "research/early_cycle_shift/q1_v2_outputs/a59r3_trajectory_source_within_efficacy_a1/trajectory_efficacy_report.md"
+  ],
+  "boundary": "This index is the canonical interpretation for A59R3. It does not upgrade A44R2, current comparable/model-ready counts, or any paper efficacy claim."
+}

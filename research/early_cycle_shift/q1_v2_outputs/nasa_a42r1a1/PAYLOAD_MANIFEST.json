@@ -1,0 +1,26 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-26T03:05:52.804553+08:00",
+  "finalized_at_utc": "2026-08-25T19:05:52.804553Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "campaign_cell_crosswalk.json",
+      "sha256": "3256f94e127ffe8e05da5e614f0065a57eae5f87a89af4bc74f96a614ee0eb99",
+      "size_bytes": 3759
+    },
+    {
+      "relative_path": "campaign_cell_crosswalk_report.md",
+      "sha256": "2c8ca22a4c25af1e4db82ba440955f0d64214240528384a9384dd8d28382b99f",
+      "size_bytes": 486
+    }
+  ],
+  "payload_file_count": 2,
+  "payload_total_size_bytes": 4245,
+  "relative_path_encoding": "posix",
+  "reservation_id": "31e1a142979b4921972ba5569a081e3b",
+  "run_basename": "nasa_a42r1a1",
+  "run_id": "NASA_AMES_RANDOM_WALK_COORDINATE_ENDPOINT_A42R1_V2_1_A1",
+  "schema_version": 1
+}

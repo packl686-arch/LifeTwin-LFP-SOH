@@ -1,0 +1,61 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_0_A3_20260823",
+  "issued_time": "2026-08-23T22:45:08+08:00",
+  "timing_class": "readme_only_crosswalk_correction_before_michigan_archive_member_or_numeric_access",
+  "amendment_a2_bundle_sha256": "ce861259d2840c32e364d84595135bf4b31a7320fa09276dde0ef95355ef705f",
+  "readme_snapshot": {
+    "record": "BatteryLife_Processed_v11_Zenodo_19688272",
+    "file": "READMEs.zip",
+    "size_bytes": 17166,
+    "md5": "f1b28ff26d2cbb1e81455518be9b0e23",
+    "sha256": "eb2eef9aa5bea0af47874afb73ba64243488fe364fd8e4d70d464b16c8310840",
+    "numeric_outcomes_contained": false
+  },
+  "known_at_correction": {
+    "battery_archive_underlying_study_counts": "31_stress_and_40_formation",
+    "batterylife_mich_readme_count": 40,
+    "batterylife_mich_exp_readme_count": 12,
+    "mich_or_mich_exp_archive_members_listed": false,
+    "mich_or_mich_exp_members_extracted": false,
+    "mich_or_mich_exp_objects_deserialized": false,
+    "michigan_cycle_or_capacity_values_read": false,
+    "michigan_imported_life_labels_read": false
+  },
+  "corrected_representation_roles": [
+    {
+      "archive": "MICH.zip",
+      "expected_size_bytes": 120262152,
+      "expected_md5": "cc34ea7ed8edc6419cb30757548ca3da",
+      "campaign_id": "MICH_FORMATION_PROTOCOL_40",
+      "expected_processed_cell_count": 40,
+      "qualification_role": "prospective_development_candidate",
+      "counts_toward_gate_now": false
+    },
+    {
+      "archive": "MICH_EXP.zip",
+      "expected_size_bytes": 67614388,
+      "expected_md5": "e267051a90f0fc02f8e6701b9f3ecc58",
+      "campaign_id": "MICH_EXP_BATTERYLIFE_12_UNRESOLVED",
+      "expected_processed_cell_count": 12,
+      "qualification_role": "excluded_pending_authoritative_crosswalk",
+      "counts_toward_gate_now": false
+    }
+  ],
+  "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+  "source_family_count": 1,
+  "imported_life_labels_allowed": false,
+  "effects": {
+    "representation_crosswalk_correction": true,
+    "source_family_count_change": false,
+    "endpoint_change": false,
+    "landmark_change": false,
+    "minimum_event_gate_change": false,
+    "minimum_development_family_gate_change": false,
+    "metric_change": false,
+    "estimand_change": false,
+    "tongji_input_change": false,
+    "tongji_truth_change": false,
+    "tongji_scoring_change": false,
+    "training_authorized_now": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "lifetwin.engineering_receipt_external_trust_anchor.v1",
+  "recorded_at": "2026-08-25T01:28:19.753454+08:00",
+  "classification": "external_engineering_pointer_trust_anchor_only",
+  "authenticated_current_pointer": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_CURRENT_POINTER.json",
+    "sha256": "31a95d7609fcf640d4a27630f9a037090c3ef62e23cd59c3059af4c600c8deed"
+  },
+  "replacement_receipt": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_V2_20260824.json",
+    "sha256": "9aeba4991da264030f0d95868ddeb707b41f90181bce53f36969ed5c06424b2a"
+  },
+  "prior_no_current_pointer_snapshot": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_NO_CURRENT_POINTER_SNAPSHOT_V2_20260824.json",
+    "sha256": "591bd1649d46fa45fa99721bffec5ab977dd8517fcd8a7f3ee190323cd44da09"
+  },
+  "scientific_evidence_increased": false,
+  "mandatory_interpretation": "This caller-held trust anchor authenticates the designated CURRENT pointer bytes and their transitive engineering receipt chain only. It is not scientific evidence."
+}

@@ -1,0 +1,19 @@
+{
+  "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/a44r1a1/comparability_aggregate.json",
+  "aggregate_sha256": "5795982b29f4d3c4fc843894b5b8648fee7c72dc6f3442bbade625fe1eb6d55d",
+  "current_analysis_eligible_comparable_development_families": 0,
+  "current_wrapper_path": "research/early_cycle_shift/reproducibility/A44R1_CURRENT_SOURCE_COMPARABILITY_REPORT_20260826.md",
+  "current_wrapper_sha256": "bae8bcb6b086bcb6317f9c5f76a79f0b6b4a5774e086e3eceab1c3492a70c6e6",
+  "effective_at": "2026-08-26T08:15:36.954656+08:00",
+  "erratum_protocol_id": "LIFETWIN_Q1_V2_1_A44R2_20260826",
+  "historical_analysis_eligible_comparable_development_families": 3,
+  "holdout_family_increment": 0,
+  "model_ready_family_increment": 0,
+  "overlay_id": "LIFETWIN_Q1_V2_1_A44R2_CURRENT_COMPARABLE_SEMANTICS_ERRATUM_COMPLETE_20260826",
+  "parent_overlay_id": "LIFETWIN_Q1_V2_1_A44R1_SOURCE_COMPARABILITY_AUDIT_COMPLETE_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A44R2_CURRENT_COMPARABLE_SEMANTICS_ERRATUM_20260826.json",
+  "protocol_sha256": "f9e6eb58efc2f1ecdfd602fb17bf839be1e6a0dac01657e11b082f05b487b7df",
+  "schema_version": "lifetwin.source_overlay_manifest.v1.a44r2.complete",
+  "scientific_evidence_increased": false
+}

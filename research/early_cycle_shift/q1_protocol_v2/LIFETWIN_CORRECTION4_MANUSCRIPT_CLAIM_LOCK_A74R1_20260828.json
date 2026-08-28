@@ -1,0 +1,73 @@
+{
+  "schema_version": "lifetwin.correction4.manuscript_claim_lock.v1",
+  "lock_id": "LIFETWIN_CORRECTION4_MANUSCRIPT_CLAIM_LOCK_A74R1_20260828",
+  "status": "frozen_before_full_manuscript_writing",
+  "created_at_utc": "2026-08-28T05:48:30Z",
+  "target_article_type": "original_research_article",
+  "journal_routing": {
+    "primary": "Journal of Energy Storage",
+    "primary_packaging": "engineering of battery ageing tests, measurement-process-aware evaluation, and issuance decisions",
+    "backup": "Energy and AI",
+    "backup_condition": "use only if a prospective AI-method contribution beyond the present fixed predictor is later established"
+  },
+  "central_claim": "The frozen single early-life ranking predictor did not transfer consistently across source families; identifiability gating, explicit rejection, and prediction-before-truth commitments determine when a battery-life ranking may be issued.",
+  "claim_scope": {
+    "predictor_specific_not_universal_impossibility_theorem": true,
+    "task": "source-specific observation-coordinate pairwise threshold-crossing order",
+    "absolute_physical_cycle_L80_claim": false,
+    "external_or_blinded_validation_claim": false,
+    "model_superiority_claim": false
+  },
+  "core_empirical_result": {
+    "source_reversal_table": {
+      "FARASIS_COMMERCIAL_NMC": "direct_pos5_better",
+      "MATR_A123_FASTCHARGE": "pooled_predictor_better",
+      "MICHIGAN_BATTERY_LAB_NMC": "no_issuance_at_margin_0p10",
+      "UCONN_ISU_ILCC_AGING": "near_tie_small_point_differences",
+      "RWTH_NMC": "accuracy_tie_small_primary_AUC_gain_but_worse_log_loss_and_Brier"
+    },
+    "RWTH_same_pair_count": 603,
+    "RWTH_primary_accuracy": 0.9535655058043118,
+    "RWTH_direct_pos5_accuracy": 0.9535655058043118,
+    "RWTH_primary_auc": 0.9871619685716175,
+    "RWTH_direct_pos5_auc": 0.9848698565226015,
+    "RWTH_primary_log_loss": 0.21731864054270442,
+    "RWTH_direct_pos5_log_loss": 0.20515035820615773,
+    "RWTH_primary_brier": 0.05875655923557041,
+    "RWTH_direct_pos5_brier": 0.05648712034704534,
+    "machine_conclusion": "no_clear_general_holdout_value_add_over_direct_pos5"
+  },
+  "required_disclosures": [
+    "primary score equals pooled-logistic score; only issuance/rejection changes the deployed procedure",
+    "direct_pos5 is a fair same-pair baseline and must not be discredited",
+    "A66 margin 0.10 was selected after development results were seen",
+    "all A74 margins and source/difficulty strata are retained",
+    "RWTH log loss and Brier score are worse than direct_pos5",
+    "Tongji and RWTH used different frozen model generations and are not a same-model head-to-head",
+    "Tongji is a consumed failed process-sealed internal holdout",
+    "RWTH is a scored process-sealed internal holdout, not external or blinded validation"
+  ],
+  "forbidden_operations_or_claims": [
+    "change the primary metric after A74",
+    "drop Farasis from the core empirical table",
+    "describe direct_pos5 as an unfair or weak comparator",
+    "select only favorable margins or difficulty strata",
+    "claim state-of-the-art or general model superiority",
+    "reopen Tongji or relabel an existing source as a new holdout",
+    "rename observation ordinal as physical cycle 100 or absolute L80"
+  ],
+  "frozen_evidence": {
+    "A74_result": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+      "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308"
+    },
+    "A74_semantic_validation": {
+      "path": "research/early_cycle_shift/reproducibility/A74_ATTRIBUTION_ABLATION_SEMANTIC_VALIDATION_20260828.json",
+      "sha256": "7dcb861b42428da5c007ad223dca10165db2b19128f14e1aaf695032a391a8be"
+    },
+    "A72R2_manuscript_after_A74_sync": {
+      "path": "research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_EFFICACY_MANUSCRIPT_A72R2_20260828.md",
+      "sha256": "8c331fa742ac8992ceadb9f6a9a34cda0d6b76385afffa78adaff0e0dd350e57"
+    }
+  }
+}

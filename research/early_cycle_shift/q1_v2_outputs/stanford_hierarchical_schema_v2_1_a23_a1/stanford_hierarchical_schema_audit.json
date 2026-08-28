@@ -1,0 +1,129 @@
+{
+  "A22_closed_before_A23_start": true,
+  "A22_completion_marker_sha256": "2484154da35860a763e850f8c49c878b8284805e2f26929f67c74d8dbd5863ec",
+  "A22_result_role": "pathless_mapping_key_and_reconstruction_inventory_only_not_hierarchical_schema_pass",
+  "archive_identity": {
+    "sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "size_bytes": 6534047028
+  },
+  "cohort_role": "processed_selected_181_cell_development_cohort",
+  "development_family_count_increment": 0,
+  "endpoint_support_or_measurement_comparability_evaluated": false,
+  "execution_status": "completed",
+  "first_party_186_to_processed_181_boundary": "unresolved",
+  "implementation_lock": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/STANFORD_HIERARCHICAL_SCHEMA_IMPLEMENTATION_LOCK_A23_20260824.json",
+    "sha256": "63042a3823219d334573df3c691f1e3d681149234935d557104e01fda41d090f"
+  },
+  "numeric_semantic_access_or_output": false,
+  "path_aware_hierarchical_schema_and_reconstruction_audit": {
+    "aggregate_opcode_name_counts": {
+      "APPEND": 362,
+      "APPENDS": 2263168,
+      "BINFLOAT": 2261108362,
+      "BINGET": 1508244,
+      "BININT1": 46879,
+      "BININT2": 142466,
+      "EMPTY_DICT": 189164,
+      "EMPTY_LIST": 1132450,
+      "FRAME": 310753,
+      "LONG_BINGET": 1086,
+      "MARK": 2452332,
+      "MEMOIZE": 1328311,
+      "NONE": 191336,
+      "PROTO": 181,
+      "SETITEMS": 189164,
+      "SHORT_BINUNICODE": 6697,
+      "STOP": 181
+    },
+    "anonymous_unknown_global_hash_member_counts": {},
+    "anonymous_unknown_mapping_key_hash_member_counts": {
+      "33e66b6aa8c388f383447fe896578a336b6b80a5c183dc6e3a703657af9f374c": 181,
+      "357c8cc8c3e62e70d16d3380058739155a76d1ee7eba0d77e7716f3106b8dc37": 181,
+      "5b87e1c87dd4371440179a4c49959db1c0d97ef63402a0e81426ed2cc01cf5f6": 181,
+      "62b04e1fa2cc6cd7eaae101d4b5cc31e243f8236156fee2ac4e7abcd27b8b1e0": 181,
+      "8e71080a033c407b96b31e56651ccba1e38cf7b39fc3930c4b9ac474a0c3091f": 181,
+      "fb16a3bb91d67d27b7c95f208b171beec2b4e6776226832c37a41859c0e95a2c": 181
+    },
+    "completed_member_count": 181,
+    "computation_status": "completed",
+    "container_CRC_and_stream_completion_status": "passed",
+    "container_failure_counts": {},
+    "cycle_optional_key_present_in_all_records_member_coverage": {
+      "charge_capacity_in_Ah": 181,
+      "internal_resistance_in_ohm": 181,
+      "temperature_in_C": 181,
+      "voltage_in_V": 181
+    },
+    "cycle_optional_key_present_in_any_record_member_coverage": {
+      "charge_capacity_in_Ah": 181,
+      "internal_resistance_in_ohm": 181,
+      "temperature_in_C": 181,
+      "voltage_in_V": 181
+    },
+    "cycle_required_key_missing_in_any_record_member_counts": {
+      "current_in_A": 0,
+      "cycle_number": 0,
+      "discharge_capacity_in_Ah": 0,
+      "time_in_s": 0
+    },
+    "development_family_count_increment": 0,
+    "endpoint_support_or_measurement_comparability_evaluated": false,
+    "expected_member_count": 181,
+    "hierarchical_mapping_schema_contract_status": "failed_or_blocked",
+    "individual_member_identity_schema_rows_record_counts_or_failure_rows_exported": false,
+    "known_reconstruction_global_member_counts": {},
+    "members_where_cycle_data_is_not_direct_root_list": 0,
+    "members_with_duplicate_string_mapping_key_at_any_depth": 0,
+    "members_with_empty_cycle_data": 0,
+    "members_with_forbidden_outcome_or_split_key_at_any_depth": 0,
+    "members_with_no_cycle_record": 0,
+    "members_with_nonmapping_direct_cycle_data_element": 0,
+    "members_with_nonmapping_root": 0,
+    "members_with_nonstring_mapping_key_at_any_depth": 0,
+    "members_with_unknown_string_mapping_key_at_any_depth": 181,
+    "misplaced_known_task_key_member_counts": {
+      "current_in_A": 181,
+      "voltage_in_V": 181
+    },
+    "numeric_values_interpreted_or_exported": false,
+    "pickle_protocol_counts": {
+      "4": 181
+    },
+    "pickle_reconstruction_or_deserialization_executed": false,
+    "reconstruction_class_member_counts": {
+      "pure_builtin_no_reconstruction": 181
+    },
+    "reconstruction_dependency_status": "pure_builtin_or_known_reconstruction_only",
+    "root_optional_key_member_coverage": {
+      "SOC_interval": 181,
+      "already_spent_cycles": 181,
+      "anode_material": 181,
+      "cathode_material": 181,
+      "charge_protocol": 181,
+      "depth_of_charge": 181,
+      "depth_of_discharge": 181,
+      "description": 181,
+      "discharge_protocol": 181,
+      "electrolyte_material": 181,
+      "form_factor": 181,
+      "max_current_limit_in_A": 181,
+      "max_voltage_limit_in_V": 181,
+      "min_current_limit_in_A": 181,
+      "min_voltage_limit_in_V": 181,
+      "reference": 181
+    },
+    "root_required_key_missing_member_counts": {
+      "cell_id": 0,
+      "cycle_data": 0,
+      "nominal_capacity_in_Ah": 0
+    },
+    "third_party_split_labels_used": false,
+    "training_authorized": false,
+    "unsupported_reference_opcode_member_counts": {}
+  },
+  "pickle_reconstruction_or_deserialization_executed": false,
+  "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AUDIT_V2_1_A23_A1",
+  "third_party_split_firewall_persists": true,
+  "training_authorized": false
+}

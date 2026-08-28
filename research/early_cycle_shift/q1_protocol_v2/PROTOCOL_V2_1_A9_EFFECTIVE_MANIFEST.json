@@ -1,0 +1,18 @@
+{
+  "RWTH_custody_run_id": "RWTH_RAW_ACQUISITION_V2_1_A9_A1",
+  "chain": [
+    {
+      "sha256": "7efd3a15695ab18d817fc5f33e1b7c10965076a82ed6f472bf0f8fa06394498e",
+      "stage": "A8_effective_parent"
+    },
+    {
+      "sha256": "7e7dd08d9bb996a0564792aa7b8d2cf15f616206268b33007f7d2f63e9d5d7ba",
+      "stage": "A9_RWTH_raw_byte_custody"
+    }
+  ],
+  "effective_protocol_chain_sha256": "133f71a053c2c7537c08dd1f358ba38b6aa91bd39c2e85eac2402ed6cfa28a6a",
+  "holdout_scoring_authorized": false,
+  "numeric_access_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A9_20260824",
+  "training_authorized": false
+}

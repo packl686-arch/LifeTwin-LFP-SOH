@@ -1,0 +1,47 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a21.complete",
+  "status_time": "2026-08-24T10:03:24+08:00",
+  "latest_completed_execution": {
+    "run_id": "STANFORD_STATIC_PICKLE_SCHEMA_V2_1_A21_A1",
+    "execution_status": "completed",
+    "completed_member_count": 181,
+    "expected_member_count": 181,
+    "result_sha256": "db829d9336aa7f8aa0aaf3c50807993331cf4af6e2a12d798ba9b3d7c964b4f0",
+    "completion_marker_sha256": "bf9d01e898a7305c936c20e96b459c01bc08ea33e88870e4e7fc6bc07309d22d",
+    "scientific_interpretation": "documented_string_token_and_opcode_inventory_only_not_schema_or_safety_pass",
+    "internal_static_gate_label_has_no_current_evidential_force": true,
+    "pickle_deserialization_or_reconstruction_executed": false,
+    "numeric_semantics_endpoint_support_or_measurement_comparability_evaluated": false,
+    "source_count_increment": 0
+  },
+  "current_effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A23_20260824",
+    "effective_protocol_chain_sha256": "511524c036d4c5b2df30f78bc2c5fd51639e040c5e929afb8ade5eb1f944d05a",
+    "protocol_pointer_sha256": "4b95cfff2478b90180ec8e511f4998a1bf5d8afb89d4f43ba21211c9d14f0bb6",
+    "execution_status": "implementation_locked_waiting_for_A22_atomic_close"
+  },
+  "A22_in_flight": {
+    "run_id": "STANFORD_MAPPING_KEY_AND_RECONSTRUCTION_AUDIT_V2_1_A22_A1",
+    "status": "running_to_natural_close",
+    "scientific_interpretation": "pathless_mapping_key_and_reconstruction_inventory_only_not_hierarchical_schema_pass",
+    "last_seen_member_ordinal": 90
+  },
+  "A23_next_locked": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AUDIT_V2_1_A23_A1",
+    "status": "implementation_locked_not_started",
+    "numeric_semantic_access_authorized": false
+  },
+  "A19_failed_execution": {
+    "run_id": "STANFORD_FIRST_PARTY_DOI_LINEAGE_V2_1_A19_A1",
+    "status": "failed_immutable_before_publication_page_fetch",
+    "failed_artifact_sha256": "c0cdd09ddb2286327236ab2db4f5b29469e3ad4b357933e6f80bbd96654a8267"
+  },
+  "source_gate_counts": {
+    "support_qualified_development": 4,
+    "analysis_eligible_comparable_development": 3,
+    "interval_internal_holdout": 0
+  },
+  "training_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

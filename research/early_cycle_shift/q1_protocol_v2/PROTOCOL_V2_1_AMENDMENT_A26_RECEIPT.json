@@ -1,0 +1,20 @@
+{
+  "amendment_a26_bundle_sha256": "b26f76f0d55431769722962b4d731532610c7e0699646c2bde583fa69b74112d",
+  "assertions": {
+    "A24_module_global_mutation_forbidden": true,
+    "cross_role_alias_fail_closed": true,
+    "edge_role_not_container_membership": true,
+    "frozen_before_A25_final_aggregate": true,
+    "numeric_semantic_access_authorized": false,
+    "source_count_increment": 0,
+    "training_authorized": false
+  },
+  "decision": "let_A25_close_immutably_then_run_edge_path_alias_and_callsite_audit_once_before_numeric_access",
+  "effective_protocol_chain_sha256": "5968f4db8a09a3eb6899cad5c8bb29e523fad6b1981dddcb475178b6f860fd9f",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A26_STANFORD_EDGE_PATH_ALIAS_CORRECTION_20260824.json": "5e48cfb092fdd865287604f3f8dac526c837ba410711a4cbe8e58adb12f74680",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A26_STANFORD_EDGE_PATH_ALIAS_CORRECTION_20260824.md": "b38f1205b5c0b0f36f09c59086a4c14f3bd4be021f62dc3418b51a0409a8baf0"
+  },
+  "parent_effective_protocol_chain_sha256": "b4191323b21fa6ff3520bd4a37835d7b7d52b2c74a3795ddca4c0aac4ff7d541",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A26_20260824"
+}

@@ -1,0 +1,17 @@
+{
+  "decision": "MATR_A6_interval_recertification_may_run_development_only",
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "files": {
+    "research/early_cycle_shift/MATR_CAMPAIGN_ASSIGNMENT_V0.csv": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+    "research/early_cycle_shift/MATR_FASTCHARGE_SNAPSHOT_MANIFEST_V0.json": "0e5f3fef73129df75fbe8405d6220e311f983057f5789340c849d1e75d7b71ef",
+    "research/early_cycle_shift/MATR_QUALIFICATION_RULE_V0.json": "0172307c1825676e3ac679b06d85033352005a3eb54a67aa231a4ba7b56ddda9",
+    "research/early_cycle_shift/q1_protocol_v2/MATR_INTERVAL_RECERTIFICATION_RULE_A6_20260824.json": "ce0cd9d886a9de5e6f3b80216bcef548d2406ae51890369e59fb09d9dcaea2b6",
+    "research/early_cycle_shift/q1_protocol_v2/MATR_INTERVAL_RECERTIFICATION_RULE_A6_20260824.md": "89beb2933c2b8a211ddcceaa5a70addd5e443efcb013ab6c755315bb752be917",
+    "scripts/recertify_matr_interval_a6.py": "d23cd31013858988b60ff68db395dbcbeae2f8bb38cc6b9504725f0f5bee1643",
+    "src/lifetwin/data/interval_endpoint_variants_a5.py": "25ebc09ed31aac60d8f0b854e126c412efe0fd53125111e2309a2b8ed39d0049",
+    "src/lifetwin/data/matr_interval_recertification_a6.py": "beb4c97171691ca840006dd9f7e191b954e4e9919ca867f3e4a7e2fb406211ce",
+    "tests/test_matr_interval_recertification_a6.py": "bc746ff43f6f1ec8aa66c0d14a41a70a7c984d36ca3059e94e45707e34cdf7dd"
+  },
+  "rule_bundle_sha256": "a6a633f000e320c8e32e37a1f86a16f7b97e75047de304ba49fa8abc753bf237",
+  "training_authorized": false
+}

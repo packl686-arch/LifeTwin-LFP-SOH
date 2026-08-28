@@ -1,0 +1,149 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a45r3.execution_and_uq_lock",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A45R3_20260826",
+  "status": "post_result_forward_execution_and_uq_lock_frozen_preexecution",
+  "amendment_timing": "post_result_forward_amendment_after_A45R2; not a complete preregistration",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A45R2_20260826",
+  "supersedes_protocol_id": "LIFETWIN_Q1_V2_1_A45R2_20260826",
+  "current_pointer_effect": "A45R3 is non-current and preexecution; A44R2 remains the current scientific state",
+  "scientific_status_at_freeze": {
+    "historical_analysis_eligible_comparable_development_families": 3,
+    "current_analysis_eligible_comparable_development_families": 0,
+    "corrected_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_authorized": false,
+    "prediction_commitment_authorized": false,
+    "holdout_numeric_access_or_scoring_authorized": false,
+    "scientific_evidence_increment": 0
+  },
+  "feature_matrix_lock": {
+    "feature_set_id": "A45R3_prefix_capacity_schema_v1",
+    "columns_in_order": [
+      "prefix_capacity_norm_pos_01", "prefix_capacity_norm_pos_02", "prefix_capacity_norm_pos_03", "prefix_capacity_norm_pos_04", "prefix_capacity_norm_pos_05", "prefix_capacity_norm_pos_06", "prefix_capacity_norm_pos_07", "prefix_capacity_norm_pos_08", "prefix_capacity_norm_pos_09", "prefix_capacity_norm_pos_10",
+      "prefix_capacity_missing_pos_01", "prefix_capacity_missing_pos_02", "prefix_capacity_missing_pos_03", "prefix_capacity_missing_pos_04", "prefix_capacity_missing_pos_05", "prefix_capacity_missing_pos_06", "prefix_capacity_missing_pos_07", "prefix_capacity_missing_pos_08", "prefix_capacity_missing_pos_09", "prefix_capacity_missing_pos_10",
+      "prefix_capacity_delta_pos_01_to_10", "prefix_capacity_slope_pos_01_to_10", "prefix_capacity_mean_pos_01_to_10", "prefix_capacity_iqr_pos_01_to_10", "prefix_capacity_valid_count_pos_01_to_10", "prefix_coordinate_span_pos_01_to_10",
+      "prefix_delta_missing", "prefix_slope_missing", "prefix_distribution_missing", "prefix_coordinate_span_missing"
+    ],
+    "maximum_dimension": 30,
+    "row_binding": "each row is a mapping of source_family_id + anonymous_cell_key + this exact feature list; independent cell_keys cannot be supplied to the fold API",
+    "digest": "SHA-256 over schema, source_family_id, anonymous_cell_key, and values in the exact column order; duplicate source/cell identity fails closed",
+    "no_suffix_or_label_input": true,
+    "missing_value_contract": {
+      "normalized_capacity": "null is allowed only with its paired binary missing indicator=1; outer-training median is fit only on outer-training rows and reused unchanged in inner/outer-test rows",
+      "delta": "if position 1 or 10 is missing, value=0 and prefix_delta_missing=1; otherwise fixed difference",
+      "slope": "if fewer than five valid positions, value=0 and prefix_slope_missing=1; otherwise fixed OLS slope",
+      "mean_and_iqr": "if no valid position exists, value=0 and prefix_distribution_missing=1; otherwise fixed valid-value mean and linear-interpolation IQR",
+      "valid_count": "integer count of valid positions 1..10; never imputed",
+      "coordinate_span": "if fewer than two valid positions, value=0 and prefix_coordinate_span_missing=1; otherwise last-minus-first valid prefix coordinate",
+      "unknown_branch": "fail closed; no post-result choice of exclusion or imputation"
+    },
+    "forbidden_fields": ["positions >100", "event labels", "L80 labels", "left/right/censor bounds", "follow-up length", "inspection gaps", "BatteryLife train/validation/test split labels"]
+  },
+  "fold_and_selection_lock": {
+    "algorithm_name": "hash_sort_round_robin_v1",
+    "algorithm": "sort unique source_family_id|anonymous_cell_key groups by SHA-256('LIFETWIN_Q1_V2_1_A45R3|purpose|group') bytes, then assign sorted groups in index modulo fold_count order",
+    "input_binding": "records with source_family_id and anonymous_cell_key; one row per source/cell; no independent key vector",
+    "outer_fold_count": 5,
+    "inner_fold_count": 5,
+    "grouping_unit": "source-family plus anonymous physical-cell key",
+    "outer_role": "score only; outer cells are excluded from feature imputation, standardization, feature selection, calibration, uncertainty ranking, and hyperparameter selection",
+    "inner_role": "tune only inside outer-training cells",
+    "tie_break": "minimum inner NLL; if absolute NLL difference <= 1e-12, choose the smallest penalty; if still tied, choose lexicographically smallest parameter digest",
+    "penalty_grid": [0.0, 0.001, 0.01],
+    "seed_summary": "five optimizer seeds are averaged within each cell prediction; seeds are never bootstrap or p-value units",
+    "source_family_lodo": "disabled until current comparable family count >=4 and an outer development family is frozen before any model selection"
+  },
+  "time_and_grid_lock": {
+    "coordinate_basis": "remaining_after_frozen_landmark",
+    "transform": "t = absolute_endpoint_coordinate - frozen_landmark_coordinate",
+    "grid_version": "A45R3_FIXED_GRID_V1_LAST_BIN_UNBOUNDED",
+    "grid_sha256": "fdbf0083ae540a92c92f8f522801b3802588b41446e5a22a150917ee81e372ff",
+    "grids": {
+      "MATR_A123_FASTCHARGE": {"edges": [0, 25, 50, 75, 100, 125, 150, 200, 300, 500, 800, 1200], "last_bin": "[1200,infinity)"},
+      "MICHIGAN_BATTERY_LAB_NMC": {"edges": [0, 25, 50, 75, 100, 125, 150, 200, 300, 500, 800, 1200], "last_bin": "[1200,infinity)"},
+      "UCONN_ISU_ILCC_AGING": {"edges": [0, 100, 200, 300, 500, 800, 1200, 1600, 2400], "last_bin": "[2400,infinity)"}
+    },
+    "overflow_rule": "the last bin is unbounded and uses its fixed last-bin hazard rate; no endpoint maximum can change the grid; nonfinite or pre-origin values fail closed",
+    "translation_invariance": "adding a constant to every absolute endpoint and its landmark leaves remaining coordinates, widths, grid assignment, and score unchanged"
+  },
+  "interval_censoring_baseline_lock": {
+    "interval_ph": {
+      "id": "interval_censored_ph_full_likelihood",
+      "formula": "S_i(t)=exp(-H_0(t)exp(X_i beta)); log event=[log(S_i(L)-S_i(R))]-log(S_i(E)); log right censor=log(S_i(C))-log(S_i(E))",
+      "baseline": "fixed piecewise-exponential cumulative hazard with exact partial-bin integration",
+      "ordinary_cox_breslow": "forbidden as a primary or interval-censoring-aware baseline"
+    },
+    "piecewise_discrete": {
+      "id": "piecewise_discrete_time_interval_likelihood",
+      "event_probability": "(S(L)-S(R))/S(E), equivalently sum of event masses in every covered bin divided by S(E)",
+      "partial_bin": "fractional first and last bins use exact integrated hazard",
+      "right_censor": "S(C)/S(E)",
+      "overlap": "E>L or E>=R rejects; no max(E,L) substitution"
+    },
+    "midpoint_or_left_bound": "sensitivity-only naive baseline, never described as interval-censoring-aware"
+  },
+  "uncertainty_and_selective_prediction_lock": {
+    "uncertainty_score_id": "five_seed_max_horizon_event_probability_sd_v1",
+    "formula": "u_i=max_h sqrt(mean_s(q_i,s,h-mean_s(q_i,s,h))^2)",
+    "seed_count": 5,
+    "tie_break": "ascending u_i, then SHA-256('A45R3|accept|source_family_id|anonymous_cell_key') hexadecimal order",
+    "coverage_grid": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+    "accepted_set": "top ceil(coverage*n) rows after the fixed ascending uncertainty order; coverage=1 accepts every identifiable row",
+    "risk": "outer-test interval NLL among accepted rows",
+    "AURC": "trapezoidal integral of the fixed coverage-grid risk values",
+    "decision_threshold": {"event_probability_threshold": 0.5, "horizon": "each fixed source horizon separately"},
+    "cost_categories": {
+      "correct_accept": "accepted and thresholded event decision equals the horizon-identifiable outcome",
+      "false_accept": "accepted and thresholded event decision is wrong because the predicted event is false",
+      "false_reject": "accepted and thresholded no-event decision is wrong because the event occurred",
+      "abstain": "not accepted; no correctness claim is made"
+    },
+    "cost_matrix": {"correct_accept": 0.0, "false_accept": 5.0, "false_reject": 1.0, "abstain": 0.2},
+    "ambiguous_horizon_rows": "L<h<R are excluded from binary cost categories and reported as horizon-ambiguous; no imputation"
+  },
+  "ipcw_and_inference_lock": {
+    "censoring_estimator": "reverse Kaplan-Meier G(t) fitted separately inside each outer-training split; outer outcomes never fit G",
+    "positivity_threshold": 0.10,
+    "weight": "1/G(t)",
+    "maximum_weight": 10.0,
+    "positivity_action": "if G(t)<0.10, the metric/horizon is NA; no result-driven trimming",
+    "primary_cluster_precedence": ["campaign_id", "protocol_id", "batch_id", "anonymous_cell_key"],
+    "minimum_primary_clusters": 5,
+    "cell_bootstrap": "sensitivity only when a higher-level cluster is identifiable",
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20260826,
+    "confidence_interval": "percentile 95% interval at 0.025 and 0.975",
+    "p_value": "two-sided paired cluster-bootstrap sign probability; seeds are not observations",
+    "car_boundary": "CAR/noninformative inspection is unproven; IPCW and risk-coverage remain schedule-specific descriptive quantities and cannot authorize pooled claims"
+  },
+  "dimension_and_power_lock": {
+    "full_feature_dimension": 30,
+    "minimum_events_per_effective_parameter": 5.0,
+    "rank_gate": "effective design rank must be finite and events/rank >=5; otherwise evaluate fixed fallback before any result is seen",
+    "fixed_fallback_features": ["prefix_capacity_norm_pos_10", "prefix_capacity_delta_pos_01_to_10", "prefix_capacity_slope_pos_01_to_10", "prefix_capacity_mean_pos_01_to_10", "prefix_capacity_valid_count_pos_01_to_10"],
+    "fallback_rule": "if full rank/EPV gate fails but events/5>=5, use the five-column fallback without new tuning; otherwise report NA/not_estimable",
+    "michigan_n40_action": "never infer adequate power from five seeds; full 30-dimensional model is expected to fail the predeclared gate for a 32-cell outer training fold, so use fallback or NA",
+    "learning_curve_sizes": [25, 40, 80, 134],
+    "coefficient_stability": "report cluster-bootstrap coefficient sign/rank stability and failed-fit fraction; no success threshold may be changed after results"
+  },
+  "metric_contract": {
+    "primary": "source-level delayed-entry interval NLL",
+    "brier": "IPCW-weighted squared error only on horizon-identifiable rows; at-risk>=10 and event/alive support thresholds fixed",
+    "calibration": "ten fixed predicted-probability bins, at least five identifiable rows per reported bin, otherwise NA",
+    "discrimination": "IPCW horizon AUC/concordance with at least five event and five alive rows, otherwise NA",
+    "all_undefined_results": "NA with machine-readable reason; never swap metric or horizon"
+  },
+  "required_synthetic_tests": [
+    "hash_sort_round_robin_golden_assignment",
+    "penalty_selection_uses_nll_before_tie_break",
+    "missing_pos1_pos10_and_low_valid_count_branches",
+    "identity_swap_changes_bound_digest",
+    "outer_test_never_enters_imputation_or_tuning",
+    "unbounded_last_grid_bin_is_unique",
+    "uncertainty_tie_and_acceptance_set_are_reproducible",
+    "ipcw_positivity_and_weight_cap_fail_closed",
+    "cluster_precedence_and_epv_fallback_are_fixed",
+    "cost_categories_are_mutually_exhaustive_for_identifiable_horizons"
+  ],
+  "interpretation_boundary": "A45R3 is a post-result forward preexecution lock. It adds no data, source, model, holdout, or Q1 evidence; A45R2 remains immutable and is superseded only for future protocol interpretation. D:/LFPData numeric reuse remains outside this lock until separate source and endpoint gates pass."
+}

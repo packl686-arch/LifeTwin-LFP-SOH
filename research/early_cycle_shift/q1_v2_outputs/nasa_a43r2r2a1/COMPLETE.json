@@ -1,0 +1,9 @@
+{
+  "completion_marker_written_last": true,
+  "parent_rows_sha256": "9e6b3bcf340b914413073be3cc70866b0e8f5247df4f4efef9d5aa7509a320be",
+  "payload_manifest_sha256": "891dd8e3c6e037abf2f9b7c3838c396b2610c8419e3886610e15527223f28dcf",
+  "protocol_sha256": "2868f328bb9c6157b6c22ee5b5c724b3976586f09cf05aa04a0e9cd54c3991db",
+  "run_id": "NASA_AMES_ORDINARY_AGEING_PERSISTENCE_STATUS_CORRECTION_A43R2R2_V2_1_A1",
+  "schema_version": "lifetwin.run_complete.v1.a43r2r2",
+  "scientific_gate_status": "post_result_persistence_status_correction_no_scientific_increment"
+}

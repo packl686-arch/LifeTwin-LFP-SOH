@@ -1,0 +1,27 @@
+{
+  "receipt_id": "A47R8_IMPLEMENTATION_LOCK_RECEIPT_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R8_20260826",
+  "protocol_sha256": "8c3941cfdae661ee8bce1f59c8bc7aefe8f467bef4a48c861444366ffa8b892b",
+  "status": "preexecution_lock_complete",
+  "execution_authorized": true,
+  "supersedes_run": "A47R7_SOURCE_WITHIN_CENSOR_AWARE_DIAGNOSTIC_A1_20260826",
+  "runner_path": "src/lifetwin/experiments/a47r8_source_within_censor_aware_runner.py",
+  "runner_sha256": "8a410b255e19451eefb17963a8efba9d93baf70e4c8430b48328aede093ddd53",
+  "test_path": "tests/test_a47r8_source_within_censor_aware_runner.py",
+  "test_sha256": "30c2b6ea3c651d94bcefcc706a4e19a5e5494e7af86f523d93e5d9601f8492cb",
+  "environment_path": "uv.lock",
+  "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+  "preexecution_tests": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q --basetemp .tmp_pytest_a47r8 tests/test_a47r8_source_within_censor_aware_runner.py tests/test_a47r7_source_within_censor_aware_runner.py",
+    "result": "6 passed",
+    "ruff": "passed",
+    "git_diff_check": "passed"
+  },
+  "current_state_effect": {
+    "current_pointer_changed": false,
+    "current_comparable_increment": 0,
+    "current_model_ready_increment": 0,
+    "holdout_access": false,
+    "tongji_access": false
+  }
+}

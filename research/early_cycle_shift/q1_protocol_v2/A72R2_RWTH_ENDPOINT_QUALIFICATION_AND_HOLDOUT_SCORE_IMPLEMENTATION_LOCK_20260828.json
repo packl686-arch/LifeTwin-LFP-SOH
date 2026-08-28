@@ -1,0 +1,124 @@
+{
+  "archive_identity": {
+    "nested_member_name": "RWTH-2021-04545_818642/Rawdata.zip",
+    "path": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "payload_hash_reverified_only_after_RUN_STARTED": true,
+    "sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+    "size_bytes": 5444154862
+  },
+  "bindings": {
+    "a70_module": {
+      "path": "src/lifetwin/data/rwth_leaf_schema_a70.py",
+      "sha256": "3a7a96c5234702878c1547e2367235fb2535f80452949cbbad2590aab6f567ac",
+      "size_bytes": 11450
+    },
+    "a70_result": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a70_rwth_session_leaf_schema_a1/rwth_session_leaf_schema_inventory.json",
+      "sha256": "c58623475c2a5dcbe9a0a33cdce3d59aefb16b39c1298fa8cbcf8f3a284ada7d",
+      "size_bytes": 3847782
+    },
+    "a71_module": {
+      "path": "src/lifetwin/experiments/a71_rwth_prefix_prediction_commitment.py",
+      "sha256": "fc91794696034e96b10a3f5153aba641c045e4a0f51d88c68325c0d7c465a04f",
+      "size_bytes": 18846
+    },
+    "a71r3_complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/COMPLETE.json",
+      "sha256": "e7977216d2353fbb82319fcaf080df491e2191951776ce8ce5df688f3652b5e8",
+      "size_bytes": 4254
+    },
+    "a71r3_manifest": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/PAYLOAD_MANIFEST.json",
+      "sha256": "c13d8232cc47cb502ba60e17ec65161f9ab1a0a40f9841618b3ac5a560919878",
+      "size_bytes": 1502
+    },
+    "a71r3_module": {
+      "path": "src/lifetwin/experiments/a71r3_rwth_prefix_prediction_commitment.py",
+      "sha256": "a1feffd1d320421029f6ae47f60ecbc9c60550e7c863e6d9eb83a32de17228c6",
+      "size_bytes": 9589
+    },
+    "a71r3_pairs": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/rwth_pairwise_prediction_commitment.jsonl",
+      "sha256": "a36310f0ec80e51bd0a5ceaf2e1408d63d92ed4719c67d33965d4816f1cdbce8",
+      "size_bytes": 493138
+    },
+    "a71r3_prefix": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/prefix_access_receipt.jsonl",
+      "sha256": "1a453783ee1e8266a47348fa0d8c126db17f00452c8c6d69bb5b272d127987bf",
+      "size_bytes": 155429
+    },
+    "a71r3_result": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/rwth_prediction_commitment.json",
+      "sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba",
+      "size_bytes": 2349
+    },
+    "a72_module": {
+      "path": "src/lifetwin/experiments/a72_rwth_endpoint_qualification_score.py",
+      "sha256": "5e931ec028e9492f497ec1cadcaf02ba035ce8cf5ad848a39d75139c7625eca1",
+      "size_bytes": 17882
+    },
+    "a72_parent_failed": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a72_rwth_endpoint_qualification_and_holdout_score_a1/FAILED.json",
+      "sha256": "40688588e4cf59659aa17ff4523f44c8de0e65dd745d8f1be9b040cf71b990ea",
+      "size_bytes": 3857
+    },
+    "a72r1_parent_failed": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a72r1_rwth_endpoint_qualification_and_holdout_score_a1/FAILED.json",
+      "sha256": "155967031b091997f494b0ebb872d82308d9fd00b2897bc32703adc9a00b5687",
+      "size_bytes": 4049
+    },
+    "base_runner": {
+      "path": "scripts/run_a72_rwth_endpoint_qualification_score.py",
+      "sha256": "c49370ff363b04fa49030a212df500329bc22391aa986429bf32a032e4b4ba09",
+      "size_bytes": 12481
+    },
+    "environment": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    "freezer": {
+      "path": "scripts/freeze_a72r2_rwth_endpoint_qualification_score.py",
+      "sha256": "f726f98f19390b57d43484d0ce2ad6ce80b5752a662f5b0decb4bd8ac2d75c1f",
+      "size_bytes": 6606
+    },
+    "run_reservation": {
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+      "size_bytes": 26111
+    },
+    "runner": {
+      "path": "scripts/run_a72r2_rwth_endpoint_qualification_score.py",
+      "sha256": "3a115637a75cb5d4e6db5a001b6ddd437b33bfdd9593aecd1f2f6676d8345ea3",
+      "size_bytes": 830
+    },
+    "tests_a72": {
+      "path": "tests/test_a72_rwth_endpoint_qualification_score.py",
+      "sha256": "e42eb0fc379446bcf0b776b35812ea39ef7fde8f48a62094a3f16c43f92aba23",
+      "size_bytes": 1999
+    }
+  },
+  "execution_boundary": {
+    "A71R3_prediction_sealed_before_later_session_access": true,
+    "current_pointer_before_score": "A44R2",
+    "development_training": false,
+    "endpoint_truth_accessed_during_freeze": false,
+    "model_reselection": false,
+    "tongji_accessed": false
+  },
+  "implementation_bundle_sha256": "ec86e29633bae386347184a415c4ff8b7943507946dd70458fb2b2166e8fcdd7",
+  "lock_type": "A72R2_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_IMPLEMENTATION_LOCK",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A72R2_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_20260828",
+  "protocol_sha256": "665fda127c6e9bd8b71146e14d2d6d414bdbfb132b445eddf559cb7c59898305",
+  "runtime": {
+    "joblib": "1.5.3",
+    "numpy": "2.5.2",
+    "python": "3.12.13",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "scikit_learn": "1.9.0",
+    "zipfile_module": "stdlib"
+  },
+  "schema_version": 1,
+  "written_at_local": "2026-08-28T10:53:08.607564+08:00"
+}

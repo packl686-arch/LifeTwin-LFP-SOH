@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-28T09:19:19.954838+08:00",
+  "finalized_at_utc": "2026-08-28T01:19:19.954838Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "3738241118e4429a8de611168b586ea2",
+  "reservation_sha256": "6ede3bcebe73f98c7b7b2276f275e5aa873d4ffc06ea64b3537248bf45c680d3",
+  "run_basename": "a65_four_source_pairwise_ood_lodo_a1",
+  "run_id": "A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_A1_20260828",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

@@ -1,0 +1,324 @@
+{
+  "ISU_A6_interpretation": {
+    "computation_status": "completed",
+    "development_family_count_increment": 0,
+    "diagnostic_confirmed_at_risk": 242,
+    "diagnostic_confirmed_events": 202,
+    "primary_crossing_landmark_ambiguous_count": 1,
+    "scientific_countability": "withheld_pending_forward_risk_set_correction",
+    "script_support_status": "passed_support_gate",
+    "training_authorized": false
+  },
+  "ISU_A7_interpretation": {
+    "computation_status": "completed",
+    "confirmatory_evidence": false,
+    "countability": "counted_one_seen_development_family",
+    "model_performance_evidence": false,
+    "primary_at_risk": 242,
+    "primary_interval_events": 202,
+    "primary_right_censored": 40,
+    "retained_crossing_landmark_intervals": 0,
+    "scientific_support_status": "passed_25_25_post_result_forward_correction"
+  },
+  "MATR_A6_interpretation": {
+    "computation_status": "completed",
+    "countability": "counted_one_development_family",
+    "endpoint_sensitivity": "high_43_83_127_events_across_frozen_variants",
+    "model_performance_evidence": false,
+    "scientific_support_status": "passed_25_25"
+  },
+  "SDU_A6_interpretation": {
+    "classification": "post_failure_forward_identity_correction",
+    "development_family_count_increment": 0,
+    "execution_status": "failed",
+    "failure_stage": "ordinal_21_global_Test_Time_nondecreasing_contract",
+    "historical_A1_preserved": true,
+    "same_run_retry_allowed": false,
+    "scientific_gate_status": "not_evaluable_due_execution_failure",
+    "support_counts_available": false
+  },
+  "SDU_A8_interpretation": {
+    "computation_status": "completed",
+    "confirmatory_evidence": false,
+    "countability": "counted_one_seen_development_family",
+    "interpretation": "support_adequate_but_observation_endpoint_highly_unstable",
+    "members_with_test_time_resets": 29,
+    "model_performance_evidence": false,
+    "primary_at_risk": 66,
+    "primary_first_crossing_recovery": 43,
+    "primary_interval_events": 66,
+    "primary_right_censored": 0,
+    "protocol_count": 16,
+    "protocols_count_as_source_families": 1,
+    "recovery_fraction": 0.6515151515151515,
+    "scientific_support_status": "passed_25_25_development_only",
+    "total_test_time_reset_boundaries": 59
+  },
+  "counts": {
+    "interval_recertified_development_families": 4,
+    "interval_recertified_process_sealed_internal_holdout_families": 0,
+    "required_development_families": 4,
+    "required_process_sealed_internal_holdout_families": 2
+  },
+  "decision": "A8_development_count_gate_met_4_development_0_holdout_two_internal_holdouts_still_missing_training_prediction_and_scoring_no_go",
+  "effective_protocol_sha256": "7efd3a15695ab18d817fc5f33e1b7c10965076a82ed6f472bf0f8fa06394498e",
+  "estimand": "observation_defined_capacity_threshold_crossing_interval",
+  "formal_holdout_prediction_commitment_authorized": false,
+  "formal_holdout_scoring_authorized": false,
+  "formal_training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false,
+  "legacy_V1_evidence_role": "historical_two_source_complete_case_operational_first_recorded_development_audit",
+  "schema_version": "lifetwin.current_source_gate_status.v2.1.a8",
+  "source_gate_passed": false,
+  "source_rows": [
+    {
+      "A5_interval_gate_contribution": 1,
+      "counts_toward_A5_interval_gate": true,
+      "endpoint_sensitivity": {
+        "persistence80_events": 43,
+        "threshold79_events": 43,
+        "threshold81_events": 127
+      },
+      "evidence_artifact": "research/early_cycle_shift/q1_v2_outputs/matr_interval_recertification_a6_a1/aggregate_recertification.json",
+      "frozen_role": "development",
+      "interval_execution_status": "completed",
+      "interval_primary_counts": {
+        "p100_at_risk": 134,
+        "p100_interval_events": 83,
+        "p100_right_censored": 51
+      },
+      "interval_scientific_gate_status": "passed_support_gate_endpoint_sensitive",
+      "legacy_first_recorded_counts": {
+        "p100_at_risk": 134,
+        "p100_events": 83
+      },
+      "legacy_registry_status": "legacy_qualified_prior_exposed",
+      "source_family_id": "MATR_A123_FASTCHARGE"
+    },
+    {
+      "A5_interval_gate_contribution": 1,
+      "A6_diagnostic_counts": {
+        "confirmed_at_risk_diagnostic": 242,
+        "confirmed_events_diagnostic": 202,
+        "crossing_landmark_ambiguous": 1,
+        "raw_at_risk": 243,
+        "raw_interval_events": 203
+      },
+      "confirmatory_evidence": false,
+      "counts_toward_A5_interval_gate": true,
+      "evidence_artifact": "research/early_cycle_shift/q1_v2_outputs/isu_interval_recertification_a7_a1/aggregate_recertification.json",
+      "frozen_role": "development",
+      "interval_execution_status": "completed_A7_forward_correction",
+      "interval_primary_counts": {
+        "p100_at_risk": 242,
+        "p100_interval_events": 202,
+        "p100_right_censored": 40,
+        "retained_crossing_landmark_intervals": 0
+      },
+      "interval_scientific_gate_status": "passed_support_gate_post_result_development_only",
+      "legacy_first_recorded_counts": {
+        "p100_at_risk": 247,
+        "p100_events": 203
+      },
+      "legacy_registry_status": "legacy_qualified_prior_exposed",
+      "post_result_forward_correction": true,
+      "source_family_id": "UCONN_ISU_ILCC_AGING"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "development_diagnostic",
+      "interval_execution_status": "legacy_diagnostic_complete",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "not_countable_under_A5",
+      "legacy_first_recorded_counts": {
+        "p100_at_risk": 7,
+        "p100_events": 3
+      },
+      "legacy_registry_status": "attempt_complete_gate_failed",
+      "source_family_id": "NASA_AMES_18650"
+    },
+    {
+      "A5_interval_gate_contribution": 1,
+      "counts_toward_A5_interval_gate": true,
+      "evidence_artifact": "research/early_cycle_shift/q1_v2_outputs/michigan_interval_recertification_a5_a1/aggregate_recertification.json",
+      "frozen_role": "development",
+      "interval_execution_status": "completed",
+      "interval_primary_counts": {
+        "p100_at_risk": 40,
+        "p100_interval_events": 40
+      },
+      "interval_scientific_gate_status": "passed_support_gate",
+      "legacy_first_recorded_counts": {
+        "p100_at_risk": 40,
+        "p100_events": 40
+      },
+      "legacy_registry_status": "attempt_complete_legacy_gate_passed",
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "development_candidate",
+      "interval_execution_status": "representation_gate_failed_pre_numeric",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "not_evaluable",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "41_wrapper_failed_full_representation_pending",
+      "source_family_id": "STANFORD_FORMATION_NMC"
+    },
+    {
+      "A5_interval_gate_contribution": 1,
+      "confirmatory_evidence": false,
+      "counts_toward_A5_interval_gate": true,
+      "evidence_artifact": "research/early_cycle_shift/q1_v2_outputs/sdu_interval_qualification_v2_1_a8_a3/aggregate_qualification.json",
+      "frozen_role": "development",
+      "identity_status": "A5_crosswalk_86_unique_A8_fullfile_constant",
+      "interval_execution_status": "completed_A8_forward_coordinate_correction",
+      "interval_primary_counts": {
+        "first_crossing_recovery": 43,
+        "p100_at_risk": 66,
+        "p100_interval_events": 66,
+        "p100_right_censored": 0,
+        "retained_crossing_landmark_intervals": 0
+      },
+      "interval_scientific_gate_status": "passed_support_gate_post_failure_development_only_endpoint_sensitive",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "pending_first_party_raw",
+      "post_failure_forward_coordinate_correction": true,
+      "source_family_id": "SDU_MULTI_STAGE_NMC"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": "research/early_cycle_shift/q1_v2_outputs/xjtu_interval_qualification_v2_1_a5_a2/aggregate_qualification.json",
+      "frozen_role": "process_sealed_internal_holdout_candidate",
+      "interval_execution_status": "completed",
+      "interval_primary_counts": {
+        "p100_at_risk": 0,
+        "p100_interval_events": 0
+      },
+      "interval_scientific_gate_status": "failed_support_gate",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "pending_first_party_raw",
+      "source_family_id": "XJTU_NMC"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "process_sealed_internal_holdout_candidate",
+      "interval_execution_status": "pending_acquisition",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "pending",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "pending_acquisition",
+      "source_family_id": "RWTH_NMC"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "development_candidate",
+      "interval_execution_status": "rpt_only_schema_audited",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "pending",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "rpt_wrapper_incompatible_raw_pending",
+      "source_family_id": "FARASIS_COMMERCIAL_NMC"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "development_candidate",
+      "interval_execution_status": "pending_acquisition",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "pending",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "pending_acquisition",
+      "source_family_id": "CALCE_LIFETIME"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "process_sealed_internal_holdout_with_aggregate_qualification_exposure",
+      "interval_execution_status": "legacy_aggregate_exposure_interval_recertification_pending",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "pending",
+      "legacy_first_recorded_counts": {
+        "p100_at_risk": 78,
+        "p100_events": 63
+      },
+      "legacy_registry_status": "legacy_aggregate_qualified_not_interval_recertified",
+      "source_family_id": "TONGJI_COMMERCIAL_18650"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "auxiliary_censoring_stress",
+      "interval_execution_status": "auxiliary_only",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "not_countable_under_A5",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "legacy_event_gate_failed",
+      "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "auxiliary_censoring_stress",
+      "interval_execution_status": "auxiliary_only",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "not_countable_under_A5",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "legacy_event_gate_failed",
+      "source_family_id": "SNL_COMMERCIAL_18650"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "small_cohort_diagnostic",
+      "interval_execution_status": "small_cohort_diagnostic",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "not_countable_under_A5",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "structurally_below_25_cells",
+      "source_family_id": "OXFORD_KOKAM_POUCH"
+    },
+    {
+      "A5_interval_gate_contribution": 0,
+      "counts_toward_A5_interval_gate": false,
+      "evidence_artifact": null,
+      "frozen_role": "excluded_task_incompatible",
+      "interval_execution_status": "task_incompatible",
+      "interval_primary_counts": null,
+      "interval_scientific_gate_status": "excluded",
+      "legacy_first_recorded_counts": null,
+      "legacy_registry_status": "not_a_lifetime_source",
+      "source_family_id": "CALCE_A123_SOC"
+    }
+  ],
+  "tongji_boundary": {
+    "canonical_role": "process-sealed internal holdout with aggregate qualification exposure; individual labels inaccessible to modeling path",
+    "individual_truth_opened": false,
+    "model_input_opened": false,
+    "scored": false
+  },
+  "xjtu_A5_interpretation": {
+    "A4_54_cell_at_risk_count_seen_before_A5_run_launch": 0,
+    "holdout_family_count_increment": 0,
+    "pre_known_A5_at_risk_upper_bound": 1,
+    "restored_cell_count": 1,
+    "role": "ITT_custody_and_endpoint_sensitivity_completion_with_pre_known_nonpassing_support_bound",
+    "same_run_retry_allowed": false,
+    "scientific_gate_status": "failed_support_gate"
+  }
+}

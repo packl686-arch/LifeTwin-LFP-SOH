@@ -1,0 +1,67 @@
+{
+  "schema_version": "lifetwin.a35r1.postactivation_validator_reconciliation_receipt.v1",
+  "receipt_id": "A35R1_POSTACTIVATION_VALIDATOR_RECONCILIATION_20260825",
+  "receipt_time": "2026-08-25T02:28:17+08:00",
+  "classification": "forward_engineering_reconciliation_after_committed_activation_not_protocol_endpoint_model_or_scientific_evidence",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "activation_artifacts_unchanged": true,
+  "trigger": {
+    "failure_class": "postactivation_validator_schema_lag_not_protocol_or_scientific_failure",
+    "generic_validator_expected_A34_fields_after_A35R1_compact_schema_became_current": true,
+    "five_preactivation_root_state_tests_expected_A34_transaction_pointer_after_commit": true,
+    "development_or_holdout_data_read_during_diagnosis": false
+  },
+  "forward_reconciliation": {
+    "generic_current_state_validator_supports_A35R1_compact_schema": true,
+    "A35R1_commit_transaction_and_activation_lock_verified": true,
+    "five_preactivation_root_state_tests_skipped_only_after_committed_activation": true,
+    "synthetic_mutation_rollback_and_concurrency_tests_still_run": true,
+    "postactivation_commit_hash_test_added": true
+  },
+  "file_records": [
+    {
+      "path": "scripts/validate_current_state_consistency.py",
+      "sha256": "31d0cd34b719e0da9205dcba920dbf2cd31e338c30af568b794296798073ca59"
+    },
+    {
+      "path": "src/lifetwin/experiments/a35r1_postactivation_reconciliation.py",
+      "sha256": "456f61b3225dda1481ded6f56901c5378d6c4034047bb1633d972cdac55c68c5"
+    },
+    {
+      "path": "src/lifetwin/experiments/current_state_consistency.py",
+      "sha256": "f749af5ab3a30ae587fc4ed84667d0b470b4a63ecbcf5e60a7814887fb790158"
+    },
+    {
+      "path": "tests/test_a35r1_postactivation_reconciliation.py",
+      "sha256": "a7c85615263773878116840ff1499ed0b71f38681aa252310f5fbf44bc8dfda8"
+    },
+    {
+      "path": "tests/test_current_state_consistency.py",
+      "sha256": "6b7ec6ba65142a0839c3fa5c6d639623b8144217f4196e7dfa62a52119583d76"
+    },
+    {
+      "path": "tests/test_q1_protocol_v2_a35r1_effective.py",
+      "sha256": "37cbf496cddb89c6bb581083458aa2c136a4c858ae6c91b337907e74dcd97e9d",
+      "activation_time_sha256_preserved_in_protocol_wide_lock": "87bfaddf768eaeb6d8f72c1a74576837798c956d6ee9fdc43546483298bd96c1"
+    }
+  ],
+  "engineering_checks": {
+    "pytest_command_scope": "postactivation_A35R1_and_current_state_targeted_suite",
+    "pytest_passed": 57,
+    "pytest_skipped": 5,
+    "skip_reason": "five_root_workspace_assertions_apply_only_before_committed_activation; postactivation_hash_test_replaces_them",
+    "ruff_status": "passed",
+    "current_state_validation_status": "passed",
+    "tests_are_scientific_evidence": false
+  },
+  "evidence_boundary": {
+    "protocol_chain_or_activation_output_changed": false,
+    "source_endpoint_result_created": false,
+    "model_or_strong_baseline_result_created": false,
+    "training_authorized": false,
+    "holdout_access_or_scoring_authorized": false,
+    "scientific_evidence_increased": false,
+    "JCR_Q1_readiness_reached": false
+  }
+}

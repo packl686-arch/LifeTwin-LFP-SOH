@@ -1,0 +1,61 @@
+{
+  "details": {
+    "computation_status": "completed_header_only",
+    "numeric_cell_values_read": false,
+    "scientific_evidence_increment": 0
+  },
+  "event": "COMPLETE",
+  "finalized_at_local": "2026-08-27T17:39:04.728617+08:00",
+  "finalized_at_utc": "2026-08-27T09:39:04.728617Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 1,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "caab4dbcf10e2a4e58cecb35003ed134feac59ebff1f51e9b17a01bf7f9789cc",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r1_rpt_header_inventory_a1.reservation",
+    "reservation_id": "1a001b149bc74c058969013388021407",
+    "run_started": {
+      "argv": [
+        "scripts/audit_farasis_rpt_header_a56r1.py",
+        "--workspace-root",
+        ".",
+        "--output-root",
+        "research/early_cycle_shift/q1_v2_outputs",
+        "--stdout-path",
+        "research/early_cycle_shift/reproducibility/FARASIS_A56R1_A1_STDOUT_20260827.log",
+        "--stderr-path",
+        "research/early_cycle_shift/reproducibility/FARASIS_A56R1_A1_STDERR_20260827.log"
+      ],
+      "command": "scripts/audit_farasis_rpt_header_a56r1.py --workspace-root . --output-root research/early_cycle_shift/q1_v2_outputs --stdout-path research/early_cycle_shift/reproducibility/FARASIS_A56R1_A1_STDOUT_20260827.log --stderr-path research/early_cycle_shift/reproducibility/FARASIS_A56R1_A1_STDERR_20260827.log",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r1_rpt_header_inventory_a1",
+      "implementation_sha256": "5094644d6fbe4c9892059676ef65f13c26f8788d69e3d88a721e7da2b126ffa9",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r1_rpt_header_inventory_a1.inprogress-1a001b149bc74c058969013388021407",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 56464,
+      "protocol_sha256": "49bd294a46da5cb1188a656f66dd7425883ce6c744c535b49ad2d05960ac7e9c",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r1_rpt_header_inventory_a1.reservation",
+      "reservation_id": "1a001b149bc74c058969013388021407",
+      "run_basename": "farasis_a56r1_rpt_header_inventory_a1",
+      "run_id": "FARASIS_A56R1_RPT_HEADER_INVENTORY_A1_20260827",
+      "schema_version": 1,
+      "started_at_local": "2026-08-27T17:39:04.584428+08:00",
+      "started_at_utc": "2026-08-27T09:39:04.584428Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\reproducibility\\FARASIS_A56R1_A1_STDERR_20260827.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\reproducibility\\FARASIS_A56R1_A1_STDOUT_20260827.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis_a56r1_rpt_header_inventory_a1.reservation\\RUN_STARTED.json",
+    "sha256": "a9a56542946def4834c8f7ad60d42cf437ef591ebf0e03f0fb27b99a85486853"
+  },
+  "reservation_id": "1a001b149bc74c058969013388021407",
+  "reservation_integrity_verified": true,
+  "run_basename": "farasis_a56r1_rpt_header_inventory_a1",
+  "run_id": "FARASIS_A56R1_RPT_HEADER_INVENTORY_A1_20260827",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

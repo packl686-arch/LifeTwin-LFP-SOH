@@ -1,0 +1,82 @@
+{
+  "schema_version": "lifetwin.tongji_prefix_access_rule_amendment.v0.1",
+  "generated_at_utc": "2026-08-22T23:53:50.788Z",
+  "amendment_id": "TONGJI_PREFIX_ACCESS_RULE_V1_20260823",
+  "supersedes_run_plan_id": "TONGJI_PROCESS_SEALED_PREFIX_PACKAGE_V0_20260823",
+  "basis": {
+    "failed_attempt_file": "TONGJI_PREFIX_PACKAGE_ATTEMPT_V0.json",
+    "failed_attempt_file_sha256": "e5045340d5d26b717bc1418e844d8f8cfc861794e042b098c66e6b366083a7aa",
+    "failed_attempt_content_sha256": "7aaa98e5eb30a373df12381e3db183da50806e963df73f78a33bb7e4004296f7",
+    "failure_was_before_package_creation": true,
+    "failure_was_before_prediction_commitment": true,
+    "failure_was_not_based_on_target_outcomes_or_model_performance": true,
+    "restricted_diagnostic_identity_exported": false
+  },
+  "source_role_revision": {
+    "previous_role_lock_file": "SOURCE_FAMILY_ROLE_LOCK_V0.csv",
+    "previous_role_lock_file_sha256": "1d8ced2759caffa3081299f69ec537839fb9e652a6b0ec3d647ea3e9e9a9f26f",
+    "revised_role_lock_file": "SOURCE_FAMILY_ROLE_LOCK_V1.csv",
+    "revised_role_lock_file_sha256": "abfbbc2dab9c166f7ce3d7b99cbaee1a4f32a5ccbe7de96a25d15a1aebae2310",
+    "development_roles_changed": false,
+    "tongji_process_sealed_holdout_role_changed": false,
+    "tongji_model_fit_or_selection_prohibition_changed": false,
+    "only_target_prefix_release_policy_version_changed": true
+  },
+  "v0_invalidated_assumption": {
+    "assumption": "positive raw cycle numbers are nondecreasing before the first cycle greater than p",
+    "observed_structural_counterexample": "deterministic ordinal 15 failed the order assertion during the first p50 attempt",
+    "raw_identity_disclosed": false,
+    "individual_capacity_or_outcome_disclosed": false,
+    "v0_package_id_may_be_retried": false
+  },
+  "v1_access_rule": {
+    "package_schema_version": "confirmation-prefix-v0.4",
+    "new_package_id_required": true,
+    "independent_source_pass_per_landmark": true,
+    "full_snapshot_sha256_verification_before_each_landmark": true,
+    "each_member_drained_to_eof_and_crc": true,
+    "all_valid_rows_cycle_number_control_field_parsed": true,
+    "capacity_numeric_parse_condition": "exact positive raw cycle number is at or before the active landmark",
+    "post_prefix_capacity_or_other_numeric_field_parsed": false,
+    "post_prefix_capacity_aggregated_cached_or_exported": false,
+    "post_prefix_row_count_max_cycle_or_followup_exported": false,
+    "full_target_capacity_trajectory_materialized": false,
+    "p50_derived_from_p100": false,
+    "cross_landmark_capacity_cache_allowed": false,
+    "per_prefix_at_risk_rule_changed": false,
+    "q_ref_l80_threshold_or_minimum_sample_gate_changed": false,
+    "p100_eligible_set_must_be_subset_of_p50_eligible_set": true
+  },
+  "frozen_implementation": {
+    "generator_file": "src/lifetwin/data/tongji_prefix_package.py",
+    "generator_file_sha256": "2c60b30fe749bff6472ae759cafb3e925234b630c92e7329e1406a476e6ad9cc",
+    "launcher_file": "scripts/build_tongji_confirmation_prefix_package.py",
+    "launcher_file_sha256": "6cf2b5dcfdcbf9e3695cded5c2765f5dd8e835a713640c56fe9a0c0d6167b66a",
+    "generator_test_file": "tests/test_tongji_prefix_package.py",
+    "generator_test_file_sha256": "70e4e84617e28845f338328cb219a5daf842e1c5e145d58f433740c7b65c36db",
+    "package_validator_file": "scripts/validate_confirmation_prefix_package.py",
+    "package_validator_file_sha256": "73d23951eb73fc1cf46c364c4621cdb57dadd85277567b2a9e39cff4f8eb0177",
+    "package_validator_test_file": "tests/test_confirmation_prefix_package_validator.py",
+    "package_validator_test_file_sha256": "b606230c52e1ac49be8ca36a5cd87791d56675402c0ea8a6a47111b3def66013",
+    "package_spec_file": "research/early_cycle_shift/CONFIRMATION_PREFIX_PACKAGE_SPEC.md",
+    "package_spec_file_sha256": "8cae2886f213428d6d5ecf370fa1afe00f71472d488dc3710d3073e31dd8188b",
+    "synthetic_and_governance_test_result": "30_passed",
+    "ruff_result": "all_checks_passed"
+  },
+  "failure_policy": {
+    "v1_hash_schema_count_or_projection_failure": "fail_closed_and_preserve_attempt",
+    "retry_v1_same_package_id": false,
+    "switch_to_rwth_or_stanford_without_full_independent_qualification": false,
+    "lower_minimum_sample_gate": false,
+    "use_wrapper_or_extrapolated_labels": false
+  },
+  "authorization": {
+    "confirmation_prefix_release_authorized": false,
+    "development_label_release_authorized": false,
+    "model_training_authorized": false,
+    "formal_lodo_authorized": false,
+    "holdout_scoring_authorized": false,
+    "training_authorized": false
+  },
+  "amendment_content_sha256": "55d707f2f4038fe7915e4c36e54ded8b55ae6eec4b4da39da2703b68ab99d3a8"
+}

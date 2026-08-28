@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "result_index_id": "A60_RESULT_INDEX_20260827",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A60_STRONG_BASELINE_SOURCE_WITHIN_20260827",
+  "run_id": "A60_STRONG_BASELINE_SOURCE_WITHIN_A1_20260827",
+  "run_directory": "research/early_cycle_shift/q1_v2_outputs/a60_strong_baseline_source_within_a1",
+  "execution_status": "completed_post_result_source_within_strong_baseline_diagnostic",
+  "payload_manifest_sha256": "29b02fbaf97b9a68cb8b756e10f38ecf58a1eb0c2493eac19192e23a19ead7fa",
+  "payload_hashes": {
+    "COMPLETE.json": "27a1a6a9df5527c0066e5a58dbcc248ecf5a6b650c1e26213cd0b6150a41b705",
+    "aggregate_strong_baseline.json": "375be641ab535f5ce53c4c8646766b34ac8da83d650b9e5bcea7024ee30e59cc",
+    "source_specific_oof_rows.jsonl": "c28522ee763206eaea4ef32b398ad1a4a5a64a4273f3ece181104f6182b139c7",
+    "feature_records.jsonl": "24991bb120c4e9b194a9c77ae2a840a9cd2e5f4c245c59c223a3e23c9987a74d",
+    "strong_baseline_report.md": "e1f41685ac1da2052b144510c236f173260627f163d9ff37eed66108c5affdf4"
+  },
+  "canonical_interpretation": {
+    "lognormal_trajectory_minus_early10_delta_nll": {
+      "MATR_A123_FASTCHARGE": -0.1195825586613859,
+      "UCONN_ISU_ILCC_AGING": -0.028064931620655376,
+      "MICHIGAN_BATTERY_LAB_NMC": -0.04173650077366364
+    },
+    "weibull_trajectory_minus_early10_delta_nll": {
+      "MATR_A123_FASTCHARGE": 0.3863563559010359,
+      "UCONN_ISU_ILCC_AGING": 0.0028508487365606072,
+      "MICHIGAN_BATTERY_LAB_NMC": -0.06991262332168269
+    },
+    "trajectory_minus_intercept_boundary": "trajectory beats intercept for MATR and ISU under both distributions, but is worse for Michigan under both distributions",
+    "conclusion": "full-prefix predictive signal exists but is distribution- and source-sensitive; this motivates a pre-result censor-aware relative-ranking task rather than an absolute cross-source NLL claim"
+  },
+  "limitations": [
+    "post-result source-within development diagnostic",
+    "cell-wise folds only; no campaign/protocol grouping",
+    "no pooled or LODO evaluation",
+    "absolute NLL not comparable across inspection processes",
+    "no holdout or Tongji access"
+  ],
+  "scientific_increments": {
+    "source_family_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "current_pointer_changed": false,
+    "tongji_accessed": false
+  },
+  "current_scientific_pointer": "A44R2"
+}

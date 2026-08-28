@@ -1,0 +1,122 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a47r7.source_within_censor_aware_diagnostic",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R7_20260826",
+  "status": "post_result_forward_development_only_execution_authorized_preexecution",
+  "amendment_timing": "post_result engineering correction after A47R2; not a preregistration or confirmation",
+  "supersedes": "LIFETWIN_Q1_V2_1_A47R6_SOURCE_WITHIN_AFT_LOCK_20260826",
+  "current_pointer_effect": "non_current; A44R2 remains the only current scientific state",
+  "scientific_role": "source_within_family_nested_censor_aware_diagnostic_only",
+  "execution": {
+    "development_only": true,
+    "execution_authorized": true,
+    "source_gate_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_access": false,
+    "tongji_access": false,
+    "pooled_or_lodo_claim": false,
+    "cross_source_nll_ranking": false
+  },
+  "source_scope": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING",
+    "MICHIGAN_BATTERY_LAB_NMC"
+  ],
+  "estimand": {
+    "coordinate_basis": "source-specific observation-defined remaining coordinate after frozen landmark 100",
+    "landmark_is_physical_cycle": false,
+    "event": "L < T <= R",
+    "right_censor": "T > C",
+    "delayed_entry": "E is retained and likelihood is conditional on T > E",
+    "event_log_likelihood": "log(S(L)-S(R))-log(S(E))",
+    "right_censor_log_likelihood": "log(S(C))-log(S(E))",
+    "ordering": "0 <= E <= L < R for events; 0 <= E <= C for right censor",
+    "inspection_process": "CAR/noninformative inspection is unproven; all results are schedule-specific descriptive diagnostics"
+  },
+  "feature_contract": {
+    "input_prefix_positions": [1,2,3,4,5,6,7,8,9,10],
+    "base_features": ["feature_0","feature_1","feature_2","feature_3","feature_4"],
+    "feature_definitions": {
+      "feature_0": "normalized capacity at position 10; null before imputation if position 10 is missing",
+      "feature_1": "position 10 minus position 1; null before imputation if either is missing",
+      "feature_2": "OLS slope over valid positions; null before imputation when fewer than five are valid",
+      "feature_3": "mean over valid positions; null before imputation when none are valid",
+      "feature_4": "valid position count; never imputed from outcomes"
+    },
+    "missing_policy": "retain partial prefix rows; fit median and indicators inside each training fold only; an all-missing training feature makes that source-model estimand NA",
+    "forbidden_inputs": ["positions >100","endpoint bounds","right-censor bounds","inspection gaps","follow-up length","event/L80 labels","BatteryLife train/validation/test labels"],
+    "row_digest": "SHA-256 over source_family_id, anonymous_cell_key, ordered feature values, and missing indicators; identity is passed with the row and cannot be supplied as a separate vector"
+  },
+  "nested_evaluation": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "fold_algorithm": "sort unique source_family_id|anonymous_cell_key by SHA-256('LIFETWIN_Q1_V2_1_A47R7|purpose|key') bytes, then assign sorted index modulo fold count",
+    "grouping": "cell-wise only because campaign/protocol/batch metadata are unavailable; no cross-condition generalization claim",
+    "outer_role": "score only; outer cells cannot affect imputation, standardization, model selection, calibration, uncertainty or thresholds",
+    "inner_role": "select penalty and model only inside outer training",
+    "penalties": [0.0,0.01,0.1,1.0],
+    "selection": "minimum finite row-pooled inner validation NLL; if difference <=1e-12 choose smallest penalty",
+    "optimizer_starts": ["lower_quartile_endpoint_intercept","median_endpoint_intercept","upper_quartile_endpoint_intercept"],
+    "random_seed_role": "none; the three deterministic starts are the complete optimization-start set"
+  },
+  "model_menu": {
+    "primary": ["lognormal_aft_interval","weibull_aft_interval"],
+    "baseline": ["intercept_only_same_interval_likelihood"],
+    "ordinary_cox_breslow": "forbidden as interval-censoring-aware baseline",
+    "failure_rule": "source x model estimand is NA with structured failure_reason; unrelated source x model units may finish, but a global COMPLETE is forbidden if any required unit is missing"
+  },
+  "reported_outputs": {
+    "per_cell_oof": true,
+    "paired_model_baseline_rows": true,
+    "row_pooled_nll": true,
+    "source_level_only": true,
+    "cluster_or_campaign_inference": "not estimable because source inputs lack high-level grouping metadata",
+    "current_state_change": false
+  },
+  "implementation_bindings": {
+    "runner_path": "src/lifetwin/experiments/a47r7_source_within_censor_aware_runner.py",
+    "receipt_path": "research/early_cycle_shift/reproducibility/A47R7_IMPLEMENTATION_LOCK_RECEIPT_20260826.json",
+    "runner_sha256": "b763b2dfe30795ef0a07f6491d8c64feb22ab04d170871c611eff827714ac208",
+    "test_path": "tests/test_a47r7_source_within_censor_aware_runner.py",
+    "test_sha256": "eceb71af9a6180063dea6f771546ec46bd54db020d08f21ae8789c607820f8bc",
+    "environment_path": "uv.lock",
+    "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "dependency_paths": [
+      "src/lifetwin/experiments/a46_source_within_family_interval_diagnostic.py",
+      "src/lifetwin/experiments/a45r4_grid_imputation.py",
+      "src/lifetwin/experiments/a47_interval_aft_baseline_comparison.py"
+    ],
+    "dependency_sha256": {
+      "src/lifetwin/experiments/a46_source_within_family_interval_diagnostic.py": "82539f758f30e52f52c9ef1378e90722e1b611ed9985e3f4f139770de8fdce4c",
+      "src/lifetwin/experiments/a45r4_grid_imputation.py": "27a943e848113bde16fda5b5d098d85bd2b8a10afa969eb8e7a7f77df0fc72b8",
+      "src/lifetwin/experiments/a47_interval_aft_baseline_comparison.py": "dfc4697f94a2b81c7ff9cfbb6884a795c36aef844d9141e99f1b7f76b7cab351"
+    }
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "result_boundary": {
+    "this_is_not_lodo": true,
+    "this_is_not_external_validation": true,
+    "this_does_not_promote_a44r2_current_comparable_count": true,
+    "this_does_not_authorize_tongji": true,
+    "jcr_q1_readiness_at_freeze": false
+  }
+}

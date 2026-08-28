@@ -1,0 +1,125 @@
+{
+  "A30_diagnostic_result": {
+    "endpoint_rows": 181,
+    "interpretation": "representation_and_semantic_QC_failure_not_battery_event_absence",
+    "prefix_rows": 0,
+    "processed_members": 181,
+    "semantic_QC_failure_members": 181,
+    "semantic_QC_pass_members": 0,
+    "support_increment": 0
+  },
+  "A34_terminal_evidence": {
+    "comparable_increment": 0,
+    "completed_member_count": null,
+    "computation_status": "failed",
+    "endpoint_qc_failure_member_count": null,
+    "endpoint_qc_pass_member_count": null,
+    "endpoint_row_count": null,
+    "holdout_increment": 0,
+    "manifest_sha256": null,
+    "model_ready_increment": 0,
+    "payload_files": [
+      {
+        "mtime_ns": 1787585563066853600,
+        "relative_path": "FAILED.json",
+        "sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8",
+        "size_bytes": 981
+      },
+      {
+        "mtime_ns": 1787585563064635800,
+        "relative_path": "interval_endpoints_development_only.jsonl",
+        "sha256": "9f600b8ba416394543ddae154bd83ed100fbff95d64e06f43e8ad05eb24fb8c6",
+        "size_bytes": 704814
+      },
+      {
+        "mtime_ns": 1787585563051039500,
+        "relative_path": "prefix_position_100_development_only.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      {
+        "mtime_ns": 1787585563050040900,
+        "relative_path": "prefix_qualification_ledger_181.jsonl",
+        "sha256": "55b178ef0576c6dad3d421e4ce97d447d8e94237b284ffbf7a7341d97c04cdf2",
+        "size_bytes": 58282
+      }
+    ],
+    "payload_manifest_sha256": "4c8c59cec43f230ad2e88820633af7a23fd029b87777b384925a7a60132f3aa7",
+    "prefix_row_count": null,
+    "primary_at_risk": null,
+    "primary_interval_events": null,
+    "primary_right_censored": null,
+    "result_sha256": null,
+    "scientific_gate_status": "not_evaluated",
+    "support_increment": 0,
+    "terminal_kind": "failed",
+    "terminal_marker_mtime_ns": 1787585563066853600,
+    "terminal_marker_name": "FAILED.json",
+    "terminal_marker_not_earlier_than_payloads": true,
+    "terminal_marker_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8"
+  },
+  "current_deliverable": {
+    "status": "historical_boundary_safe_A33_start_snapshot_A34_current_state_is_authoritative_here",
+    "version": "V5R1_20260824"
+  },
+  "effective_protocol": {
+    "effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+    "implementation_status": "locked_engineering_validation_passed_105_tests_ruff_module_smoke",
+    "protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824",
+    "real_archive_access_started": true
+  },
+  "evidence_boundaries": {
+    "A30_prefix_may_enter_training": false,
+    "A33_interruption_equal_scientific_failure": false,
+    "A34_intermediate_progress_equal_scientific_support": false,
+    "A34_support_pass_equal_measurement_comparability": false,
+    "A34_support_pass_equal_model_ready": false,
+    "A34_terminal_close_equal_model_performance": false,
+    "JCR_Q1_readiness": "not_reached",
+    "V2_interval_model_results_exist": false,
+    "holdout_scoring_authorized": false,
+    "strong_baseline_results_under_current_protocol_exist": false,
+    "training_authorized": false
+  },
+  "in_flight_execution": null,
+  "latest_completed_execution": {
+    "complete_sha256": "fdf82627a40cff8c9d7a0dc07cd614f89a451c761b4e2ed688f894e2e74859f0",
+    "manifest_sha256": "73c89e9d10ccdc7df1dfd25d059a3b65aaf41dfe4b15fa14493831310cce3e3a",
+    "result_sha256": "f6d37f5778645609d0f94b25c8e66b5763199ef1ba3107f119bdc45968d60e3a",
+    "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+    "status": "completed_diagnostic_scientific_support_failed"
+  },
+  "latest_terminal_attempt": {
+    "comparable_increment": 0,
+    "holdout_increment": 0,
+    "model_ready_increment": 0,
+    "payload_manifest_sha256": "4c8c59cec43f230ad2e88820633af7a23fd029b87777b384925a7a60132f3aa7",
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+    "scientific_gate_status": "not_evaluated",
+    "status": "failed_computation_scientific_gate_not_evaluated",
+    "support_increment": 0,
+    "terminal_marker": "FAILED.json",
+    "terminal_marker_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8"
+  },
+  "prior_terminal_attempt": {
+    "closure_sha256": "f184ec5e2424b9459fc1bd24d33a7b07c3df9b743302fef613ecb83aae5f3c5e",
+    "failure_sha256": "83d031b6f98a677ab4eb912ceb2b12fd80a398e8cdb02ba968ec7ad0dcec5cd1",
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A33_A1",
+    "status": "interrupted_scientific_gate_not_evaluated"
+  },
+  "schema_version": "lifetwin.current_research_state.v2.1.a34.failed.terminal",
+  "scientific_evidence_increased_by_state_pointer_update": false,
+  "scientific_source_gate": {
+    "A34_measurement_comparable_increment": 0,
+    "A34_support_qualified_provisional_increment": 0,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "historical_measurement_comparable_provisional_development_families": 3,
+    "historical_support_qualified_development_families": 4,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "source_gate_baseline_support_count": 4,
+  "source_gate_current_support_count_including_A34": 4,
+  "source_gate_pointer_updated_by_A34_closeout": true,
+  "status_time": "2026-08-25T01:15:00+08:00"
+}

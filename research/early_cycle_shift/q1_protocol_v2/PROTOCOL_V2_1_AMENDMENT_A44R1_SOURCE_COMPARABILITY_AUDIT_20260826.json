@@ -1,0 +1,29 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a44r1.source_comparability_audit",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A44R1_20260826",
+  "status": "post_result_source_comparability_audit_erratum_frozen",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A44_20260826",
+  "purpose": "Forward erratum for the A44 source comparability audit; make absent Michigan schema fields explicit source-specific fallbacks without changing any scientific gate.",
+  "input_artifacts": [
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/aggregate_recertification.json",
+    "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/aggregate_recertification.json",
+    "research/early_cycle_shift/q1_v2_outputs/m35r1a1/aggregate_recertification.json"
+  ],
+  "audit_scope": [
+    "measurement_class_and_provenance",
+    "coordinate_class_and_provenance",
+    "planned_inspection_schedule_provenance",
+    "coarsening_at_random_or_noninformative_inspection",
+    "common_schedule_sensitivity",
+    "risk_event_censor_counts",
+    "interval_width_or_gap_diagnostics"
+  ],
+  "scientific_gate": {
+    "analysis_eligible_comparable_family_increment": 0,
+    "model_ready_family_increment": 0,
+    "holdout_family_increment": 0,
+    "training_authorized": false
+  },
+  "interpretation_boundary": "A44R1 is a post-result source-comparability audit. Michigan measurement and coordinate classes are explicitly source-specific because the input artifact did not declare a shared class; no pooled model, LODO result, or holdout scoring is created.",
+  "erratum_boundary": "A44A1 is retained as an engineering intermediate with null Michigan fields and is superseded by A44R1; no old output is overwritten."
+}

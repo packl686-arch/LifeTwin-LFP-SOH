@@ -1,0 +1,3 @@
+source_family_id,archive,campaign_id,expected_processed_cells,qualification_role,counts_toward_primary_gate_now,requires_joint_family_holdout,imported_life_labels_allowed,notes
+MICHIGAN_BATTERY_LAB_NMC,MICH.zip,MICH_FORMATION_PROTOCOL_40,40,prospective_development_candidate,false,true,false,"only representation eligible for next qualification pass"
+MICHIGAN_BATTERY_LAB_NMC,MICH_EXP.zip,MICH_EXP_BATTERYLIFE_12_UNRESOLVED,12,excluded_pending_authoritative_crosswalk,false,true,false,"cannot be mapped to the first-party 31-cell study without an authoritative crosswalk"

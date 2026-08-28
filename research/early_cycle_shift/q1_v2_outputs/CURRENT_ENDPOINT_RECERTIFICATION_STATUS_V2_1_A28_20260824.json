@@ -1,0 +1,80 @@
+{
+  "schema_version": "lifetwin.current_endpoint_recertification_status.v2.1.a28",
+  "status_time": "2026-08-24T12:15:00+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A28_20260824",
+  "effective_protocol_chain_sha256": "a918da40032ebd081172ec375c2afaa192efb25611e5135530a44e238926c5c3",
+  "defect": {
+    "name": "p100_left_truncation_not_proven_by_exact_p100_capacity_alone",
+    "risk": "a_cell_with_a_pre_p100_first_crossing_and_later_recovery_can_be_wrongly_reintroduced_into_the_conditional_T_greater_than_100_risk_set",
+    "historical_outputs_overwritten": false,
+    "historical_outputs_current_model_ready": false
+  },
+  "historical_endpoint_artifacts": [
+    {
+      "source_family": "Michigan",
+      "aggregate_path": "michigan_interval_recertification_a5_a1/aggregate_recertification.json",
+      "aggregate_sha256": "3cda023f85b90007fcbec7f7cc35aac54805fc05f92fc311a6cdc48ccaf3d46f",
+      "endpoint_path": "michigan_interval_recertification_a5_a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "70b0b1ebed5eb9bc345b33d8e76be00bc001e79cacb5741f956584736b6c55bd",
+      "current_role": "historical_post_result_mechanical_endpoint_table_pending_A28_hashed_variant_recertification",
+      "read_only_primary80_pre_p100_crossing_probe": "0_of_40_seen_but_not_yet_hash_receipted",
+      "current_model_ready": false
+    },
+    {
+      "source_family": "MATR",
+      "aggregate_path": "matr_interval_recertification_a6_a1/aggregate_recertification.json",
+      "aggregate_sha256": "195078e0e47aa3bdfadd882850e91e5c8e119a0902727bbee41d740295f8c5b1",
+      "endpoint_path": "matr_interval_recertification_a6_a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "824ab5fd312821c50df5a20b1c7c4da1bd57146c7b665937aa4c2f884b77ded0",
+      "current_role": "historical_post_result_mechanical_endpoint_table_pending_A28_hashed_variant_recertification",
+      "current_model_ready": false
+    },
+    {
+      "source_family": "ISU-ILCC",
+      "aggregate_path": "isu_interval_recertification_a7_a1/aggregate_recertification.json",
+      "aggregate_sha256": "c9ee5a0179a55a845fafdd884894cad2e61251a708127bb5b171135d188a82f3",
+      "endpoint_path": "isu_interval_recertification_a7_a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "c61d88aafe7729e382ff99c99428b26fae902138c8d9c605086e00a31070021c",
+      "current_role": "historical_post_result_forward_corrected_cross_landmark_table_pending_A28_pre_p100_event_recertification",
+      "current_model_ready": false
+    }
+  ],
+  "required_recertification": {
+    "sources": [
+      "Michigan",
+      "MATR",
+      "ISU-ILCC",
+      "Stanford"
+    ],
+    "variants_where_supported": [
+      "primary80",
+      "persistence80",
+      "threshold79",
+      "threshold81",
+      "nominal_or_source_reference_sensitivity"
+    ],
+    "flow_fields": [
+      "total_physical_cells",
+      "reference_complete",
+      "exact_p100_present",
+      "pre_p100_variant_event_excluded",
+      "p100_not_above_variant_threshold",
+      "no_post_p100_followup",
+      "at_risk",
+      "interval_event",
+      "right_censored"
+    ],
+    "flow_conservation_required": true,
+    "new_artifacts_must_use_new_paths_and_hash_receipts": true
+  },
+  "source_status": {
+    "Michigan": "pending_hashed_all_variant_recertification",
+    "MATR": "pending_hashed_all_variant_recertification",
+    "ISU-ILCC": "pending_hashed_all_variant_recertification",
+    "Stanford": "pending_A26_pass_then_A28_implementation_numeric_QC_and_endpoint_run"
+  },
+  "A8_R2_measurement_comparable_provisional_family_count": 3,
+  "A28_corrected_endpoint_model_ready_family_count": 0,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

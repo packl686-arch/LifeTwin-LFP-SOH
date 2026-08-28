@@ -1,0 +1,29 @@
+{
+  "schema_version": "lifetwin.a35r1.execution_erratum.v0.1",
+  "status": "forward_effective_engineering_erratum",
+  "created_at": "2026-08-26T00:56:00+08:00",
+  "parent_effective_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "parent_effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "failed_attempt": {
+    "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+    "run_basename": "isu35r1a1",
+    "terminal_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a1/FAILED.json",
+    "scientific_gate_status": "not_evaluable_execution_failure",
+    "failure_before_payload_access": true,
+    "same_run_id_retry_allowed": false
+  },
+  "repair_scope": {
+    "new_run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+    "new_run_basename": "isu35r1a2",
+    "changed_component": "archive_verifier_call_only",
+    "correct_verifier": "lifetwin.data.isu_ilcc_archive_inventory.verify_archive_snapshot",
+    "endpoint_rules_changed": false,
+    "prefix_rules_changed": false,
+    "thresholds_changed": false,
+    "variant_order_changed": false,
+    "source_order_changed": false,
+    "measurement_or_comparability_gate_changed": false,
+    "training_or_holdout_authorized": false
+  },
+  "evidence_boundary": "A1 remains immutable execution failure; A2 is a new forward repair and any resulting support count remains separate from model-ready/comparable evidence."
+}

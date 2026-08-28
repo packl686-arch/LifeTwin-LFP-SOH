@@ -1,0 +1,4 @@
+metric,value,analysis_role
+minimum_accepted_set_jaccard,1,post_result_supplementary
+maximum_decision_flip_rate,0,post_result_supplementary
+estimable_risk_rank_fraction,0,post_result_supplementary

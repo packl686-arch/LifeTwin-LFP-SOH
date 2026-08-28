@@ -1,0 +1,19 @@
+{
+  "schema_version": "lifetwin.a47r14.result_index.v0.1",
+  "current_pointer_effect": "non_current; A44R2 remains current",
+  "run_id": "A47R14_SOURCE_WITHIN_FINITE_METRIC_DIAGNOSTIC_A1_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R14_20260826",
+  "protocol_sha256": "a019f54de88a38a5925eb6b4e2a43cd3c6711c9fc562ece8f5490f740252db36",
+  "raw_output_dir": "research/early_cycle_shift/q1_v2_outputs/a47r14_source_within_finite_metric_diagnostic_a1",
+  "raw_output_role": "immutable_completed_source_within_exploratory_diagnostic",
+  "canonical_boundary_notice": "research/early_cycle_shift/reproducibility/A47R14_RESULT_BOUNDARY_NOTICE_20260826.json",
+  "canonical_numeric_audit": "research/early_cycle_shift/reproducibility/A47R14_NUMERIC_RESULT_AUDIT_20260826.json",
+  "implementation_receipt": "research/early_cycle_shift/reproducibility/A47R14_IMPLEMENTATION_LOCK_RECEIPT_20260826.json",
+  "predecessor": {
+    "run_id": "A47R13_SOURCE_WITHIN_CENSOR_AWARE_DIAGNOSTIC_A1_20260826",
+    "role": "raw_metric_audit_failed; retained immutable; superseded for interpretation by A47R14 finite gate"
+  },
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true,
+  "no_lodo_or_holdout": true
+}

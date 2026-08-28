@@ -1,0 +1,18 @@
+{
+  "schema_version": "lifetwin.payload_manifest.v1",
+  "run_id": "A51R1_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "payload_scope": "A51R1 canonical output payload; protocol and source input are bound outside this directory",
+  "files": [
+    {
+      "path": "aggregate_oof_uncertainty.json",
+      "sha256": "50270663a317650f516fa2b100379de47f4a85c31b22b2dbbd03204b1beaa8a5"
+    },
+    {
+      "path": "source_within_oof_uncertainty_report.md",
+      "sha256": "ffdc6979fd169d871330a4b7f540b9914f03ad0549db85d4ddff181186b8ebeb"
+    }
+  ],
+  "generated_after_input_hash_check": true,
+  "scientific_evidence_increment": 0,
+  "current_state_pointer_effect": "none"
+}

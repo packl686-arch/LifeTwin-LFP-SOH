@@ -1,0 +1,130 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A23_STANFORD_HIERARCHICAL_SCHEMA_CORRECTION_20260824",
+  "freeze_time": "2026-08-24T09:54:20+08:00",
+  "timing_class": "during_A22_execution_after_member40_progress_pre_A22_final_aggregate_pre_A23_implementation_pre_hierarchical_archive_scan",
+  "classification": "forward_post_A21_pre_A22_result_definition_correction_for_path_aware_hierarchical_schema_not_A22_rewrite",
+  "parent_effective_protocol_chain_sha256": "622f47121e3cab3522feb42748c39c3614ae7e6b481264fa14852a363682e66e",
+  "known_at_freeze": {
+    "A21_execution_completed": true,
+    "A21_result_seen": true,
+    "A21_role": "documented_string_token_and_opcode_inventory_only_not_schema_or_safety_pass",
+    "A22_execution_started": true,
+    "A22_last_seen_completed_member_ordinal": 40,
+    "A22_final_aggregate_seen": false,
+    "A22_proves_mapping_key_position_but_discards_parent_child_path": true,
+    "misnested_required_keys_counterexample_seen": true,
+    "A22_must_complete_unchanged_and_be_reclassified_as_pathless_mapping_key_inventory": true,
+    "Stanford_numeric_semantics_endpoint_or_support_seen": false
+  },
+  "hierarchical_static_contract": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AUDIT_V2_1_A23_A1",
+    "root_required_mapping_keys": [
+      "cell_id",
+      "cycle_data",
+      "nominal_capacity_in_Ah"
+    ],
+    "root_optional_allowed_mapping_keys": [
+      "SOC_interval",
+      "already_spent_cycles",
+      "anode_material",
+      "cathode_material",
+      "charge_protocol",
+      "depth_of_charge",
+      "depth_of_discharge",
+      "description",
+      "discharge_protocol",
+      "electrolyte_material",
+      "form_factor",
+      "max_current_limit_in_A",
+      "max_voltage_limit_in_V",
+      "min_current_limit_in_A",
+      "min_voltage_limit_in_V",
+      "reference"
+    ],
+    "cycle_record_required_mapping_keys": [
+      "cycle_number",
+      "current_in_A",
+      "discharge_capacity_in_Ah",
+      "time_in_s"
+    ],
+    "cycle_record_optional_allowed_mapping_keys": [
+      "charge_capacity_in_Ah",
+      "internal_resistance_in_ohm",
+      "temperature_in_C",
+      "voltage_in_V"
+    ],
+    "forbidden_outcome_or_split_mapping_keys_normalized_recursive": [
+      "batterylife_split",
+      "batterylife_test",
+      "batterylife_train",
+      "batterylife_validation",
+      "cycle_life",
+      "end_of_life",
+      "eol",
+      "l80",
+      "label",
+      "life",
+      "lifetime",
+      "remaining_useful_life",
+      "rul",
+      "target",
+      "third_party_split_label"
+    ],
+    "known_reconstruction_globals": [
+      "numpy._core.multiarray._reconstruct",
+      "numpy.core.multiarray._reconstruct",
+      "numpy.dtype",
+      "numpy.ndarray"
+    ],
+    "root_object_must_be_mapping": true,
+    "cycle_data_must_be_direct_root_value": true,
+    "cycle_data_container_type": "list",
+    "cycle_data_must_be_nonempty": true,
+    "every_direct_cycle_data_element_must_be_mapping": true,
+    "every_cycle_record_must_contain_all_required_cycle_keys": true,
+    "misplaced_known_task_key_action": "fail_hierarchical_schema_contract",
+    "unknown_string_mapping_key_at_any_depth_action": "block_numeric_access_pending_new_outcome_free_review",
+    "nonstring_mapping_key_at_any_depth_action": "block_numeric_access",
+    "forbidden_key_at_any_depth_action": "fail_closed_as_leakage_risk",
+    "unknown_global_action": "fail_closed_before_deserialization",
+    "optional_key_missing_action": "report_layer_specific_coverage_only",
+    "unlisted_reads_or_outputs_are_forbidden": true,
+    "allowed_reads": [
+      "after A22 closes revalidate exact A14 archive size and SHA256",
+      "stream all 181 Pickles through a nonexecuting path-aware abstract stack and container interpreter",
+      "retain abstract container identity parent-child links mapping keys and direct-list cardinality only",
+      "consume every stream to EOF for separate CRC and container completion evidence"
+    ],
+    "allowed_aggregate_outputs": [
+      "container CRC completion malformed and trailing-byte counts",
+      "root and cycle-record required optional forbidden unknown and misplaced-key aggregate counts",
+      "cycle_data empty nonmapping-element and record-count aggregate summaries",
+      "anonymous hashes for unknown keys or globals without member rows or identity",
+      "reconstruction dependency class counts",
+      "separate container hierarchical-schema and reconstruction decisions"
+    ],
+    "forbidden_reads_or_outputs": [
+      "execute Pickle reconstruction import globals or call pickle load or loads",
+      "interpret or output numeric values arrays cycles capacities lifetimes endpoints or support counts",
+      "output individual member identities paths sizes CRCs schema rows failure rows or record values",
+      "let a required field at an unrelated path satisfy root or cycle-record requirements",
+      "change hierarchical field groups or known-global allowlist after seeing A22 final aggregate",
+      "use BatteryLife split labels in any modeling role",
+      "increment source count authorize training or score holdouts"
+    ]
+  },
+  "post_audit_rule": {
+    "A22_output_is_pathless_mapping_key_and_reconstruction_inventory_regardless_of_internal_gate_label": true,
+    "A22_files_and_result_remain_immutable": true,
+    "A23_container_pass_does_not_imply_hierarchical_schema_or_science_pass": true,
+    "A23_hierarchical_schema_pass_does_not_imply_numeric_semantics_endpoint_support_or_measurement_comparability": true,
+    "deserialization_or_numeric_access_requires_new_protocol": true,
+    "processed_selected_181_cell_cohort_wording_persists": true,
+    "third_party_split_firewall_persists": true,
+    "Stanford_development_family_count_increment": 0
+  },
+  "numeric_semantic_access_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

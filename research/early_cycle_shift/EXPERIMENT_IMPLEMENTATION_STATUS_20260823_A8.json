@@ -1,0 +1,80 @@
+{
+  "schema_version": "lifetwin.early_cycle_experiment_implementation_status.v0.4",
+  "generated_at_utc": "2026-08-23T05:42:18.536Z",
+  "status_id": "EXPERIMENT_IMPLEMENTATION_20260823_A8",
+  "status": "week13_target_robustness_scenarios_synthetic_complete_real_analysis_no_go",
+  "supersedes_status_file": "EXPERIMENT_IMPLEMENTATION_STATUS_20260823_A7.json",
+  "supersedes_status_file_sha256": "292d935dbc22745e232d62ed1017dd7a8c900aa6ba7496414251f676def9b7a5",
+  "current_progress": {
+    "week3_4": "complete",
+    "week5_6": "pre_authorization_engineering_complete",
+    "week7_8": "pre_authorization_engineering_complete",
+    "week9": "H1_synthetic_analysis_implementation_complete",
+    "week10_12": "H2_synthetic_analysis_and_sealed_scoring_implementation_complete",
+    "week13": "target_prefix_robustness_scenario_generator_complete_reporting_and_real_execution_pending",
+    "week14_15": "aggregate_sealed_base_and_H2_scorers_synthetic_complete_real_input_truth_scoring_closed",
+    "week16_20": "not_started_requires_results_for_results_sections"
+  },
+  "week13_robustness": {
+    "plan_file": "ROBUSTNESS_ANALYSIS_PLAN_V0.json",
+    "plan_file_sha256": "c9af01692ff7268fb7c13c41b38585d2442e19a50f57e1a85b975d10efb28565",
+    "plan_content_sha256": "189d6af79a6648ec3ac037d10e884a5f0e1b273cf616028d02d78ba79aa2bce6",
+    "implementation_file_sha256": "cacbab9d3f8b340c8799cc8aaf1cf94960445bea0dc6c60242e3335df75a36ef",
+    "test_file_sha256": "aa4568df1f9ae2d6a591fe26a152b25717e15cfbe71ab78d8733e3d022e51614",
+    "scenario_count": 8,
+    "robustness_seed_count": 5,
+    "targeted_tests_passed": 16,
+    "target_only_fixed_pipeline": true,
+    "real_execution_scope_implemented": false,
+    "binary_robustness_success_claim_defined": false
+  },
+  "h3_readiness": {
+    "gate_file": "H3_READINESS_GATE_V0.json",
+    "gate_file_sha256": "38d4faf61cdd1b8f8137315cba7209d9d03dd626b447cdea39808bfb06abdc92",
+    "gate_content_sha256": "c36758336ef3818d419e0d8bcda3d94be57ac9ba9b2b57377ec9c0780216e824",
+    "test_file_sha256": "ec4c261125a09be8a6891748f0c2821fe1ec26f0963521554b4619d50256270b",
+    "role_locked_few_shot_target_count": 0,
+    "h3_ready": false,
+    "tongji_few_shot_use_allowed": false,
+    "sample_grid_frozen": false,
+    "exact_width_tolerance_frozen": false
+  },
+  "analysis_code_lock_state": {
+    "v1_file_sha256": "163068b473760f541c87075555492fa043ca10d1ef6f5d6abad709e16b9113be",
+    "v1_machine_valid": true,
+    "v1_scope": "H1_and_H2_only",
+    "week13_code_in_v1_lock": false,
+    "future_v2_lock_required_before_real_robustness": true,
+    "lock_validation_authorizes_execution": false
+  },
+  "validation_evidence": {
+    "integrated_changed_research_test_files": 49,
+    "integrated_tests_passed": 313,
+    "integrated_tests_failed": 0,
+    "integrated_test_errors": 0,
+    "warnings": 1,
+    "warning_scope": "synthetic Gaussian-process optimizer lower-bound warning only",
+    "pytest_basetemp": ".tmp_pytest_week13_integrated_20260823_001",
+    "changed_python_files_ruff_checked": 132,
+    "ruff_status": "passed",
+    "real_model_training_in_validation": false
+  },
+  "remaining_pre_authorization_engineering": [
+    "integrate_truth_free_LODO_to_H2_source_percentile_and_source_threshold_export",
+    "implement_week13_fixed_pipeline_robustness_metric_reporting",
+    "issue_analysis_code_supplement_lock_v2_for_week13_only_after_the_above_interfaces_close",
+    "keep_H3_blocked_until_a_new_role_locked_target_and_prefrozen_grid_exist"
+  ],
+  "execution_state": {
+    "train_authorization_artifact_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_h1_h2_h3_performed": false,
+    "real_robustness_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false,
+    "scientific_result_exists": false
+  },
+  "status_content_sha256": "fb51d31d80ed0d024e54375583b14cd6bad1467c1b49610de546f1d273f4877d"
+}

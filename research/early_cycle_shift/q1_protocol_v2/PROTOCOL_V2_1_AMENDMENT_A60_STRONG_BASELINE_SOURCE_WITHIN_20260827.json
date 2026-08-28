@@ -1,0 +1,61 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a60.strong_baseline_source_within",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A60_STRONG_BASELINE_SOURCE_WITHIN_20260827",
+  "status": "post_result_forward_development_lock_preexecution",
+  "supersedes": null,
+  "current_pointer_effect": "non_current; A44R2 remains current",
+  "scientific_scope": {
+    "development_only": true,
+    "execution_authorized": true,
+    "source_gate_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "tongji_accessed": false,
+    "pooled_or_lodo_claim": false
+  },
+  "question": "Does the full 1..100 trajectory improve source-within interval survival likelihood beyond early10 and intercept comparators under both log-normal and Weibull AFT baselines?",
+  "eligibility": {
+    "prefix": "exact complete positions 1..100 only; incomplete records retained in an outcome-free exclusion ledger",
+    "endpoint": "released primary_80 observation-defined interval/right-censor endpoint",
+    "identity": "strict source and anonymous-cell identity; one prefix and one primary endpoint per cell",
+    "forbidden": ["suffix/follow-up values in features", "holdout/Tongji", "BatteryLife split labels", "cross-source absolute NLL ranking"]
+  },
+  "estimand": {
+    "event_probability": "[S(max(L,E))-S(R)]/S(E)",
+    "right_censor_probability": "S(C)/S(E)",
+    "time_origin": "remaining coordinate after frozen landmark 100",
+    "interpretation": "source-within conditional predictive likelihood; inspection CAR and measurement comparability remain unproven"
+  },
+  "feature_and_baseline_lock": {
+    "trajectory_features": ["capacity_norm_pos_10", "capacity_norm_pos_50", "capacity_norm_pos_100", "OLS_slope_1_100", "slope_51_100_minus_slope_1_50"],
+    "early10_features": ["capacity_norm_pos_10", "delta_1_10", "OLS_slope_1_10", "mean_1_10", "valid_count_1_10"],
+    "models": ["interval_log_normal_AFT", "interval_Weibull_AFT"],
+    "comparators": ["trajectory", "early10", "intercept_only"],
+    "penalties": [0.0, 0.01, 0.1, 1.0],
+    "penalty_selection": "minimum finite row-pooled inner NLL; absolute difference <=1e-12 then smallest penalty",
+    "folds": "5 outer × 5 inner, SHA-256 sort plus round-robin by anonymous cell within source",
+    "failure_policy": "nonfinite fit/log probability makes the source/model unit NA or run FAILED; never silently clean metrics"
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "interpretation_boundary": "A60 is a post-result source-within diagnostic and cannot support a current V2 efficacy claim, cross-source ranking, LODO, holdout, or external validation."
+}

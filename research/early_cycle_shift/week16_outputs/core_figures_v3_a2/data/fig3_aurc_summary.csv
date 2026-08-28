@@ -1,0 +1,11 @@
+prefix_p,method_id,median_seed_campaign_macro_aurc
+50,ambiguity_only,0.557151432888
+50,domain_only,0.557151432888
+50,uncertainty_only,0.557151432888
+50,joint_ambiguity_domain_uncertainty,0.557151432888
+50,no_rejection,0.560090183363
+100,ambiguity_only,0.678303770048
+100,domain_only,0.678303770048
+100,uncertainty_only,0.650031122956
+100,joint_ambiguity_domain_uncertainty,0.678303770048
+100,no_rejection,0.672751642843

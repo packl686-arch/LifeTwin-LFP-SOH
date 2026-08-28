@@ -1,0 +1,16 @@
+{
+  "exact_URL_count": 1,
+  "freeze_time": "2026-08-24T08:51:26+08:00",
+  "hyperlink_follow_authorized": false,
+  "implementation_sha256": {
+    "scripts/audit_stanford_first_party_landing_a18.py": "9febe537a2997afbe2b8b9e3270f5ce5402a10b3fdb8e553296d22f76fa59869",
+    "src/lifetwin/data/stanford_first_party_landing_a18.py": "7a6364343be725781c5684d875ec07338ac34877ff5260e09b8033326249fa0b",
+    "tests/test_stanford_first_party_landing_a18.py": "c71a0c2f2ef0e48d14d25145a97205a89df74de3591fded8d513831b0c5e898f"
+  },
+  "local_payload_or_numeric_access_authorized": false,
+  "protocol_effective_sha256": "66ffc0df45f8934306bf9ac4926bac16cd78779b62544830bacf85754d4570d8",
+  "run_id": "STANFORD_FIRST_PARTY_LANDING_DISCOVERY_V2_1_A18_A1",
+  "source_count_increment": 0,
+  "timing_class": "post_A18_receipt_pre_exact_data_matr_io_8_GET",
+  "training_authorized": false
+}

@@ -1,0 +1,20 @@
+{
+  "amendment_a7_bundle_sha256": "81a85be585bd88ed75f5ebb3fa56916d384bf17421bf20cae2c30c1a40ac6cb1",
+  "assertions": {
+    "A6_history_preserved": true,
+    "crossing_landmark_excluded": true,
+    "future_features_forbidden": true,
+    "holdout_scoring_authorized": false,
+    "observation_defined_estimand": true,
+    "post_result_timing_disclosed": true,
+    "training_authorized": false
+  },
+  "decision": "ISU_A7_forward_landmark_risk_transform_may_run_once_training_no_go",
+  "effective_protocol_chain_sha256": "dbe91ed6dcc683d387860abd90bf0c8b1b251f83828cf3ec303f3c8468276472",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A7_20260824.json": "81325db19421d0f78f36b68f5efe057eb4ec23b1e952c9f65a1712795a1e9b9c",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A7_LANDMARK_RISK_20260824.md": "29f0f10d84f0a1d4b50c3495cd2fc25e33ba7bc95ae73b7a575324ef9f0612c3"
+  },
+  "parent_effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A7_20260824"
+}

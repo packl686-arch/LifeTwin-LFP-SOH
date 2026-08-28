@@ -1,0 +1,36 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T19:43:20.808922+08:00",
+  "finalized_at_utc": "2026-08-27T11:43:20.808922Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_strong_baseline.json",
+      "sha256": "375be641ab535f5ce53c4c8646766b34ac8da83d650b9e5bcea7024ee30e59cc",
+      "size_bytes": 1182804
+    },
+    {
+      "relative_path": "feature_records.jsonl",
+      "sha256": "24991bb120c4e9b194a9c77ae2a840a9cd2e5f4c245c59c223a3e23c9987a74d",
+      "size_bytes": 337136
+    },
+    {
+      "relative_path": "source_specific_oof_rows.jsonl",
+      "sha256": "c28522ee763206eaea4ef32b398ad1a4a5a64a4273f3ece181104f6182b139c7",
+      "size_bytes": 537124
+    },
+    {
+      "relative_path": "strong_baseline_report.md",
+      "sha256": "e1f41685ac1da2052b144510c236f173260627f163d9ff37eed66108c5affdf4",
+      "size_bytes": 1544
+    }
+  ],
+  "payload_file_count": 4,
+  "payload_total_size_bytes": 2058608,
+  "relative_path_encoding": "posix",
+  "reservation_id": "a8fd53dca89345eebedd6ac0c1d13e6c",
+  "run_basename": "a60_strong_baseline_source_within_a1",
+  "run_id": "A60_STRONG_BASELINE_SOURCE_WITHIN_A1_20260827",
+  "schema_version": 1
+}

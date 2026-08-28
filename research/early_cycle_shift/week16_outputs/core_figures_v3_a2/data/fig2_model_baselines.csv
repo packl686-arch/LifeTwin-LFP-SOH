@@ -1,0 +1,15 @@
+prefix_p,model_id,model_label,mean_seed_campaign_macro_MALE,worst_seed_campaign_MALE,selected
+50,source_observed_median,Source median,0.929029912518,1.0384444254,False
+50,ridge_early_features,Ridge,15.1283689973,28.8559764816,False
+50,elastic_net_early_features,Elastic Net,14.1299878176,26.9122943544,False
+50,random_forest_early_features,Random Forest,0.774707294142,0.822380681884,False
+50,hist_gradient_boosting_early_features,Hist. gradient boosting,0.560090183363,0.812945478843,True
+50,gaussian_process_early_features,Gaussian process,0.8566449157,0.906939886188,False
+50,lognormal_aft_early_features,Log-normal AFT,10.6206993384,18.787510011,False
+100,source_observed_median,Source median,0.929029912518,1.0384444254,False
+100,ridge_early_features,Ridge,11.0446805816,20.7933662384,False
+100,elastic_net_early_features,Elastic Net,10.9189437915,20.451370857,False
+100,random_forest_early_features,Random Forest,0.666639769819,0.776038580615,True
+100,hist_gradient_boosting_early_features,Hist. gradient boosting,0.669848163961,0.840337010517,False
+100,gaussian_process_early_features,Gaussian process,0.830025610793,0.853701287608,False
+100,lognormal_aft_early_features,Log-normal AFT,17.6894240077,32.3828508677,False

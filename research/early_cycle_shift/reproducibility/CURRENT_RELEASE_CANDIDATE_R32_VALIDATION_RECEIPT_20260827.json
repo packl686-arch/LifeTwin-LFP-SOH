@@ -1,0 +1,25 @@
+{
+  "schema_version": "lifetwin.release_candidate.validation_receipt.v0.1",
+  "receipt_id": "CURRENT_RELEASE_CANDIDATE_R32_VALIDATION_RECEIPT_20260827",
+  "validated_at": "2026-08-27T17:16:37.9187755+08:00",
+  "manifest": {
+    "path": "research/early_cycle_shift/reproducibility/CURRENT_RELEASE_CANDIDATE_MANIFEST_R32_20260827.json",
+    "sha256": "f2b15eac8b9db1e99eba836f0a4db244aac1a58f89337004f93765298e571042",
+    "bytes": 37046
+  },
+  "archive": {
+    "path": "research/early_cycle_shift/reproducibility/LIFETWIN_CURRENT_RELEASE_ARCHIVE_R25_20260827.zip",
+    "sha256": "4409aeafa463499d8ddbf26b4a295a11d8b4177ccedf4f8c89c50746302b5cc9",
+    "bytes": 293988,
+    "published": false,
+    "citable_doi": null
+  },
+  "command": ".venv\\Scripts\\python.exe scripts/validate_release_candidate_manifest.py research/early_cycle_shift/reproducibility/CURRENT_RELEASE_CANDIDATE_MANIFEST_R32_20260827.json --require-closed",
+  "exit_code": 0,
+  "validation_status": "passed",
+  "path_hash_check": "passed",
+  "archive_member_check": "passed",
+  "release_closure": "closed_archived_release",
+  "clean_clone_replay": "not_run",
+  "scientific_interpretation": "engineering release closure only; A44R2 remains current and scientific evidence increment is zero"
+}

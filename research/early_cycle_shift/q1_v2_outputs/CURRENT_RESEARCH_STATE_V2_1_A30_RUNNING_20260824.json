@@ -1,0 +1,43 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a30.running",
+  "status_time": "2026-08-24T13:12:51+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A30_20260824",
+    "effective_protocol_chain_sha256": "3bee706436a5bc689faebd81a880bc44fa6026dd0dbf4163a1b64062bf35a543",
+    "protocol_pointer_sha256": "c6eaf16ab9c07ddadfb70676cb31bee5f5881289c36070872d3b31cf47f74c13",
+    "implementation_lock_sha256": "1d58ada1f68b6ea77f29ee98ab2cb786151b3194c7b75c40af1aa0c2e4777a77",
+    "engineering_validation_receipt_sha256": "a77c3215151f76caedaaf0c18e7f8fefbda38c53dd0bad2f72b37a9de0a87e0a"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "execution_status": "completed_181_of_181",
+    "evidence_role": "completed_static_edge_path_schema_pass_only"
+  },
+  "in_flight_execution": {
+    "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+    "start_time": "2026-08-24T13:12:21+08:00",
+    "status": "running_to_natural_atomic_close",
+    "canonical_archive_identity_reverified_before_member_access": "pending_or_in_progress",
+    "last_public_progress_ordinal": 0,
+    "expected_member_count": 181,
+    "intermediate_directory_is_scientific_result": false,
+    "final_aggregate_seen": false,
+    "completion_marker_seen": false,
+    "individual_identity_capacity_or_endpoint_exported_to_console": false
+  },
+  "scientific_source_gate": {
+    "historical_support_qualified_development_families": 4,
+    "historical_measurement_comparable_provisional_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "evidence_boundaries": {
+    "A30_intermediate_progress_equal_scientific_support": false,
+    "Stanford_endpoint_support_or_measurement_comparability_evaluated": false,
+    "V2_interval_model_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

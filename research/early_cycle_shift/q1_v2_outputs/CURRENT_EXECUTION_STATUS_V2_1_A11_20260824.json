@@ -1,0 +1,83 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a11",
+  "status_time": "2026-08-24T03:49:00+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A11_20260824",
+    "effective_protocol_chain_sha256": "af8cbe0de26200651fd2a448ae586572fe7f739acae76be172594e5f37b91c20",
+    "role": "current_protocol_and_execution_sequence"
+  },
+  "current_source_gate_snapshot": {
+    "path": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "role": "current_scientific_source_counts_unchanged_by_A9_to_A11"
+  },
+  "counts": {
+    "interval_support_qualified_development_families": 4,
+    "interval_analysis_eligible_comparable_development_families": 3,
+    "interval_recertified_process_sealed_internal_holdout_families": 0,
+    "required_development_families": 4,
+    "required_process_sealed_internal_holdout_families": 2
+  },
+  "RWTH_custody_and_container": {
+    "canonical_role": "process-sealed internal holdout candidate with validated byte custody; not qualified or scored",
+    "A9_byte_acquisition": {
+      "download_success": true,
+      "archive_size_bytes": 5444154862,
+      "archive_sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+      "leading_magic_hex": "504b0304"
+    },
+    "A10_A1": {
+      "computation_status": "failed",
+      "failure": "parser_rejected_ZIP64_traditional_disk_sentinels_before_authoritative_ZIP64_validation",
+      "artifact": "rwth_raw_byte_container_validation_v2_1_a10_a1/failed_attempt.json",
+      "artifact_sha256": "a79432684b88be242c0b5915ef9afc4ba63c7dcde28b2588da01a25e5d47e51f",
+      "overwritten_or_retried": false
+    },
+    "A10_postclose_diagnostic": {
+      "computation_status": "completed",
+      "interpretation": "ZIP64_sentinel_pattern_with_single_disk_locator_not_archive_corruption_evidence",
+      "member_names_read_or_returned": false
+    },
+    "A11_A2": {
+      "computation_status": "completed",
+      "download_success": true,
+      "byte_identity_verified": true,
+      "zip_structure_integrity_verified": true,
+      "container_type": "zip64",
+      "traditional_disk_fields": "zip64_sentinel_pair",
+      "central_directory_entry_count": 2,
+      "validation_scope": "EOCD_ZIP64_locator_ZIP64_EOCD_and_central_directory_fixed_structure_only",
+      "member_payload_CRC_verified": false,
+      "member_names_exported": false,
+      "member_payloads_read": false,
+      "CSV_headers_or_rows_read": false,
+      "numeric_rows_seen": false,
+      "individual_outcomes_seen": false,
+      "aggregate_qualification_seen": false,
+      "result_artifact": "rwth_raw_byte_zip64_container_validation_v2_1_a11_a2/rwth_byte_and_zip64_container_validation.json",
+      "result_sha256": "8ecf7cf822c239d479d9835c3d73e4d056431e3fbe0a92130935574155c25598"
+    },
+    "source_family_count_increment": 0,
+    "formal_holdout_count_increment": 0
+  },
+  "current_sequence": [
+    "freeze_outcome_free_RWTH_schema_and_identity_feasibility_rule_before_any_member_access",
+    "obtain_fourth_independent_measurement_comparable_development_family_from_frozen_registry_without_RWTH_or_SDU_A8_routine_endpoint",
+    "freeze_complete_development_only_model_and_evaluation_contract",
+    "commit_RWTH_predictions_before_endpoint_eligibility_release_when_technically_feasible",
+    "custodian_qualification_and_post_commit_scoring"
+  ],
+  "next_development_candidates": [
+    "STANFORD_FORMATION_NMC_full_representation",
+    "FARASIS_COMMERCIAL_NMC_raw_RPT",
+    "CALCE_LIFETIME"
+  ],
+  "source_gate_passed": false,
+  "training_authorized": false,
+  "RWTH_member_listing_authorized": false,
+  "RWTH_numeric_access_authorized": false,
+  "RWTH_qualification_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

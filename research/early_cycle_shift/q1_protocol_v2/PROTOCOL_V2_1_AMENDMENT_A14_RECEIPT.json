@@ -1,0 +1,26 @@
+{
+  "amendment_a14_bundle_sha256": "621464f8a5d66aced617e116ea8747ca753564391386493e12703ba23fdb2a86",
+  "assertions": {
+    "Stanford_development_role_frozen": true,
+    "Stanford_representations_count_as_one_family": true,
+    "byte_custody_only": true,
+    "free_bytes_before_effective_receipt": 42811162624,
+    "holdout_scoring_authorized": false,
+    "legacy_partial_exposure_disclosed": true,
+    "legacy_partial_preserved_with_frozen_identity": true,
+    "legacy_partial_resume_forbidden": true,
+    "new_completed_archive_absent_before_effective_receipt": true,
+    "new_partial_archive_absent_before_effective_receipt": true,
+    "new_target_directory_absent_before_effective_receipt": true,
+    "numeric_access_authorized": false,
+    "training_authorized": false
+  },
+  "decision": "Stanford_181_processed_archive_may_be_acquired_into_fresh_byte_custody_only",
+  "effective_protocol_chain_sha256": "100e40b6e77a94af130b92729eed648d4a38a1f7cfe226d684ed85ee86e1a4dd",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A14_STANFORD_181_BYTE_CUSTODY_20260824.json": "6e80ecf6b51f472904cadae98f93c461bc3cd66a8d201f5d6c11556a0e20e2e6",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A14_STANFORD_181_BYTE_CUSTODY_20260824.md": "5fde71a8910a3c8b834c40c198ad890180a0561c1bed25b8bff1661a83364606"
+  },
+  "parent_effective_protocol_chain_sha256": "eb973861b4894536f88bd0175af4c22ba232f0bc90e2aa314f0589199d4ebbb1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A14_20260824"
+}

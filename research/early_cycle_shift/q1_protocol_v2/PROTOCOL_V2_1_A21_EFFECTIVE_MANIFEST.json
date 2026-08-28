@@ -1,0 +1,11 @@
+{
+  "amendment_a21_bundle_sha256": "e3030d015627e605a7a1856c83a50640c67e08dde69bd5b9e00c85872e837f48",
+  "deserialization_authorized": false,
+  "effective_protocol_chain_sha256": "7ced10d4a2e8104600d7fb68f8e0629948fd99f14fd7ca58bf8d1cdeb46461d5",
+  "numeric_semantic_access_authorized": false,
+  "parent_effective_protocol_chain_sha256": "6b72f2898a4b185228b7eb7677c42e34d99fe9472e38f0db01e75bfad59c8323",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A21_20260824",
+  "run_id": "STANFORD_STATIC_PICKLE_SCHEMA_V2_1_A21_A1",
+  "source_count_increment": 0,
+  "training_authorized": false
+}

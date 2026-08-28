@@ -1,0 +1,2002 @@
+{
+  "a8_result_modified_or_overwritten": false,
+  "archive_identity": {
+    "md5": "15d94a62d47dd9036899889b3f36992d",
+    "member_count": 86,
+    "member_identity_sha256": "0e678620b3166691cf917833b9eb0c9be458a8d2d1bf7df69df81f39a0a8cfcd",
+    "sha256": "1424a2e3ce551ad79a44679e827f99ef13fa5fdb5f6eec4c4b65d5d0caa56c20",
+    "size_bytes": 2694002794
+  },
+  "classification_methods": {
+    "A8_mean_current": "all negative-current rows in a Cycle_Index arithmetic mean",
+    "RPT_band_A": [
+      -0.51,
+      -0.45
+    ],
+    "capacity_linked": "negative-current mean in the Step_Index of the last raw row attaining the maximum discharge capacity",
+    "mixed_cycle": "negative-current range > 0.10 A and at least two 0.01-A rounded platforms"
+  },
+  "computation_status": "completed",
+  "endpoint_totals": {
+    "persistence_80": {
+      "at_risk": 66,
+      "first_crossing_recovery": 43,
+      "interval_events": 66,
+      "right_censored": 0
+    },
+    "primary_80": {
+      "at_risk": 66,
+      "first_crossing_recovery": 43,
+      "interval_events": 66,
+      "right_censored": 0
+    },
+    "threshold_79": {
+      "at_risk": 67,
+      "first_crossing_recovery": 41,
+      "interval_events": 67,
+      "right_censored": 0
+    },
+    "threshold_81": {
+      "at_risk": 65,
+      "first_crossing_recovery": 42,
+      "interval_events": 65,
+      "right_censored": 0
+    }
+  },
+  "event_concentration": {
+    "herfindahl_index": 0.09228650137741047,
+    "interpretation": "descriptive_only_no_sixteen_independent_tests",
+    "maximum_protocol_share": 0.12121212121212122,
+    "primary_event_count": 66
+  },
+  "execution_status": "completed",
+  "holdout_scoring_authorized": false,
+  "individual_rows_exported": false,
+  "measurement_comparability_status": "requires_interpretation_before_analysis_eligibility",
+  "physical_member_count": 86,
+  "protocol_count": 16,
+  "protocols": [
+    {
+      "a8_routine_cycle_count": 6016,
+      "a8_rpt_cycle_count": 1512,
+      "capacity_step_negative_mean_A": {
+        "count": 1512,
+        "max": -8.648634e-05,
+        "median": -0.0001412481,
+        "min": -0.2500205,
+        "q25": -0.00015377255000000002,
+        "q75": -0.0001306683
+      },
+      "capacity_step_routine_cycle_count": 1512,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 6016,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 6016,
+        "rpt_to_routine": 1512
+      },
+      "cycle_negative_iqr_A": {
+        "count": 7528,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 7528,
+        "max": -0.4793178133985528,
+        "median": -2.399974819445811,
+        "min": -2.4007989257950526,
+        "q25": -2.4001272399482287,
+        "q75": -2.3996685756668588
+      },
+      "cycle_negative_range_A": {
+        "count": 7528,
+        "max": 1.4986121999999997,
+        "median": 0.0002589999999997872,
+        "min": 9.700000000023579e-05,
+        "q25": 0.00016799999999994597,
+        "q75": 0.0006372499999998116
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 7528,
+        "max": 3.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 7528,
+      "max_capacity_row_current_A": {
+        "count": 7528,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.2500205,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 8,
+      "mixed_negative_current_cycle_count": 1513,
+      "mixed_negative_current_cycle_fraction": 0.20098299681190224,
+      "p100_capacity_Ah": {
+        "count": 8,
+        "max": 2.358086,
+        "median": 2.3431505,
+        "min": 2.325767,
+        "q25": 2.33987925,
+        "q75": 2.34739375
+      },
+      "protocol_id": "1",
+      "raw_cycle_count": 7528,
+      "raw_row_count": 12755988,
+      "reference_capacity_Ah": {
+        "count": 8,
+        "max": 2.4199745000000004,
+        "median": 2.4052819999999997,
+        "min": 2.3954705,
+        "q25": 2.3977435,
+        "q75": 2.4087365
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 8,
+          "first_crossing_recovery": 8,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 8
+          }
+        },
+        "primary_80": {
+          "at_risk": 8,
+          "first_crossing_recovery": 8,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 8
+          }
+        },
+        "threshold_79": {
+          "at_risk": 8,
+          "first_crossing_recovery": 5,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 8
+          }
+        },
+        "threshold_81": {
+          "at_risk": 8,
+          "first_crossing_recovery": 6,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 8
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 272,
+      "a8_rpt_cycle_count": 72,
+      "capacity_step_negative_mean_A": {
+        "count": 72,
+        "max": -0.0001121163,
+        "median": -0.0001496375,
+        "min": -0.0001805723,
+        "q25": -0.000159293425,
+        "q75": -0.000138848975
+      },
+      "capacity_step_routine_cycle_count": 72,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 272,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 272,
+        "rpt_to_routine": 72
+      },
+      "cycle_negative_iqr_A": {
+        "count": 344,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 344,
+        "max": -0.4793188400254584,
+        "median": -2.400098069418025,
+        "min": -2.4004966948717947,
+        "q25": -2.400243258189419,
+        "q75": -2.3998277552615974
+      },
+      "cycle_negative_range_A": {
+        "count": 344,
+        "max": 0.4799143345,
+        "median": 0.00017500000000003624,
+        "min": 0.00010400000000032605,
+        "q25": 0.00014975000000017058,
+        "q75": 0.00022325000000000816
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 344,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 344,
+      "max_capacity_row_current_A": {
+        "count": 344,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.0001805723,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 4,
+      "mixed_negative_current_cycle_count": 72,
+      "mixed_negative_current_cycle_fraction": 0.20930232558139536,
+      "p100_capacity_Ah": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "q25": null,
+        "q75": null
+      },
+      "protocol_id": "10",
+      "raw_cycle_count": 344,
+      "raw_row_count": 521090,
+      "reference_capacity_Ah": {
+        "count": 4,
+        "max": 2.602359,
+        "median": 2.59618125,
+        "min": 2.585891,
+        "q25": 2.590418,
+        "q75": 2.600916375
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 4
+          }
+        },
+        "primary_80": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 4
+          }
+        },
+        "threshold_79": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 4
+          }
+        },
+        "threshold_81": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 4
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 1288,
+      "a8_rpt_cycle_count": 326,
+      "capacity_step_negative_mean_A": {
+        "count": 326,
+        "max": -0.0001171231,
+        "median": -0.0001493245,
+        "min": -0.0001728535,
+        "q25": -0.0001563132,
+        "q75": -0.00014317785
+      },
+      "capacity_step_routine_cycle_count": 326,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 1288,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 1288,
+        "rpt_to_routine": 326
+      },
+      "cycle_negative_iqr_A": {
+        "count": 1614,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 1614,
+        "max": -0.4793297493031315,
+        "median": -2.3999750582590127,
+        "min": -2.4005766520467833,
+        "q25": -2.400112656266355,
+        "q75": -2.399733786207291
+      },
+      "cycle_negative_range_A": {
+        "count": 1614,
+        "max": 0.4799012845,
+        "median": 0.00016300000000013526,
+        "min": 9.999999999976694e-05,
+        "q25": 0.000140000000000029,
+        "q75": 0.00021899999999996922
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 1614,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 1614,
+      "max_capacity_row_current_A": {
+        "count": 1614,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.0001728535,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 4,
+      "mixed_negative_current_cycle_count": 326,
+      "mixed_negative_current_cycle_fraction": 0.20198265179677818,
+      "p100_capacity_Ah": {
+        "count": 4,
+        "max": 2.374106,
+        "median": 2.3618230000000002,
+        "min": 2.35601,
+        "q25": 2.3602054999999997,
+        "q75": 2.3650580000000003
+      },
+      "protocol_id": "11",
+      "raw_cycle_count": 1614,
+      "raw_row_count": 2475619,
+      "reference_capacity_Ah": {
+        "count": 4,
+        "max": 2.4496919999999998,
+        "median": 2.44162425,
+        "min": 2.436748,
+        "q25": 2.438449,
+        "q75": 2.445597375
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 2,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 4
+          }
+        },
+        "primary_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 2,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_79": {
+          "at_risk": 4,
+          "first_crossing_recovery": 3,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_81": {
+          "at_risk": 4,
+          "first_crossing_recovery": 3,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 712,
+      "a8_rpt_cycle_count": 182,
+      "capacity_step_negative_mean_A": {
+        "count": 182,
+        "max": -0.0001330078,
+        "median": -0.00015990440000000002,
+        "min": -0.0001961589,
+        "q25": -0.00017195192499999998,
+        "q75": -0.00015257299999999998
+      },
+      "capacity_step_routine_cycle_count": 182,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 712,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 712,
+        "rpt_to_routine": 182
+      },
+      "cycle_negative_iqr_A": {
+        "count": 894,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 894,
+        "max": -0.4793159908585803,
+        "median": -2.3999361736024634,
+        "min": -2.4005845318471337,
+        "q25": -2.400057886812226,
+        "q75": -2.399676516592115
+      },
+      "cycle_negative_range_A": {
+        "count": 894,
+        "max": 0.4799064295,
+        "median": 0.0003955000000002151,
+        "min": 9.700000000023579e-05,
+        "q25": 0.00013825000000011745,
+        "q75": 0.0010902499999998483
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 894,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 894,
+      "max_capacity_row_current_A": {
+        "count": 894,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.0001961589,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 4,
+      "mixed_negative_current_cycle_count": 182,
+      "mixed_negative_current_cycle_fraction": 0.203579418344519,
+      "p100_capacity_Ah": {
+        "count": 4,
+        "max": 2.493328,
+        "median": 2.4398735,
+        "min": 2.384342,
+        "q25": 2.38845125,
+        "q75": 2.4907765
+      },
+      "protocol_id": "12",
+      "raw_cycle_count": 894,
+      "raw_row_count": 1368833,
+      "reference_capacity_Ah": {
+        "count": 4,
+        "max": 2.6201105,
+        "median": 2.6058695,
+        "min": 2.6002140000000002,
+        "q25": 2.602567875,
+        "q75": 2.6113175
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 2,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 4
+          }
+        },
+        "primary_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 2,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_79": {
+          "at_risk": 4,
+          "first_crossing_recovery": 1,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_81": {
+          "at_risk": 4,
+          "first_crossing_recovery": 1,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 284,
+      "a8_rpt_cycle_count": 75,
+      "capacity_step_negative_mean_A": {
+        "count": 75,
+        "max": -0.0001170337,
+        "median": -0.0001546741,
+        "min": -0.0001875758,
+        "q25": -0.0001655966,
+        "q75": -0.00013895335
+      },
+      "capacity_step_routine_cycle_count": 75,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 284,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 284,
+        "rpt_to_routine": 75
+      },
+      "cycle_negative_iqr_A": {
+        "count": 359,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 359,
+        "max": -0.4793138981990838,
+        "median": -7.1999435673076935,
+        "min": -7.200781362831858,
+        "q25": -7.200135184300034,
+        "q75": -7.199619664896215
+      },
+      "cycle_negative_range_A": {
+        "count": 359,
+        "max": 0.4799089029,
+        "median": 0.00019100000000005224,
+        "min": 8.799999999986596e-05,
+        "q25": 0.00013550000000028817,
+        "q75": 0.0004275000000002471
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 359,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 359,
+      "max_capacity_row_current_A": {
+        "count": 359,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.0001875758,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 4,
+      "mixed_negative_current_cycle_count": 75,
+      "mixed_negative_current_cycle_fraction": 0.20891364902506965,
+      "p100_capacity_Ah": {
+        "count": 1,
+        "max": 1.742628,
+        "median": 1.742628,
+        "min": 1.742628,
+        "q25": 1.742628,
+        "q75": 1.742628
+      },
+      "protocol_id": "13",
+      "raw_cycle_count": 359,
+      "raw_row_count": 440600,
+      "reference_capacity_Ah": {
+        "count": 4,
+        "max": 2.3598835,
+        "median": 2.3548485,
+        "min": 2.336068,
+        "q25": 2.347109125,
+        "q75": 2.3591515
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 3,
+            "not_at_risk": 1
+          }
+        },
+        "primary_80": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 3,
+            "not_at_risk": 1
+          }
+        },
+        "threshold_79": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 3,
+            "not_at_risk": 1
+          }
+        },
+        "threshold_81": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 3,
+            "not_at_risk": 1
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 0,
+      "a8_rpt_cycle_count": 3458,
+      "capacity_step_negative_mean_A": {
+        "count": 694,
+        "max": -0.0001250803,
+        "median": -0.0001536757,
+        "min": -0.0002064407,
+        "q25": -0.000175371775,
+        "q75": -0.00014521925
+      },
+      "capacity_step_routine_cycle_count": 694,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 2764,
+      "classification_cross_counts": {
+        "rpt_to_routine": 694,
+        "rpt_to_unresolved": 2764
+      },
+      "cycle_negative_iqr_A": {
+        "count": 3458,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 3458,
+        "max": -0.4793167498595007,
+        "median": -0.47999564090865676,
+        "min": -0.48002191235402586,
+        "q25": -0.47999919846388345,
+        "q75": -0.47998176066589565
+      },
+      "cycle_negative_range_A": {
+        "count": 3458,
+        "max": 0.479903407,
+        "median": 1.0200000000015752e-05,
+        "min": 5.900000000003125e-06,
+        "q25": 8.70000000002813e-06,
+        "q75": 1.5099999999990121e-05
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 3458,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 3458,
+      "max_capacity_row_current_A": {
+        "count": 3458,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.0002064407,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 3,
+      "mixed_negative_current_cycle_count": 694,
+      "mixed_negative_current_cycle_fraction": 0.20069404279930594,
+      "p100_capacity_Ah": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "q25": null,
+        "q75": null
+      },
+      "protocol_id": "14",
+      "raw_cycle_count": 3458,
+      "raw_row_count": 9793479,
+      "reference_capacity_Ah": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "q25": null,
+        "q75": null
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "reference_observations_below_5": 3
+          }
+        },
+        "primary_80": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "reference_observations_below_5": 3
+          }
+        },
+        "threshold_79": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "reference_observations_below_5": 3
+          }
+        },
+        "threshold_81": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "reference_observations_below_5": 3
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 6160,
+      "a8_rpt_cycle_count": 1547,
+      "capacity_step_negative_mean_A": {
+        "count": 1547,
+        "max": -0.0001240671,
+        "median": -0.0001598001,
+        "min": -0.0001940727,
+        "q25": -0.0001688749,
+        "q75": -0.00015123190000000002
+      },
+      "capacity_step_routine_cycle_count": 1547,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 6160,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 6160,
+        "rpt_to_routine": 1547
+      },
+      "cycle_negative_iqr_A": {
+        "count": 7707,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 7707,
+        "max": -0.4793261216649757,
+        "median": -1.1998932574430823,
+        "min": -1.200772916398714,
+        "q25": -1.2000370476411746,
+        "q75": -1.1996478910791155
+      },
+      "cycle_negative_range_A": {
+        "count": 7707,
+        "max": 0.7881555661999999,
+        "median": 0.000212000000000101,
+        "min": 9.999999999998899e-05,
+        "q25": 0.00015900000000002024,
+        "q75": 0.0006230000000000402
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 7707,
+        "max": 3.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 7707,
+      "max_capacity_row_current_A": {
+        "count": 7707,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.0001940727,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 7,
+      "mixed_negative_current_cycle_count": 1547,
+      "mixed_negative_current_cycle_fraction": 0.20072661217075385,
+      "p100_capacity_Ah": {
+        "count": 7,
+        "max": 2.375995,
+        "median": 2.373788,
+        "min": 2.368265,
+        "q25": 2.3688595,
+        "q75": 2.3750495000000003
+      },
+      "protocol_id": "15",
+      "raw_cycle_count": 7707,
+      "raw_row_count": 15384099,
+      "reference_capacity_Ah": {
+        "count": 7,
+        "max": 2.4276425,
+        "median": 2.4254685,
+        "min": 2.4198145,
+        "q25": 2.4237157500000004,
+        "q75": 2.4255875
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 7,
+          "first_crossing_recovery": 2,
+          "interval_events": 7,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 7
+          }
+        },
+        "primary_80": {
+          "at_risk": 7,
+          "first_crossing_recovery": 2,
+          "interval_events": 7,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 7
+          }
+        },
+        "threshold_79": {
+          "at_risk": 7,
+          "first_crossing_recovery": 2,
+          "interval_events": 7,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 7
+          }
+        },
+        "threshold_81": {
+          "at_risk": 7,
+          "first_crossing_recovery": 2,
+          "interval_events": 7,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 7
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 3664,
+      "a8_rpt_cycle_count": 920,
+      "capacity_step_negative_mean_A": {
+        "count": 4584,
+        "max": -0.0001094937,
+        "median": -4.799953022264438,
+        "min": -4.80020943292683,
+        "q25": -4.800014343851318,
+        "q75": -4.799891258054699
+      },
+      "capacity_step_routine_cycle_count": 4584,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 0,
+      "classification_cross_counts": {
+        "routine_to_routine": 3664,
+        "rpt_to_routine": 920
+      },
+      "cycle_negative_iqr_A": {
+        "count": 4584,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 4584,
+        "max": -0.47931637660381404,
+        "median": -4.799953022264438,
+        "min": -4.80020943292683,
+        "q25": -4.800014343851318,
+        "q75": -4.799891258054699
+      },
+      "cycle_negative_range_A": {
+        "count": 4584,
+        "max": 0.4799345101,
+        "median": 0.000631499999999896,
+        "min": 0.0001290000000002678,
+        "q25": 0.0005180000000004625,
+        "q75": 0.0009160000000001389
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 4584,
+        "max": 3.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 4584,
+      "max_capacity_row_current_A": {
+        "count": 4584,
+        "max": -0.0001094937,
+        "median": -4.799953,
+        "min": -4.800613,
+        "q25": -4.800144,
+        "q75": -4.799749
+      },
+      "member_count": 4,
+      "mixed_negative_current_cycle_count": 920,
+      "mixed_negative_current_cycle_fraction": 0.2006980802792321,
+      "p100_capacity_Ah": {
+        "count": 4,
+        "max": 2.339193,
+        "median": 2.3285989999999996,
+        "min": 2.313735,
+        "q25": 2.318751,
+        "q75": 2.3373795
+      },
+      "protocol_id": "16",
+      "raw_cycle_count": 4584,
+      "raw_row_count": 8660460,
+      "reference_capacity_Ah": {
+        "count": 4,
+        "max": 2.387375,
+        "median": 2.3787745,
+        "min": 2.378442,
+        "q25": 2.378595375,
+        "q75": 2.3810206249999997
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 4,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 4
+          }
+        },
+        "primary_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 4,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_79": {
+          "at_risk": 4,
+          "first_crossing_recovery": 4,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_81": {
+          "at_risk": 4,
+          "first_crossing_recovery": 3,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 3273,
+      "a8_rpt_cycle_count": 825,
+      "capacity_step_negative_mean_A": {
+        "count": 826,
+        "max": -0.0001107454,
+        "median": -0.0001515746,
+        "min": -0.0002367496,
+        "q25": -0.0001609623,
+        "q75": -0.00014213475
+      },
+      "capacity_step_routine_cycle_count": 826,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 3272,
+      "classification_cross_counts": {
+        "routine_to_routine": 1,
+        "routine_to_unresolved": 3272,
+        "rpt_to_routine": 825
+      },
+      "cycle_negative_iqr_A": {
+        "count": 4098,
+        "max": 0.48,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 4098,
+        "max": -0.25844880925706015,
+        "median": -2.3999481121228774,
+        "min": -2.4007502524590163,
+        "q25": -2.400124349823793,
+        "q75": -2.3997410475993863
+      },
+      "cycle_negative_range_A": {
+        "count": 4098,
+        "max": 0.4897183229,
+        "median": 0.0001929999999998877,
+        "min": 9.099999999984121e-05,
+        "q25": 0.00012999999999996348,
+        "q75": 0.00047675000000002576
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 4098,
+        "max": 3.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 4098,
+      "max_capacity_row_current_A": {
+        "count": 4098,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.0002367496,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 8,
+      "mixed_negative_current_cycle_count": 826,
+      "mixed_negative_current_cycle_fraction": 0.2015617374328941,
+      "p100_capacity_Ah": {
+        "count": 8,
+        "max": 2.393338,
+        "median": 2.383183,
+        "min": 2.378252,
+        "q25": 2.38071075,
+        "q75": 2.3853845
+      },
+      "protocol_id": "2",
+      "raw_cycle_count": 4098,
+      "raw_row_count": 7229204,
+      "reference_capacity_Ah": {
+        "count": 8,
+        "max": 2.457363,
+        "median": 2.4427155000000003,
+        "min": 2.4326090000000002,
+        "q25": 2.4374727500000004,
+        "q75": 2.4512843749999997
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 8,
+          "first_crossing_recovery": 8,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 8
+          }
+        },
+        "primary_80": {
+          "at_risk": 8,
+          "first_crossing_recovery": 8,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 8
+          }
+        },
+        "threshold_79": {
+          "at_risk": 8,
+          "first_crossing_recovery": 8,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 8
+          }
+        },
+        "threshold_81": {
+          "at_risk": 8,
+          "first_crossing_recovery": 8,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 8
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 2132,
+      "a8_rpt_cycle_count": 539,
+      "capacity_step_negative_mean_A": {
+        "count": 537,
+        "max": -0.0001146793,
+        "median": -0.0001564622,
+        "min": -0.0001977086,
+        "q25": -0.0001671016,
+        "q75": -0.0001438856
+      },
+      "capacity_step_routine_cycle_count": 537,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 2134,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 2132,
+        "rpt_to_routine": 537,
+        "rpt_to_unresolved": 2
+      },
+      "cycle_negative_iqr_A": {
+        "count": 2671,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 2671,
+        "max": -0.479319627127931,
+        "median": -2.3999264414893617,
+        "min": -2.400712021164021,
+        "q25": -2.40011344752482,
+        "q75": -2.399606853178038
+      },
+      "cycle_negative_range_A": {
+        "count": 2671,
+        "max": 0.4800385699,
+        "median": 0.00022799999999989495,
+        "min": 0.0001070000000003013,
+        "q25": 0.0001609999999998557,
+        "q75": 0.0012099999999999334
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 2671,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 2671,
+      "max_capacity_row_current_A": {
+        "count": 2671,
+        "max": 0.001543283,
+        "median": 0.0,
+        "min": -0.0001977086,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 6,
+      "mixed_negative_current_cycle_count": 539,
+      "mixed_negative_current_cycle_fraction": 0.2017970797454137,
+      "p100_capacity_Ah": {
+        "count": 6,
+        "max": 2.565881,
+        "median": 2.563078,
+        "min": 2.537103,
+        "q25": 2.550361,
+        "q75": 2.56536325
+      },
+      "protocol_id": "3",
+      "raw_cycle_count": 2671,
+      "raw_row_count": 4796066,
+      "reference_capacity_Ah": {
+        "count": 6,
+        "max": 2.6113645,
+        "median": 2.6042894999999997,
+        "min": 2.5891025,
+        "q25": 2.5955646249999997,
+        "q75": 2.61040775
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 6,
+          "first_crossing_recovery": 0,
+          "interval_events": 6,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 6
+          }
+        },
+        "primary_80": {
+          "at_risk": 6,
+          "first_crossing_recovery": 0,
+          "interval_events": 6,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 6
+          }
+        },
+        "threshold_79": {
+          "at_risk": 6,
+          "first_crossing_recovery": 0,
+          "interval_events": 6,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 6
+          }
+        },
+        "threshold_81": {
+          "at_risk": 6,
+          "first_crossing_recovery": 2,
+          "interval_events": 6,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 6
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 3036,
+      "a8_rpt_cycle_count": 767,
+      "capacity_step_negative_mean_A": {
+        "count": 767,
+        "max": -9.468198e-05,
+        "median": -0.0001532137,
+        "min": -0.000184387,
+        "q25": -0.0001604557,
+        "q75": -0.0001440495
+      },
+      "capacity_step_routine_cycle_count": 767,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 3036,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 3036,
+        "rpt_to_routine": 767
+      },
+      "cycle_negative_iqr_A": {
+        "count": 3803,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 3803,
+        "max": -0.47931582247815074,
+        "median": -2.3999855064102564,
+        "min": -2.4007177385620917,
+        "q25": -2.400211655046113,
+        "q75": -2.3997287177045177
+      },
+      "cycle_negative_range_A": {
+        "count": 3803,
+        "max": 0.4799383489,
+        "median": 0.00017500000000003624,
+        "min": 0.0001020000000000465,
+        "q25": 0.00015199999999992997,
+        "q75": 0.0002355000000000551
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 3803,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 3803,
+      "max_capacity_row_current_A": {
+        "count": 3803,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.000184387,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 8,
+      "mixed_negative_current_cycle_count": 767,
+      "mixed_negative_current_cycle_fraction": 0.20168288193531422,
+      "p100_capacity_Ah": {
+        "count": 8,
+        "max": 2.352492,
+        "median": 2.337467,
+        "min": 2.320631,
+        "q25": 2.33217925,
+        "q75": 2.34273825
+      },
+      "protocol_id": "4",
+      "raw_cycle_count": 3803,
+      "raw_row_count": 5643239,
+      "reference_capacity_Ah": {
+        "count": 8,
+        "max": 2.4220829999999998,
+        "median": 2.41154775,
+        "min": 2.3999365,
+        "q25": 2.404149125,
+        "q75": 2.41590125
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 8,
+          "first_crossing_recovery": 7,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 8
+          }
+        },
+        "primary_80": {
+          "at_risk": 8,
+          "first_crossing_recovery": 7,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 8
+          }
+        },
+        "threshold_79": {
+          "at_risk": 8,
+          "first_crossing_recovery": 6,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 8
+          }
+        },
+        "threshold_81": {
+          "at_risk": 8,
+          "first_crossing_recovery": 5,
+          "interval_events": 8,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 8
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 976,
+      "a8_rpt_cycle_count": 252,
+      "capacity_step_negative_mean_A": {
+        "count": 252,
+        "max": -0.0001154244,
+        "median": -0.0001533926,
+        "min": -0.000194937,
+        "q25": -0.00016427785,
+        "q75": -0.00014483185000000002
+      },
+      "capacity_step_routine_cycle_count": 252,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 976,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 976,
+        "rpt_to_routine": 252
+      },
+      "cycle_negative_iqr_A": {
+        "count": 1228,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 1228,
+        "max": -0.4793220651413074,
+        "median": -2.39994380243884,
+        "min": -2.400703447887324,
+        "q25": -2.4001501003283385,
+        "q75": -2.3996820015422955
+      },
+      "cycle_negative_range_A": {
+        "count": 1228,
+        "max": 0.4799130399,
+        "median": 0.0003525000000001999,
+        "min": 8.999999999970143e-05,
+        "q25": 0.00017400000000022953,
+        "q75": 0.0009597499999999259
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 1228,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 1228,
+      "max_capacity_row_current_A": {
+        "count": 1228,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.000194937,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 8,
+      "mixed_negative_current_cycle_count": 252,
+      "mixed_negative_current_cycle_fraction": 0.20521172638436483,
+      "p100_capacity_Ah": {
+        "count": 8,
+        "max": 2.11107,
+        "median": 1.971011,
+        "min": 1.816078,
+        "q25": 1.9222017500000002,
+        "q75": 2.05543925
+      },
+      "protocol_id": "5",
+      "raw_cycle_count": 1228,
+      "raw_row_count": 1792228,
+      "reference_capacity_Ah": {
+        "count": 8,
+        "max": 2.4122805,
+        "median": 2.40405025,
+        "min": 2.3877005000000002,
+        "q25": 2.401486625,
+        "q75": 2.4085006250000003
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 6,
+          "first_crossing_recovery": 3,
+          "interval_events": 6,
+          "right_censored": 0,
+          "states": {
+            "not_at_risk": 2,
+            "persistence_confirmed_interval_event": 6
+          }
+        },
+        "primary_80": {
+          "at_risk": 6,
+          "first_crossing_recovery": 3,
+          "interval_events": 6,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 6,
+            "not_at_risk": 2
+          }
+        },
+        "threshold_79": {
+          "at_risk": 6,
+          "first_crossing_recovery": 3,
+          "interval_events": 6,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 6,
+            "not_at_risk": 2
+          }
+        },
+        "threshold_81": {
+          "at_risk": 5,
+          "first_crossing_recovery": 2,
+          "interval_events": 5,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 5,
+            "not_at_risk": 3
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 360,
+      "a8_rpt_cycle_count": 96,
+      "capacity_step_negative_mean_A": {
+        "count": 96,
+        "max": -0.0001130104,
+        "median": -0.00015145540000000002,
+        "min": -0.0001792908,
+        "q25": -0.000161029375,
+        "q75": -0.00013788789999999998
+      },
+      "capacity_step_routine_cycle_count": 96,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 360,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 360,
+        "rpt_to_routine": 96
+      },
+      "cycle_negative_iqr_A": {
+        "count": 456,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 456,
+        "max": -0.47931593115279547,
+        "median": -2.3999942767080746,
+        "min": -2.400663180147059,
+        "q25": -2.4001680519002564,
+        "q75": -2.3996818128712682
+      },
+      "cycle_negative_range_A": {
+        "count": 456,
+        "max": 0.47991420440000004,
+        "median": 0.00024399999999991095,
+        "min": 0.000124000000000013,
+        "q25": 0.00018699999999993722,
+        "q75": 0.0007612499999998246
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 456,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 456,
+      "max_capacity_row_current_A": {
+        "count": 456,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.0001792908,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 6,
+      "mixed_negative_current_cycle_count": 96,
+      "mixed_negative_current_cycle_fraction": 0.21052631578947367,
+      "p100_capacity_Ah": {
+        "count": 0,
+        "max": null,
+        "median": null,
+        "min": null,
+        "q25": null,
+        "q75": null
+      },
+      "protocol_id": "6",
+      "raw_cycle_count": 456,
+      "raw_row_count": 663617,
+      "reference_capacity_Ah": {
+        "count": 6,
+        "max": 2.3949635000000002,
+        "median": 2.3837215,
+        "min": 2.3801105,
+        "q25": 2.3812634999999998,
+        "q75": 2.3894705
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 6
+          }
+        },
+        "primary_80": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 6
+          }
+        },
+        "threshold_79": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 6
+          }
+        },
+        "threshold_81": {
+          "at_risk": 0,
+          "first_crossing_recovery": 0,
+          "interval_events": 0,
+          "right_censored": 0,
+          "states": {
+            "exact_landmark_missing": 6
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 3504,
+      "a8_rpt_cycle_count": 880,
+      "capacity_step_negative_mean_A": {
+        "count": 880,
+        "max": -4.61936e-05,
+        "median": -0.0001577288,
+        "min": -0.4902118,
+        "q25": -0.0001666844,
+        "q75": -0.00014857949999999998
+      },
+      "capacity_step_routine_cycle_count": 879,
+      "capacity_step_rpt_cycle_count": 1,
+      "capacity_step_unresolved_cycle_count": 3504,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 3504,
+        "rpt_to_routine": 879,
+        "rpt_to_rpt": 1
+      },
+      "cycle_negative_iqr_A": {
+        "count": 4384,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 4384,
+        "max": -0.004379144410026858,
+        "median": -4.799975403491248,
+        "min": -4.8008150289017335,
+        "q25": -4.800230452091279,
+        "q75": -4.799824082835821
+      },
+      "cycle_negative_range_A": {
+        "count": 4384,
+        "max": 4.995394637,
+        "median": 0.0001440000000005881,
+        "min": 8.900000000000574e-05,
+        "q25": 0.000128000000000128,
+        "q75": 0.00018000000000029104
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 4384,
+        "max": 3.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 4384,
+      "max_capacity_row_current_A": {
+        "count": 4384,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.4902118,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 4,
+      "mixed_negative_current_cycle_count": 883,
+      "mixed_negative_current_cycle_fraction": 0.20141423357664234,
+      "p100_capacity_Ah": {
+        "count": 4,
+        "max": 2.313204,
+        "median": 2.2968715,
+        "min": 2.26578,
+        "q25": 2.2810485,
+        "q75": 2.30900475
+      },
+      "protocol_id": "7",
+      "raw_cycle_count": 4384,
+      "raw_row_count": 6794827,
+      "reference_capacity_Ah": {
+        "count": 4,
+        "max": 2.4080814999999998,
+        "median": 2.3915875,
+        "min": 2.382011,
+        "q25": 2.3884392500000002,
+        "q75": 2.3964651249999998
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 3,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 4
+          }
+        },
+        "primary_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 3,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_79": {
+          "at_risk": 4,
+          "first_crossing_recovery": 4,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_81": {
+          "at_risk": 4,
+          "first_crossing_recovery": 4,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 4361,
+      "a8_rpt_cycle_count": 1093,
+      "capacity_step_negative_mean_A": {
+        "count": 1088,
+        "max": -4.258752e-05,
+        "median": -0.00016228850000000002,
+        "min": -0.00498712065,
+        "q25": -0.00017168375000000001,
+        "q75": -0.0001524687
+      },
+      "capacity_step_routine_cycle_count": 1088,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 4366,
+      "classification_cross_counts": {
+        "routine_to_routine": 1,
+        "routine_to_unresolved": 4360,
+        "rpt_to_routine": 1087,
+        "rpt_to_unresolved": 6
+      },
+      "cycle_negative_iqr_A": {
+        "count": 5454,
+        "max": 0.48,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 5454,
+        "max": -0.00398511744869993,
+        "median": -7.199872115009422,
+        "min": -7.20074076344086,
+        "q25": -7.200012316826266,
+        "q75": -7.199611108552632
+      },
+      "cycle_negative_range_A": {
+        "count": 5454,
+        "max": 7.399951904,
+        "median": 0.00021800000000027353,
+        "min": 8.900000000000574e-05,
+        "q25": 0.00014899999999951064,
+        "q75": 0.0005860000000001975
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 5454,
+        "max": 3.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 5454,
+      "max_capacity_row_current_A": {
+        "count": 5454,
+        "max": 0.00368768,
+        "median": 0.0,
+        "min": -0.0007612109,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 4,
+      "mixed_negative_current_cycle_count": 1103,
+      "mixed_negative_current_cycle_fraction": 0.20223689035570225,
+      "p100_capacity_Ah": {
+        "count": 4,
+        "max": 2.324546,
+        "median": 2.3050100000000002,
+        "min": 2.266146,
+        "q25": 2.29014375,
+        "q75": 2.3150442499999997
+      },
+      "protocol_id": "8",
+      "raw_cycle_count": 5454,
+      "raw_row_count": 8284303,
+      "reference_capacity_Ah": {
+        "count": 4,
+        "max": 2.3997979999999997,
+        "median": 2.39615825,
+        "min": 2.379245,
+        "q25": 2.39123075,
+        "q75": 2.397767375
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 4,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "persistence_confirmed_interval_event": 4
+          }
+        },
+        "primary_80": {
+          "at_risk": 4,
+          "first_crossing_recovery": 4,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_79": {
+          "at_risk": 4,
+          "first_crossing_recovery": 3,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_81": {
+          "at_risk": 4,
+          "first_crossing_recovery": 4,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        }
+      }
+    },
+    {
+      "a8_routine_cycle_count": 476,
+      "a8_rpt_cycle_count": 123,
+      "capacity_step_negative_mean_A": {
+        "count": 123,
+        "max": -9.071827e-05,
+        "median": -0.0001555681,
+        "min": -0.0001848936,
+        "q25": -0.00016579030000000002,
+        "q75": -0.00014328955
+      },
+      "capacity_step_routine_cycle_count": 123,
+      "capacity_step_rpt_cycle_count": 0,
+      "capacity_step_unresolved_cycle_count": 476,
+      "classification_cross_counts": {
+        "routine_to_unresolved": 476,
+        "rpt_to_routine": 123
+      },
+      "cycle_negative_iqr_A": {
+        "count": 599,
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "cycle_negative_mean_A": {
+        "count": 599,
+        "max": -0.4793180443471855,
+        "median": -2.399946799342105,
+        "min": -2.400735141891892,
+        "q25": -2.400197760025949,
+        "q75": -2.3995968750584797
+      },
+      "cycle_negative_range_A": {
+        "count": 599,
+        "max": 0.4799315474,
+        "median": 0.00018199999999968242,
+        "min": 0.00010500000000002174,
+        "q25": 0.00015300000000006975,
+        "q75": 0.00024599999999996847
+      },
+      "cycle_unique_rounded_current_count": {
+        "count": 599,
+        "max": 2.0,
+        "median": 1.0,
+        "min": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eligible_capacity_cycle_count": 599,
+      "max_capacity_row_current_A": {
+        "count": 599,
+        "max": 0.0,
+        "median": 0.0,
+        "min": -0.0001848936,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "member_count": 4,
+      "mixed_negative_current_cycle_count": 123,
+      "mixed_negative_current_cycle_fraction": 0.20534223706176963,
+      "p100_capacity_Ah": {
+        "count": 4,
+        "max": 2.149321,
+        "median": 2.012703,
+        "min": 1.929196,
+        "q25": 1.969999,
+        "q75": 2.06868475
+      },
+      "protocol_id": "9",
+      "raw_cycle_count": 599,
+      "raw_row_count": 880990,
+      "reference_capacity_Ah": {
+        "count": 4,
+        "max": 2.428376,
+        "median": 2.41966225,
+        "min": 2.41471,
+        "q25": 2.4174759999999997,
+        "q75": 2.422788875
+      },
+      "variants": {
+        "persistence_80": {
+          "at_risk": 3,
+          "first_crossing_recovery": 0,
+          "interval_events": 3,
+          "right_censored": 0,
+          "states": {
+            "not_at_risk": 1,
+            "persistence_confirmed_interval_event": 3
+          }
+        },
+        "primary_80": {
+          "at_risk": 3,
+          "first_crossing_recovery": 0,
+          "interval_events": 3,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 3,
+            "not_at_risk": 1
+          }
+        },
+        "threshold_79": {
+          "at_risk": 4,
+          "first_crossing_recovery": 2,
+          "interval_events": 4,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 4
+          }
+        },
+        "threshold_81": {
+          "at_risk": 3,
+          "first_crossing_recovery": 2,
+          "interval_events": 3,
+          "right_censored": 0,
+          "states": {
+            "interval_event_observed": 3,
+            "not_at_risk": 1
+          }
+        }
+      }
+    }
+  ],
+  "protocols_count_as_source_families": 1,
+  "run_id": "SDU_A8_POSTCLOSE_MEASUREMENT_CONSTRUCT_AUDIT_20260824",
+  "scientific_gate_status": "descriptive_measurement_comparability_audit_only",
+  "source_family_count_increment": 0,
+  "timing": "post_A8_support_result",
+  "training_authorized": false
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "lifetwin.d_lfpdata.numeric_access_roadmap.v4",
+  "roadmap_id": "D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V4_20260827",
+  "status": "current_forward_plan_not_scientific_result",
+  "generated_date": "2026-08-27",
+  "supersedes": "D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V3_20260827",
+  "scientific_target": "SCI_JCR_Q1_predictive_efficacy_paper",
+  "current_scientific_state": {"pointer": "A44R2", "current_comparable": 0, "current_model_ready": 0, "interval_holdout": 0, "current_v2_training_started": false, "tongji_truth_accessed": false},
+  "new_a57_a58_updates": {
+    "farasis_a57": {"raw_members": 123, "official_cycle_field_present": 0, "official_cycle_field_absent": 123, "physical_cycle_mapping": false, "planned_schedule": false, "coordinate_route": "EFC_time_or_observation_only", "scientific_increment": 0},
+    "farasis_a58r1": {"model_rows": 117, "interval_events": 58, "right_censored": 59, "model_nll": 2.1335209131697055, "baseline_nll": 1.8751323030186724, "delta_model_minus_baseline": 0.2583886101510331, "status": "exploratory_source_within_only", "scientific_increment": 0}
+  },
+  "role_summary": [
+    {"role": "historical_V1_training", "families": ["MATR_A123_FASTCHARGE", "UCONN_ISU_ILCC_AGING"], "note": "historical complete-case training/LODO; not current V2"},
+    {"role": "current_support_only", "families": ["MICHIGAN_BATTERY_LAB_NMC", "SDU_MULTI_STAGE_NMC"], "note": "support/measurement diagnostics; comparability gate not passed"},
+    {"role": "new_candidate_support_and_exploratory", "families": ["FARASIS_COMMERCIAL_NMC"], "note": "A56R6 support and A57/A58R1 source-specific diagnostics; no p100 or current model increment"},
+    {"role": "post_result_sensitivity", "families": ["STANFORD_PROCESSED_SELECTED_181", "NASA_AMES_18650", "CALCE_A123_PENDING_CROSSWALK"], "note": "no current model/holdout increment"},
+    {"role": "true_unseen_holdout", "families": ["TONGJI_COMMERCIAL_18650"], "note": "never training; truth remains sealed"},
+    {"role": "immutable_failure_or_duplicate", "families": ["SNL_COMMERCIAL_18650", "HUST_LFP_DISCHARGE_PROTOCOLS", "XJTU_NMC", "custody_and_wrapper_duplicates"], "note": "retain failure/lineage; no threshold relaxation or family inflation"}
+  ],
+  "next_scientific_sequence": [
+    "select one explicit Farasis EFC/time or observation estimand only if it can be justified without p100 relabeling",
+    "otherwise use Farasis only as supplementary source-specific diagnostic and prioritize a genuinely comparable fourth family",
+    "freeze a single common endpoint/model/strong-baseline/uncertainty/rejection lock before any current V2 training",
+    "create Tongji prediction commitment only after the development lock; never train on Tongji"
+  ],
+  "no_one_shot_40gb_training": true,
+  "scientific_increment_by_roadmap": 0
+}

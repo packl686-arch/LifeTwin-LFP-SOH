@@ -1,0 +1,600 @@
+{
+  "schema_version": "lifetwin.worktree_recovery_inventory.v1",
+  "snapshot_time": "2026-08-25T02:43:00+08:00",
+  "classification": "read_only_inventory_not_release_not_git_checkpoint",
+  "workspace_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace",
+  "git": {
+    "branch": "lifetwin/public-docs-zh-cn-20260808",
+    "head": "7bd6efaa67dfeeefb6bbf2cb8f3d28dd85b45766",
+    "tracked_file_count": 376,
+    "tracked_changed_count": 2,
+    "tracked_changed_paths": [
+      ".gitignore",
+      "pyproject.toml"
+    ],
+    "untracked_file_count_excluding_this_snapshot_pair": 1929,
+    "collapsed_status_entry_count": 551,
+    "permission_or_status_warnings": [],
+    "untracked_categories": {
+      "canonical_source_or_test_candidate": {
+        "file_count": 635,
+        "bytes": 32135513
+      },
+      "current_state_or_index_candidate": {
+        "file_count": 5,
+        "bytes": 24844
+      },
+      "formal_deliverable_candidate_not_paper_release_member": {
+        "file_count": 141,
+        "bytes": 47593715
+      },
+      "historical_or_reproducibility_evidence": {
+        "file_count": 298,
+        "bytes": 88991231
+      },
+      "machine_result_or_state_candidate_requires_exact_allowlist": {
+        "file_count": 306,
+        "bytes": 7785161
+      },
+      "other_research_requires_role_review": {
+        "file_count": 272,
+        "bytes": 1616718
+      },
+      "protocol_candidate": {
+        "file_count": 272,
+        "bytes": 716034
+      }
+    }
+  },
+  "scratch_hygiene": {
+    "required_rules_present": [
+      ".pytest_*/",
+      ".review_tmp_*/",
+      ".tmp_pytest_*/",
+      ".tmp_submission_builder_*/",
+      ".tmp_uv_cache_*/",
+      ".tmp_v*_supervisor_review/"
+    ],
+    "required_rules_missing": [],
+    "present_root_scratch_directory_count": 92,
+    "present_root_scratch_directories": [
+      ".pytest-tmp-data-intake-final",
+      ".pytest-tmp-data-intake-full",
+      ".pytest-tmp-data-intake-full-staged",
+      ".pytest-tmp-data-intake-targeted",
+      ".pytest-tmp-data-intake-targeted-2",
+      ".pytest_m35",
+      ".pytest_m35_parent_reproduction_with_long_reasonable_basetemp_0123456789",
+      ".pytest_m35b",
+      ".pytest_m35c",
+      ".pytest_m35d",
+      ".pytest_m35e",
+      ".pytest_m35r1_lock",
+      ".pytest_tmp_isu_archive_20260823_01",
+      ".pytest_tmp_isu_archive_20260823_02",
+      ".pytest_tmp_isu_governance_20260823",
+      ".pytest_tmp_isu_postrun_20260823",
+      ".pytest_tmp_tongji_header_20260823",
+      ".pytest_tmp_tongji_header_r1_20260823",
+      ".pytest_tmp_tongji_inventory_20260823",
+      ".pytest_tmp_week34_isu_meta_20260823_01",
+      ".review_tmp_pdf_20260824_1345",
+      ".tmp_pytest_analysis_lock_20260823_001",
+      ".tmp_pytest_analysis_lock_v2_20260823_001",
+      ".tmp_pytest_analysis_lock_v2_final_20260823_001",
+      ".tmp_pytest_commitment_20260823_001",
+      ".tmp_pytest_development_release_20260823_001",
+      ".tmp_pytest_development_release_20260823_002",
+      ".tmp_pytest_development_source_20260823_001",
+      ".tmp_pytest_development_source_20260823_002",
+      ".tmp_pytest_early_cycle_20260822_2145",
+      ".tmp_pytest_environment_20260823_001",
+      ".tmp_pytest_execution_lock_20260823_0810",
+      ".tmp_pytest_execution_lock_final_20260823_0815",
+      ".tmp_pytest_execution_v2_postfreeze_20260823_1122",
+      ".tmp_pytest_execution_v2_prefreeze_20260823_1118",
+      ".tmp_pytest_execution_v3_postfreeze_20260823_1145",
+      ".tmp_pytest_execution_v3_prefreeze_20260823_1140",
+      ".tmp_pytest_execution_v4_prefreeze_20260823_001",
+      ".tmp_pytest_execution_v5_postfreeze_20260823_001",
+      ".tmp_pytest_experiment_design_20260823_001",
+      ".tmp_pytest_feature_design_20260823_002",
+      ".tmp_pytest_h1_a2_recovery_20260823_1134",
+      ".tmp_pytest_h2_export_lock_integrated_20260823_001",
+      ".tmp_pytest_h2_integrated_refactor_20260823_001",
+      ".tmp_pytest_h2_sealed_20260823_001",
+      ".tmp_pytest_hust_closeout_20260822_2335",
+      ".tmp_pytest_hust_release_20260822_2325",
+      ".tmp_pytest_hust_release_20260822_2328",
+      ".tmp_pytest_hust_schema_20260822_2310",
+      ".tmp_pytest_hust_schema_closeout_20260822_2312",
+      ".tmp_pytest_isu_continue_20260823_0310",
+      ".tmp_pytest_isu_full_guardian_20260823_0420",
+      ".tmp_pytest_isu_guardian_script_20260823_0435",
+      ".tmp_pytest_isu_identity_commitment_20260823_0320",
+      ".tmp_pytest_isu_inventory_guard_20260823_0315",
+      ".tmp_pytest_isu_inventory_v1_20260823_0325",
+      ".tmp_pytest_isu_member_probe_20260823_0405",
+      ".tmp_pytest_isu_preinventory_20260823_0317",
+      ".tmp_pytest_lfp_asset_20260822_2253",
+      ".tmp_pytest_lfp_hust_closeout_20260822_2257",
+      ".tmp_pytest_matr_prefix_20260823_0005",
+      ".tmp_pytest_prefit_full_20260823_0820",
+      ".tmp_pytest_protocol_freeze_20260823_001",
+      ".tmp_pytest_roundtrip_20260823_1112",
+      ".tmp_pytest_sealed_scoring_20260823_001",
+      ".tmp_pytest_snl_closeout_20260823_0225",
+      ".tmp_pytest_snl_pair_20260823_0105",
+      ".tmp_pytest_snl_pair_20260823_0110",
+      ".tmp_pytest_tongji_freeze_20260823_2310",
+      ".tmp_pytest_tongji_prefix_closeout_20260823_007",
+      ".tmp_pytest_tongji_prefix_closeout_20260823_008",
+      ".tmp_pytest_tongji_prefix_freeze_20260823_003",
+      ".tmp_pytest_tongji_prefix_package_20260823_001",
+      ".tmp_pytest_tongji_prefix_package_20260823_002",
+      ".tmp_pytest_tongji_prefix_v1_20260823_004",
+      ".tmp_pytest_tongji_prefix_v1_20260823_005",
+      ".tmp_pytest_tongji_prefix_v1_freeze_20260823_006",
+      ".tmp_pytest_tongji_qualification_20260823_2300",
+      ".tmp_pytest_v2_export_final_integrated_20260823_001",
+      ".tmp_pytest_v2_final_integrated_20260823_001",
+      ".tmp_pytest_v2_prelock_integrated_20260823_001",
+      ".tmp_pytest_week10_12_integrated_20260823_001",
+      ".tmp_pytest_week13_integrated_20260823_001",
+      ".tmp_pytest_week34_closeout_20260822_2355",
+      ".tmp_pytest_week34_matr_closeout_20260823_0025",
+      ".tmp_pytest_week56_integrated_20260823_001",
+      ".tmp_pytest_week78_frozen_20260823_001",
+      ".tmp_pytest_week78_integrated_20260823_001",
+      ".tmp_pytest_week9_integrated_20260823_001",
+      ".tmp_submission_builder_20260816",
+      ".tmp_uv_cache_v014",
+      ".tmp_v06_supervisor_review"
+    ],
+    "directories_enumerated_recursively": false,
+    "scientific_inprogress_directories_ignored": false
+  },
+  "minimum_A35R1_preexecution_checkpoint": {
+    "scope": "minimum current protocol/state/method validation chain only; not a final model-run or public reproduction package",
+    "path_count": 65,
+    "paths": [
+      {
+        "path": ".gitignore",
+        "exists": true,
+        "git_role": "tracked"
+      },
+      {
+        "path": "pyproject.toml",
+        "exists": true,
+        "git_role": "tracked"
+      },
+      {
+        "path": "research/early_cycle_shift/CURRENT_STATUS.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A34_EFFECTIVE_MANIFEST.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A35R1_EFFECTIVE_MANIFEST.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_RECEIPT.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/A34_TERMINAL_CLOSEOUT_TRANSACTION_FAILED_20260824.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_CURRENT_STATE_TRANSACTION_20260825.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_PREIMAGE_JOURNAL_20260825.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATE_TRANSACTION_POINTER.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_CURRENT_POINTER.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_TRUST_ANCHOR_V2_20260824.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_V2_20260824.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/stanford_positional_prefix_suffix_firewall_interval_support_v2_1_a34_a1/FAILED.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/reproducibility/WORKTREE_RECOVERY_CHECKPOINT_INVENTORY_20260825.json",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "research/early_cycle_shift/reproducibility/WORKTREE_RECOVERY_CHECKPOINT_INVENTORY_20260825.md",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "scripts/audit_reproducibility_checkpoint.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "scripts/freeze_protocol_a35r1.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/data/multi_source_left_truncation.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/evaluation/interval_survival_scoring.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/evaluation/interval_time_origin.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/experiments/a35r1_effective_builder.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/experiments/q1_protocol_v2_a35_candidate.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/experiments/q1_protocol_v2_a35r1.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/experiments/q1_protocol_v2_a35r1_candidate.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/experiments/reproducibility_checkpoint.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/experiments/run_reservation.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/models/interval_discrete_time.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "src/lifetwin/models/survival_baselines_v2.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_interval_discrete_time.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_interval_survival_scoring.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_interval_time_origin.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_multi_source_left_truncation.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_q1_protocol_v2_a35_candidate.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_q1_protocol_v2_a35r1_candidate.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_q1_protocol_v2_a35r1_effective.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_reproducibility_checkpoint.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_run_reservation.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_survival_baselines_v2_a4.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "tests/test_v2_measurement_construct_harmonization_gate_plan.py",
+        "exists": true,
+        "git_role": "untracked"
+      },
+      {
+        "path": "uv.lock",
+        "exists": true,
+        "git_role": "untracked"
+      }
+    ],
+    "blanket_q1_output_directory_add_forbidden": true
+  },
+  "release_manifest_drift": {
+    "available": true,
+    "policy_path": "research/early_cycle_shift/reproducibility/PAPER_RELEASE_POLICY_V2_20260823.json",
+    "manifest_path": "research/early_cycle_shift/week20_outputs/reproducibility_manifest_v2_a6/paper_release_candidate_manifest.json",
+    "manifest_schema_version": "lifetwin.paper_release_candidate_manifest.v2",
+    "manifest_file_count": 171,
+    "manifest_action": "hash_only_inventory_no_copy_no_publish_no_git_stage",
+    "public_release_authorized": false,
+    "policy_sha256_matches": true,
+    "inventory_sha256_matches": true,
+    "inventory_member_mismatches": [
+      {
+        "kind": "hash_mismatch",
+        "path": "pyproject.toml"
+      },
+      {
+        "kind": "hash_mismatch",
+        "path": "research/early_cycle_shift/CURRENT_STATUS.md"
+      },
+      {
+        "kind": "hash_mismatch",
+        "path": "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V3_20260823.md"
+      }
+    ],
+    "recorded_untracked_file_count": 6739,
+    "current_untracked_file_count": 1929,
+    "minimum_current_checkpoint_paths_absent_from_A6_inventory": [
+      ".gitignore",
+      "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.json",
+      "research/early_cycle_shift/V2_MEASUREMENT_CONSTRUCT_HARMONIZATION_GATE_PLAN_20260824.md",
+      "research/early_cycle_shift/q1_protocol_v2/DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A34_EFFECTIVE_MANIFEST.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A35R1_EFFECTIVE_MANIFEST.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DELAYED_ENTRY_AND_INSPECTION_PROCESS_CANDIDATE_ERRATUM_20260824.md",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_20260825.md",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35R1_RECEIPT.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.json",
+      "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A35_DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_CANDIDATE_20260824.md",
+      "research/early_cycle_shift/q1_v2_outputs/A34_TERMINAL_CLOSEOUT_TRANSACTION_FAILED_20260824.json",
+      "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_CURRENT_STATE_TRANSACTION_20260825.json",
+      "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_PREIMAGE_JOURNAL_20260825.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.md",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.md",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A35R1_EFFECTIVE_PREEXECUTION_20260825.md",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.json",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.md",
+      "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATE_TRANSACTION_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.json",
+      "research/early_cycle_shift/q1_v2_outputs/DEVELOPMENT_P100_LEFT_TRUNCATION_RECERTIFICATION_INPUT_PLAN_20260824.md",
+      "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_CURRENT_POINTER.json",
+      "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_TRUST_ANCHOR_V2_20260824.json",
+      "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_V2_20260824.json",
+      "research/early_cycle_shift/q1_v2_outputs/stanford_positional_prefix_suffix_firewall_interval_support_v2_1_a34_a1/FAILED.json",
+      "research/early_cycle_shift/reproducibility/WORKTREE_RECOVERY_CHECKPOINT_INVENTORY_20260825.json",
+      "research/early_cycle_shift/reproducibility/WORKTREE_RECOVERY_CHECKPOINT_INVENTORY_20260825.md",
+      "scripts/audit_reproducibility_checkpoint.py",
+      "scripts/freeze_protocol_a35r1.py",
+      "src/lifetwin/data/multi_source_left_truncation.py",
+      "src/lifetwin/evaluation/interval_survival_scoring.py",
+      "src/lifetwin/evaluation/interval_time_origin.py",
+      "src/lifetwin/experiments/a35r1_effective_builder.py",
+      "src/lifetwin/experiments/q1_protocol_v2_a35_candidate.py",
+      "src/lifetwin/experiments/q1_protocol_v2_a35r1.py",
+      "src/lifetwin/experiments/q1_protocol_v2_a35r1_candidate.py",
+      "src/lifetwin/experiments/reproducibility_checkpoint.py",
+      "src/lifetwin/experiments/run_reservation.py",
+      "src/lifetwin/models/interval_discrete_time.py",
+      "src/lifetwin/models/survival_baselines_v2.py",
+      "tests/test_interval_discrete_time.py",
+      "tests/test_interval_survival_scoring.py",
+      "tests/test_interval_time_origin.py",
+      "tests/test_multi_source_left_truncation.py",
+      "tests/test_q1_protocol_v2_a35_candidate.py",
+      "tests/test_q1_protocol_v2_a35r1_candidate.py",
+      "tests/test_q1_protocol_v2_a35r1_effective.py",
+      "tests/test_reproducibility_checkpoint.py",
+      "tests/test_run_reservation.py",
+      "tests/test_survival_baselines_v2_a4.py",
+      "tests/test_v2_measurement_construct_harmonization_gate_plan.py"
+    ],
+    "current_for_A35R1": false,
+    "interpretation": "A6 remains an internally self-bound historical V1 paper inventory, but it predates the A35R1 current protocol/state and cannot serve as the current recovery or publication manifest."
+  },
+  "external_data_boundary": {
+    "configured": true,
+    "recursive_enumeration_performed_by_inventory_script": false,
+    "top_level_enumeration_performed_by_inventory_script": false,
+    "eligible_for_git_or_public_release": false,
+    "classification": "large_raw_or_private_local_data_excluded",
+    "path": "D:\\LFPData",
+    "exists": true,
+    "inside_workspace": false
+  },
+  "actions_performed_by_inventory_script": {
+    "files_deleted": false,
+    "files_moved": false,
+    "git_staged": false,
+    "git_committed": false,
+    "git_pushed": false,
+    "external_data_recursively_enumerated": false
+  }
+}

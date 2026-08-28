@@ -1,0 +1,23 @@
+{
+  "Farasis_custody_run_id": "FARASIS_RAW_ACQUISITION_V2_1_A12_A1",
+  "chain": [
+    {
+      "sha256": "af8cbe0de26200651fd2a448ae586572fe7f739acae76be172594e5f37b91c20",
+      "stage": "A11_effective_parent"
+    },
+    {
+      "sha256": "d8f31e47a8582060e5f8760865f2b04bffa42bd73d79e3bc1f24ea9beeac84f1",
+      "stage": "A12_Farasis_raw_byte_custody"
+    }
+  ],
+  "effective_protocol_chain_sha256": "f0593eca7fef906b7f50ec8aa921ea07b5fe2d1e49b71977172d1a5b9549e220",
+  "holdout_scoring_authorized": false,
+  "member_listing_authorized": false,
+  "numeric_access_authorized": false,
+  "preacquisition_filesystem_state": {
+    "completed_archive_absent_before_effective_receipt": true,
+    "partial_archive_absent_before_effective_receipt": true
+  },
+  "protocol_id": "LIFETWIN_Q1_V2_1_A12_20260824",
+  "training_authorized": false
+}

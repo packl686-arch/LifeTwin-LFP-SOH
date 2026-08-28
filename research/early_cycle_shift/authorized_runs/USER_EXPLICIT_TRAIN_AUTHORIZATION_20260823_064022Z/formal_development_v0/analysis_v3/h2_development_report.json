@@ -1,0 +1,3060 @@
+{
+  "schema_version": "lifetwin.early_cycle_h2_development_analysis.v0.2",
+  "execution_scope": "authorized_development_analysis",
+  "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+  "evaluation_role": "development_configuration_evidence_only",
+  "primary_error": "absolute_natural_log_L80_error",
+  "primary_population": "observed_L80_after_landmark_complete_cases",
+  "method_ids": [
+    "no_rejection",
+    "random_rejection",
+    "ambiguity_only",
+    "domain_only",
+    "uncertainty_only",
+    "joint_ambiguity_domain_uncertainty"
+  ],
+  "threshold_scenarios": [
+    "source_threshold_from_source_cross_fitted_scores_only",
+    "target_unlabeled_batch_ranking_reported_as_transductive"
+  ],
+  "prefix_reports": {
+    "50": {
+      "status": "evaluated_development_only_not_confirmatory",
+      "unit_reports": [
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 50,
+          "model_seed": 2026082311,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.30723488788272635,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7931034482758621,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.8072289156626506,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "domain_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6561813757493027,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 3706970236,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.30904181522879903,
+              "lower": 0.2442859760260393,
+              "upper": 0.3896413165521333
+            },
+            "target_accepted_risk": {
+              "mean": 0.3073495814531951,
+              "lower": 0.2712521626901199,
+              "upper": 0.33940245809162894
+            }
+          }
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 50,
+          "model_seed": 2026082312,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.30723488788272635,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7931034482758621,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.8072289156626506,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "domain_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6561813757493027,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 2136473991,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.30737668254187767,
+              "lower": 0.24335833830972248,
+              "upper": 0.38353149724415
+            },
+            "target_accepted_risk": {
+              "mean": 0.3078225270386914,
+              "lower": 0.26808764097684507,
+              "upper": 0.34112873598356463
+            }
+          }
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 50,
+          "model_seed": 2026082313,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.30723488788272635,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7931034482758621,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.8072289156626506,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "domain_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6561813757493027,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 3503957172,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.30535618601746434,
+              "lower": 0.24152279615225136,
+              "upper": 0.38577706087365476
+            },
+            "target_accepted_risk": {
+              "mean": 0.30723205192311226,
+              "lower": 0.26499666894441715,
+              "upper": 0.33983865690948956
+            }
+          }
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 50,
+          "model_seed": 2026082314,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.30723488788272635,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7931034482758621,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.8072289156626506,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "domain_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6561813757493027,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 2060936342,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.30843746927386984,
+              "lower": 0.24281623832819837,
+              "upper": 0.387378362956427
+            },
+            "target_accepted_risk": {
+              "mean": 0.30634613806036615,
+              "lower": 0.2679698448031142,
+              "upper": 0.3408295666822192
+            }
+          }
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 50,
+          "model_seed": 2026082315,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.30723488788272635,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.3132083867254278,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.30010768106958585,
+              "full_coverage_risk": 0.3072348878827263,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7931034482758621,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.8072289156626506,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "domain_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7971887550200804,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6561813757493027,
+              "source_score_count": 249,
+              "source_realized_coverage": 0.7991967871485943,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.30723488788272635
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 4052966812,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.30879367559753124,
+              "lower": 0.24159641792226674,
+              "upper": 0.384108292160928
+            },
+            "target_accepted_risk": {
+              "mean": 0.30764613351261777,
+              "lower": 0.26861995829587904,
+              "upper": 0.3421534530323315
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 50,
+          "model_seed": 2026082311,
+          "eligible_count": 249,
+          "observed_event_count": 203,
+          "right_censored_count": 46,
+          "no_rejection_full_coverage_risk": 0.8129454788428804,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7409638554216867,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6719227656896242,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 822852548,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.8141337443686703,
+              "lower": 0.7311295858241222,
+              "upper": 0.8968064008620092
+            },
+            "target_accepted_risk": {
+              "mean": 0.8130034012212061,
+              "lower": 0.7679153563902693,
+              "upper": 0.8534642883107985
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 50,
+          "model_seed": 2026082312,
+          "eligible_count": 249,
+          "observed_event_count": 203,
+          "right_censored_count": 46,
+          "no_rejection_full_coverage_risk": 0.8129454788428804,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7409638554216867,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6719227656896242,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 3692778224,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.8132684578752947,
+              "lower": 0.7363695143681442,
+              "upper": 0.8986368428148033
+            },
+            "target_accepted_risk": {
+              "mean": 0.8133541569951608,
+              "lower": 0.769791084021774,
+              "upper": 0.8530075685305986
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 50,
+          "model_seed": 2026082313,
+          "eligible_count": 249,
+          "observed_event_count": 203,
+          "right_censored_count": 46,
+          "no_rejection_full_coverage_risk": 0.8129454788428804,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7409638554216867,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6719227656896242,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 3248565531,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.8106833563117279,
+              "lower": 0.7353537652264174,
+              "upper": 0.8908423333132325
+            },
+            "target_accepted_risk": {
+              "mean": 0.8116635396245019,
+              "lower": 0.7686078435461382,
+              "upper": 0.8536414428701508
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 50,
+          "model_seed": 2026082314,
+          "eligible_count": 249,
+          "observed_event_count": 203,
+          "right_censored_count": 46,
+          "no_rejection_full_coverage_risk": 0.8129454788428804,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7409638554216867,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6719227656896242,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 1338420237,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.8115461204714307,
+              "lower": 0.735626108084234,
+              "upper": 0.8968955994330539
+            },
+            "target_accepted_risk": {
+              "mean": 0.8135482853271694,
+              "lower": 0.7732208486084173,
+              "upper": 0.8507384805166901
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 50,
+          "model_seed": 2026082315,
+          "eligible_count": 249,
+          "observed_event_count": 203,
+          "right_censored_count": 46,
+          "no_rejection_full_coverage_risk": 0.8129454788428804,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.8010944790499102,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.8165952929455533,
+              "full_coverage_risk": 0.8129454788428807,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7409638554216867,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6719227656896242,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 249,
+              "accepted_count_all_eligible": 249,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.8129454788428804
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 1822863889,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.8126112102542234,
+              "lower": 0.734896832088166,
+              "upper": 0.8920296815751529
+            },
+            "target_accepted_risk": {
+              "mean": 0.8130407629030162,
+              "lower": 0.7705980854306391,
+              "upper": 0.8536198559734924
+            }
+          }
+        }
+      ],
+      "aggregate_reports": {
+        "method_reports": {
+          "ambiguity_only": {
+            "seed_reports": [
+              {
+                "model_seed": 2026082311,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082312,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082313,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082314,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082315,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              }
+            ],
+            "median_seed_campaign_macro_aurc": 0.557151432887669,
+            "median_seed_campaign_macro_80_percent_risk": 0.5583514870075696,
+            "worst_unit_aurc": 0.8010944790499102,
+            "worst_unit_80_percent_risk": 0.8165952929455533
+          },
+          "domain_only": {
+            "seed_reports": [
+              {
+                "model_seed": 2026082311,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082312,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082313,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082314,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082315,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              }
+            ],
+            "median_seed_campaign_macro_aurc": 0.557151432887669,
+            "median_seed_campaign_macro_80_percent_risk": 0.5583514870075696,
+            "worst_unit_aurc": 0.8010944790499102,
+            "worst_unit_80_percent_risk": 0.8165952929455533
+          },
+          "uncertainty_only": {
+            "seed_reports": [
+              {
+                "model_seed": 2026082311,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082312,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082313,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082314,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082315,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              }
+            ],
+            "median_seed_campaign_macro_aurc": 0.557151432887669,
+            "median_seed_campaign_macro_80_percent_risk": 0.5583514870075696,
+            "worst_unit_aurc": 0.8010944790499102,
+            "worst_unit_80_percent_risk": 0.8165952929455533
+          },
+          "joint_ambiguity_domain_uncertainty": {
+            "seed_reports": [
+              {
+                "model_seed": 2026082311,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082312,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082313,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082314,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              },
+              {
+                "model_seed": 2026082315,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.557151432887669,
+                "campaign_macro_80_percent_risk": 0.5583514870075696,
+                "worst_campaign_aurc": 0.8010944790499102,
+                "worst_campaign_80_percent_risk": 0.8165952929455533,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.5600901833628034
+              }
+            ],
+            "median_seed_campaign_macro_aurc": 0.557151432887669,
+            "median_seed_campaign_macro_80_percent_risk": 0.5583514870075696,
+            "worst_unit_aurc": 0.8010944790499102,
+            "worst_unit_80_percent_risk": 0.8165952929455533
+          }
+        },
+        "no_rejection_seed_campaign_macro_reports": [
+          {
+            "model_seed": 2026082311,
+            "campaign_macro_full_coverage_risk": 0.5600901833628034
+          },
+          {
+            "model_seed": 2026082312,
+            "campaign_macro_full_coverage_risk": 0.5600901833628034
+          },
+          {
+            "model_seed": 2026082313,
+            "campaign_macro_full_coverage_risk": 0.5600901833628034
+          },
+          {
+            "model_seed": 2026082314,
+            "campaign_macro_full_coverage_risk": 0.5600901833628034
+          },
+          {
+            "model_seed": 2026082315,
+            "campaign_macro_full_coverage_risk": 0.5600901833628034
+          }
+        ],
+        "random_rejection_seed_campaign_macro_reports": [
+          {
+            "model_seed": 2026082311,
+            "campaign_macro_random_mean_aurc": 0.5615877797987346,
+            "campaign_macro_random_mean_80_percent_risk": 0.5601764913372006
+          },
+          {
+            "model_seed": 2026082312,
+            "campaign_macro_random_mean_aurc": 0.5603225702085861,
+            "campaign_macro_random_mean_80_percent_risk": 0.5605883420169261
+          },
+          {
+            "model_seed": 2026082313,
+            "campaign_macro_random_mean_aurc": 0.5580197711645961,
+            "campaign_macro_random_mean_80_percent_risk": 0.5594477957738071
+          },
+          {
+            "model_seed": 2026082314,
+            "campaign_macro_random_mean_aurc": 0.5599917948726503,
+            "campaign_macro_random_mean_80_percent_risk": 0.5599472116937678
+          },
+          {
+            "model_seed": 2026082315,
+            "campaign_macro_random_mean_aurc": 0.5607024429258773,
+            "campaign_macro_random_mean_80_percent_risk": 0.560343448207817
+          }
+        ],
+        "joint_vs_single_point_comparisons": {
+          "ambiguity_only": {
+            "joint_minus_baseline_median_seed_campaign_macro_aurc": 0.0,
+            "joint_minus_baseline_median_seed_campaign_macro_80_percent_risk": 0.0,
+            "negative_delta_favors_joint": true
+          },
+          "domain_only": {
+            "joint_minus_baseline_median_seed_campaign_macro_aurc": 0.0,
+            "joint_minus_baseline_median_seed_campaign_macro_80_percent_risk": 0.0,
+            "negative_delta_favors_joint": true
+          },
+          "uncertainty_only": {
+            "joint_minus_baseline_median_seed_campaign_macro_aurc": 0.0,
+            "joint_minus_baseline_median_seed_campaign_macro_80_percent_risk": 0.0,
+            "negative_delta_favors_joint": true
+          }
+        }
+      },
+      "paired_bootstrap": {
+        "bootstrap_unit": "physical_cell_within_campaign_paired_across_methods_and_seeds",
+        "bootstrap_resamples": 2000,
+        "bootstrap_seed": 2026082371,
+        "confidence_level": 0.95,
+        "joint_minus_single_method_intervals": {
+          "ambiguity_only": {
+            "campaign_macro_aurc_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "campaign_macro_80_percent_risk_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "negative_delta_favors_joint": true
+          },
+          "domain_only": {
+            "campaign_macro_aurc_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "campaign_macro_80_percent_risk_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "negative_delta_favors_joint": true
+          },
+          "uncertainty_only": {
+            "campaign_macro_aurc_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "campaign_macro_80_percent_risk_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "negative_delta_favors_joint": true
+          }
+        }
+      },
+      "score_configuration_sha256": "91e638306bbfe8dd72423e2b3d29357c1f1269f62c611f4badb1aa45bc6ea5eb",
+      "risk_score_table_content_sha256": "87261e6f08df90e8a3957222fbfb83d47fbf868623e1ba618baa45c0dd75af6b",
+      "joint_weights": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "source_threshold_table_content_sha256": "9cdc6db6cfaa046e6a06693dc6f60f4efa12e634bd6bc8aaa4bb1d5ce62a1520"
+    },
+    "100": {
+      "status": "evaluated_development_only_not_confirmatory",
+      "unit_reports": [
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 100,
+          "model_seed": 2026082311,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.6296834304161126,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.6533202197794867,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.6393268592968259,
+              "full_coverage_risk": 0.6296834304161124,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.6533202197794867,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.6393268592968259,
+              "full_coverage_risk": 0.6296834304161124,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.5512904016949519,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5282547086891166,
+              "full_coverage_risk": 0.6296834304161127,
+              "risk_score_tie_count": 69
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.6533202197794867,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.6393268592968259,
+              "full_coverage_risk": 0.6296834304161124,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7906403940886699,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.6296834304161126
+            },
+            "domain_only": {
+              "source_threshold": 0.7983539094650206,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.8024691358024691,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7962962962962963,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 1,
+              "coverage_all_eligible": 0.007462686567164179,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 1,
+              "coverage_observed_complete_cases": 0.012048192771084338,
+              "accepted_risk_observed_complete_cases": 0.513726496972204
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6731942670639989,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 3628187379,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.6293461875228946,
+              "lower": 0.5562520542726795,
+              "upper": 0.7138773305319729
+            },
+            "target_accepted_risk": {
+              "mean": 0.6290438623178677,
+              "lower": 0.5843123357262834,
+              "upper": 0.6697055840931208
+            }
+          }
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 100,
+          "model_seed": 2026082312,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.5694647050703798,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.5930227035875566,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5773183801327985,
+              "full_coverage_risk": 0.5694647050703799,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.5930227035875566,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5773183801327985,
+              "full_coverage_risk": 0.5694647050703799,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.5669124887258706,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5716252584174684,
+              "full_coverage_risk": 0.5694647050703796,
+              "risk_score_tie_count": 73
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.5930227035875566,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5773183801327985,
+              "full_coverage_risk": 0.5694647050703799,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7906403940886699,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.5694647050703798
+            },
+            "domain_only": {
+              "source_threshold": 0.7983539094650206,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.8024691358024691,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7962962962962963,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 1,
+              "coverage_all_eligible": 0.007462686567164179,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 1,
+              "coverage_observed_complete_cases": 0.012048192771084338,
+              "accepted_risk_observed_complete_cases": 0.5667346108011024
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6731942670639989,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 542599956,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.5707285540642669,
+              "lower": 0.49651304830300064,
+              "upper": 0.661157864291526
+            },
+            "target_accepted_risk": {
+              "mean": 0.5702311436288381,
+              "lower": 0.5286563655887448,
+              "upper": 0.6078991416226038
+            }
+          }
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 100,
+          "model_seed": 2026082313,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.5222271542752535,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.5452587955752639,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5282216689178122,
+              "full_coverage_risk": 0.5222271542752537,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.5452587955752639,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5282216689178122,
+              "full_coverage_risk": 0.5222271542752537,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.41468587319193917,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5083982684570144,
+              "full_coverage_risk": 0.5222271542752536,
+              "risk_score_tie_count": 75
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.5452587955752639,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5282216689178122,
+              "full_coverage_risk": 0.5222271542752537,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7906403940886699,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.5222271542752535
+            },
+            "domain_only": {
+              "source_threshold": 0.7983539094650206,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.8024691358024691,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7962962962962963,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 1,
+              "coverage_all_eligible": 0.007462686567164179,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 1,
+              "coverage_observed_complete_cases": 0.012048192771084338,
+              "accepted_risk_observed_complete_cases": 0.5638159544215764
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6731942670639989,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 3417243126,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.5218676212099636,
+              "lower": 0.4492455213598811,
+              "upper": 0.6039176104334287
+            },
+            "target_accepted_risk": {
+              "mean": 0.5224827346758637,
+              "lower": 0.4782382263795478,
+              "upper": 0.5601279471072492
+            }
+          }
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 100,
+          "model_seed": 2026082314,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.4866458992287031,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.5098995166260529,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.4918430483819728,
+              "full_coverage_risk": 0.48664589922870327,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.5098995166260529,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.4918430483819728,
+              "full_coverage_risk": 0.48664589922870327,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.3816675122447501,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.4093215605295747,
+              "full_coverage_risk": 0.48664589922870316,
+              "risk_score_tie_count": 73
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.5098995166260529,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.4918430483819728,
+              "full_coverage_risk": 0.48664589922870327,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7906403940886699,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.4866458992287031
+            },
+            "domain_only": {
+              "source_threshold": 0.7983539094650206,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.8024691358024691,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7962962962962963,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 1,
+              "coverage_all_eligible": 0.007462686567164179,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 1,
+              "coverage_observed_complete_cases": 0.012048192771084338,
+              "accepted_risk_observed_complete_cases": 0.5482925718036622
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6731942670639989,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 3026714185,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.48711160698705397,
+              "lower": 0.4136802424647077,
+              "upper": 0.5719439664905436
+            },
+            "target_accepted_risk": {
+              "mean": 0.4871365131538968,
+              "lower": 0.44124044046987837,
+              "upper": 0.5241536770685464
+            }
+          }
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "prefix_p": 100,
+          "model_seed": 2026082315,
+          "eligible_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51,
+          "no_rejection_full_coverage_risk": 0.6042874238047714,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.6285909765629608,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.6144647340999793,
+              "full_coverage_risk": 0.6042874238047712,
+              "risk_score_tie_count": 82
+            },
+            "domain_only": {
+              "aurc": 0.6285909765629608,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.6144647340999793,
+              "full_coverage_risk": 0.6042874238047712,
+              "risk_score_tie_count": 82
+            },
+            "uncertainty_only": {
+              "aurc": 0.44506937663174,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.5291253706324766,
+              "full_coverage_risk": 0.6042874238047713,
+              "risk_score_tie_count": 70
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.6285909765629608,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 66,
+              "target_coverage_realized": 0.7951807228915663,
+              "target_accepted_risk": 0.6144647340999793,
+              "full_coverage_risk": 0.6042874238047712,
+              "risk_score_tie_count": 82
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7906403940886699,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 134,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 83,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.6042874238047714
+            },
+            "domain_only": {
+              "source_threshold": 0.7983539094650206,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.8024691358024691,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7962962962962963,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 1,
+              "coverage_all_eligible": 0.007462686567164179,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 1,
+              "coverage_observed_complete_cases": 0.012048192771084338,
+              "accepted_risk_observed_complete_cases": 0.48816354616896174
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6731942670639989,
+              "source_score_count": 243,
+              "source_realized_coverage": 0.7983539094650206,
+              "eligible_count": 134,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 83,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 1532195111,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 66,
+            "aurc": {
+              "mean": 0.6031391996811046,
+              "lower": 0.5314439473888841,
+              "upper": 0.6885517775632403
+            },
+            "target_accepted_risk": {
+              "mean": 0.604227906019453,
+              "lower": 0.5604597444837315,
+              "upper": 0.6439077189737429
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 100,
+          "model_seed": 2026082311,
+          "eligible_count": 243,
+          "observed_event_count": 203,
+          "right_censored_count": 40,
+          "no_rejection_full_coverage_risk": 0.7719350587315604,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.7623553730094239,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7771949016490115,
+              "full_coverage_risk": 0.7719350587315603,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.7623553730094239,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7771949016490115,
+              "full_coverage_risk": 0.7719350587315603,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.8232910821448918,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7373241850505016,
+              "full_coverage_risk": 0.7719350587315605,
+              "risk_score_tie_count": 183
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.7623553730094239,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7771949016490115,
+              "full_coverage_risk": 0.7719350587315603,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7831325301204819,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.8208955223880597,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 243,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.7719350587315604
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 17,
+              "coverage_all_eligible": 0.06995884773662552,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 10,
+              "coverage_observed_complete_cases": 0.04926108374384237,
+              "accepted_risk_observed_complete_cases": 0.8677190784796827
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6875786729005574,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 345507781,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.7724067934866289,
+              "lower": 0.7021794747585919,
+              "upper": 0.8510463568324751
+            },
+            "target_accepted_risk": {
+              "mean": 0.7718340330684773,
+              "lower": 0.7302937997700317,
+              "upper": 0.8093198523065179
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 100,
+          "model_seed": 2026082312,
+          "eligible_count": 243,
+          "observed_event_count": 203,
+          "right_censored_count": 40,
+          "no_rejection_full_coverage_risk": 0.7760385806151012,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.7635848365082868,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.779862729037608,
+              "full_coverage_risk": 0.7760385806151007,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.7635848365082868,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.779862729037608,
+              "full_coverage_risk": 0.7760385806151007,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.8414621820485819,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7344988417793366,
+              "full_coverage_risk": 0.776038580615101,
+              "risk_score_tie_count": 180
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.7635848365082868,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.779862729037608,
+              "full_coverage_risk": 0.7760385806151007,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7831325301204819,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.8208955223880597,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 243,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.7760385806151012
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 28,
+              "coverage_all_eligible": 0.11522633744855967,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 15,
+              "coverage_observed_complete_cases": 0.07389162561576355,
+              "accepted_risk_observed_complete_cases": 1.1205896558396071
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6875786729005574,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 4149927197,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.7760949716090979,
+              "lower": 0.7059477832955381,
+              "upper": 0.8611921618172248
+            },
+            "target_accepted_risk": {
+              "mean": 0.7760610042053581,
+              "lower": 0.7354304505231523,
+              "upper": 0.8153300662427756
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 100,
+          "model_seed": 2026082313,
+          "eligible_count": 243,
+          "observed_event_count": 203,
+          "right_censored_count": 40,
+          "no_rejection_full_coverage_risk": 0.7609235658395556,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.7556336348292713,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7681661515646777,
+              "full_coverage_risk": 0.7609235658395556,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.7556336348292713,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7681661515646777,
+              "full_coverage_risk": 0.7609235658395556,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.8165587873458711,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7246529075582969,
+              "full_coverage_risk": 0.7609235658395556,
+              "risk_score_tie_count": 183
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.7556336348292713,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7681661515646777,
+              "full_coverage_risk": 0.7609235658395556,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7831325301204819,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.8208955223880597,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 243,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.7609235658395556
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 16,
+              "coverage_all_eligible": 0.06584362139917696,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 8,
+              "coverage_observed_complete_cases": 0.03940886699507389,
+              "accepted_risk_observed_complete_cases": 0.7547239720200041
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6875786729005574,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 3300473244,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.7585843328858336,
+              "lower": 0.6878371627262576,
+              "upper": 0.8378060777641919
+            },
+            "target_accepted_risk": {
+              "mean": 0.7609861897954945,
+              "lower": 0.7220475790377078,
+              "upper": 0.795591277783471
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 100,
+          "model_seed": 2026082314,
+          "eligible_count": 243,
+          "observed_event_count": 203,
+          "right_censored_count": 40,
+          "no_rejection_full_coverage_risk": 0.773381375640834,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.7635889875836137,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7785497113711162,
+              "full_coverage_risk": 0.7733813756408339,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.7635889875836137,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7785497113711162,
+              "full_coverage_risk": 0.7733813756408339,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.851075505913573,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7587580899389569,
+              "full_coverage_risk": 0.773381375640834,
+              "risk_score_tie_count": 177
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.7635889875836137,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7785497113711162,
+              "full_coverage_risk": 0.7733813756408339,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7831325301204819,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.8208955223880597,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 243,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.773381375640834
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 24,
+              "coverage_all_eligible": 0.09876543209876543,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 16,
+              "coverage_observed_complete_cases": 0.07881773399014778,
+              "accepted_risk_observed_complete_cases": 1.0281880658108862
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6875786729005574,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 1515015193,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.7723301448036825,
+              "lower": 0.698829932619703,
+              "upper": 0.8512251626849214
+            },
+            "target_accepted_risk": {
+              "mean": 0.7726986589468011,
+              "lower": 0.7292509430329313,
+              "upper": 0.8105931897124266
+            }
+          }
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "prefix_p": 100,
+          "model_seed": 2026082315,
+          "eligible_count": 243,
+          "observed_event_count": 203,
+          "right_censored_count": 40,
+          "no_rejection_full_coverage_risk": 0.7718105045720903,
+          "target_unlabeled_batch_ranking_observed_complete_case_diagnostic": {
+            "ambiguity_only": {
+              "aurc": 0.7636140672217788,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7778310638114279,
+              "full_coverage_risk": 0.7718105045720899,
+              "risk_score_tie_count": 202
+            },
+            "domain_only": {
+              "aurc": 0.7636140672217788,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7778310638114279,
+              "full_coverage_risk": 0.7718105045720899,
+              "risk_score_tie_count": 202
+            },
+            "uncertainty_only": {
+              "aurc": 0.8549928692804835,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7744157388063967,
+              "full_coverage_risk": 0.77181050457209,
+              "risk_score_tie_count": 178
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "aurc": 0.7636140672217788,
+              "target_coverage_requested": 0.8,
+              "target_accepted_count": 162,
+              "target_coverage_realized": 0.7980295566502463,
+              "target_accepted_risk": 0.7778310638114279,
+              "full_coverage_risk": 0.7718105045720899,
+              "risk_score_tie_count": 202
+            }
+          },
+          "source_threshold_actions_frozen_before_target_outcomes": {
+            "ambiguity_only": {
+              "source_threshold": 0.7831325301204819,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.8208955223880597,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 243,
+              "coverage_all_eligible": 1.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 203,
+              "coverage_observed_complete_cases": 1.0,
+              "accepted_risk_observed_complete_cases": 0.7718105045720903
+            },
+            "domain_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            },
+            "uncertainty_only": {
+              "source_threshold": 0.7947761194029851,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 17,
+              "coverage_all_eligible": 0.06995884773662552,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 9,
+              "coverage_observed_complete_cases": 0.04433497536945813,
+              "accepted_risk_observed_complete_cases": 0.9303039362383176
+            },
+            "joint_ambiguity_domain_uncertainty": {
+              "source_threshold": 0.6875786729005574,
+              "source_score_count": 134,
+              "source_realized_coverage": 0.7985074626865671,
+              "eligible_count": 243,
+              "accepted_count_all_eligible": 0,
+              "coverage_all_eligible": 0.0,
+              "observed_event_count": 203,
+              "accepted_observed_event_count": 0,
+              "coverage_observed_complete_cases": 0.0,
+              "accepted_risk_observed_complete_cases": null
+            }
+          },
+          "random_rejection_observed_complete_case_reference": {
+            "n_permutations": 1000,
+            "random_seed": 2442753315,
+            "confidence_level": 0.95,
+            "target_coverage_requested": 0.8,
+            "target_accepted_count": 162,
+            "aurc": {
+              "mean": 0.7702982235951388,
+              "lower": 0.7007245172896296,
+              "upper": 0.855666454557817
+            },
+            "target_accepted_risk": {
+              "mean": 0.7713091698280599,
+              "lower": 0.7292389233018898,
+              "upper": 0.811364335772712
+            }
+          }
+        }
+      ],
+      "aggregate_reports": {
+        "method_reports": {
+          "ambiguity_only": {
+            "seed_reports": [
+              {
+                "model_seed": 2026082311,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.7078377963944553,
+                "campaign_macro_80_percent_risk": 0.7082608804729187,
+                "worst_campaign_aurc": 0.7623553730094239,
+                "worst_campaign_80_percent_risk": 0.7771949016490115,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.7008092445738365
+              },
+              {
+                "model_seed": 2026082312,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6783037700479218,
+                "campaign_macro_80_percent_risk": 0.6785905545852032,
+                "worst_campaign_aurc": 0.7635848365082868,
+                "worst_campaign_80_percent_risk": 0.779862729037608,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.6727516428427405
+              },
+              {
+                "model_seed": 2026082313,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6504462152022676,
+                "campaign_macro_80_percent_risk": 0.648193910241245,
+                "worst_campaign_aurc": 0.7556336348292713,
+                "worst_campaign_80_percent_risk": 0.7681661515646777,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.6415753600574046
+              },
+              {
+                "model_seed": 2026082314,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6367442521048333,
+                "campaign_macro_80_percent_risk": 0.6351963798765445,
+                "worst_campaign_aurc": 0.7635889875836137,
+                "worst_campaign_80_percent_risk": 0.7785497113711162,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.6300136374347686
+              },
+              {
+                "model_seed": 2026082315,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6961025218923698,
+                "campaign_macro_80_percent_risk": 0.6961478989557035,
+                "worst_campaign_aurc": 0.7636140672217788,
+                "worst_campaign_80_percent_risk": 0.7778310638114279,
+                "source_threshold_campaign_macro_eligible_coverage": 1.0,
+                "source_threshold_campaign_macro_observed_risk": 0.6880489641884309
+              }
+            ],
+            "median_seed_campaign_macro_aurc": 0.6783037700479218,
+            "median_seed_campaign_macro_80_percent_risk": 0.6785905545852032,
+            "worst_unit_aurc": 0.7636140672217788,
+            "worst_unit_80_percent_risk": 0.779862729037608
+          },
+          "domain_only": {
+            "seed_reports": [
+              {
+                "model_seed": 2026082311,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.7078377963944553,
+                "campaign_macro_80_percent_risk": 0.7082608804729187,
+                "worst_campaign_aurc": 0.7623553730094239,
+                "worst_campaign_80_percent_risk": 0.7771949016490115,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082312,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6783037700479218,
+                "campaign_macro_80_percent_risk": 0.6785905545852032,
+                "worst_campaign_aurc": 0.7635848365082868,
+                "worst_campaign_80_percent_risk": 0.779862729037608,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082313,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6504462152022676,
+                "campaign_macro_80_percent_risk": 0.648193910241245,
+                "worst_campaign_aurc": 0.7556336348292713,
+                "worst_campaign_80_percent_risk": 0.7681661515646777,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082314,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6367442521048333,
+                "campaign_macro_80_percent_risk": 0.6351963798765445,
+                "worst_campaign_aurc": 0.7635889875836137,
+                "worst_campaign_80_percent_risk": 0.7785497113711162,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082315,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6961025218923698,
+                "campaign_macro_80_percent_risk": 0.6961478989557035,
+                "worst_campaign_aurc": 0.7636140672217788,
+                "worst_campaign_80_percent_risk": 0.7778310638114279,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              }
+            ],
+            "median_seed_campaign_macro_aurc": 0.6783037700479218,
+            "median_seed_campaign_macro_80_percent_risk": 0.6785905545852032,
+            "worst_unit_aurc": 0.7636140672217788,
+            "worst_unit_80_percent_risk": 0.779862729037608
+          },
+          "uncertainty_only": {
+            "seed_reports": [
+              {
+                "model_seed": 2026082311,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6872907419199219,
+                "campaign_macro_80_percent_risk": 0.6327894468698091,
+                "worst_campaign_aurc": 0.8232910821448918,
+                "worst_campaign_80_percent_risk": 0.7373241850505016,
+                "source_threshold_campaign_macro_eligible_coverage": 0.038710767151894844,
+                "source_threshold_campaign_macro_observed_risk": 0.6907227877259433
+              },
+              {
+                "model_seed": 2026082312,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.7041873353872263,
+                "campaign_macro_80_percent_risk": 0.6530620500984025,
+                "worst_campaign_aurc": 0.8414621820485819,
+                "worst_campaign_80_percent_risk": 0.7344988417793366,
+                "source_threshold_campaign_macro_eligible_coverage": 0.06134451200786192,
+                "source_threshold_campaign_macro_observed_risk": 0.8436621333203548
+              },
+              {
+                "model_seed": 2026082313,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6156223302689051,
+                "campaign_macro_80_percent_risk": 0.6165255880076557,
+                "worst_campaign_aurc": 0.8165587873458711,
+                "worst_campaign_80_percent_risk": 0.7246529075582969,
+                "source_threshold_campaign_macro_eligible_coverage": 0.03665315398317057,
+                "source_threshold_campaign_macro_observed_risk": 0.6592699632207902
+              },
+              {
+                "model_seed": 2026082314,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6163715090791615,
+                "campaign_macro_80_percent_risk": 0.5840398252342658,
+                "worst_campaign_aurc": 0.851075505913573,
+                "worst_campaign_80_percent_risk": 0.7587580899389569,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0531140593329648,
+                "source_threshold_campaign_macro_observed_risk": 0.7882403188072742
+              },
+              {
+                "model_seed": 2026082315,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6500311229561118,
+                "campaign_macro_80_percent_risk": 0.6517705547194366,
+                "worst_campaign_aurc": 0.8549928692804835,
+                "worst_campaign_80_percent_risk": 0.7744157388063967,
+                "source_threshold_campaign_macro_eligible_coverage": 0.038710767151894844,
+                "source_threshold_campaign_macro_observed_risk": 0.7092337412036397
+              }
+            ],
+            "median_seed_campaign_macro_aurc": 0.6500311229561118,
+            "median_seed_campaign_macro_80_percent_risk": 0.6327894468698091,
+            "worst_unit_aurc": 0.8549928692804835,
+            "worst_unit_80_percent_risk": 0.7744157388063967
+          },
+          "joint_ambiguity_domain_uncertainty": {
+            "seed_reports": [
+              {
+                "model_seed": 2026082311,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.7078377963944553,
+                "campaign_macro_80_percent_risk": 0.7082608804729187,
+                "worst_campaign_aurc": 0.7623553730094239,
+                "worst_campaign_80_percent_risk": 0.7771949016490115,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082312,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6783037700479218,
+                "campaign_macro_80_percent_risk": 0.6785905545852032,
+                "worst_campaign_aurc": 0.7635848365082868,
+                "worst_campaign_80_percent_risk": 0.779862729037608,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082313,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6504462152022676,
+                "campaign_macro_80_percent_risk": 0.648193910241245,
+                "worst_campaign_aurc": 0.7556336348292713,
+                "worst_campaign_80_percent_risk": 0.7681661515646777,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082314,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6367442521048333,
+                "campaign_macro_80_percent_risk": 0.6351963798765445,
+                "worst_campaign_aurc": 0.7635889875836137,
+                "worst_campaign_80_percent_risk": 0.7785497113711162,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              },
+              {
+                "model_seed": 2026082315,
+                "campaign_count": 2,
+                "campaign_macro_aurc": 0.6961025218923698,
+                "campaign_macro_80_percent_risk": 0.6961478989557035,
+                "worst_campaign_aurc": 0.7636140672217788,
+                "worst_campaign_80_percent_risk": 0.7778310638114279,
+                "source_threshold_campaign_macro_eligible_coverage": 0.0,
+                "source_threshold_campaign_macro_observed_risk": null
+              }
+            ],
+            "median_seed_campaign_macro_aurc": 0.6783037700479218,
+            "median_seed_campaign_macro_80_percent_risk": 0.6785905545852032,
+            "worst_unit_aurc": 0.7636140672217788,
+            "worst_unit_80_percent_risk": 0.779862729037608
+          }
+        },
+        "no_rejection_seed_campaign_macro_reports": [
+          {
+            "model_seed": 2026082311,
+            "campaign_macro_full_coverage_risk": 0.7008092445738365
+          },
+          {
+            "model_seed": 2026082312,
+            "campaign_macro_full_coverage_risk": 0.6727516428427405
+          },
+          {
+            "model_seed": 2026082313,
+            "campaign_macro_full_coverage_risk": 0.6415753600574046
+          },
+          {
+            "model_seed": 2026082314,
+            "campaign_macro_full_coverage_risk": 0.6300136374347686
+          },
+          {
+            "model_seed": 2026082315,
+            "campaign_macro_full_coverage_risk": 0.6880489641884309
+          }
+        ],
+        "random_rejection_seed_campaign_macro_reports": [
+          {
+            "model_seed": 2026082311,
+            "campaign_macro_random_mean_aurc": 0.7008764905047618,
+            "campaign_macro_random_mean_80_percent_risk": 0.7004389476931725
+          },
+          {
+            "model_seed": 2026082312,
+            "campaign_macro_random_mean_aurc": 0.6734117628366825,
+            "campaign_macro_random_mean_80_percent_risk": 0.673146073917098
+          },
+          {
+            "model_seed": 2026082313,
+            "campaign_macro_random_mean_aurc": 0.6402259770478986,
+            "campaign_macro_random_mean_80_percent_risk": 0.6417344622356791
+          },
+          {
+            "model_seed": 2026082314,
+            "campaign_macro_random_mean_aurc": 0.6297208758953682,
+            "campaign_macro_random_mean_80_percent_risk": 0.629917586050349
+          },
+          {
+            "model_seed": 2026082315,
+            "campaign_macro_random_mean_aurc": 0.6867187116381217,
+            "campaign_macro_random_mean_80_percent_risk": 0.6877685379237564
+          }
+        ],
+        "joint_vs_single_point_comparisons": {
+          "ambiguity_only": {
+            "joint_minus_baseline_median_seed_campaign_macro_aurc": 0.0,
+            "joint_minus_baseline_median_seed_campaign_macro_80_percent_risk": 0.0,
+            "negative_delta_favors_joint": true
+          },
+          "domain_only": {
+            "joint_minus_baseline_median_seed_campaign_macro_aurc": 0.0,
+            "joint_minus_baseline_median_seed_campaign_macro_80_percent_risk": 0.0,
+            "negative_delta_favors_joint": true
+          },
+          "uncertainty_only": {
+            "joint_minus_baseline_median_seed_campaign_macro_aurc": 0.028272647091809988,
+            "joint_minus_baseline_median_seed_campaign_macro_80_percent_risk": 0.04580110771539414,
+            "negative_delta_favors_joint": true
+          }
+        }
+      },
+      "paired_bootstrap": {
+        "bootstrap_unit": "physical_cell_within_campaign_paired_across_methods_and_seeds",
+        "bootstrap_resamples": 2000,
+        "bootstrap_seed": 2026082371,
+        "confidence_level": 0.95,
+        "joint_minus_single_method_intervals": {
+          "ambiguity_only": {
+            "campaign_macro_aurc_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "campaign_macro_80_percent_risk_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "negative_delta_favors_joint": true
+          },
+          "domain_only": {
+            "campaign_macro_aurc_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "campaign_macro_80_percent_risk_delta": {
+              "lower": 0.0,
+              "median": 0.0,
+              "upper": 0.0
+            },
+            "negative_delta_favors_joint": true
+          },
+          "uncertainty_only": {
+            "campaign_macro_aurc_delta": {
+              "lower": -0.021074056472905542,
+              "median": 0.03732078677613085,
+              "upper": 0.09443546898976106
+            },
+            "campaign_macro_80_percent_risk_delta": {
+              "lower": 0.010680002317968706,
+              "median": 0.04564415436705134,
+              "upper": 0.08502539830472623
+            },
+            "negative_delta_favors_joint": true
+          }
+        }
+      },
+      "score_configuration_sha256": "59da98da5546406a2ea10b7754c0b9bf9a0621eee40b40b71b6c55b3e4df60be",
+      "risk_score_table_content_sha256": "d79701c1af1ed424ed94c1c2e34d20f867c9ef4a9a86e6eabc5b9d6b1a874d55",
+      "joint_weights": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "source_threshold_table_content_sha256": "09958fb6029ad08b54793aafa3faf6ab849f7e8934aa07addf5537ccfface6cf"
+    }
+  },
+  "h2_confirmatory_support_evaluated": false,
+  "h2_scientific_support_claim_allowed": false,
+  "process_sealed_support_rule": "joint_score_beats_each_single_nonrandom_score_on_both_AURC_and_80pct_risk_or_has_paired_bootstrap_upper_bound_below_zero_for_one_metric_without_worsening_the_other",
+  "assertions": {
+    "target_labels_used_to_construct_scores": false,
+    "source_thresholds_fit_target_rows": 0,
+    "score_table_hash_validated_before_label_join": true,
+    "joint_score_formula_validated": true,
+    "right_censored_rows_point_scored": false,
+    "fallback_counted_in_primary_selective_coverage": false,
+    "sealed_holdout_rows_received": false,
+    "development_result_is_confirmatory": false
+  },
+  "analysis_content_sha256": "38f280115c6662c5c378a3d85c15b8ff0eec3d786a6a5e1f02e06b48165300a4"
+}

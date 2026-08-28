@@ -1,0 +1,21 @@
+{
+  "amendment_a28_bundle_sha256": "43c98812451ac7b542fce6227743e0c4fe5f2ca0af879d9c41282dc8f02ba536",
+  "assertions": {
+    "A27_run_retired_unexecuted": true,
+    "comparable_increment_under_A28": 0,
+    "corrected_endpoint_model_ready_count_at_freeze": 0,
+    "frozen_before_A26_final_and_Stanford_numeric_access": true,
+    "numeric_QC_and_unit_alarm_locked": true,
+    "primary_reference_requires_10_of_10": true,
+    "support_increment_if_pass": 1,
+    "training_or_holdout_access_authorized": false
+  },
+  "decision": "supersede_A27_comparable_increment_and_incomplete_reference_then_lock_QC_recertification_and_algorithm_tests_before_numeric_access",
+  "effective_protocol_chain_sha256": "a918da40032ebd081172ec375c2afaa192efb25611e5135530a44e238926c5c3",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A28_STANFORD_SUPPORT_COMPARABILITY_NUMERIC_QC_ERRATUM_20260824.json": "4a8956699b3fb135acf4fb936b50bb151b7b073b8c26c731672d0e4b5390ed52",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A28_STANFORD_SUPPORT_COMPARABILITY_NUMERIC_QC_ERRATUM_20260824.md": "6dbc8f441bc8540d6fd9da7e03508cc4c4180d432ce840c172c8172692f71932"
+  },
+  "parent_effective_protocol_chain_sha256": "f23d0c8b5e4b626aca1c9ee912e80288a5267397789a1f1e696d969e363fe74d",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A28_20260824"
+}

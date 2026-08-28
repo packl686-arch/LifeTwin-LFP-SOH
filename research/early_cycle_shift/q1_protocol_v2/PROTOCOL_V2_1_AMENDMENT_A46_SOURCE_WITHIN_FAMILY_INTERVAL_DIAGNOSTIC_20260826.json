@@ -1,0 +1,79 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a46.source_within_family_interval_diagnostic",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A46_20260826",
+  "status": "post_result_forward_diagnostic_lock_preexecution",
+  "amendment_timing": "post_result forward amendment; source-specific diagnostic only; not a complete preregistration",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A45R3_20260826",
+  "current_pointer_effect": "non_current; A44R2 remains the scientific current state; no source-gate or model-ready count increment",
+  "scientific_scope": {
+    "source_families": [
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING",
+      "MICHIGAN_BATTERY_LAB_NMC"
+    ],
+    "source_role": "development_only_source_within_family_diagnostic",
+    "pooled_or_LODO": false,
+    "cross_source_comparability_claim": false,
+    "training_authorized_for_this_diagnostic": true,
+    "holdout_numeric_access_or_scoring": false,
+    "tongji_access": false,
+    "scientific_evidence_increment": 0
+  },
+  "input_contract": {
+    "prefix_paths": {
+      "MATR_A123_FASTCHARGE": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "UCONN_ISU_ILCC_AGING": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "MICHIGAN_BATTERY_LAB_NMC": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl"
+    },
+    "endpoint_paths": {
+      "MATR_A123_FASTCHARGE": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "UCONN_ISU_ILCC_AGING": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "MICHIGAN_BATTERY_LAB_NMC": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl"
+    },
+    "endpoint_variant": "primary_80",
+    "prefix_landmark": 100,
+    "endpoint_coordinates": "absolute source coordinate converted to remaining coordinate by subtracting landmark 100",
+    "entry_rule": "entry_remaining_coordinate is required for at-risk rows; exact p100 entry is E=0; delayed entry must satisfy 0<=E<=L for events and E<=C for censor",
+    "reference_rule": "use the frozen per-row reference_capacity_Ah and do not recompute it",
+    "source_hashes": "runner records SHA-256 of every input file before parsing"
+  },
+  "feature_lock": {
+    "columns": [
+      "prefix_capacity_norm_pos_10",
+      "prefix_capacity_delta_pos_01_to_10",
+      "prefix_capacity_slope_pos_01_to_10",
+      "prefix_capacity_mean_pos_01_to_10",
+      "prefix_capacity_valid_count_pos_01_to_10"
+    ],
+    "formula": "first ten prefix capacities divided by frozen reference capacity; delta=x10-x1; slope is OLS slope on positions 1..10; mean is arithmetic mean; valid_count is count of finite positive values",
+    "missing_rule": "a row with any invalid first-ten capacity or invalid reference is excluded from the diagnostic feature matrix with a recorded reason; no outcome-based repair or imputation",
+    "forbidden_inputs": ["positions >100", "endpoint fields", "follow-up", "inspection gap", "BatteryLife split labels"]
+  },
+  "nested_cv_lock": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "assignment": "sort unique source_family_id|anonymous_cell_key by SHA-256(salt|purpose|key), assign sorted index modulo fold_count; input order cannot affect assignment",
+    "salt": "LIFETWIN_Q1_V2_1_A46",
+    "penalties": [0.0, 0.01, 0.1, 1.0],
+    "selection": "minimum inner mean interval NLL; only within 1e-12 tie tolerance choose smaller penalty",
+    "outer_role": "score only; no outer-test row enters feature preprocessing or tuning",
+    "models": ["intercept_only_lognormal_interval", "five_feature_lognormal_aft"]
+  },
+  "likelihood_lock": {
+    "distribution": "lognormal AFT",
+    "event_probability": "[Phi((log R-mu)/sigma)-Phi((log L-mu)/sigma)] / S(E)",
+    "right_censor_probability": "S(C) / S(E)",
+    "delayed_entry": "E is retained and never dropped; event requires E<=L<R; censor requires E<=C",
+    "invalid_branch": "negative probability, E>L, E>C, nonpositive coordinate, or nonfinite input is fail-closed",
+    "primary_metric": "mean negative log conditional interval/censor probability on outer test rows"
+  },
+  "reporting_lock": {
+    "report_per_source": true,
+    "report_per_outer_fold": true,
+    "report_event_censor_counts": true,
+    "report_input_hashes": true,
+    "report_fit_failures": true,
+    "report_as_q1_or_external_validation": false,
+    "source_gate_or_model_ready_increment": 0
+  }
+}

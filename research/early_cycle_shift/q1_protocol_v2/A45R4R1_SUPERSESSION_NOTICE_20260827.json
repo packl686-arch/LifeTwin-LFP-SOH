@@ -1,0 +1,9 @@
+{
+  "notice_type": "append_only_protocol_supersession",
+  "superseding_protocol_id": "LIFETWIN_Q1_V2_1_A45R4R1_INTERVAL_KERNEL_20260827",
+  "superseded_protocol_id": "LIFETWIN_Q1_V2_1_A45R4_20260826",
+  "superseded_reason": "A45R4R1 makes explicit finite-bin versus overflow dimensions and adds delayed-entry event branches with L<E<R; no source or model execution occurred.",
+  "current_scientific_state": "A44R2; current comparable=0; model-ready=0; interval holdout=0",
+  "execution_authorized": false,
+  "immutable_history": true
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "lifetwin.hust_snapshot_audit_record.v0.1",
+  "audit_date": "2026-08-22",
+  "campaign_id": "HUST_DEEP_TRANSFER_2022",
+  "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS",
+  "role": "development_candidate_only",
+  "source_records": {
+    "original_record": "https://doi.org/10.17632/nsc7hnsg4s.2",
+    "processed_record": "https://doi.org/10.5281/zenodo.19688272",
+    "processed_license": "CC-BY-4.0",
+    "expected_archive_filename": "HUST.zip",
+    "expected_archive_size_bytes": 1393245274,
+    "expected_archive_md5": "de6b6d1b0b20616fbb96c72f3231c082"
+  },
+  "central_directory_tail_evidence": {
+    "tail_byte_count": 131072,
+    "tail_sha256": "1750891b0315c9ff9ea703c75b6189578875c44f60afc6cc08920b75a1bade28",
+    "archive_entry_count": 78,
+    "directory_entry_count": 1,
+    "pkl_entry_count": 77,
+    "physical_cell_count": 77,
+    "directory_entry": "HUST/",
+    "total_compressed_entry_bytes": 1393231080,
+    "total_uncompressed_entry_bytes": 4135274378,
+    "physical_id_set_sha256": "da0a3f49ca327e11224b7366b2d40c94d8ae12b3d370734a33b52509675c1ce5",
+    "inventory_sha256": "3df4c3069725bce38f35c1a9ed13eaa559b14b184643861c8963d327e5388d66",
+    "physical_cell_ids": [
+      "1-1", "1-2", "1-3", "1-4", "1-5", "1-6", "1-7", "1-8",
+      "2-2", "2-3", "2-4", "2-5", "2-6", "2-7", "2-8",
+      "3-1", "3-2", "3-3", "3-4", "3-5", "3-6", "3-7", "3-8",
+      "4-1", "4-2", "4-3", "4-4", "4-5", "4-6", "4-7", "4-8",
+      "5-1", "5-2", "5-3", "5-4", "5-5", "5-6", "5-7",
+      "6-1", "6-2", "6-3", "6-4", "6-5", "6-6", "6-8",
+      "7-1", "7-2", "7-3", "7-4", "7-5", "7-6", "7-7", "7-8",
+      "8-1", "8-2", "8-3", "8-4", "8-5", "8-6", "8-7", "8-8",
+      "9-1", "9-2", "9-3", "9-4", "9-5", "9-6", "9-7", "9-8",
+      "10-1", "10-2", "10-3", "10-4", "10-5", "10-6", "10-7", "10-8"
+    ]
+  },
+  "preprocessor_mapping_evidence": {
+    "repository": "https://github.com/Ruifeng-Tan/BatteryLife",
+    "observed_commit": "3b17bb53202e10711deae0448c91f84144bb3dd9",
+    "preprocess_hust_py_sha256": "88c2dc696d20b1fe08d56aa0d3f13783567775e72b14bbbfc08f5fa71040bd5e",
+    "mapping_rule": "raw cell_file.stem -> processed cell_id HUST_<raw_id>",
+    "mapping_scope": "current official repository code plus filename-level archive evidence",
+    "exact_zenodo_producer_commit_proven": false
+  },
+  "transport": {
+    "status": "completed_verified_hash_and_central_directory_only",
+    "local_archive_filename": "HUST_zenodo_19688272.zip",
+    "archive_size_bytes": 1393245274,
+    "full_archive_sha256": "d6e0be705b3d74bbac2034feb267a0e50ef28c7ae08392ef4c1d847bd633a73c",
+    "full_archive_md5_verified": true,
+    "full_archive_central_directory_verified": true
+  },
+  "access_assertions": {
+    "assertion_scope": "snapshot_hash_and_central_directory_phase_before_schema_probe",
+    "pkl_entry_open_count": 0,
+    "pickle_deserialization_count": 0,
+    "semantic_content_read_count": 0,
+    "individual_outcome_accessed": false,
+    "direct_prefix_capable": false,
+    "confirmation_eligible": false,
+    "training_authorized": false
+  },
+  "subsequent_restricted_schema_probe": {
+    "status": "passed_schema_and_internal_id_only",
+    "artifact": "HUST_RESTRICTED_SCHEMA_PROBE_V0.json",
+    "artifact_sha256": "ee82b784c6500209d183514065b3d6ff2fac231fde198bd792ffc3f6f90216f7",
+    "pkl_entry_open_count": 77,
+    "primitive_deserialization_count": 77,
+    "filename_internal_id_match_count": 77,
+    "p50_sequence_available_count": 77,
+    "p100_sequence_available_count": 77,
+    "individual_curve_or_l80_exported": false,
+    "training_authorized": false
+  },
+  "subsequent_prefix_and_qualification": {
+    "status": "blocked_by_frozen_observed_event_gate",
+    "rule_artifact": "HUST_QUALIFICATION_RULE_V0.json",
+    "rule_file_sha256": "ebda14c694a02b887f773e24826d860626c869d15cab371468a9c6e9d6085118",
+    "rule_canonical_sha256": "b5144266d7439c939a4bf38ead6079b82ec452af97b07fd9db0ed3334e3a20aa",
+    "qualification_summary_artifact": "HUST_QUALIFICATION_SUMMARY_V0.csv",
+    "qualification_summary_sha256": "16b6cbe31b04d6f11b800a75c88ca405869c6d8794d4e72ccca3111e001427cf",
+    "source_full_object_passes": 2,
+    "primitive_deserialization_count": 154,
+    "p50": {
+      "physical_cells_total": 77,
+      "prefix_complete_count": 77,
+      "at_risk_at_landmark_count": 77,
+      "observed_l80_after_landmark_count": 0,
+      "right_censored_count": 77,
+      "direct_prefix_receipt_complete": true
+    },
+    "p100": {
+      "physical_cells_total": 77,
+      "prefix_complete_count": 77,
+      "at_risk_at_landmark_count": 77,
+      "observed_l80_after_landmark_count": 0,
+      "right_censored_count": 77,
+      "direct_prefix_receipt_complete": true
+    },
+    "common_p50_p100_observed_l80_count": 0,
+    "minimum_required_observed_l80_count": 25,
+    "individual_l80_or_followup_exported": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "gate_status": "conditional_alternate_snapshot_required_current_processed_snapshot_failed_observed_event_gate",
+  "remaining_blockers": [
+    "current processed snapshot has zero observed L80 events at p=50 and p=100 under the pre-frozen no-extrapolation rule",
+    "any original Mendeley snapshot must be treated as a new full audit rather than importing BatteryLife life labels or lowering the event gate",
+    "processed full-object Pickle cannot satisfy a direct-read confirmation boundary"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_0_A1_20260823",
+  "issued": "2026-08-23T22:22:24+08:00",
+  "base_protocol_id": "LIFETWIN_Q1_V2_0_20260823",
+  "base_bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+  "timing": "after_base_freeze_before_new_34_plus_28_mat_numeric_access",
+  "correction": {
+    "source_family_id": "NASA_AMES_18650",
+    "field": "numeric_outcomes_seen_before_freeze",
+    "old_value": "false",
+    "new_value": "partial_four_cell_third_party_csv_outcomes_and_post_outcome_diagnostics_seen",
+    "new_large_mat_numeric_values_opened_before_amendment": false
+  },
+  "effects": {
+    "nasa_role_change": false,
+    "nasa_role_remains": "prospective_development_candidate_prior_exposed",
+    "nasa_can_be_holdout": false,
+    "source_gate_change": false,
+    "endpoint_change": false,
+    "metric_change": false,
+    "success_rule_change": false,
+    "tongji_input_change": false,
+    "tongji_truth_change": false,
+    "tongji_scoring_change": false
+  },
+  "evidence_paths": [
+    "reports/nasa_evidence_weighted_moe_v3_development_2026-08-03.md",
+    "src/lifetwin/experiments/nasa_evidence_weighted_moe_v3.py",
+    "src/lifetwin/experiments/nasa_v3_post_outcome_audit.py",
+    "LATEST_RESEARCH_UPDATE_CN.md"
+  ]
+}
+

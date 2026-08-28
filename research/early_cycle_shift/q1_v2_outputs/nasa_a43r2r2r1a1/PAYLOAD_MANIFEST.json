@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "relative_path": "per_cell_persistence_status.json",
+      "sha256": "78b4ec532eeecdc78ccd447c3f6adf3a5dd36087e823f8b2c2f9571548d4023a",
+      "size_bytes": 8908
+    },
+    {
+      "relative_path": "persistence_status_aggregate.json",
+      "sha256": "065da338e8bf9599b1c6844e96b443d9c77fd456f2d523aa88f6716fb0408356",
+      "size_bytes": 1069
+    },
+    {
+      "relative_path": "persistence_status_report.md",
+      "sha256": "b7097aa0cdbd22aebe2fe5904acfdd31dc7e0f4a529c3deff55ab3aaae540d40",
+      "size_bytes": 404
+    }
+  ],
+  "run_id": "NASA_AMES_ORDINARY_AGEING_PERSISTENCE_STATUS_CORRECTION_A43R2R2R1_V2_1_A1",
+  "schema_version": "lifetwin.payload_manifest.v1.a43r2r2r1"
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "lifetwin.tongji_metadata_audit.v0.1",
+  "generated_at_utc": "2026-08-22T18:54:36.000Z",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "record_snapshot_id": "ZENODO_RECORD_6405084_REVISION_2_20260823",
+  "official_record": {
+    "record_id": 6405084,
+    "concept_record_id": 6379165,
+    "revision": 2,
+    "doi": "10.5281/zenodo.6405084",
+    "concept_doi": "10.5281/zenodo.6379165",
+    "publication_date": "2022-04-01",
+    "access_right": "open",
+    "license_id": "cc-by-4.0",
+    "api_response_size_bytes": 6901,
+    "api_response_sha256": "b1dce3724f7a8b5331cdbd9aa512acc7047609f41d45fe8d536caafdc64db0eb"
+  },
+  "files": [
+    {
+      "id": "deda961f-f471-4294-94bc-9ccc845b6831",
+      "name": "Dataset_1_NCA_battery.zip",
+      "size_bytes": 579629324,
+      "md5": "cbd6d7eab2a296b52385e025e8d0f42a",
+      "semantic_role": "raw_cycling_dataset_1_nca"
+    },
+    {
+      "id": "cb8ebfd5-296b-4e8a-94d0-6ff0f33f415a",
+      "name": "Dataset_2_NCM_battery.zip",
+      "size_bytes": 737047539,
+      "md5": "a05c485df92f4af560d1d8d7f659ce1b",
+      "semantic_role": "raw_cycling_dataset_2_ncm"
+    },
+    {
+      "id": "fd511fa7-0832-401d-a314-d8779651fe7b",
+      "name": "Dataset_3_NCM_NCA_battery.zip",
+      "size_bytes": 356066478,
+      "md5": "d11e68e410a638058906af5e2f5f60f3",
+      "semantic_role": "raw_cycling_dataset_3_ncm_nca_blend"
+    },
+    {
+      "id": "9b2d5b10-38dc-41ee-aa9e-ac9860d3b764",
+      "name": "Impedance raw data and fitting data.zip",
+      "size_bytes": 1349129,
+      "md5": "be9a8088847edd6528ce888372b42465",
+      "semantic_role": "optional_impedance_not_required_for_prefix_or_l80"
+    }
+  ],
+  "total_record_bytes": 1674092470,
+  "primary_paper": {
+    "doi": "10.1038/s41467-022-29837-w",
+    "published_total_cell_count": 130,
+    "experimental_activity_definition": "one coordinated Tongji-KIT study spanning three commercial 18650 cell types and multiple temperature/current conditions",
+    "dataset_1": {
+      "cell_model": "LG INR18650-35E",
+      "chemistry": "NCA/graphite+silicon",
+      "nominal_capacity_ah": 3.5
+    },
+    "dataset_2": {
+      "cell_model": "Samsung INR18650-MJ1",
+      "chemistry": "NCM/graphite+silicon",
+      "nominal_capacity_ah": 3.5
+    },
+    "dataset_3": {
+      "cell_model": "Samsung INR18650-25R",
+      "chemistry": "NCM+NCA blend/graphite",
+      "nominal_capacity_ah": 2.5
+    },
+    "capacity_measurement": "constant-current full discharge capacity per cycle",
+    "published_followup": "all three datasets were generated down to 71 percent nominal capacity",
+    "aggregate_l80_evidence_only": true
+  },
+  "identity_and_schema": {
+    "one_csv_per_physical_cell_claimed_by_official_record": true,
+    "filename_encodes_temperature_charge_rate_discharge_rate_and_cell_tag": true,
+    "documented_csv_column_count": 9,
+    "documented_cycle_number_field": "cycle number",
+    "documented_discharge_capacity_field": "Q discharge/mA.h",
+    "archive_member_count_verified": false,
+    "physical_cell_count_verified_from_archive": false,
+    "p50_p100_verified": false,
+    "individual_observed_l80_or_censoring_verified": false
+  },
+  "lineage_and_role": {
+    "three_archives_count_as_three_independent_source_families": false,
+    "conservative_campaign_count": 1,
+    "conservative_source_family_count": 1,
+    "counts_as_lfp_source_family": false,
+    "current_role": "multi_chemistry_development_candidate_metadata_only",
+    "confirmation_eligible_now": false,
+    "qualified_as_lodo_fold_now": false
+  },
+  "access_assertions": {
+    "official_api_metadata_opened": true,
+    "primary_paper_public_methods_opened": true,
+    "large_archive_downloaded": false,
+    "archive_central_directory_opened": false,
+    "csv_member_opened": false,
+    "individual_capacity_l80_lifetime_or_followup_opened": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "gate_status": "metadata_rights_and_lineage_passed_raw_snapshot_identity_prefix_and_l80_pending",
+  "next_gate": "after ISU-ILCC closes, decide storage then freeze all three cycling archives and member identities before any CSV value access; the impedance archive is not required"
+}

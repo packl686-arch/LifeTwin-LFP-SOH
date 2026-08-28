@@ -1,0 +1,84 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a66.pooled_confidence_selector",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A66_POOLED_CONFIDENCE_SELECTOR_20260828",
+  "status": "post_a65_result_informed_fixed_selector_preexecution",
+  "frozen_at": "2026-08-28T09:25:11.2458078+08:00",
+  "scientific_scope": {
+    "development_only": true,
+    "execution_authorized": true,
+    "post_result_design": true,
+    "current_pointer_effect": "non_current; A44R2 remains current",
+    "scientific_evidence_increment": 0,
+    "tongji_reused": false,
+    "rwth_any_access": false,
+    "external_or_confirmatory_claim": false
+  },
+  "parent_A65": {
+    "run_id": "A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_A1_20260828",
+    "COMPLETE_path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/COMPLETE.json",
+    "COMPLETE_sha256": "d528d617f6a496ed623f674269d8e1efe518575333269ad3a552c5a97d4204b0",
+    "PAYLOAD_MANIFEST_path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/PAYLOAD_MANIFEST.json",
+    "PAYLOAD_MANIFEST_sha256": "5a7a3dceef06896c677c406f3c2fc4fb7c145ac72979370eb26c3007238edd02",
+    "pair_predictions_path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/pair_predictions.jsonl",
+    "pair_predictions_sha256": "1920e8ee6879d32b4168fbbef97b456f70f6aab136706b4ecf57fa1231669153",
+    "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/aggregate_four_source_lodo.json",
+    "aggregate_sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091",
+    "aggregate_interpretation": "A65 is an immutable engineering COMPLETE and advance-gate failure; its exploratory all-candidate audit contains 70 non-standard NaN tokens caused by one-label selected subsets, so A66 must not parse or cite the A65 aggregate as strict finite metric evidence",
+    "A66_allowed_input": "only the strict finite immutable pair_predictions JSONL plus terminal identity files"
+  },
+  "known_at_freeze_and_selection_bias_disclosure": [
+    "the family-equal pooled logistic A65 baseline had family-macro AUC 0.7790 before selection",
+    "a post-A65 development scan over pooled probability margins 0,0.05,0.10,0.15,... showed margin 0.10 retained 2418 Farasis, 5387 MATR, 6397 ISU, and zero Michigan pairs",
+    "at margin 0.10 the exposed development accuracies were approximately 0.783 Farasis, 0.984 MATR, and 0.849 ISU",
+    "the margin, family coverage rule, gate, and use of the pooled model are result-informed choices and cannot be called preregistered or independent",
+    "no A66 outcome may alter the already consumed Tongji score"
+  ],
+  "fixed_selector": {
+    "model_probability": "A65 family_equal_pooled_logistic_first5 outer-family OOF probability",
+    "pair_acceptance": "abs(probability_first_later - 0.5) >= 0.10",
+    "margin": 0.1,
+    "family_issue_rule": "at least 25 accepted pairs and accepted-pair coverage at least 0.10",
+    "minimum_accepted_pairs": 25,
+    "minimum_family_coverage": 0.1,
+    "inference_information": "probability only; no target labels, endpoint intervals, censor status, source-specific coordinate, Tongji, or RWTH value enters acceptance"
+  },
+  "strict_input_contract": {
+    "exact_sources": [
+      "FARASIS_COMMERCIAL_NMC",
+      "MATR_A123_FASTCHARGE",
+      "MICHIGAN_BATTERY_LAB_NMC",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "unique_identity": "held_out_source + first_cell + second_cell",
+    "label": "strict integer 0 or 1; booleans and coercions forbidden",
+    "probabilities": "pooled logistic, random forest, and direct-pos5 probabilities must be finite and strictly inside (0,1)",
+    "JSON": "NaN, Infinity, -Infinity, malformed rows, duplicate pairs, same-cell pairs, missing/unknown sources fail closed"
+  },
+  "evaluation_lock": {
+    "primary": "selected pooled-logistic accuracy, AUC, log loss, risk, accepted count, and coverage for each complete held-out development family",
+    "unselective_comparator": "the same frozen pooled-logistic probability on all identifiable pairs",
+    "strong_baselines_on_identical_accepted_pairs": [
+      "A65 family-equal random forest first-five probability",
+      "A65 direct normalized position-five rank probability"
+    ],
+    "cross_family_summary": "unweighted macro across issued source families only; also report every source separately and the rejected family",
+    "pair_dependency_boundary": "pairs share cells; point estimates are development diagnostics, not independent-sample inference"
+  },
+  "advance_gate": {
+    "purpose": "authorize a separately frozen full four-source model and prediction commitment for still-unopened RWTH",
+    "all_required": [
+      "exactly four immutable held-out development-family pair sets",
+      "at least three families issued and at least one family rejected",
+      "each issued family has at least 25 accepted pairs and 0.10 coverage",
+      "issued-family macro accuracy at least 0.80",
+      "issued-family macro AUC at least 0.85",
+      "worst issued-family accuracy at least 0.75",
+      "selective accuracy exceeds unselective accuracy in every issued family",
+      "primary macro accuracy and AUC each exceed both same-pair strong baselines",
+      "all loaded pair metrics are finite and strict JSON contracts pass"
+    ],
+    "failure_action": "preserve A66 and do not access RWTH; do not relax the fixed margin or gate",
+    "passing_does_not_authorize_RWTH_truth_access": true
+  },
+  "interpretation_boundary": "A66 can provide a reproducible positive development result and a model-selection basis, but only a new byte-locked final model, prediction commitment, and one-time RWTH custody score can supply prospective efficacy evidence."
+}

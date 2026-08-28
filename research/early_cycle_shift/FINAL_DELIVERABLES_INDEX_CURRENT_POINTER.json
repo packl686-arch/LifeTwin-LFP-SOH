@@ -1,0 +1,12 @@
+{
+  "current_index_id": "FINAL_DELIVERABLES_INDEX_V34_20260828",
+  "current_index_json": "research/early_cycle_shift/FINAL_DELIVERABLES_INDEX_V34_20260828.json",
+  "current_index_markdown": "research/early_cycle_shift/FINAL_DELIVERABLES_INDEX_V34_20260828.md",
+  "fact_correction_increment": 1,
+  "governing_state": "A72R2_ROUTE_CORRECTION1_RECONCILED_20260828",
+  "json_sha256": "d03d785e1f908fab900128ee607276ca7116c534f59668a3d621842b98ae4a0e",
+  "latest_completed_execution": "A72R2_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_A1_20260828",
+  "markdown_sha256": "cfc8ec0289b431e04d587b1aa33050466f54209598367ad8dec0d057d9dc375e",
+  "schema_version": "lifetwin.final_deliverables_index.current_pointer.v1",
+  "scientific_evidence_increment_by_pointer": 0
+}

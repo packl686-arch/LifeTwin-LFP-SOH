@@ -1,0 +1,105 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a62.selective_pairwise_lodo",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A62_SELECTIVE_PAIRWISE_LODO_20260827",
+  "status": "post_a61r1_result_informed_development_lock_preexecution",
+  "frozen_at": "2026-08-27T20:20:10+08:00",
+  "parent_result": {
+    "index_path": "research/early_cycle_shift/reproducibility/A61R1_RESULT_INDEX_20260827.json",
+    "role": "development result used to choose the A62 candidate; not independent evidence",
+    "known_at_freeze": [
+      "A61R1 full-trajectory primary advance gate failed",
+      "early10 family-macro pair AUC was 0.8178686408091922",
+      "early10 held-out AUC was 0.968673439446762 for MATR, 0.526284023982597 for Michigan, and 0.958648458998218 for ISU",
+      "an outcome-exposed exploratory expert-consensus scan over margins 0,0.05,0.1,0.2,0.3,0.4 suggested margin 0.1 retained high-accuracy MATR/ISU pairs and rejected Michigan"
+    ],
+    "selection_bias_disclosure": "early10, fixed C=0.01, the confidence grid, the primary 0.1 margin, and the family coverage rule are result-informed development choices; A62 cannot be confirmatory even if it passes"
+  },
+  "scientific_scope": {
+    "development_only": true,
+    "execution_authorized": true,
+    "post_result_design": true,
+    "current_pointer_effect": "non_current; A44R2 remains the scientific current state",
+    "source_gate_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "tongji_prefix_accessed": false,
+    "tongji_truth_accessed": false,
+    "external_validation_claim": false
+  },
+  "primary_question": "Can a fully outcome-free expert-agreement and confidence gate retain accurate relative-order predictions on transferable source families while refusing to issue predictions on a held-out family where the learned relation does not transport?",
+  "estimand_and_pairs": {
+    "inherit_from": "LIFETWIN_Q1_V2_1_A61R1_INTERVAL_PAIRWISE_LODO_20260827",
+    "target": "relative order of observation-defined threshold crossing among interval/right-censor identifiable within-source cell pairs",
+    "pair_rules": [
+      "event-event identified only when R_i <= L_j or R_j <= L_i",
+      "event-censor identified only when event R <= other C",
+      "censor-censor and overlapping pairs excluded",
+      "no midpoint, censor-time event, or cross-source pair"
+    ]
+  },
+  "feature_and_expert_lock": {
+    "features": [
+      "capacity_norm_pos_10",
+      "delta_1_10",
+      "OLS_slope_1_10",
+      "mean_1_10",
+      "valid_count_1_10"
+    ],
+    "expert": "one L2 pairwise logistic expert per training source family, no intercept",
+    "fixed_C": 0.01,
+    "solver": "scikit-learn LogisticRegression lbfgs, l1_ratio=0.0, max_iter=5000",
+    "scaling": "each expert fits mean/population-SD only on its own training-family cell prefixes",
+    "probability_rule": "finite probabilities clipped to [1e-12,1-1e-12] with counts; nonfinite fails closed",
+    "target_isolation": "held-out source labels never fit experts, scalers, margin, coverage threshold, or coefficients"
+  },
+  "selector_lock": {
+    "expert_ensemble": "mean of the two expert logits, then sigmoid",
+    "agreement": "both experts predict the same class at probability 0.5",
+    "confidence": "minimum over the two experts of abs(probability-0.5)",
+    "risk_coverage_margin_grid": [0.0, 0.05, 0.1, 0.2, 0.3, 0.4],
+    "primary_margin": 0.1,
+    "pair_issue_rule": "expert agreement and minimum confidence >=0.1",
+    "family_issue_rule": "issue selected pairs only if selected-pair coverage >=0.20; otherwise reject the entire held-out family",
+    "minimum_family_coverage_to_issue": 0.2,
+    "all_rules_are_outcome_free_at_inference": true
+  },
+  "outer_design": {
+    "split": "leave one complete source family out; two independent source-specific experts train on the other two families",
+    "held_out_families": [
+      "MATR_A123_FASTCHARGE",
+      "MICHIGAN_BATTERY_LAB_NMC",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "minimum_identifiable_pairs": 25,
+    "pair_dependency_boundary": "pairs share physical cells; A62 reports point estimates and does not call pair rows independent samples"
+  },
+  "evaluation_lock": {
+    "primary_outputs": [
+      "coverage at margin 0.1",
+      "pair accuracy, AUC, log loss, and selective risk among issued pairs",
+      "outcome-free family issue/reject decision"
+    ],
+    "secondary_outputs": [
+      "full fixed margin-grid risk-coverage table",
+      "unselective ensemble metrics",
+      "expert parameters and target probability clipping counts",
+      "all anonymous pair predictions and decisions"
+    ],
+    "inference_boundary": "no p-values or algorithm-level confidence intervals; A62 is result-informed development"
+  },
+  "advance_gate": {
+    "purpose": "justify a separate final three-expert model lock and Tongji prefix-only prediction commitment; never direct truth access",
+    "all_required": [
+      "at least two held-out families issue selected pairs",
+      "at least one incompatible held-out family is fully rejected",
+      "every issued family has coverage >=0.20",
+      "every issued family has selected-pair accuracy >=0.80",
+      "every issued family has selected-pair AUC >=0.90",
+      "all input, identity, numerical, and terminal contracts pass"
+    ],
+    "failure_action": "do not open Tongji; retain A62 as development evidence without threshold relaxation"
+  },
+  "exact_inputs": "identical paths and SHA-256 hashes inherited from the locked A61 parent protocol and A61R1 lineage",
+  "interpretation_boundary": "A62 can establish only that the result-informed rejection rule is reproducible on the exposed three-family development benchmark. Only a later, immutable prediction commitment scored on still-sealed Tongji truth can test prospective efficacy."
+}

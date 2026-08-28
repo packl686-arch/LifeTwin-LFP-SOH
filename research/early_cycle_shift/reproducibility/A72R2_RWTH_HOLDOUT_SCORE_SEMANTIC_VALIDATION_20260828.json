@@ -1,0 +1,47 @@
+{
+  "coordinate": "valid CU/CUv2 2-A capacity-check ordinal",
+  "counts": {
+    "accepted_pairs": 818,
+    "at_risk": 48,
+    "identifiable_pairs": 603,
+    "interval_events": 48,
+    "right_censored": 0,
+    "total_cells": 48,
+    "unidentifiable_pairs": 215
+  },
+  "external_or_blinded_validation": false,
+  "input_sha256": {
+    "a71r3_commitment_complete": "e7977216d2353fbb82319fcaf080df491e2191951776ce8ce5df688f3652b5e8",
+    "a71r3_pair_commitment": "a36310f0ec80e51bd0a5ceaf2e1408d63d92ed4719c67d33965d4816f1cdbce8",
+    "a72r2_aggregate": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+    "a72r2_complete": "45ed93538e442f199317a8dd283f51b72ba7f339276271bba977ddf6ee757396",
+    "a72r2_endpoints": "54fd8efad77ab49efb57ae7caccf6fb5c2ffd38995b606c332ed212218d8d9dd",
+    "a72r2_manifest": "51f905df863fff3f2de8dbdd88dd5c6185853a469914f3ecdf0cd892a0e86455",
+    "a72r2_pairs": "a032ed4d3d1a5f6360d48cb4e472b8bb534f436a153dee44468f210145133831"
+  },
+  "interpretation": "prospective process-sealed internal holdout; not external or blinded validation",
+  "physical_cycle_coordinate_established": false,
+  "prediction_commitment_completed_at_utc": "2026-08-28T02:39:36.645385Z",
+  "prediction_commitment_precedes_truth_access": true,
+  "recomputed_metrics": {
+    "direct_pos5": {
+      "accuracy": 0.9535655058043118,
+      "auc": 0.9848698565226015,
+      "n": 603
+    },
+    "primary": {
+      "accuracy": 0.9535655058043118,
+      "auc": 0.9871619685716175,
+      "n": 603
+    },
+    "random_forest": {
+      "accuracy": 0.9519071310116086,
+      "auc": 0.9797677032596478,
+      "n": 603
+    }
+  },
+  "schema_version": "lifetwin.a72r2.semantic_validation.v1",
+  "truth_access_started_at_utc": "2026-08-28T02:53:17.750981Z",
+  "validation_scope": "read_only_payload_and_commitment_semantics_no_archive_access",
+  "validation_status": "passed"
+}

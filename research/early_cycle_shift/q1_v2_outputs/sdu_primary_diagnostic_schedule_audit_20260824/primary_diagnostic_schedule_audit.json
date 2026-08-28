@@ -1,0 +1,3934 @@
+{
+  "A8_result_modified_or_overwritten": false,
+  "A9_endpoint_created": false,
+  "archive_identity": {
+    "md5": "15d94a62d47dd9036899889b3f36992d",
+    "member_count": 86,
+    "member_identity_sha256": "0e678620b3166691cf917833b9eb0c9be458a8d2d1bf7df69df81f39a0a8cfcd",
+    "sha256": "1424a2e3ce551ad79a44679e827f99ef13fa5fdb5f6eec4c4b65d5d0caa56c20",
+    "size_bytes": 2694002794
+  },
+  "classification": "post_result_aggregate_measurement_schedule_audit",
+  "computation_status": "completed",
+  "execution_status": "completed",
+  "frozen_schedule_gate": {
+    "all_protocols_have_dominant_residue": false,
+    "all_protocols_meet_step15_binding": false,
+    "common_dominant_residue": 1,
+    "interpretation": "insufficient_structure_for_A9_RPT_endpoint",
+    "minimum_per_protocol_dominant_residue_share": 0.9,
+    "minimum_per_protocol_step15_binding_rate": 0.9,
+    "passed": false
+  },
+  "global": {
+    "a8_eligible_capacity_cycle_count": 49181,
+    "a8_rpt_band_cycle_count": 12667,
+    "a8_rpt_step15_terminal_capacity_binding_rate": 0.7817952159153706,
+    "a8_rpt_step15_terminal_capacity_overlap_count": 9903,
+    "dominant_a8_rpt_residue": 1,
+    "dominant_a8_rpt_residue_share": 0.7817952159153706,
+    "member_count": 86,
+    "raw_cycle_count": 49181,
+    "raw_row_count": 87484642,
+    "residues": [
+      {
+        "a8_eligible_capacity_cycle_count": 9819,
+        "a8_rpt_band_cycle_count": 691,
+        "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+        "cycle_maximum_capacity_Ah": {
+          "count": 9819,
+          "max": 2.621446,
+          "median": 2.202834,
+          "min": 0.01504375,
+          "q25": 2.019525,
+          "q75": 2.3181365
+        },
+        "cycle_modulo_5": 0,
+        "cycle_negative_mean_A": {
+          "count": 9819,
+          "max": -0.004154815732262883,
+          "median": -2.4000772033333337,
+          "min": -7.200781362831858,
+          "q25": -4.799936396949135,
+          "q75": -2.399644566000852
+        },
+        "negative_current_classifiable_cycle_count": 9819,
+        "raw_cycle_count": 9819,
+        "step15_negative_current_cycle_count": 0,
+        "step15_negative_mean_A": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "q25": null,
+          "q75": null
+        },
+        "step15_present_cycle_count": 0,
+        "step15_terminal_capacity_Ah": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "q25": null,
+          "q75": null
+        },
+        "step15_terminal_capacity_cycle_count": 0
+      },
+      {
+        "a8_eligible_capacity_cycle_count": 9905,
+        "a8_rpt_band_cycle_count": 9903,
+        "a8_rpt_step15_terminal_capacity_overlap_count": 9903,
+        "cycle_maximum_capacity_Ah": {
+          "count": 9905,
+          "max": 2.461648,
+          "median": 2.25095,
+          "min": 1.879862,
+          "q25": 2.126326,
+          "q75": 2.335015
+        },
+        "cycle_modulo_5": 1,
+        "cycle_negative_mean_A": {
+          "count": 9905,
+          "max": -0.25844880925706015,
+          "median": -0.4794323433638611,
+          "min": -0.48008159192052935,
+          "q25": -0.4794529192347167,
+          "q75": -0.47939755261683353
+        },
+        "negative_current_classifiable_cycle_count": 9905,
+        "raw_cycle_count": 9905,
+        "step15_negative_current_cycle_count": 9905,
+        "step15_negative_mean_A": {
+          "count": 9905,
+          "max": -0.4799631999407934,
+          "median": -0.4799994623728813,
+          "min": -0.48003683766145483,
+          "q25": -0.48000690317460315,
+          "q75": -0.479993370802005
+        },
+        "step15_present_cycle_count": 9905,
+        "step15_terminal_capacity_Ah": {
+          "count": 9905,
+          "max": 2.461647,
+          "median": 2.25095,
+          "min": 1.87986,
+          "q25": 2.126325,
+          "q75": 2.335014
+        },
+        "step15_terminal_capacity_cycle_count": 9905
+      },
+      {
+        "a8_eligible_capacity_cycle_count": 9819,
+        "a8_rpt_band_cycle_count": 691,
+        "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+        "cycle_maximum_capacity_Ah": {
+          "count": 9819,
+          "max": 2.628877,
+          "median": 2.20846,
+          "min": 0.007272274,
+          "q25": 2.0323615,
+          "q75": 2.3221645
+        },
+        "cycle_modulo_5": 2,
+        "cycle_negative_mean_A": {
+          "count": 9819,
+          "max": -0.00398511744869993,
+          "median": -2.400075967836257,
+          "min": -7.200550582278482,
+          "q25": -4.79993701889401,
+          "q75": -2.3996654022305757
+        },
+        "negative_current_classifiable_cycle_count": 9819,
+        "raw_cycle_count": 9819,
+        "step15_negative_current_cycle_count": 0,
+        "step15_negative_mean_A": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "q25": null,
+          "q75": null
+        },
+        "step15_present_cycle_count": 0,
+        "step15_terminal_capacity_Ah": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "q25": null,
+          "q75": null
+        },
+        "step15_terminal_capacity_cycle_count": 0
+      },
+      {
+        "a8_eligible_capacity_cycle_count": 9819,
+        "a8_rpt_band_cycle_count": 691,
+        "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+        "cycle_maximum_capacity_Ah": {
+          "count": 9819,
+          "max": 2.62618,
+          "median": 2.206153,
+          "min": 0.01498778,
+          "q25": 2.026825,
+          "q75": 2.320503
+        },
+        "cycle_modulo_5": 3,
+        "cycle_negative_mean_A": {
+          "count": 9819,
+          "max": -0.004181694315287839,
+          "median": -2.40007979028133,
+          "min": -7.200651084905661,
+          "q25": -4.799935959046992,
+          "q75": -2.3996713224769026
+        },
+        "negative_current_classifiable_cycle_count": 9819,
+        "raw_cycle_count": 9819,
+        "step15_negative_current_cycle_count": 0,
+        "step15_negative_mean_A": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "q25": null,
+          "q75": null
+        },
+        "step15_present_cycle_count": 0,
+        "step15_terminal_capacity_Ah": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "q25": null,
+          "q75": null
+        },
+        "step15_terminal_capacity_cycle_count": 0
+      },
+      {
+        "a8_eligible_capacity_cycle_count": 9819,
+        "a8_rpt_band_cycle_count": 691,
+        "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+        "cycle_maximum_capacity_Ah": {
+          "count": 9819,
+          "max": 2.624122,
+          "median": 2.204553,
+          "min": 0.01308294,
+          "q25": 2.0232349999999997,
+          "q75": 2.319418
+        },
+        "cycle_modulo_5": 4,
+        "cycle_negative_mean_A": {
+          "count": 9819,
+          "max": -0.004297885279540048,
+          "median": -2.4000769833795013,
+          "min": -7.20074076344086,
+          "q25": -4.799934390445545,
+          "q75": -2.3996476126270463
+        },
+        "negative_current_classifiable_cycle_count": 9819,
+        "raw_cycle_count": 9819,
+        "step15_negative_current_cycle_count": 0,
+        "step15_negative_mean_A": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "q25": null,
+          "q75": null
+        },
+        "step15_present_cycle_count": 0,
+        "step15_terminal_capacity_Ah": {
+          "count": 0,
+          "max": null,
+          "median": null,
+          "min": null,
+          "q25": null,
+          "q75": null
+        },
+        "step15_terminal_capacity_cycle_count": 0
+      }
+    ],
+    "scope_id": "all_protocols"
+  },
+  "holdout_scoring_authorized": false,
+  "individual_cycle_rows_exported": false,
+  "individual_member_rows_exported": false,
+  "official_evidence_scope": {
+    "primary_diagnostic_period": "one_after_four_operational_cycles",
+    "second_life_code_capacity_step": 15,
+    "second_life_code_residue": 1,
+    "second_life_mapping_assumed_for_primary": false
+  },
+  "physical_member_count": 86,
+  "protocol_count": 16,
+  "protocols": [
+    {
+      "a8_eligible_capacity_cycle_count": 7528,
+      "a8_rpt_band_cycle_count": 1512,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 1512,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 8,
+      "raw_cycle_count": 7528,
+      "raw_row_count": 12755988,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 1504,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1504,
+            "max": 2.420405,
+            "median": 2.1653465,
+            "min": 1.641013,
+            "q25": 2.0080477500000002,
+            "q75": 2.2817025
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 1504,
+            "max": -2.3993264604105575,
+            "median": -2.400016654721065,
+            "min": -2.400715933534743,
+            "q25": -2.400215992317984,
+            "q75": -2.3999083307629867
+          },
+          "negative_current_classifiable_cycle_count": 1504,
+          "raw_cycle_count": 1504,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1512,
+          "a8_rpt_band_cycle_count": 1512,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 1512,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1512,
+            "max": 2.447458,
+            "median": 2.2351775,
+            "min": 1.914473,
+            "q25": 2.12027275,
+            "q75": 2.319785
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 1512,
+            "max": -0.4793178133985528,
+            "median": -0.47942986022182066,
+            "min": -0.47963578015449704,
+            "q25": -0.4794494785226182,
+            "q75": -0.4793955593034514
+          },
+          "negative_current_classifiable_cycle_count": 1512,
+          "raw_cycle_count": 1512,
+          "step15_negative_current_cycle_count": 1512,
+          "step15_negative_mean_A": {
+            "count": 1512,
+            "max": -0.4799690658013544,
+            "median": -0.4800000041039477,
+            "min": -0.4800333160618679,
+            "q25": -0.48000765983421323,
+            "q75": -0.4799934675321919
+          },
+          "step15_present_cycle_count": 1512,
+          "step15_terminal_capacity_Ah": {
+            "count": 1512,
+            "max": 2.447458,
+            "median": 2.235176,
+            "min": 1.914472,
+            "q25": 2.1202725,
+            "q75": 2.31978375
+          },
+          "step15_terminal_capacity_cycle_count": 1512
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1504,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1504,
+            "max": 2.425339,
+            "median": 2.1694125,
+            "min": 1.661653,
+            "q25": 2.016533,
+            "q75": 2.2849215
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 1504,
+            "max": -2.395499447398844,
+            "median": -2.4000268732540735,
+            "min": -2.400761231012658,
+            "q25": -2.4002050577572067,
+            "q75": -2.39991927722063
+          },
+          "negative_current_classifiable_cycle_count": 1504,
+          "raw_cycle_count": 1504,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1504,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1504,
+            "max": 2.422848,
+            "median": 2.1675565,
+            "min": 1.603024,
+            "q25": 2.01249175,
+            "q75": 2.2837225
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 1504,
+            "max": -2.39914725,
+            "median": -2.4000220034637527,
+            "min": -2.400722966442953,
+            "q25": -2.400206400179343,
+            "q75": -2.3999066856099027
+          },
+          "negative_current_classifiable_cycle_count": 1504,
+          "raw_cycle_count": 1504,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1504,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1504,
+            "max": 2.421906,
+            "median": 2.1665099999999997,
+            "min": 1.645405,
+            "q25": 2.0103145,
+            "q75": 2.28282725
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 1504,
+            "max": -2.3992625071225073,
+            "median": -2.4000228768683622,
+            "min": -2.4007989257950526,
+            "q25": -2.4002098261683353,
+            "q75": -2.3999199197473295
+          },
+          "negative_current_classifiable_cycle_count": 1504,
+          "raw_cycle_count": 1504,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "1"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 4098,
+      "a8_rpt_band_cycle_count": 825,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 825,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 8,
+      "raw_cycle_count": 4098,
+      "raw_row_count": 7229204,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 818,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 818,
+            "max": 2.458241,
+            "median": 2.304043,
+            "min": 1.814339,
+            "q25": 2.1451729999999998,
+            "q75": 2.37002675
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 818,
+            "max": -2.399321396694215,
+            "median": -2.4000260066292407,
+            "min": -2.4006917267267265,
+            "q25": -2.400177575843679,
+            "q75": -2.3998431732343772
+          },
+          "negative_current_classifiable_cycle_count": 818,
+          "raw_cycle_count": 818,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 826,
+          "a8_rpt_band_cycle_count": 825,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 825,
+          "cycle_maximum_capacity_Ah": {
+            "count": 826,
+            "max": 2.452871,
+            "median": 2.3153040000000003,
+            "min": 1.90621,
+            "q25": 2.17337975,
+            "q75": 2.37130125
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 826,
+            "max": -0.25844880925706015,
+            "median": -0.47944442406291776,
+            "min": -0.47973116066290844,
+            "q25": -0.4794597832424432,
+            "q75": -0.4794093695936072
+          },
+          "negative_current_classifiable_cycle_count": 826,
+          "raw_cycle_count": 826,
+          "step15_negative_current_cycle_count": 826,
+          "step15_negative_mean_A": {
+            "count": 826,
+            "max": -0.4799657068030973,
+            "median": -0.47999784820466984,
+            "min": -0.48003388798076924,
+            "q25": -0.48000549240318835,
+            "q75": -0.47999116553713594
+          },
+          "step15_present_cycle_count": 826,
+          "step15_terminal_capacity_Ah": {
+            "count": 826,
+            "max": 2.45287,
+            "median": 2.315303,
+            "min": 1.906209,
+            "q25": 2.1733782500000003,
+            "q75": 2.371301
+          },
+          "step15_terminal_capacity_cycle_count": 826
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 818,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 818,
+            "max": 2.4642,
+            "median": 2.3078735000000004,
+            "min": 1.842994,
+            "q25": 2.1654417500000003,
+            "q75": 2.37261025
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 818,
+            "max": -2.3993026506024093,
+            "median": -2.400037819063138,
+            "min": -2.400681543859649,
+            "q25": -2.400154769699774,
+            "q75": -2.3998590222220617
+          },
+          "negative_current_classifiable_cycle_count": 818,
+          "raw_cycle_count": 818,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 818,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 818,
+            "max": 2.461926,
+            "median": 2.3066645,
+            "min": 1.825892,
+            "q25": 2.1588345,
+            "q75": 2.3719052499999997
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 818,
+            "max": -2.3993684622093023,
+            "median": -2.400023283605342,
+            "min": -2.4006218184615387,
+            "q25": -2.4001589797178493,
+            "q75": -2.3998296870283866
+          },
+          "negative_current_classifiable_cycle_count": 818,
+          "raw_cycle_count": 818,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 818,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 818,
+            "max": 2.460089,
+            "median": 2.305028,
+            "min": 1.818822,
+            "q25": 2.150183,
+            "q75": 2.37085425
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 818,
+            "max": -2.399368334285714,
+            "median": -2.4000138156052113,
+            "min": -2.4007502524590163,
+            "q25": -2.4001626536137324,
+            "q75": -2.3998316443795824
+          },
+          "negative_current_classifiable_cycle_count": 818,
+          "raw_cycle_count": 818,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "2"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 2671,
+      "a8_rpt_band_cycle_count": 539,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 539,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 6,
+      "raw_cycle_count": 2671,
+      "raw_row_count": 4796066,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 533,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 533,
+            "max": 2.611171,
+            "median": 2.500876,
+            "min": 1.910467,
+            "q25": 2.397707,
+            "q75": 2.551175
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 533,
+            "max": -2.3992774819277107,
+            "median": -2.399986374005305,
+            "min": -2.4006033561643836,
+            "q25": -2.400128026455026,
+            "q75": -2.399831979328165
+          },
+          "negative_current_classifiable_cycle_count": 533,
+          "raw_cycle_count": 533,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 539,
+          "a8_rpt_band_cycle_count": 539,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 539,
+          "cycle_maximum_capacity_Ah": {
+            "count": 539,
+            "max": 2.436629,
+            "median": 2.329674,
+            "min": 1.904228,
+            "q25": 2.2607345,
+            "q75": 2.370644
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 539,
+            "max": -0.479319627127931,
+            "median": -0.47945499512782264,
+            "min": -0.47973391972956864,
+            "q25": -0.47946312644330535,
+            "q75": -0.47943494321281965
+          },
+          "negative_current_classifiable_cycle_count": 539,
+          "raw_cycle_count": 539,
+          "step15_negative_current_cycle_count": 539,
+          "step15_negative_mean_A": {
+            "count": 539,
+            "max": -0.4799766865148862,
+            "median": -0.48000435638540484,
+            "min": -0.4800239354577057,
+            "q25": -0.48000817487711145,
+            "q75": -0.4799975559174372
+          },
+          "step15_present_cycle_count": 539,
+          "step15_terminal_capacity_Ah": {
+            "count": 539,
+            "max": 2.436627,
+            "median": 2.329673,
+            "min": 1.904227,
+            "q25": 2.2607340000000002,
+            "q75": 2.370643
+          },
+          "step15_terminal_capacity_cycle_count": 539
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 533,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 533,
+            "max": 2.621496,
+            "median": 2.504231,
+            "min": 1.942369,
+            "q25": 2.404329,
+            "q75": 2.553546
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 533,
+            "max": -2.3993217159090907,
+            "median": -2.4000157704402514,
+            "min": -2.400712021164021,
+            "q25": -2.40013607012987,
+            "q75": -2.399859215584416
+          },
+          "negative_current_classifiable_cycle_count": 533,
+          "raw_cycle_count": 533,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 533,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 533,
+            "max": 2.616659,
+            "median": 2.501811,
+            "min": 1.92857,
+            "q25": 2.398689,
+            "q75": 2.552759
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 533,
+            "max": -2.3994438937823834,
+            "median": -2.400008641025641,
+            "min": -2.400598869451697,
+            "q25": -2.4001298805194806,
+            "q75": -2.399853844736842
+          },
+          "negative_current_classifiable_cycle_count": 533,
+          "raw_cycle_count": 533,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 533,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 533,
+            "max": 2.612919,
+            "median": 2.50071,
+            "min": 1.91851,
+            "q25": 2.400387,
+            "q75": 2.551739
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 533,
+            "max": -2.399447075520833,
+            "median": -2.400012356353591,
+            "min": -2.400579981182796,
+            "q25": -2.4001437460732986,
+            "q75": -2.3998710641025642
+          },
+          "negative_current_classifiable_cycle_count": 533,
+          "raw_cycle_count": 533,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "3"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 3803,
+      "a8_rpt_band_cycle_count": 767,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 767,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 8,
+      "raw_cycle_count": 3803,
+      "raw_row_count": 5643239,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 759,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 759,
+            "max": 2.422521,
+            "median": 2.181532,
+            "min": 1.716051,
+            "q25": 1.9940415,
+            "q75": 2.3239435
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 759,
+            "max": -2.3994136925287357,
+            "median": -2.4001407015503875,
+            "min": -2.4007171253644315,
+            "q25": -2.4002396906140353,
+            "q75": -2.399911041929225
+          },
+          "negative_current_classifiable_cycle_count": 759,
+          "raw_cycle_count": 759,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 767,
+          "a8_rpt_band_cycle_count": 767,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 767,
+          "cycle_maximum_capacity_Ah": {
+            "count": 767,
+            "max": 2.451356,
+            "median": 2.246397,
+            "min": 1.909856,
+            "q25": 2.1004110000000003,
+            "q75": 2.359478
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 767,
+            "max": -0.47931582247815074,
+            "median": -0.4794346088971214,
+            "min": -0.47949617966291214,
+            "q25": -0.47945899026226513,
+            "q75": -0.4793932755028762
+          },
+          "negative_current_classifiable_cycle_count": 767,
+          "raw_cycle_count": 767,
+          "step15_negative_current_cycle_count": 767,
+          "step15_negative_mean_A": {
+            "count": 767,
+            "max": -0.4799631999407934,
+            "median": -0.4800007433173406,
+            "min": -0.4800312138392857,
+            "q25": -0.48000819940116407,
+            "q75": -0.4799942812974332
+          },
+          "step15_present_cycle_count": 767,
+          "step15_terminal_capacity_Ah": {
+            "count": 767,
+            "max": 2.451356,
+            "median": 2.246397,
+            "min": 1.909856,
+            "q25": 2.100409,
+            "q75": 2.3594774999999997
+          },
+          "step15_terminal_capacity_cycle_count": 767
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 759,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 759,
+            "max": 2.428257,
+            "median": 2.191139,
+            "min": 1.738012,
+            "q25": 2.008536,
+            "q75": 2.3279875
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 759,
+            "max": -2.3994524347826083,
+            "median": -2.4001329621451104,
+            "min": -2.4006928517350157,
+            "q25": -2.400240247158594,
+            "q75": -2.3998963810645138
+          },
+          "negative_current_classifiable_cycle_count": 759,
+          "raw_cycle_count": 759,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 759,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 759,
+            "max": 2.425857,
+            "median": 2.186691,
+            "min": 1.726096,
+            "q25": 2.001491,
+            "q75": 2.3264430000000003
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 759,
+            "max": -2.3993657620689657,
+            "median": -2.400151444089457,
+            "min": -2.4007177385620917,
+            "q25": -2.4002522200498806,
+            "q75": -2.399920253016451
+          },
+          "negative_current_classifiable_cycle_count": 759,
+          "raw_cycle_count": 759,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 759,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 759,
+            "max": 2.42407,
+            "median": 2.183368,
+            "min": 1.720126,
+            "q25": 1.9971605000000001,
+            "q75": 2.3252040000000003
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 759,
+            "max": -2.399397667820069,
+            "median": -2.4001449475524477,
+            "min": -2.400714798076923,
+            "q25": -2.4002418058270676,
+            "q75": -2.3999126576332266
+          },
+          "negative_current_classifiable_cycle_count": 759,
+          "raw_cycle_count": 759,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "4"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 1228,
+      "a8_rpt_band_cycle_count": 252,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 252,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 8,
+      "raw_cycle_count": 1228,
+      "raw_row_count": 1792228,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 244,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 244,
+            "max": 2.414593,
+            "median": 2.110171,
+            "min": 1.656943,
+            "q25": 1.9008470000000002,
+            "q75": 2.28461175
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 244,
+            "max": -2.3994413701492543,
+            "median": -2.400023562123746,
+            "min": -2.400594024242424,
+            "q25": -2.4001845795155052,
+            "q75": -2.399872062549426
+          },
+          "negative_current_classifiable_cycle_count": 244,
+          "raw_cycle_count": 244,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 252,
+          "a8_rpt_band_cycle_count": 252,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 252,
+          "cycle_maximum_capacity_Ah": {
+            "count": 252,
+            "max": 2.450833,
+            "median": 2.2245345,
+            "min": 1.903622,
+            "q25": 2.063465,
+            "q75": 2.334601
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 252,
+            "max": -0.4793220651413074,
+            "median": -0.47942191912585863,
+            "min": -0.4794858230545604,
+            "q25": -0.4794510940296193,
+            "q75": -0.4793811760822262
+          },
+          "negative_current_classifiable_cycle_count": 252,
+          "raw_cycle_count": 252,
+          "step15_negative_current_cycle_count": 252,
+          "step15_negative_mean_A": {
+            "count": 252,
+            "max": -0.47996697689220186,
+            "median": -0.4799984526594442,
+            "min": -0.4800249163461538,
+            "q25": -0.48000609684710216,
+            "q75": -0.47999102636502233
+          },
+          "step15_present_cycle_count": 252,
+          "step15_terminal_capacity_Ah": {
+            "count": 252,
+            "max": 2.450833,
+            "median": 2.2245340000000002,
+            "min": 1.90362,
+            "q25": 2.06346475,
+            "q75": 2.3346
+          },
+          "step15_terminal_capacity_cycle_count": 252
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 244,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 244,
+            "max": 2.428314,
+            "median": 2.1465579999999997,
+            "min": 1.728533,
+            "q25": 1.942279,
+            "q75": 2.3030037500000002
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 244,
+            "max": -2.399499586510264,
+            "median": -2.4000051674366647,
+            "min": -2.400566757142857,
+            "q25": -2.4001641320585874,
+            "q75": -2.3998831842354007
+          },
+          "negative_current_classifiable_cycle_count": 244,
+          "raw_cycle_count": 244,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 244,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 244,
+            "max": 2.424303,
+            "median": 2.131742,
+            "min": 1.694768,
+            "q25": 1.923983,
+            "q75": 2.29574725
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 244,
+            "max": -2.399505991549296,
+            "median": -2.4000107158720834,
+            "min": -2.4006659970760236,
+            "q25": -2.4001992546686743,
+            "q75": -2.3998697025148745
+          },
+          "negative_current_classifiable_cycle_count": 244,
+          "raw_cycle_count": 244,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 244,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 244,
+            "max": 2.419882,
+            "median": 2.119129,
+            "min": 1.672512,
+            "q25": 1.9114555000000002,
+            "q75": 2.28939775
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 244,
+            "max": -2.399486710526316,
+            "median": -2.400040423051985,
+            "min": -2.400703447887324,
+            "q25": -2.400210002176617,
+            "q75": -2.3998884614503484
+          },
+          "negative_current_classifiable_cycle_count": 244,
+          "raw_cycle_count": 244,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "5"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 456,
+      "a8_rpt_band_cycle_count": 96,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 96,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 6,
+      "raw_cycle_count": 456,
+      "raw_row_count": 663617,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 90,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 90,
+            "max": 2.397661,
+            "median": 2.0453525,
+            "min": 1.599198,
+            "q25": 1.82345,
+            "q75": 2.2601985
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 90,
+            "max": -2.399550127659574,
+            "median": -2.4000776021448624,
+            "min": -2.400663180147059,
+            "q25": -2.400201143646889,
+            "q75": -2.3999329959836277
+          },
+          "negative_current_classifiable_cycle_count": 90,
+          "raw_cycle_count": 90,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 96,
+          "a8_rpt_band_cycle_count": 96,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 96,
+          "cycle_maximum_capacity_Ah": {
+            "count": 96,
+            "max": 2.461648,
+            "median": 2.1900459999999997,
+            "min": 1.879862,
+            "q25": 2.0373202499999996,
+            "q75": 2.3248165
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 96,
+            "max": -0.47931593115279547,
+            "median": -0.4794077819789001,
+            "min": -0.4795009228924824,
+            "q25": -0.47944397812635753,
+            "q75": -0.47937207957640493
+          },
+          "negative_current_classifiable_cycle_count": 96,
+          "raw_cycle_count": 96,
+          "step15_negative_current_cycle_count": 96,
+          "step15_negative_mean_A": {
+            "count": 96,
+            "max": -0.47997069280615046,
+            "median": -0.47999381165376287,
+            "min": -0.48002721713791113,
+            "q25": -0.4800048012335736,
+            "q75": -0.4799903240193502
+          },
+          "step15_present_cycle_count": 96,
+          "step15_terminal_capacity_Ah": {
+            "count": 96,
+            "max": 2.461647,
+            "median": 2.1900455,
+            "min": 1.87986,
+            "q25": 2.0373202499999996,
+            "q75": 2.32481625
+          },
+          "step15_terminal_capacity_cycle_count": 96
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 90,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 90,
+            "max": 2.438041,
+            "median": 2.1110145,
+            "min": 1.688785,
+            "q25": 1.8989162499999999,
+            "q75": 2.297198
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 90,
+            "max": -2.399531326869806,
+            "median": -2.400057910998474,
+            "min": -2.4005823470149252,
+            "q25": -2.400190402388775,
+            "q75": -2.3999373967000643
+          },
+          "negative_current_classifiable_cycle_count": 90,
+          "raw_cycle_count": 90,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 90,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 90,
+            "max": 2.430708,
+            "median": 2.0867744999999998,
+            "min": 1.646635,
+            "q25": 1.866182,
+            "q75": 2.28579125
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 90,
+            "max": -2.399463102719033,
+            "median": -2.400066966741459,
+            "min": -2.4004898393939396,
+            "q25": -2.4001827681728676,
+            "q75": -2.399945426184722
+          },
+          "negative_current_classifiable_cycle_count": 90,
+          "raw_cycle_count": 90,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 90,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 90,
+            "max": 2.415396,
+            "median": 2.0652235,
+            "min": 1.619808,
+            "q25": 1.84238875,
+            "q75": 2.27339275
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 90,
+            "max": -2.3995237988505744,
+            "median": -2.400080503720833,
+            "min": -2.400633047619048,
+            "q25": -2.400187572851942,
+            "q75": -2.399941567771084
+          },
+          "negative_current_classifiable_cycle_count": 90,
+          "raw_cycle_count": 90,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "6"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 4384,
+      "a8_rpt_band_cycle_count": 880,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 880,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 4,
+      "raw_cycle_count": 4384,
+      "raw_row_count": 6794827,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 876,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 876,
+            "max": 2.408011,
+            "median": 2.054089,
+            "min": 0.02443391,
+            "q25": 1.88102625,
+            "q75": 2.2096109999999998
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 876,
+            "max": -0.004379144410026858,
+            "median": -4.800068996710526,
+            "min": -4.800704048611111,
+            "q25": -4.800255647375761,
+            "q75": -4.799929665441176
+          },
+          "negative_current_classifiable_cycle_count": 876,
+          "raw_cycle_count": 876,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 880,
+          "a8_rpt_band_cycle_count": 880,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 880,
+          "cycle_maximum_capacity_Ah": {
+            "count": 880,
+            "max": 2.44081,
+            "median": 2.183837,
+            "min": 1.881942,
+            "q25": 2.0831695000000003,
+            "q75": 2.29423925
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 880,
+            "max": -0.4789550559719058,
+            "median": -0.4794163516355277,
+            "min": -0.48008159192052935,
+            "q25": -0.4794439605999343,
+            "q75": -0.4793876879410378
+          },
+          "negative_current_classifiable_cycle_count": 880,
+          "raw_cycle_count": 880,
+          "step15_negative_current_cycle_count": 880,
+          "step15_negative_mean_A": {
+            "count": 880,
+            "max": -0.47997373256113257,
+            "median": -0.48000043597901043,
+            "min": -0.4800229278436019,
+            "q25": -0.48000690669784807,
+            "q75": -0.4799952141311508
+          },
+          "step15_present_cycle_count": 880,
+          "step15_terminal_capacity_Ah": {
+            "count": 880,
+            "max": 2.440809,
+            "median": 2.183836,
+            "min": 1.881938,
+            "q25": 2.0831685,
+            "q75": 2.2942385
+          },
+          "step15_terminal_capacity_cycle_count": 880
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 876,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 876,
+            "max": 2.410576,
+            "median": 2.06337,
+            "min": 1.538333,
+            "q25": 1.8959854999999999,
+            "q75": 2.216852
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 876,
+            "max": -4.799523347826087,
+            "median": -4.800065972896596,
+            "min": -4.8008004470588235,
+            "q25": -4.800261550625001,
+            "q75": -4.799927451401413
+          },
+          "negative_current_classifiable_cycle_count": 876,
+          "raw_cycle_count": 876,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 876,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 876,
+            "max": 2.409951,
+            "median": 2.0610095,
+            "min": 1.525687,
+            "q25": 1.8901855,
+            "q75": 2.2152275
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 876,
+            "max": -4.799545388888888,
+            "median": -4.800051886623416,
+            "min": -4.800737129411764,
+            "q25": -4.800253219505594,
+            "q75": -4.799923064492754
+          },
+          "negative_current_classifiable_cycle_count": 876,
+          "raw_cycle_count": 876,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 876,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 876,
+            "max": 2.409293,
+            "median": 2.05856,
+            "min": 1.518192,
+            "q25": 1.8862475,
+            "q75": 2.2143682499999997
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 876,
+            "max": -1.0617448898222221,
+            "median": -4.800047017138063,
+            "min": -4.8008150289017335,
+            "q25": -4.800250337180801,
+            "q75": -4.799914832304632
+          },
+          "negative_current_classifiable_cycle_count": 876,
+          "raw_cycle_count": 876,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "7"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 5454,
+      "a8_rpt_band_cycle_count": 1093,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 1093,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 4,
+      "raw_cycle_count": 5454,
+      "raw_row_count": 8284303,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 1090,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1090,
+            "max": 2.399914,
+            "median": 2.0347144999999998,
+            "min": 0.01504375,
+            "q25": 1.826945,
+            "q75": 2.203236
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 1090,
+            "max": -0.004154815732262883,
+            "median": -7.199937918117088,
+            "min": -7.200731188235295,
+            "q25": -7.200056150480947,
+            "q75": -7.199824157720437
+          },
+          "negative_current_classifiable_cycle_count": 1090,
+          "raw_cycle_count": 1090,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1094,
+          "a8_rpt_band_cycle_count": 1093,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 1093,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1094,
+            "max": 2.438994,
+            "median": 2.170598,
+            "min": 1.908413,
+            "q25": 2.061924,
+            "q75": 2.276048
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 1094,
+            "max": -0.26751670500753844,
+            "median": -0.4794062406762486,
+            "min": -0.4797287205207526,
+            "q25": -0.47943419452008484,
+            "q75": -0.47937443380338296
+          },
+          "negative_current_classifiable_cycle_count": 1094,
+          "raw_cycle_count": 1094,
+          "step15_negative_current_cycle_count": 1094,
+          "step15_negative_mean_A": {
+            "count": 1094,
+            "max": -0.47996971438802083,
+            "median": -0.47999428725731724,
+            "min": -0.48003683766145483,
+            "q25": -0.4800006986601806,
+            "q75": -0.4799891069412771
+          },
+          "step15_present_cycle_count": 1094,
+          "step15_terminal_capacity_Ah": {
+            "count": 1094,
+            "max": 2.438992,
+            "median": 2.1705975,
+            "min": 1.908413,
+            "q25": 2.06192275,
+            "q75": 2.2760465
+          },
+          "step15_terminal_capacity_cycle_count": 1094
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1090,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1090,
+            "max": 2.402034,
+            "median": 2.0385514999999996,
+            "min": 0.007272274,
+            "q25": 1.83225725,
+            "q75": 2.2038025
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 1090,
+            "max": -0.00398511744869993,
+            "median": -7.199929064740566,
+            "min": -7.200550582278482,
+            "q25": -7.200036181603774,
+            "q75": -7.199806165388608
+          },
+          "negative_current_classifiable_cycle_count": 1090,
+          "raw_cycle_count": 1090,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1090,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1090,
+            "max": 2.401577,
+            "median": 2.0370600000000003,
+            "min": 0.01498778,
+            "q25": 1.8290305,
+            "q75": 2.2053735
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 1090,
+            "max": -0.004181694315287839,
+            "median": -7.199921167619571,
+            "min": -7.200651084905661,
+            "q25": -7.2000641118006214,
+            "q75": -7.199793183760685
+          },
+          "negative_current_classifiable_cycle_count": 1090,
+          "raw_cycle_count": 1090,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1090,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1090,
+            "max": 2.400398,
+            "median": 2.036835,
+            "min": 0.01308294,
+            "q25": 1.828456,
+            "q75": 2.20564275
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 1090,
+            "max": -0.004297885279540048,
+            "median": -7.19993218979698,
+            "min": -7.20074076344086,
+            "q25": -7.200043351466935,
+            "q75": -7.199804501566192
+          },
+          "negative_current_classifiable_cycle_count": 1090,
+          "raw_cycle_count": 1090,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "8"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 599,
+      "a8_rpt_band_cycle_count": 123,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 123,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 4,
+      "raw_cycle_count": 599,
+      "raw_row_count": 880990,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 119,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 119,
+            "max": 2.430347,
+            "median": 2.145855,
+            "min": 1.783865,
+            "q25": 1.981908,
+            "q75": 2.3082005
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 119,
+            "max": -2.3994667796610165,
+            "median": -2.4000672705882353,
+            "min": -2.400600660606061,
+            "q25": -2.400257580995671,
+            "q75": -2.39977228470795
+          },
+          "negative_current_classifiable_cycle_count": 119,
+          "raw_cycle_count": 119,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 123,
+          "a8_rpt_band_cycle_count": 123,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 123,
+          "cycle_maximum_capacity_Ah": {
+            "count": 123,
+            "max": 2.433024,
+            "median": 2.210032,
+            "min": 1.899661,
+            "q25": 2.0697425,
+            "q75": 2.3247295
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 123,
+            "max": -0.4793180443471855,
+            "median": -0.4794203504336924,
+            "min": -0.4794863230341008,
+            "q25": -0.4794432462887357,
+            "q75": -0.4793814614473567
+          },
+          "negative_current_classifiable_cycle_count": 123,
+          "raw_cycle_count": 123,
+          "step15_negative_current_cycle_count": 123,
+          "step15_negative_mean_A": {
+            "count": 123,
+            "max": -0.4799696865954923,
+            "median": -0.4799942026333558,
+            "min": -0.48002313427692306,
+            "q25": -0.48000569663399517,
+            "q75": -0.47998596994548026
+          },
+          "step15_present_cycle_count": 123,
+          "step15_terminal_capacity_Ah": {
+            "count": 123,
+            "max": 2.433018,
+            "median": 2.21003,
+            "min": 1.89966,
+            "q25": 2.069741,
+            "q75": 2.324729
+          },
+          "step15_terminal_capacity_cycle_count": 123
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 119,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 119,
+            "max": 2.44262,
+            "median": 2.178188,
+            "min": 1.828147,
+            "q25": 2.0147705,
+            "q75": 2.3247995
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 119,
+            "max": -2.3994716865203762,
+            "median": -2.4000368235294123,
+            "min": -2.400735141891892,
+            "q25": -2.4002348609103947,
+            "q75": -2.399808192746633
+          },
+          "negative_current_classifiable_cycle_count": 119,
+          "raw_cycle_count": 119,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 119,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 119,
+            "max": 2.438979,
+            "median": 2.164903,
+            "min": 1.807258,
+            "q25": 1.9994225,
+            "q75": 2.3196265
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 119,
+            "max": -2.399546430463576,
+            "median": -2.400049385269122,
+            "min": -2.4005192857142856,
+            "q25": -2.4002404857331734,
+            "q75": -2.3998331340384613
+          },
+          "negative_current_classifiable_cycle_count": 119,
+          "raw_cycle_count": 119,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 119,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 119,
+            "max": 2.434807,
+            "median": 2.154614,
+            "min": 1.794125,
+            "q25": 1.989656,
+            "q75": 2.313949
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 119,
+            "max": -2.3992974683195594,
+            "median": -2.4000213947368425,
+            "min": -2.40057024057971,
+            "q25": -2.4002581775498064,
+            "q75": -2.3997347975715013
+          },
+          "negative_current_classifiable_cycle_count": 119,
+          "raw_cycle_count": 119,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "9"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 344,
+      "a8_rpt_band_cycle_count": 72,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 72,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 4,
+      "raw_cycle_count": 344,
+      "raw_row_count": 521090,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 68,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 68,
+            "max": 2.604413,
+            "median": 2.326889,
+            "min": 1.813015,
+            "q25": 2.119922,
+            "q75": 2.4882505
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 68,
+            "max": -2.3997817906976744,
+            "median": -2.4001887938373807,
+            "min": -2.4004159368131868,
+            "q25": -2.4002644887764686,
+            "q75": -2.400099279435076
+          },
+          "negative_current_classifiable_cycle_count": 68,
+          "raw_cycle_count": 68,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 72,
+          "a8_rpt_band_cycle_count": 72,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 72,
+          "cycle_maximum_capacity_Ah": {
+            "count": 72,
+            "max": 2.44817,
+            "median": 2.223502,
+            "min": 1.887473,
+            "q25": 2.08599125,
+            "q75": 2.3299365
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 72,
+            "max": -0.4793188400254584,
+            "median": -0.4794261480767443,
+            "min": -0.47949577898993956,
+            "q25": -0.47945517652004166,
+            "q75": -0.47939233967299866
+          },
+          "negative_current_classifiable_cycle_count": 72,
+          "raw_cycle_count": 72,
+          "step15_negative_current_cycle_count": 72,
+          "step15_negative_mean_A": {
+            "count": 72,
+            "max": -0.47998549362079146,
+            "median": -0.48000617094534,
+            "min": -0.48002471912325284,
+            "q25": -0.4800135873761602,
+            "q75": -0.47999718997017604
+          },
+          "step15_present_cycle_count": 72,
+          "step15_terminal_capacity_Ah": {
+            "count": 72,
+            "max": 2.448169,
+            "median": 2.2235005,
+            "min": 1.887473,
+            "q25": 2.08599025,
+            "q75": 2.3299339999999997
+          },
+          "step15_terminal_capacity_cycle_count": 72
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 68,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 68,
+            "max": 2.617812,
+            "median": 2.374833,
+            "min": 1.913961,
+            "q25": 2.1851655,
+            "q75": 2.51343375
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 68,
+            "max": -2.3997739509202454,
+            "median": -2.400126087745951,
+            "min": -2.4004966948717947,
+            "q25": -2.400281474112155,
+            "q75": -2.400062784178043
+          },
+          "negative_current_classifiable_cycle_count": 68,
+          "raw_cycle_count": 68,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 68,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 68,
+            "max": 2.614522,
+            "median": 2.3566165000000003,
+            "min": 1.868471,
+            "q25": 2.1580820000000003,
+            "q75": 2.50527775
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 68,
+            "max": -2.3997565191082804,
+            "median": -2.4001544614749797,
+            "min": -2.4004435750636133,
+            "q25": -2.4002772557898036,
+            "q75": -2.4000616995259647
+          },
+          "negative_current_classifiable_cycle_count": 68,
+          "raw_cycle_count": 68,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 68,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 68,
+            "max": 2.610205,
+            "median": 2.3411514999999996,
+            "min": 1.838436,
+            "q25": 2.13833025,
+            "q75": 2.4968067499999997
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 68,
+            "max": -2.399737973262032,
+            "median": -2.4001212848639453,
+            "min": -2.4004430676056336,
+            "q25": -2.4002652317418214,
+            "q75": -2.399977339272522
+          },
+          "negative_current_classifiable_cycle_count": 68,
+          "raw_cycle_count": 68,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "10"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 1614,
+      "a8_rpt_band_cycle_count": 326,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 326,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 4,
+      "raw_cycle_count": 1614,
+      "raw_row_count": 2475619,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 322,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 322,
+            "max": 2.451209,
+            "median": 2.2762465,
+            "min": 1.829506,
+            "q25": 2.083978,
+            "q75": 2.36159325
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 322,
+            "max": -2.3994067236842103,
+            "median": -2.4000469245285503,
+            "min": -2.4004966131805157,
+            "q25": -2.400155985066527,
+            "q75": -2.3998775138331423
+          },
+          "negative_current_classifiable_cycle_count": 322,
+          "raw_cycle_count": 322,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 326,
+          "a8_rpt_band_cycle_count": 326,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 326,
+          "cycle_maximum_capacity_Ah": {
+            "count": 326,
+            "max": 2.45029,
+            "median": 2.2938145,
+            "min": 1.905726,
+            "q25": 2.1174057499999996,
+            "q75": 2.366417
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 326,
+            "max": -0.4793297493031315,
+            "median": -0.47944162364913123,
+            "min": -0.4794892006840437,
+            "q25": -0.47945991062058074,
+            "q75": -0.4793993349665824
+          },
+          "negative_current_classifiable_cycle_count": 326,
+          "raw_cycle_count": 326,
+          "step15_negative_current_cycle_count": 326,
+          "step15_negative_mean_A": {
+            "count": 326,
+            "max": -0.4799662049559472,
+            "median": -0.48000065056615593,
+            "min": -0.48002365130823227,
+            "q25": -0.4800064564887543,
+            "q75": -0.4799941652493305
+          },
+          "step15_present_cycle_count": 326,
+          "step15_terminal_capacity_Ah": {
+            "count": 326,
+            "max": 2.450288,
+            "median": 2.2938145,
+            "min": 1.905726,
+            "q25": 2.1174049999999998,
+            "q75": 2.36641675
+          },
+          "step15_terminal_capacity_cycle_count": 326
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 322,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 322,
+            "max": 2.457966,
+            "median": 2.2835504999999996,
+            "min": 1.850615,
+            "q25": 2.0994805,
+            "q75": 2.36471775
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 322,
+            "max": -2.3994487267441857,
+            "median": -2.4000620415944467,
+            "min": -2.400484476878612,
+            "q25": -2.4001254613361147,
+            "q75": -2.399876638641622
+          },
+          "negative_current_classifiable_cycle_count": 322,
+          "raw_cycle_count": 322,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 322,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 322,
+            "max": 2.455264,
+            "median": 2.2804985,
+            "min": 1.836712,
+            "q25": 2.0921072499999998,
+            "q75": 2.3635225
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 322,
+            "max": -2.399438661971831,
+            "median": -2.4000620508936406,
+            "min": -2.4005766520467833,
+            "q25": -2.400146511625814,
+            "q75": -2.399901465177118
+          },
+          "negative_current_classifiable_cycle_count": 322,
+          "raw_cycle_count": 322,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 322,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 322,
+            "max": 2.453067,
+            "median": 2.277902,
+            "min": 1.832938,
+            "q25": 2.0856585,
+            "q75": 2.3623725
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 322,
+            "max": -2.3994230029585797,
+            "median": -2.400050085101782,
+            "min": -2.400452693820225,
+            "q25": -2.4001367689517448,
+            "q75": -2.399888512116926
+          },
+          "negative_current_classifiable_cycle_count": 322,
+          "raw_cycle_count": 322,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "11"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 894,
+      "a8_rpt_band_cycle_count": 182,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 182,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 4,
+      "raw_cycle_count": 894,
+      "raw_row_count": 1368833,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 178,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 178,
+            "max": 2.621446,
+            "median": 2.4117845,
+            "min": 1.920485,
+            "q25": 2.18985475,
+            "q75": 2.53545425
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 178,
+            "max": -2.399373907407407,
+            "median": -2.399988329532786,
+            "min": -2.40056322606383,
+            "q25": -2.400083834462057,
+            "q75": -2.3998899755703764
+          },
+          "negative_current_classifiable_cycle_count": 178,
+          "raw_cycle_count": 178,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 182,
+          "a8_rpt_band_cycle_count": 182,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 182,
+          "cycle_maximum_capacity_Ah": {
+            "count": 182,
+            "max": 2.454053,
+            "median": 2.2832865,
+            "min": 1.906478,
+            "q25": 2.10558,
+            "q75": 2.36575825
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 182,
+            "max": -0.4793159908585803,
+            "median": -0.47944399218273004,
+            "min": -0.4794936406025527,
+            "q25": -0.4794626002722999,
+            "q75": -0.4793948902238354
+          },
+          "negative_current_classifiable_cycle_count": 182,
+          "raw_cycle_count": 182,
+          "step15_negative_current_cycle_count": 182,
+          "step15_negative_mean_A": {
+            "count": 182,
+            "max": -0.47997736721877154,
+            "median": -0.4800013371079759,
+            "min": -0.48002775261660974,
+            "q25": -0.4800102788477422,
+            "q75": -0.47999810389719394
+          },
+          "step15_present_cycle_count": 182,
+          "step15_terminal_capacity_Ah": {
+            "count": 182,
+            "max": 2.454052,
+            "median": 2.2832855,
+            "min": 1.906478,
+            "q25": 2.10558,
+            "q75": 2.3657565
+          },
+          "step15_terminal_capacity_cycle_count": 182
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 178,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 178,
+            "max": 2.628877,
+            "median": 2.4319094999999997,
+            "min": 1.95515,
+            "q25": 2.2137195,
+            "q75": 2.5445095
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 178,
+            "max": -2.3996200188172043,
+            "median": -2.399970573709695,
+            "min": -2.400571898172324,
+            "q25": -2.4000638889577326,
+            "q75": -2.3998875390826258
+          },
+          "negative_current_classifiable_cycle_count": 178,
+          "raw_cycle_count": 178,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 178,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 178,
+            "max": 2.62618,
+            "median": 2.4230015,
+            "min": 1.937595,
+            "q25": 2.2024032499999997,
+            "q75": 2.54072325
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 178,
+            "max": -2.39964479144385,
+            "median": -2.400031638,
+            "min": -2.4005845318471337,
+            "q25": -2.4001321295571896,
+            "q75": -2.399931718309505
+          },
+          "negative_current_classifiable_cycle_count": 178,
+          "raw_cycle_count": 178,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 178,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 178,
+            "max": 2.624122,
+            "median": 2.4170439999999997,
+            "min": 1.928036,
+            "q25": 2.195403,
+            "q75": 2.5380742499999998
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 178,
+            "max": -2.399221276872964,
+            "median": -2.39998063183386,
+            "min": -2.4004926813471505,
+            "q25": -2.400106232059801,
+            "q75": -2.3999031413405696
+          },
+          "negative_current_classifiable_cycle_count": 178,
+          "raw_cycle_count": 178,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "12"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 359,
+      "a8_rpt_band_cycle_count": 75,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 75,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 4,
+      "raw_cycle_count": 359,
+      "raw_row_count": 440600,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 71,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 71,
+            "max": 2.364973,
+            "median": 2.021874,
+            "min": 1.526028,
+            "q25": 1.8088495,
+            "q75": 2.215186
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 71,
+            "max": -7.199427144067796,
+            "median": -7.200061672268906,
+            "min": -7.200781362831858,
+            "q25": -7.200173312099359,
+            "q75": -7.199854335354045
+          },
+          "negative_current_classifiable_cycle_count": 71,
+          "raw_cycle_count": 71,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 75,
+          "a8_rpt_band_cycle_count": 75,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 75,
+          "cycle_maximum_capacity_Ah": {
+            "count": 75,
+            "max": 2.443974,
+            "median": 2.214226,
+            "min": 1.884639,
+            "q25": 2.0729625,
+            "q75": 2.314625
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 75,
+            "max": -0.4793138981990838,
+            "median": -0.47942146278373093,
+            "min": -0.47949184481247276,
+            "q25": -0.4794509250062563,
+            "q75": -0.4793826242069542
+          },
+          "negative_current_classifiable_cycle_count": 75,
+          "raw_cycle_count": 75,
+          "step15_negative_current_cycle_count": 75,
+          "step15_negative_mean_A": {
+            "count": 75,
+            "max": -0.47998070184501845,
+            "median": -0.4799995874703088,
+            "min": -0.4800250126089483,
+            "q25": -0.4800105548219464,
+            "q75": -0.4799932463820948
+          },
+          "step15_present_cycle_count": 75,
+          "step15_terminal_capacity_Ah": {
+            "count": 75,
+            "max": 2.443973,
+            "median": 2.214226,
+            "min": 1.884638,
+            "q25": 2.0729625,
+            "q75": 2.3146235
+          },
+          "step15_terminal_capacity_cycle_count": 75
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 71,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 71,
+            "max": 2.389089,
+            "median": 2.075984,
+            "min": 1.615385,
+            "q25": 1.8691965000000001,
+            "q75": 2.247143
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 71,
+            "max": -7.199564147727273,
+            "median": -7.200086854700854,
+            "min": -7.20050005376344,
+            "q25": -7.200250068181818,
+            "q75": -7.199872274167808
+          },
+          "negative_current_classifiable_cycle_count": 71,
+          "raw_cycle_count": 71,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 71,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 71,
+            "max": 2.385048,
+            "median": 2.054577,
+            "min": 1.573748,
+            "q25": 1.8431915,
+            "q75": 2.2360990000000003
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 71,
+            "max": -7.1993167499999995,
+            "median": -7.200049640449439,
+            "min": -7.2006022233009706,
+            "q25": -7.200183638257922,
+            "q75": -7.199860318965518
+          },
+          "negative_current_classifiable_cycle_count": 71,
+          "raw_cycle_count": 71,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 71,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 71,
+            "max": 2.376955,
+            "median": 2.039721,
+            "min": 1.549421,
+            "q25": 1.823995,
+            "q75": 2.2261225
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 71,
+            "max": -7.199557333333333,
+            "median": -7.19999197979798,
+            "min": -7.200655228571429,
+            "q25": -7.200147782255245,
+            "q75": -7.1998184057826515
+          },
+          "negative_current_classifiable_cycle_count": 71,
+          "raw_cycle_count": 71,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "13"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 3458,
+      "a8_rpt_band_cycle_count": 3458,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 0.20069404279930594,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 694,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 0.20069404279930594,
+      "member_count": 3,
+      "raw_cycle_count": 3458,
+      "raw_row_count": 9793479,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 691,
+          "a8_rpt_band_cycle_count": 691,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 691,
+            "max": 2.437201,
+            "median": 2.269537,
+            "min": 1.919636,
+            "q25": 2.1802515,
+            "q75": 2.337097
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 691,
+            "max": -0.4799751692480359,
+            "median": -0.47999709584552364,
+            "min": -0.4800158979416809,
+            "q25": -0.47999993765280685,
+            "q75": -0.47999290371225495
+          },
+          "negative_current_classifiable_cycle_count": 691,
+          "raw_cycle_count": 691,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 694,
+          "a8_rpt_band_cycle_count": 694,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 694,
+          "cycle_maximum_capacity_Ah": {
+            "count": 694,
+            "max": 2.440128,
+            "median": 2.2700110000000002,
+            "min": 1.916297,
+            "q25": 2.1800535,
+            "q75": 2.3375445
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 694,
+            "max": -0.4793167498595007,
+            "median": -0.4794322542516971,
+            "min": -0.4795027781433848,
+            "q25": -0.47944695916826785,
+            "q75": -0.47940841304603243
+          },
+          "negative_current_classifiable_cycle_count": 694,
+          "raw_cycle_count": 694,
+          "step15_negative_current_cycle_count": 694,
+          "step15_negative_mean_A": {
+            "count": 694,
+            "max": -0.4799695041827188,
+            "median": -0.4799966796567,
+            "min": -0.4800318369757175,
+            "q25": -0.4799996302969905,
+            "q75": -0.47998926965506405
+          },
+          "step15_present_cycle_count": 694,
+          "step15_terminal_capacity_Ah": {
+            "count": 694,
+            "max": 2.440128,
+            "median": 2.27001,
+            "min": 1.916297,
+            "q25": 2.18005225,
+            "q75": 2.3375435
+          },
+          "step15_terminal_capacity_cycle_count": 694
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 691,
+          "a8_rpt_band_cycle_count": 691,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 691,
+            "max": 2.439858,
+            "median": 2.270466,
+            "min": 1.923126,
+            "q25": 2.1812795,
+            "q75": 2.3378385
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 691,
+            "max": -0.4799740130769231,
+            "median": -0.4799972272088941,
+            "min": -0.4800174133522727,
+            "q25": -0.4799999887151406,
+            "q75": -0.4799917294072038
+          },
+          "negative_current_classifiable_cycle_count": 691,
+          "raw_cycle_count": 691,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 691,
+          "a8_rpt_band_cycle_count": 691,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 691,
+            "max": 2.439025,
+            "median": 2.269999,
+            "min": 1.921779,
+            "q25": 2.181295,
+            "q75": 2.3374610000000002
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 691,
+            "max": -0.47997569847543753,
+            "median": -0.479997171001221,
+            "min": -0.4800170997780245,
+            "q25": -0.479999935703437,
+            "q75": -0.47999241625045774
+          },
+          "negative_current_classifiable_cycle_count": 691,
+          "raw_cycle_count": 691,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 691,
+          "a8_rpt_band_cycle_count": 691,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 691,
+            "max": 2.438045,
+            "median": 2.269747,
+            "min": 1.920831,
+            "q25": 2.180745,
+            "q75": 2.3371455
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 691,
+            "max": -0.47997356664782365,
+            "median": -0.47999709941554647,
+            "min": -0.48002191235402586,
+            "q25": -0.47999996915411175,
+            "q75": -0.4799927374527583
+          },
+          "negative_current_classifiable_cycle_count": 691,
+          "raw_cycle_count": 691,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "14"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 7707,
+      "a8_rpt_band_cycle_count": 1547,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 1547,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 7,
+      "raw_cycle_count": 7707,
+      "raw_row_count": 15384099,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 1540,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1540,
+            "max": 2.428786,
+            "median": 2.2491849999999998,
+            "min": 1.815572,
+            "q25": 2.145458,
+            "q75": 2.3216735
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 1540,
+            "max": -1.199202826725404,
+            "median": -1.199953953401978,
+            "min": -1.2005130414285714,
+            "q25": -1.2000834001494471,
+            "q75": -1.1998018366943137
+          },
+          "negative_current_classifiable_cycle_count": 1540,
+          "raw_cycle_count": 1540,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1547,
+          "a8_rpt_band_cycle_count": 1547,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 1547,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1547,
+            "max": 2.442771,
+            "median": 2.275805,
+            "min": 1.913164,
+            "q25": 2.197026,
+            "q75": 2.3339030000000003
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 1547,
+            "max": -0.4793261216649757,
+            "median": -0.47944361428669807,
+            "min": -0.4796158093810411,
+            "q25": -0.4794581615952911,
+            "q75": -0.4794218732847343
+          },
+          "negative_current_classifiable_cycle_count": 1547,
+          "raw_cycle_count": 1547,
+          "step15_negative_current_cycle_count": 1547,
+          "step15_negative_mean_A": {
+            "count": 1547,
+            "max": -0.4799760564686285,
+            "median": -0.48000573396118723,
+            "min": -0.4800326274455003,
+            "q25": -0.4800106137703619,
+            "q75": -0.4799994199424448
+          },
+          "step15_present_cycle_count": 1547,
+          "step15_terminal_capacity_Ah": {
+            "count": 1547,
+            "max": 2.442769,
+            "median": 2.275803,
+            "min": 1.913163,
+            "q25": 2.197025,
+            "q75": 2.333902
+          },
+          "step15_terminal_capacity_cycle_count": 1547
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1540,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1540,
+            "max": 2.434013,
+            "median": 2.2511330000000003,
+            "min": 1.826156,
+            "q25": 2.1489245,
+            "q75": 2.3231985
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 1540,
+            "max": -1.1992378391376453,
+            "median": -1.1999467661435697,
+            "min": -1.2007434955752212,
+            "q25": -1.2000773720053481,
+            "q75": -1.1998085447158073
+          },
+          "negative_current_classifiable_cycle_count": 1540,
+          "raw_cycle_count": 1540,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1540,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1540,
+            "max": 2.432159,
+            "median": 2.2503155,
+            "min": 1.821822,
+            "q25": 2.1476,
+            "q75": 2.32268125
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 1540,
+            "max": -1.199241099843994,
+            "median": -1.1999544317608262,
+            "min": -1.2005225308988763,
+            "q25": -1.2000837019266477,
+            "q75": -1.199812097356674
+          },
+          "negative_current_classifiable_cycle_count": 1540,
+          "raw_cycle_count": 1540,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 1540,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 1540,
+            "max": 2.430058,
+            "median": 2.2489895000000004,
+            "min": 1.817709,
+            "q25": 2.1463125,
+            "q75": 2.3218942499999997
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 1540,
+            "max": -1.1992537850746268,
+            "median": -1.1999472874486767,
+            "min": -1.200772916398714,
+            "q25": -1.2000602495387491,
+            "q75": -1.1998101399951566
+          },
+          "negative_current_classifiable_cycle_count": 1540,
+          "raw_cycle_count": 1540,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "15"
+    },
+    {
+      "a8_eligible_capacity_cycle_count": 4584,
+      "a8_rpt_band_cycle_count": 920,
+      "a8_rpt_step15_terminal_capacity_binding_rate": 1.0,
+      "a8_rpt_step15_terminal_capacity_overlap_count": 920,
+      "dominant_a8_rpt_residue": 1,
+      "dominant_a8_rpt_residue_share": 1.0,
+      "member_count": 4,
+      "raw_cycle_count": 4584,
+      "raw_row_count": 8660460,
+      "residues": [
+        {
+          "a8_eligible_capacity_cycle_count": 916,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 916,
+            "max": 2.38728,
+            "median": 2.135091,
+            "min": 1.578982,
+            "q25": 1.975063,
+            "q75": 2.23964225
+          },
+          "cycle_modulo_5": 0,
+          "cycle_negative_mean_A": {
+            "count": 916,
+            "max": -4.799821578680204,
+            "median": -4.799971766492147,
+            "min": -4.80020943292683,
+            "q25": -4.800040379434922,
+            "q75": -4.799930503693723
+          },
+          "negative_current_classifiable_cycle_count": 916,
+          "raw_cycle_count": 916,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 920,
+          "a8_rpt_band_cycle_count": 920,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 920,
+          "cycle_maximum_capacity_Ah": {
+            "count": 920,
+            "max": 2.433995,
+            "median": 2.24036,
+            "min": 1.915812,
+            "q25": 2.15573675,
+            "q75": 2.3097505
+          },
+          "cycle_modulo_5": 1,
+          "cycle_negative_mean_A": {
+            "count": 920,
+            "max": -0.47931637660381404,
+            "median": -0.4794264008881899,
+            "min": -0.4795994066646749,
+            "q25": -0.4794441439625384,
+            "q75": -0.4794040818142895
+          },
+          "negative_current_classifiable_cycle_count": 920,
+          "raw_cycle_count": 920,
+          "step15_negative_current_cycle_count": 920,
+          "step15_negative_mean_A": {
+            "count": 920,
+            "max": -0.4799712320591862,
+            "median": -0.4799964906245702,
+            "min": -0.4800321480710349,
+            "q25": -0.4800025593800379,
+            "q75": -0.4799907154389099
+          },
+          "step15_present_cycle_count": 920,
+          "step15_terminal_capacity_Ah": {
+            "count": 920,
+            "max": 2.433994,
+            "median": 2.2403585,
+            "min": 1.915811,
+            "q25": 2.15573675,
+            "q75": 2.3097485
+          },
+          "step15_terminal_capacity_cycle_count": 920
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 916,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 916,
+            "max": 2.389742,
+            "median": 2.1374065,
+            "min": 1.587059,
+            "q25": 1.97810375,
+            "q75": 2.26588825
+          },
+          "cycle_modulo_5": 2,
+          "cycle_negative_mean_A": {
+            "count": 916,
+            "max": -4.799815393782382,
+            "median": -4.79997338129888,
+            "min": -4.8001983869047615,
+            "q25": -4.8000351848246305,
+            "q75": -4.799932761409988
+          },
+          "negative_current_classifiable_cycle_count": 916,
+          "raw_cycle_count": 916,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 916,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 916,
+            "max": 2.388615,
+            "median": 2.1363250000000003,
+            "min": 1.583986,
+            "q25": 1.9765899999999998,
+            "q75": 2.241224
+          },
+          "cycle_modulo_5": 3,
+          "cycle_negative_mean_A": {
+            "count": 916,
+            "max": -4.799799153846155,
+            "median": -4.799975599605263,
+            "min": -4.800206966480447,
+            "q25": -4.800035600018788,
+            "q75": -4.799931528013582
+          },
+          "negative_current_classifiable_cycle_count": 916,
+          "raw_cycle_count": 916,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        },
+        {
+          "a8_eligible_capacity_cycle_count": 916,
+          "a8_rpt_band_cycle_count": 0,
+          "a8_rpt_step15_terminal_capacity_overlap_count": 0,
+          "cycle_maximum_capacity_Ah": {
+            "count": 916,
+            "max": 2.387759,
+            "median": 2.135471,
+            "min": 1.580795,
+            "q25": 1.97536675,
+            "q75": 2.24026375
+          },
+          "cycle_modulo_5": 4,
+          "cycle_negative_mean_A": {
+            "count": 916,
+            "max": -4.799814087719298,
+            "median": -4.799974707784397,
+            "min": -4.800180171428571,
+            "q25": -4.800035055008944,
+            "q75": -4.799935453091745
+          },
+          "negative_current_classifiable_cycle_count": 916,
+          "raw_cycle_count": 916,
+          "step15_negative_current_cycle_count": 0,
+          "step15_negative_mean_A": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_present_cycle_count": 0,
+          "step15_terminal_capacity_Ah": {
+            "count": 0,
+            "max": null,
+            "median": null,
+            "min": null,
+            "q25": null,
+            "q75": null
+          },
+          "step15_terminal_capacity_cycle_count": 0
+        }
+      ],
+      "scope_id": "16"
+    }
+  ],
+  "protocols_count_as_source_families": 1,
+  "run_id": "SDU_PRIMARY_DIAGNOSTIC_SCHEDULE_AUDIT_20260824",
+  "source_family_count_increment": 0,
+  "timing": "post_A8_result_post_construct_audit",
+  "training_authorized": false
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "lifetwin.s3.data_access_license.v1",
+  "registry_id": "S3_DATA_ACCESS_AND_LICENSE_A74R2_20260828",
+  "status": "release_candidate_boundary_not_published",
+  "evidence_cutoff": "2026-08-28",
+  "raw_or_custody_archives_redistributed": false,
+  "individual_tongji_truth_redistributed": false,
+  "anonymous_derived_rows_needed_for_replay_included": true,
+  "sources": [
+    {
+      "source_family_id": "FARASIS_COMMERCIAL_NMC",
+      "study_role": "A67 development family",
+      "chemistry": "NMC",
+      "physical_cell_count_in_current_flow": 123,
+      "primary_access": "https://doi.org/10.5281/zenodo.17654407",
+      "recorded_license": "CC-BY-4.0",
+      "local_evidence": "research/early_cycle_shift/q1_protocol_v2/FARASIS_METHOD_AND_ENDPOINT_COMPATIBILITY_SNAPSHOT_20260824.json",
+      "redistribution": "Raw and custody archives excluded; only anonymous derived A66/A74 rows and aggregates required for replay are included.",
+      "measurement_boundary": "Grouped C/3 RPT ordinal after the fifth unique RPT; not physical-cycle L80."
+    },
+    {
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "study_role": "A67 development family; also historical V1 development",
+      "chemistry": "LFP/graphite",
+      "physical_cell_count_in_current_flow": 134,
+      "primary_access": "https://data.matr.io/1/projects/5c48dd2bc625d700019f3204",
+      "processed_record": "https://doi.org/10.5281/zenodo.19688272",
+      "recorded_license": "CC-BY-4.0 on the official project page; processed record separately records CC-BY-4.0",
+      "local_evidence": "research/early_cycle_shift/DATASET_ELIGIBILITY_REGISTRY_V0.csv",
+      "redistribution": "Raw and processed source archives excluded; acquisition links, provenance hashes, anonymous derived rows, and aggregates only.",
+      "measurement_boundary": "Concatenated BEEP summary-record order; not assumed interchangeable with other source clocks."
+    },
+    {
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "study_role": "A67 development family",
+      "chemistry": "NMC",
+      "physical_cell_count_in_current_flow": 40,
+      "primary_access": "https://doi.org/10.7302/pa3f-4w30",
+      "paper": "https://doi.org/10.1016/j.joule.2021.09.015",
+      "processed_record": "https://doi.org/10.5281/zenodo.19688272",
+      "recorded_license": "Processed record records CC-BY-4.0; users must also consult the first-party record terms before obtaining or reusing source bytes.",
+      "local_evidence": "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_FORMATION_QUALIFICATION_RULE_V2_0_20260823.json",
+      "redistribution": "No first-party or wrapper archive is bundled; anonymous derived rows and aggregates only.",
+      "measurement_boundary": "BatteryLife standardized discharge capacity on a published processed coordinate; third-party train/validation/test labels are provenance only."
+    },
+    {
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "study_role": "A67 development family; also historical V1 development",
+      "chemistry": "NMC/graphite",
+      "physical_cell_count_in_current_flow": 189,
+      "primary_access": "https://doi.org/10.25380/IASTATE.22582234.V2",
+      "recorded_license": "CC-BY-4.0",
+      "local_evidence": "research/early_cycle_shift/DATASET_ELIGIBILITY_REGISTRY_V0.csv",
+      "redistribution": "Raw Figshare archives excluded; acquisition link, custody identity, anonymous derived rows, and aggregates only.",
+      "measurement_boundary": "Sparse RPT timestamps mapped to documented raw cycling positions; delayed entry retained."
+    },
+    {
+      "source_family_id": "TONGJI_COMMERCIAL_18650",
+      "study_role": "Consumed failed process-sealed internal holdout for A63/A64; never training",
+      "chemistry": "NCA/NCM/NCA+NCM commercial 18650",
+      "physical_cell_count_in_current_flow": 78,
+      "primary_access": "https://doi.org/10.5281/zenodo.6405084",
+      "recorded_license": "Official Zenodo revision 2 records CC-BY-4.0",
+      "local_evidence": "research/early_cycle_shift/DATASET_ELIGIBILITY_REGISTRY_V0.csv",
+      "redistribution": "No custody archive or individual truth is included; only the frozen A64 aggregate and A74 aggregate attribution are included.",
+      "measurement_boundary": "Consumed internal holdout; not external, blinded, or available for reopening."
+    },
+    {
+      "source_family_id": "RWTH_NMC",
+      "study_role": "A67/A71R3/A72R2 scored process-sealed internal holdout; never training",
+      "chemistry": "NMC/carbon",
+      "physical_cell_count_in_current_flow": 48,
+      "primary_access": "https://doi.org/10.18154/RWTH-2021-04545",
+      "recorded_license": "CC-BY-4.0 on the official record and protocol",
+      "local_evidence": "research/early_cycle_shift/DATASET_ELIGIBILITY_REGISTRY_V0.csv",
+      "redistribution": "The 5.44 GB custody archive and raw member paths are excluded; pseudonymous prediction/endpoint-derived rows required to replay A74 are included.",
+      "measurement_boundary": "Valid 2-A CU/CUv2 capacity-check session ordinal; process-sealed internal holdout, not external or blinded validation."
+    }
+  ],
+  "release_policy": {
+    "public_access_is_not_redistribution_permission": true,
+    "source_terms_control_raw_reuse": true,
+    "raw_data_download_is_user_initiated_from_primary_records": true,
+    "processed_wrappers_are_not_new_source_families": true,
+    "candidate_archive_may_be_prepared_locally": true,
+    "external_publish_push_or_doi_requires_new_explicit_user_confirmation": true
+  },
+  "interpretation_boundary": "This registry documents access and redistribution boundaries for the S3 candidate. It does not grant new rights, add a source family, or add scientific evidence."
+}

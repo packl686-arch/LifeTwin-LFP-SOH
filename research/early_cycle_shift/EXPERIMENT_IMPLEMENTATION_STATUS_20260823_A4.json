@@ -1,0 +1,106 @@
+{
+  "schema_version": "lifetwin.early_cycle_experiment_implementation_status.v0.1",
+  "generated_at_utc": "2026-08-23T02:35:00.000Z",
+  "status_id": "EXPERIMENT_IMPLEMENTATION_20260823_A4",
+  "status": "v1_synthetic_end_to_end_complete_environment_frozen_training_no_go",
+  "supersedes_status_file": "EXPERIMENT_IMPLEMENTATION_STATUS_20260823_A3.json",
+  "supersedes_status_file_sha256": "14cb0743778faa51629b034ba4827d70570612ef2a00d31535e88f765c2ae31e",
+  "design_lock_file_sha256": "cea2ed0411c072885e1d795b5159862449c81e71c7d0e5ae75149653be337583",
+  "result_free_amendment_file_sha256": "6ad0a16dfd40fbf857741560988b0ac14cddd6151cca7f39e1928c02d45c09a4",
+  "environment_lock_file_sha256": "f280f50ce409371a6714a477ff43bbd67958144bb286019dc4b536570b920616",
+  "completed_component_ids": [
+    "development_release_contract_and_source_adapters",
+    "selective_evaluation_metrics",
+    "shared_early_feature_extractor",
+    "seven_classical_and_survival_candidate_grid",
+    "source_only_inner_cross_validation_and_grid_selection",
+    "ambiguity_domain_uncertainty_score_components",
+    "source_log_residual_interval_calibrator",
+    "development_family_lodo_orchestrator",
+    "truth_free_prediction_commitment_package",
+    "authorization_before_truth_open_aggregate_only_sealed_scorer",
+    "v1_windows_cpu_environment_lock"
+  ],
+  "new_component_evidence": [
+    {
+      "component_id": "truth_free_prediction_commitment_package",
+      "implementation_file": "src/lifetwin/experiments/early_cycle_commitment.py",
+      "implementation_file_sha256": "e3a624bdbb3289716f5dd82a24ca7fecad951d62528c870f24a6ccf75f71da3c",
+      "test_file": "tests/test_early_cycle_commitment.py",
+      "test_file_sha256": "c91ec7c76db1b4998b48abd1e4fe8b3da615c7726094d3cf1e9e2a5fc4cfd41d",
+      "tests_passed": 5,
+      "truth_received": false
+    },
+    {
+      "component_id": "aggregate_only_sealed_scorer",
+      "implementation_file": "src/lifetwin/experiments/early_cycle_sealed_scoring.py",
+      "implementation_file_sha256": "4037d052d6452716b8ab4bbebfa7be0cc18a346988c7d9503ae9e3c3ddb9af66",
+      "test_file": "tests/test_early_cycle_sealed_scoring.py",
+      "test_file_sha256": "a2cdf12c065c9a0348ae8a5b9a4492d0b1c63fdec10c89e0f02b9ad1d23d33cd",
+      "tests_passed": 7,
+      "real_scoring_performed": false
+    },
+    {
+      "component_id": "development_family_lodo_orchestrator",
+      "implementation_file": "src/lifetwin/experiments/early_cycle_lodo.py",
+      "implementation_file_sha256": "eb75d44b49e965a102fe66e9f527acb013ac2772e4a113d982801826312cd2fe",
+      "test_file": "tests/test_early_cycle_lodo.py",
+      "test_file_sha256": "70f4b8b0da292b95aa8c612887c5f030ed3eaa861b8355edceb44ffb0cd83a0c",
+      "tests_passed": 6,
+      "formal_lodo_performed": false
+    },
+    {
+      "component_id": "v1_environment_validator",
+      "implementation_file": "src/lifetwin/experiments/early_cycle_environment.py",
+      "implementation_file_sha256": "367e45a17ad75e52b569c6b588372f99065908995d121167dad1edba15823f35",
+      "test_file": "tests/test_early_cycle_environment.py",
+      "test_file_sha256": "a27666c73ec037787731494a9f2a85fbc6a77305bdc40c131179acc84b005a07",
+      "tests_passed": 3,
+      "training_authorized_by_validation": false
+    }
+  ],
+  "result_free_candidate_amendment": {
+    "primary_executable_model_count": 7,
+    "deferred_nonprimary_slots": [
+      "lstm_soh_sequence",
+      "tcn_soh_sequence",
+      "batterylife_cyclepatch_replication"
+    ],
+    "threshold_or_holdout_change": false,
+    "real_scientific_results_seen_before_amendment": false
+  },
+  "integrated_regression": {
+    "tests_passed": 147,
+    "tests_failed": 0,
+    "warnings": 1,
+    "warning_scope": "synthetic_Gaussian_process_kernel_optimizer_boundary_only",
+    "ruff_status": "all_checks_passed"
+  },
+  "pending_required_actions": [
+    "generate and validate the protocol freeze record",
+    "obtain a separate explicit human TRAIN_AUTHORIZATION before any real release or fit",
+    "generate MATR and ISU development packages only after that authorization",
+    "run formal development family-LODO only after package validation",
+    "keep Tongji input truth and scoring under their separate future gates"
+  ],
+  "execution_state": {
+    "synthetic_end_to_end_lodo_performed": true,
+    "synthetic_commitment_and_scoring_performed": true,
+    "real_development_package_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "authorization": {
+    "protocol_freeze_record_ready": false,
+    "train_authorization_ready": false,
+    "model_training_authorized": false,
+    "holdout_input_open_authorized": false,
+    "holdout_truth_release_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "status_content_sha256": "c8c64fae79193320050068713476efff7671834f91d18d476783af657446a239"
+}

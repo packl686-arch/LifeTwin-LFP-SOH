@@ -1,0 +1,49 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a23.complete",
+  "status_time": "2026-08-24T11:11:53+08:00",
+  "latest_completed_execution": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AUDIT_V2_1_A23_A1",
+    "execution_status": "completed",
+    "completed_member_count": 181,
+    "expected_member_count": 181,
+    "result_sha256": "33c5dc9253a76d928460f5556e5ab2dce62e22050fc318fbf41306bc4d726081",
+    "completion_marker_sha256": "c8feb59195b82f5a7e380ce2ae054bc992984cecbb2ab446e60b4c80c87d315b",
+    "root_and_cycle_record_structure": "satisfied_all_181_members",
+    "hierarchical_contract_status": "failed_or_blocked_due_to_omitted_protocol_entry_role",
+    "unknown_protocol_condition_key_hashes": 6,
+    "misplaced_protocol_entry_shared_keys": [
+      "current_in_A",
+      "voltage_in_V"
+    ],
+    "scientific_interpretation": "hierarchy_superseded_for_protocol_role_completeness_reconstruction_inventory_only",
+    "numeric_semantics_endpoint_support_or_measurement_comparability_evaluated": false,
+    "source_count_increment": 0
+  },
+  "current_effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A25_20260824",
+    "effective_protocol_chain_sha256": "b4191323b21fa6ff3520bd4a37835d7b7d52b2c74a3795ddca4c0aac4ff7d541",
+    "protocol_pointer_sha256": "a328fd3ae4af9fe22d42fb2e891cab3a3fba1869e387c1474070b095192a2c33",
+    "implementation_lock_sha256": "8f3beaa59cec371b26bc054b8f1ff87281afb494e8a1f7baa73c8c77d0996207",
+    "engineering_validation_receipt_sha256": "b7e35ef30d59092ddac4193fdf672fc249a722b1f090f53e784b40eec259f6aa",
+    "execution_status": "running_to_natural_close"
+  },
+  "A24_retired_without_execution": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AND_CALLSITE_AUDIT_V2_1_A24_A1",
+    "reason": "known_preexecution_protocol_entry_role_omission",
+    "output_directory_exists": false
+  },
+  "A25_in_flight": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_PROTOCOL_ROLE_AND_CALLSITE_AUDIT_V2_1_A25_A1",
+    "status": "running",
+    "last_seen_member_ordinal": 1,
+    "numeric_semantic_access_authorized": false
+  },
+  "source_gate_counts": {
+    "support_qualified_development": 4,
+    "analysis_eligible_comparable_development": 3,
+    "interval_internal_holdout": 0
+  },
+  "training_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

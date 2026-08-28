@@ -1,0 +1,62 @@
+{
+  "A38_complete_sha256": "2232c0a2ef296e8d082fd7153d09dee9fa3adc78306c13fa99816bfc3f323068",
+  "classification": "post_A38_semantics_pilot_coordinate_diagnostic_not_science_evidence",
+  "endpoint_qualification_allowed": false,
+  "engineering_verification": {
+    "targeted_tests_passed": 16,
+    "tests_are_scientific_evidence": false,
+    "verification_time": "2026-08-26T02:31:57+08:00"
+  },
+  "implementation_bundle_sha256": "96381455e521d1bcf2a6ce4ca76a168070dc66173a8564c594c796fc994e615e",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/experiments/q1_protocol_v2_a39_candidate.py",
+      "sha256": "4f28060d6c2aa1647996065b135a7644ba083fe0a8eee989c19a85afb9e93564",
+      "size_bytes": 4199
+    },
+    {
+      "path": "src/lifetwin/experiments/farasis_a39_coordinate_lock.py",
+      "sha256": "f3620f74a62340c302671050724ceadc3c5328c1c83e54e4f7bf659eaaed47d9",
+      "size_bytes": 4595
+    },
+    {
+      "path": "src/lifetwin/experiments/farasis_a39_coordinate_runner.py",
+      "sha256": "e1af1646cb3a17eae8e861cc20c86539b6bb7be0de4086ef31ac33d93139d366",
+      "size_bytes": 12920
+    },
+    {
+      "path": "scripts/freeze_farasis_a39_coordinate_implementation.py",
+      "sha256": "5cf936eda0cd53bdf090db39aa4d0e2dc2bca3f90d295d7f8f041fc3f1d7528a",
+      "size_bytes": 1282
+    },
+    {
+      "path": "scripts/run_farasis_a39_coordinate_audit.py",
+      "sha256": "d339c75748e43837a77d7a49a902d841b9c64ced18742b6e3f9bdf74810cac1f",
+      "size_bytes": 769
+    },
+    {
+      "path": "tests/test_q1_protocol_v2_a39_candidate.py",
+      "sha256": "8afd1cad53bff10ee3e3b6717f10b9278266cd326bbf20ffc1b12fe4a6a98913",
+      "size_bytes": 780
+    },
+    {
+      "path": "tests/test_farasis_a39_coordinate_runner.py",
+      "sha256": "303fe263de64f3bb6ef280a6e3ed68168f9069c31f91eed62151c1f6187ce2c4",
+      "size_bytes": 1883
+    }
+  ],
+  "individual_rows_persisted": false,
+  "overlay_manifest_sha256": "512f85d02c12553ccbd9fa82bbeb976ab41e0e0eb8485c44d7f1e81353d2a338",
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A39_FARASIS_COORDINATE_AUDIT_20260826.json",
+  "protocol_sha256": "ad62850f9d9531b27cf3e24b3ef4903213e53d55566edf5f50f19b639bf810f4",
+  "representative_count": 8,
+  "run_basename": "farasis39a1",
+  "run_id": "FARASIS_A39_COORDINATE_AUDIT_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a39.coordinate_audit_lock.v0.1",
+  "source_archive_path": "D:/LFPData/_lifetwin_custody/FARASIS_RAW_ACQUISITION_V2_1_A12_A1/raw_data.zip",
+  "source_archive_sha256": "12f5dbbc4c00196c23c3b5d1a3df58c9681b1918e1b04253d24f5c6c8811b2e0",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "status": "locked_for_single_aggregate_coordinate_audit",
+  "support_or_model_count_increment": 0,
+  "training_authorized": false
+}

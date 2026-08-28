@@ -1,0 +1,175 @@
+{
+  "protocol_id": "LIFETWIN_Q1_V2_0_20260823",
+  "freeze_time": "2026-08-23T22:17:26+08:00",
+  "status": "frozen_for_qualification_and_implementation_source_gate_not_passed",
+  "parent_evidence": "V1_two_source_exploratory_development_audit",
+  "registration_boundary": {
+    "v1": "post_result_redesign",
+    "new_v2_numeric_outcomes": "prospective",
+    "matr_and_isu_can_be_confirmation": false
+  },
+  "target_population": {
+    "primary_finite_population": "frozen_registry_of_eligible_public_lithium_ion_source_families_meeting_v2_rules",
+    "sampling_status": "convenience_census_not_random_sample",
+    "transport_sensitivity_population": "future_independently_collected_source_families_meeting_the_same_inclusion_rules",
+    "transport_claim_automatically_identified": false
+  },
+  "independent_unit": "source_family",
+  "landmarks": {
+    "primary": 100,
+    "secondary": 50
+  },
+  "endpoint": {
+    "reference_capacity": "median_of_qualifying_raw_capacity_observations_cycles_1_to_10_minimum_one",
+    "event": "first_raw_observed_post_landmark_capacity_le_0.80_reference",
+    "censoring": "last_raw_observed_qualifying_capacity_cycle",
+    "interpolation": false,
+    "extrapolation": false,
+    "imported_life_labels": false,
+    "measurement_class_stratified": true
+  },
+  "source_gate": {
+    "minimum_evaluable_development_families": 4,
+    "minimum_untouched_holdout_families": 2,
+    "publication_target_total_evaluable_families_min": 7,
+    "publication_target_total_evaluable_families_preferred": 8,
+    "preferred_holdout_families": 3,
+    "minimum_at_risk_cells_per_primary_family": 25,
+    "minimum_observed_post_p100_events_per_primary_family": 25,
+    "seeds_are_source_replicates": false
+  },
+  "evaluation": {
+    "development_design": "nested_leave_one_source_family_out",
+    "outer_family_used_for_selection": false,
+    "holdout_predictions_per_locked_protocol": 1,
+    "source_family_metrics_unweighted": true,
+    "cell_bootstrap_is_source_inference": false
+  },
+  "primary_outcome": {
+    "landmark": 100,
+    "coverage": 0.80,
+    "threshold_scenario": "transported_source_threshold",
+    "loss": "right_censored_discrete_time_log_loss",
+    "contrast": "identifiability_gated_routing_minus_uncertainty_only",
+    "direction": "lower_is_better",
+    "independent_unit": "source_family"
+  },
+  "source_level_estimands": [
+    {
+      "name": "mean_family_effect",
+      "definition": "E(d_j)",
+      "estimator": "unweighted_source_family_mean",
+      "uncertainty": "source_level_95_percent_interval"
+    },
+    {
+      "name": "probability_of_benefit",
+      "definition": "P(d_j<0)",
+      "estimator": "empirical_proportion_plus_hierarchical_sensitivity"
+    },
+    {
+      "name": "probability_of_harmful_family",
+      "definition": "P(d_j>0.05_nats)",
+      "estimator": "empirical_bound_plus_hierarchical_sensitivity"
+    },
+    {
+      "name": "upper_tail_family_effect",
+      "definition": "Q0.90(d_j)",
+      "estimator": "empirical_quantile_with_leave_one_family_sensitivity"
+    },
+    {
+      "name": "worst_observed_family",
+      "definition": "max(d_j)",
+      "estimator": "exact_observed_maximum"
+    },
+    {
+      "name": "new_family_prediction_interval",
+      "definition": "95_percent_prediction_interval_for_d_new",
+      "estimator": "random_effects_normal_heavy_tail_skew_and_heteroscedastic_sensitivities"
+    }
+  ],
+  "secondary_metrics": [
+    "ipcw_integrated_brier_score",
+    "uno_concordance",
+    "survival_calibration",
+    "risk_coverage_curve_0.60_to_1.00",
+    "p50",
+    "complete_case_male_sensitivity_only"
+  ],
+  "core_baselines": [
+    "pooled_survival",
+    "elastic_net_cox",
+    "weibull_aft",
+    "log_normal_aft",
+    "random_survival_forest",
+    "gradient_boosted_discrete_survival",
+    "residual_calibrated_ridge",
+    "residual_calibrated_elastic_net",
+    "residual_calibrated_random_forest",
+    "residual_calibrated_histogram_gradient_boosting",
+    "source_normalized_erm",
+    "coral",
+    "groupdro"
+  ],
+  "rich_curve_baselines": [
+    "official_severson_delta_q_v",
+    "official_batterylife_cyclepatch",
+    "official_batlinet"
+  ],
+  "selective_policies": [
+    "no_rejection",
+    "matched_random_rejection",
+    "uncertainty_only",
+    "covariate_support",
+    "ensemble_disagreement",
+    "equal_weight_rank_normalized_joint",
+    "identifiability_gated_routing"
+  ],
+  "outcome_free_identifiability_gates": {
+    "minimum_unique_count": "max(10,ceil(0.10*n))",
+    "maximum_largest_tie_fraction": 0.50,
+    "minimum_effective_tie_support_fraction": 0.10,
+    "primary_target_coverage_allowed": [0.65, 0.95],
+    "rejection_rate_allowed": [0.05, 0.35],
+    "minimum_median_cross_seed_accepted_set_jaccard": 0.70,
+    "maximum_median_cell_flip_rate": 0.20,
+    "minimum_median_defined_rank_correlation": 0.60,
+    "undefined_rank_is_failure": true
+  },
+  "outcome_aware_utility_gates": {
+    "minimum_log_loss_gain_vs_random_nats": 0.01,
+    "minimum_log_loss_gain_vs_no_rejection_nats": 0.01,
+    "primary_source_interval_must_exclude_zero": true,
+    "maximum_allowed_single_primary_holdout_degradation_nats": 0.05,
+    "maximum_new_family_prediction_interval_upper_nats": 0.05,
+    "maximum_harmful_family_probability": 0.10
+  },
+  "source_distribution_sensitivities": [
+    "normal_random_effects",
+    "student_t_heavy_tail",
+    "skewed_family_effects",
+    "heteroscedastic_within_family_standard_errors",
+    "nested_model_selection",
+    "multiplicity"
+  ],
+  "multiplicity": {
+    "primary_contrast_count": 1,
+    "secondary_confirmatory_control": "Holm_within_declared_family",
+    "exploratory_matrix": "descriptive_all_attempts_reported"
+  },
+  "tongji": {
+    "role": "process_sealed_same_project_internal_holdout",
+    "model_input_opened": false,
+    "individual_truth_opened": false,
+    "scored": false,
+    "externally_blinded": false
+  },
+  "stop_before_holdout_if_any_fail": [
+    "source_count",
+    "identity",
+    "license",
+    "endpoint",
+    "implementation_parity",
+    "reproducibility",
+    "prediction_commitment"
+  ]
+}

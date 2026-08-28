@@ -1,0 +1,119 @@
+{
+  "schema_version": "lifetwin.early_cycle_robustness_plan.v0.1",
+  "plan_id": "EARLY_CYCLE_WEEK13_ROBUSTNESS_PLAN_V0_20260823",
+  "generated_at_utc": "2026-08-23T05:33:49.219Z",
+  "status": "result_free_synthetic_perturbation_implementation_complete_real_execution_locked",
+  "upstream_base_protocol_freeze_file_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "upstream_analysis_supplement_lock_v1_file_sha256": "163068b473760f541c87075555492fa043ca10d1ef6f5d6abad709e16b9113be",
+  "primary_landmarks": [
+    50,
+    100
+  ],
+  "application_role": "held_out_target_prefix_only_fixed_pipeline_no_refit",
+  "robustness_seeds": [
+    2026082411,
+    2026082412,
+    2026082413,
+    2026082414,
+    2026082415
+  ],
+  "scenarios": {
+    "baseline_unperturbed": {
+      "noise_sigma_soh": 0.0,
+      "missing_fraction": 0.0
+    },
+    "noise_sigma_soh_0p0025": {
+      "noise_sigma_soh": 0.0025,
+      "missing_fraction": 0.0
+    },
+    "noise_sigma_soh_0p005": {
+      "noise_sigma_soh": 0.005,
+      "missing_fraction": 0.0
+    },
+    "noise_sigma_soh_0p01": {
+      "noise_sigma_soh": 0.01,
+      "missing_fraction": 0.0
+    },
+    "missing_internal_cycles_0p05": {
+      "noise_sigma_soh": 0.0,
+      "missing_fraction": 0.05
+    },
+    "missing_internal_cycles_0p10": {
+      "noise_sigma_soh": 0.0,
+      "missing_fraction": 0.1
+    },
+    "missing_internal_cycles_0p20": {
+      "noise_sigma_soh": 0.0,
+      "missing_fraction": 0.2
+    },
+    "combined_noise_0p005_missing_0p10": {
+      "noise_sigma_soh": 0.005,
+      "missing_fraction": 0.1
+    }
+  },
+  "perturbation_rules": {
+    "noise_distribution": "independent_additive_Gaussian_on_normalized_SOH_with_frozen_cell_scenario_stream",
+    "noise_clipping_or_resampling_allowed": false,
+    "invalid_perturbed_prefix_action": "fail_scenario_not_estimable_do_not_resample_noise",
+    "missing_candidate_cycles": "internal_cycles_2_through_p_minus_1",
+    "missing_count_per_cell": "max_1_floor_missing_fraction_times_p_minus_2",
+    "cycle_1_or_cycle_p_masking_allowed": false,
+    "missing_imputation": "within_cell_linear_interpolation_using_prefix_observations_only",
+    "target_labels_allowed": false,
+    "post_landmark_rows_allowed": false,
+    "source_training_perturbation_allowed": false,
+    "model_refit_or_reselection_allowed": false,
+    "score_weight_or_threshold_reselection_allowed": false,
+    "physical_cell_cohort_replacement_allowed": false
+  },
+  "reporting_contract": {
+    "aggregation": "campaign_macro_equal_weight_then_frozen_seed_summary",
+    "baseline_comparison": "paired_same_physical_cells_same_fixed_pipeline",
+    "metrics": [
+      "absolute_natural_log_L80_error",
+      "AURC",
+      "risk_at_80_percent_selective_coverage",
+      "empirical_interval_coverage",
+      "mean_log_interval_width",
+      "abstain_rate",
+      "invalid_perturbed_prefix_count"
+    ],
+    "report_each_campaign": true,
+    "report_worst_campaign": true,
+    "report_all_frozen_seeds": true,
+    "binary_robustness_success_claim_defined": false,
+    "allowed_conclusion": "descriptive_sensitivity_only_cannot_rescue_failed_H1_or_H2"
+  },
+  "explicitly_blocked_sensitivities": {
+    "p20": "requires_new_prefrozen_release_and_feature_plan",
+    "alternative_EOL_thresholds": "requires_new_result_free_Qref_label_release_and_censoring_rules",
+    "few_shot_target_sample_sizes": "requires_independent_role_locked_target_and_prefrozen_grid_never_Tongji",
+    "source_training_noise_or_missingness": "not_in_v0_target_deployment_robustness_scope",
+    "additional_result_selected_noise_or_missing_levels": "prohibited"
+  },
+  "implementation": {
+    "file": "src/lifetwin/experiments/early_cycle_robustness.py",
+    "file_sha256": "cacbab9d3f8b340c8799cc8aaf1cf94960445bea0dc6c60242e3335df75a36ef",
+    "test_file": "tests/test_early_cycle_robustness.py",
+    "test_file_sha256": "aa4568df1f9ae2d6a591fe26a152b25717e15cfbe71ab78d8733e3d022e51614",
+    "targeted_tests_passed": 16,
+    "targeted_tests_failed": 0,
+    "ruff_status": "passed",
+    "real_execution_scope_implemented": false,
+    "future_analysis_code_supplement_lock_required": true
+  },
+  "result_exposure_state": {
+    "real_prefix_rows_received": false,
+    "real_target_labels_received": false,
+    "real_model_fit_performed": false,
+    "real_robustness_analysis_performed": false,
+    "scientific_robustness_result_exists": false
+  },
+  "authorization_boundary": {
+    "this_plan_authorizes_training": false,
+    "this_plan_authorizes_real_robustness": false,
+    "this_plan_authorizes_holdout_input_open": false,
+    "this_plan_authorizes_truth_release_or_scoring": false
+  },
+  "plan_content_sha256": "189d6af79a6648ec3ac037d10e884a5f0e1b273cf616028d02d78ba79aa2bce6"
+}

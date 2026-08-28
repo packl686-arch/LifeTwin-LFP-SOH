@@ -1,0 +1,42 @@
+{
+  "schema_version": "lifetwin.tongji_header_schema_probe_rule.v0.1",
+  "generated_at_utc": "2026-08-22T22:28:01.684Z",
+  "rule_id": "TONGJI_THREE_STRATUM_SMALLEST_MEMBER_HEADER_ONLY_V0_20260823",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "archive_inventory_file_sha256": "ef3ea0212ee0fb3ac73aac6e859aec4b153765111b432741b7cdd480959ebe0d",
+  "archive_inventory_content_sha256": "48d4cb0a0b1275fd445162fffbb5a920ef1fe2a407121dc44c463c47e377d652",
+  "rule_frozen_before_first_csv_member_open": true,
+  "selection": {
+    "selected_member_count_per_archive": 1,
+    "selection_rule": "minimum uncompressed CSV member bytes then Unicode-NFC-casefolded member path",
+    "selected_identity_or_member_name_exported": false
+  },
+  "access": {
+    "maximum_header_bytes_per_member": 16384,
+    "read_first_logical_line_only": true,
+    "read_second_or_later_line": false,
+    "encoding": "utf-8-sig-strict",
+    "delimiter": ",",
+    "member_drained_to_eof": false,
+    "member_extracted": false,
+    "csv_numeric_value_parsed": false
+  },
+  "schema_gate": {
+    "expected_header_column_count": 9,
+    "required_normalized_header_names": [
+      "cycle number",
+      "q discharge/ma.h"
+    ],
+    "all_three_selected_headers_must_match_exactly_after_strip": true
+  },
+  "post_probe_policy": {
+    "probe_is_not_qualification": true,
+    "source_specific_qref_prefix_l80_missingness_and_censoring_rule_required_before_numeric_rows": true,
+    "individual_identity_capacity_l80_lifetime_or_followup_exported": false,
+    "training_authorized": false,
+    "formal_lodo_authorized": false,
+    "confirmation_scoring_authorized": false
+  },
+  "rule_content_sha256": "bd9bf2d90276a7ee67a31bbe7f46e24df462c639b58b2392fee432cb21ddf81a"
+}

@@ -1,0 +1,21 @@
+{
+  "amendment_a17_bundle_sha256": "a4beecd54282de7c348a755d37bca8a38af293670cc55858e3fd7c2990cd769e",
+  "assertions": {
+    "A16_failure_immutable": true,
+    "additional_blob_fetch_authorized": false,
+    "exact_permission_sets_bound": true,
+    "exact_public_sources_bound": true,
+    "payload_or_numeric_access_authorized": false,
+    "post_result_timing_disclosed": true,
+    "source_count_increment": 0,
+    "training_authorized": false
+  },
+  "decision": "post_result_public_crosswalk_mechanism_audit_may_run_once_without_payload_or_numeric_access",
+  "effective_protocol_chain_sha256": "d9663c1eda7c139d63b59b6a2f0e9a9c19c126e6a7a7bb66e428cc2942488d97",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A17_STANFORD_PUBLIC_CROSSWALK_20260824.json": "8f25a11bddd26e470cf51277f77d4d66fd0f4709cfa314da20c9e49d76699b4d",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A17_STANFORD_PUBLIC_CROSSWALK_20260824.md": "a308711b7978cc60195fd0ecd6f8a9bf7a4b84862e26e912438805f93f919c7a"
+  },
+  "parent_effective_protocol_chain_sha256": "ff3568c8f69735bca25399b8889e270c54de26be58fe283430c89d73741d7e48",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A17_20260824"
+}

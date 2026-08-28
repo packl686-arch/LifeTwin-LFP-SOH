@@ -1,0 +1,53 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a12.complete",
+  "status_time": "2026-08-24T05:00:40+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A12_20260824",
+  "effective_protocol_chain_sha256": "f0593eca7fef906b7f50ec8aa921ea07b5fe2d1e49b71977172d1a5b9549e220",
+  "source_gate_snapshot": {
+    "path": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "counts": {
+      "support_qualified_development": 4,
+      "analysis_eligible_comparable_development": 3,
+      "interval_internal_holdout": 0
+    }
+  },
+  "Farasis": {
+    "run_id": "FARASIS_RAW_ACQUISITION_V2_1_A12_A1",
+    "canonical_role": "development_candidate_with_raw_byte_custody_only",
+    "execution_status": "completed",
+    "download_success": true,
+    "http_status": 200,
+    "content_length_header": "8988222015",
+    "archive_size_bytes": 8988222015,
+    "archive_md5": "f52a422126fd80c6722eb6e05508f4e1",
+    "archive_sha256": "12f5dbbc4c00196c23c3b5d1a3df58c9681b1918e1b04253d24f5c6c8811b2e0",
+    "leading_magic_hex": "504b0304",
+    "byte_identity_verified": true,
+    "byte_custody_receipt_sha256": "5b532d654afd55dbb8cf2bb5daea33308eb24300b57dc1f6e13b1af877ffbac0",
+    "byte_custody_manifest_sha256": "284bf1863b9fe1e6bc2ea3ac29d16f4ebde6d34f2f2e8f96e128d4ff81bd156b",
+    "completion_marker_sha256": "efda28a9f929c6f33b45c10d8ca048629fa206c8257e96af6d3ccdaca1261c9f",
+    "member_names_seen": false,
+    "member_payloads_read": false,
+    "headers_or_rows_seen": false,
+    "numeric_or_outcome_values_seen": false,
+    "aggregate_qualification_seen": false,
+    "imported_lifetime_workbook_opened": false,
+    "development_family_count_increment": 0,
+    "scientific_support_status": "not_evaluated",
+    "measurement_comparability_status": "not_evaluated",
+    "next_action": "freeze_hash_bound_member_structure_inventory_before_any_archive_member_access"
+  },
+  "RWTH": {
+    "canonical_role": "process-sealed internal holdout candidate with validated byte custody; not qualified or scored",
+    "container_metadata_scope": "ZIP64 trailer and central-directory metadata structure internally consistent",
+    "member_payload_CRC_verified": false,
+    "local_header_consistency_verified": false,
+    "source_count_increment": 0
+  },
+  "source_gate_passed": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

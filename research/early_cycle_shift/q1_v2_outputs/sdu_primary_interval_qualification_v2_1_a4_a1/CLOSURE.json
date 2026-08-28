@@ -1,0 +1,26 @@
+{
+  "run_id": "SDU_PRIMARY_INTERVAL_QUALIFICATION_V2_1_A4_A1",
+  "closed_at": "2026-08-24T00:12:18.987+08:00",
+  "execution_status": "failed",
+  "scientific_gate_status": "not_evaluable_due_execution_failure",
+  "source_family_count_contribution": 0,
+  "failure_stage": "first_member_identity_assertion_before_endpoint_aggregation",
+  "exception_type": "SDUIntervalQualificationError",
+  "exception_message": "Battery_ID does not match member",
+  "bounded_failure_diagnostic": {
+    "member": "1.csv",
+    "first_row_battery_id": "9",
+    "first_row_protocol_id": "2",
+    "expected_filename_derived_cell_id": 1,
+    "outcome_value_emitted": false,
+    "additional_member_numeric_probe_after_failure": false
+  },
+  "rule_bundle_sha256": "dec5d8e8585998a0d5f4da2f94a4e583f7eea5c04538171313ad80b115adacef",
+  "failed_attempt_sha256": "1d158aa7a8463adce9b67599250e60495efa8dcd6e320172bfc2f73e8ec566cf",
+  "same_run_id_retry_allowed": false,
+  "rule_relaxation_allowed": false,
+  "support_counts_available": false,
+  "training_authorized": false,
+  "next_frozen_numeric_source": "XJTU_PINN_2024",
+  "interpretation": "The frozen implementation required the numeric Battery_ID to equal the filename-derived cell identity. The first member violated that contract. This closes the attempt as non-counting; it is not a model result and it is not an event-support estimate."
+}

@@ -1,0 +1,265 @@
+{
+  "A26_static_prerequisite_sha256": {
+    "research\\early_cycle_shift\\q1_v2_outputs\\stanford_edge_path_alias_v2_1_a26_a1\\COMPLETE.json": "9f56a595745f715f390b8322b327a2b8466eb4d970d652b772cb1be45b13c3a4",
+    "research\\early_cycle_shift\\q1_v2_outputs\\stanford_edge_path_alias_v2_1_a26_a1\\manifest.json": "40429eb7cb4097b5ab1a0018dcaabc02b04db9463b55007e2f4222c7d62d69c4",
+    "research\\early_cycle_shift\\q1_v2_outputs\\stanford_edge_path_alias_v2_1_a26_a1\\stanford_edge_path_alias_audit.json": "f55de41202cf0c14330ec89febd40075b42989673e718009f78441cdf78ac066"
+  },
+  "anonymized_individual_endpoint_rows_exported": true,
+  "anonymized_individual_prefix_rows_exported": true,
+  "arbitrary_global_or_class_reconstruction_executed": false,
+  "archive_identity": {
+    "path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+    "sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "size_bytes": 6534047028
+  },
+  "current_pointer_updated": false,
+  "endpoint_release_path": "interval_endpoints_valid_discharge_position_development_only.jsonl",
+  "execution_status": "completed",
+  "holdout_input_truth_or_score_accessed": false,
+  "implementation_bindings": {
+    "data_module": "2ee96636c23aee5cda33a44dd2be2357f036521a5edb196ba364bd51cd85d3c2",
+    "environment": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "runner": "f0100e071c5adef85aecf9a99d7cb545069c23b2df58e85c49e053dcf1ac3ed0",
+    "test_module": "e5bac8cc8c72d8d851570c20ee555ccbcf8c2179a2f6f3560d9af5e89ad84e91"
+  },
+  "numeric_interval_support_audit": {
+    "aggregate": {
+      "analysis_eligible_comparable_development_increment": 0,
+      "completed_member_count": 181,
+      "computation_status": "completed",
+      "endpoint_release_row_count": 181,
+      "expected_member_count": 181,
+      "holdout_family_increment": 0,
+      "holdout_input_truth_or_score_accessed": false,
+      "invalid_capacity_record_code_counts": {
+        "discharge_capacity_in_Ah::nonpositive_or_invalid_maximum": 92
+      },
+      "measurement_comparability_status": "blocked_observation_sequence_not_physical_cycle_and_schedule_unestablished",
+      "members_with_invalid_capacity_records": 92,
+      "model_ready_family_increment": 0,
+      "noncapacity_field_qc_issue_counts_not_used_for_capacity_exclusion": {
+        "noncapacity::internal_resistance_in_ohm::missing_or_not_list": 188621,
+        "noncapacity::temperature_in_C::nonfinite_boolean_or_nonnumeric": 188621
+      },
+      "noncapacity_fields_do_not_change_valid_capacity_observation_sequence": true,
+      "optional_temperature_is_covariate_missingness_not_member_failure": true,
+      "prefix_release_row_count": 181,
+      "reference_incomplete_member_count": 0,
+      "support_qualified_provisional_development_increment": 1,
+      "tests_or_hashes_equal_scientific_support": false,
+      "third_party_split_labels_used": false,
+      "training_or_model_selection_performed": false,
+      "valid_discharge_observation_count": {
+        "max": 1624,
+        "median": 1019.0,
+        "min": 735,
+        "q10": 836.0,
+        "q90": 1300.0
+      },
+      "variant_flows": {
+        "persistence80_primary_reference": {
+          "at_risk_event_censor_equation_passed": true,
+          "interval_event": 181,
+          "right_censored": 0,
+          "stage_denominators": {
+            "after_crossing_at_p100_exclusion": 181,
+            "after_crossing_before_p100_exclusion": 181,
+            "after_exact_p100": 181,
+            "after_p100_above_requirement": 181,
+            "after_post_p100_followup_requirement": 181,
+            "after_reference_complete": 181,
+            "after_semantic_QC": 181,
+            "at_risk": 181,
+            "total_physical_cells": 181
+          },
+          "stage_denominators_nonincreasing": true,
+          "terminal_reason_counts": {
+            "at_risk": 181,
+            "crossing_at_p100": 0,
+            "crossing_before_p100": 0,
+            "missing_exact_p100": 0,
+            "no_post_p100_followup": 0,
+            "p100_not_above_without_prior_variant_event": 0,
+            "reference_incomplete": 0,
+            "semantic_QC_fail": 0
+          },
+          "terminal_reason_priority": [
+            "semantic_QC_fail",
+            "reference_incomplete",
+            "missing_exact_p100",
+            "crossing_before_p100",
+            "crossing_at_p100",
+            "p100_not_above_without_prior_variant_event",
+            "no_post_p100_followup",
+            "at_risk"
+          ],
+          "total_terminal_reason_equation_passed": true
+        },
+        "primary80_first_crossing_primary_reference": {
+          "at_risk_event_censor_equation_passed": true,
+          "interval_event": 181,
+          "right_censored": 0,
+          "stage_denominators": {
+            "after_crossing_at_p100_exclusion": 181,
+            "after_crossing_before_p100_exclusion": 181,
+            "after_exact_p100": 181,
+            "after_p100_above_requirement": 181,
+            "after_post_p100_followup_requirement": 181,
+            "after_reference_complete": 181,
+            "after_semantic_QC": 181,
+            "at_risk": 181,
+            "total_physical_cells": 181
+          },
+          "stage_denominators_nonincreasing": true,
+          "terminal_reason_counts": {
+            "at_risk": 181,
+            "crossing_at_p100": 0,
+            "crossing_before_p100": 0,
+            "missing_exact_p100": 0,
+            "no_post_p100_followup": 0,
+            "p100_not_above_without_prior_variant_event": 0,
+            "reference_incomplete": 0,
+            "semantic_QC_fail": 0
+          },
+          "terminal_reason_priority": [
+            "semantic_QC_fail",
+            "reference_incomplete",
+            "missing_exact_p100",
+            "crossing_before_p100",
+            "crossing_at_p100",
+            "p100_not_above_without_prior_variant_event",
+            "no_post_p100_followup",
+            "at_risk"
+          ],
+          "total_terminal_reason_equation_passed": true
+        },
+        "primary80_nominal_0p24_reference_sensitivity": {
+          "at_risk_event_censor_equation_passed": true,
+          "interval_event": 181,
+          "right_censored": 0,
+          "stage_denominators": {
+            "after_crossing_at_p100_exclusion": 181,
+            "after_crossing_before_p100_exclusion": 181,
+            "after_exact_p100": 181,
+            "after_p100_above_requirement": 181,
+            "after_post_p100_followup_requirement": 181,
+            "after_reference_complete": 181,
+            "after_semantic_QC": 181,
+            "at_risk": 181,
+            "total_physical_cells": 181
+          },
+          "stage_denominators_nonincreasing": true,
+          "terminal_reason_counts": {
+            "at_risk": 181,
+            "crossing_at_p100": 0,
+            "crossing_before_p100": 0,
+            "missing_exact_p100": 0,
+            "no_post_p100_followup": 0,
+            "p100_not_above_without_prior_variant_event": 0,
+            "reference_incomplete": 0,
+            "semantic_QC_fail": 0
+          },
+          "terminal_reason_priority": [
+            "semantic_QC_fail",
+            "reference_incomplete",
+            "missing_exact_p100",
+            "crossing_before_p100",
+            "crossing_at_p100",
+            "p100_not_above_without_prior_variant_event",
+            "no_post_p100_followup",
+            "at_risk"
+          ],
+          "total_terminal_reason_equation_passed": true
+        },
+        "threshold79_primary_reference": {
+          "at_risk_event_censor_equation_passed": true,
+          "interval_event": 181,
+          "right_censored": 0,
+          "stage_denominators": {
+            "after_crossing_at_p100_exclusion": 181,
+            "after_crossing_before_p100_exclusion": 181,
+            "after_exact_p100": 181,
+            "after_p100_above_requirement": 181,
+            "after_post_p100_followup_requirement": 181,
+            "after_reference_complete": 181,
+            "after_semantic_QC": 181,
+            "at_risk": 181,
+            "total_physical_cells": 181
+          },
+          "stage_denominators_nonincreasing": true,
+          "terminal_reason_counts": {
+            "at_risk": 181,
+            "crossing_at_p100": 0,
+            "crossing_before_p100": 0,
+            "missing_exact_p100": 0,
+            "no_post_p100_followup": 0,
+            "p100_not_above_without_prior_variant_event": 0,
+            "reference_incomplete": 0,
+            "semantic_QC_fail": 0
+          },
+          "terminal_reason_priority": [
+            "semantic_QC_fail",
+            "reference_incomplete",
+            "missing_exact_p100",
+            "crossing_before_p100",
+            "crossing_at_p100",
+            "p100_not_above_without_prior_variant_event",
+            "no_post_p100_followup",
+            "at_risk"
+          ],
+          "total_terminal_reason_equation_passed": true
+        },
+        "threshold81_primary_reference": {
+          "at_risk_event_censor_equation_passed": true,
+          "interval_event": 181,
+          "right_censored": 0,
+          "stage_denominators": {
+            "after_crossing_at_p100_exclusion": 181,
+            "after_crossing_before_p100_exclusion": 181,
+            "after_exact_p100": 181,
+            "after_p100_above_requirement": 181,
+            "after_post_p100_followup_requirement": 181,
+            "after_reference_complete": 181,
+            "after_semantic_QC": 181,
+            "at_risk": 181,
+            "total_physical_cells": 181
+          },
+          "stage_denominators_nonincreasing": true,
+          "terminal_reason_counts": {
+            "at_risk": 181,
+            "crossing_at_p100": 0,
+            "crossing_before_p100": 0,
+            "missing_exact_p100": 0,
+            "no_post_p100_followup": 0,
+            "p100_not_above_without_prior_variant_event": 0,
+            "reference_incomplete": 0,
+            "semantic_QC_fail": 0
+          },
+          "terminal_reason_priority": [
+            "semantic_QC_fail",
+            "reference_incomplete",
+            "missing_exact_p100",
+            "crossing_before_p100",
+            "crossing_at_p100",
+            "p100_not_above_without_prior_variant_event",
+            "no_post_p100_followup",
+            "at_risk"
+          ],
+          "total_terminal_reason_equation_passed": true
+        }
+      }
+    },
+    "individual_capacity_or_endpoint_rows_exported": true,
+    "prefix_and_endpoint_outputs_physically_separate_required": true,
+    "raw_member_paths_or_cell_ids_exported": false
+  },
+  "prefix_release_path": "prefix_valid_discharge_position_100_development_only.jsonl",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A50R2_STANFORD_CAPACITY_ONLY_20260826",
+  "protocol_sha256": "c245ff0f10aa9a4f2dbeb754b3b6f72913156daf0bb39df26fb76f212b3e161e",
+  "raw_cell_ids_or_member_paths_exported": false,
+  "restricted_builtin_pickle_deserialization_executed": true,
+  "run_id": "STANFORD_NUMERIC_CAPACITY_ONLY_V2_1_A50R2_A1",
+  "source_or_model_ready_increment": 0,
+  "third_party_split_labels_used": false,
+  "training_or_model_selection_performed": false
+}

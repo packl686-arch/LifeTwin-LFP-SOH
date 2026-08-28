@@ -1,0 +1,24 @@
+{
+  "analysis_eligible_comparable_family_increment": 0,
+  "any_first_crossing_count": 4,
+  "capacity_values_exported": false,
+  "endpoint_events_created": false,
+  "endpoint_rows_exported": false,
+  "flow_conservation": "34 = 4 first-crossing + 30 no-first-crossing; 4 = 3 confirmed_low + 0 confirmed_recovery + 1 no_next_valid_observation",
+  "holdout_family_increment": 0,
+  "model_ready_family_increment": 0,
+  "parent_rows_sha256": "9e6b3bcf340b914413073be3cc70866b0e8f5247df4f4efef9d5aa7509a320be",
+  "parent_run_id": "NASA_AMES_ORDINARY_AGEING_COORDINATE_QC_A43R2R1_V2_1_A1",
+  "persistence_confirmation_status_counts": {
+    "confirmed_low": 3,
+    "confirmed_recovery": 0,
+    "no_next_valid_observation": 1,
+    "not_applicable": 30
+  },
+  "physical_cycle_p100_claim": false,
+  "recovery_after_confirmed_crossing_count": 1,
+  "run_id": "NASA_AMES_ORDINARY_AGEING_PERSISTENCE_STATUS_CORRECTION_A43R2R2R1_V2_1_A1",
+  "schema_version": "lifetwin.nasa.a43r2r2r1.persistence_correction.aggregate.v0.1",
+  "support_qualification_increment": 0,
+  "total_cells": 34
+}

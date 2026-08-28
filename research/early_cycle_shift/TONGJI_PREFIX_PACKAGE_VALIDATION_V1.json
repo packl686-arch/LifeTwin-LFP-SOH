@@ -1,0 +1,27 @@
+{
+  "package_schema_version": "confirmation-prefix-v0.4",
+  "status": "valid_pending_release_policy_gate",
+  "package_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\confirmation_prefix_tongji_2022_process_sealed_v1_20260823",
+  "machine_package_valid": true,
+  "individual_outcome_access_intended": false,
+  "training_authorized": false,
+  "confirmation_prefix_release_authorized": false,
+  "confirmation_scoring_authorized": false,
+  "human_governance_gate_required": false,
+  "release_policy_gate_required": true,
+  "prefix_files": [
+    {
+      "filename": "prefix_p050.csv",
+      "prefix_p": 50,
+      "row_count": 5000,
+      "cell_count": 100
+    },
+    {
+      "filename": "prefix_p100.csv",
+      "prefix_p": 100,
+      "row_count": 7800,
+      "cell_count": 78
+    }
+  ],
+  "issues": []
+}

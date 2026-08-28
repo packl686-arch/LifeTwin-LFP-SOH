@@ -1,0 +1,97 @@
+{
+  "schema_version": "lifetwin.v2.measurement_construct_harmonization_plan.v0.1",
+  "created_at": "2026-08-24T23:16:17+08:00",
+  "classification": "planning_only_not_effective_not_training_authorization",
+  "current_counts": {
+    "corrected_model_ready_development_families": 0,
+    "interval_holdout_families": 0
+  },
+  "gate_layers": [
+    "support_qualified",
+    "measurement_construct_documented_or_observation_modelled",
+    "model_ready"
+  ],
+  "required_dimensions": [
+    "identity_and_source_family",
+    "capacity_measurement_class",
+    "coordinate_class",
+    "reference_capacity_rule",
+    "p100_risk_confirmation",
+    "delayed_entry",
+    "observation_defined_interval_endpoint",
+    "inspection_process",
+    "prefix_future_information_firewall",
+    "chemistry_and_operating_conditions"
+  ],
+  "delayed_entry_contract": {
+    "exact_p100_entry_remaining": 0,
+    "sparse_two_sided_entry_remaining": "right_risk_confirmation_anchor_minus_landmark",
+    "required_fields": [
+      "entry_absolute",
+      "entry_remaining",
+      "landmark_left_anchor_absolute",
+      "landmark_right_anchor_absolute",
+      "entry_mode"
+    ],
+    "interval_log_likelihood": "log(S(L)-S(R))-log(S(E))",
+    "right_censor_log_likelihood": "log(S(C))-log(S(E))",
+    "ordering": "0<=E<=L<R_or_0<=E<=C",
+    "risk_set_correction_and_delayed_entry_must_be_reported_separately": true
+  },
+  "inspection_process_contract": {
+    "coarsening_or_inspection_at_random_assumption_must_be_stated": true,
+    "planned_and_realized_schedules_required": true,
+    "missing_visit_and_early_termination_reasons_required": true,
+    "prior_capacity_or_condition_association_audit_required": true,
+    "frozen_sensitivities": [
+      "common_sparse_schedule",
+      "synthetic_entry_and_schedule_shift",
+      "leave_one_measurement_class"
+    ]
+  },
+  "source_roles_at_plan_creation": [
+    {
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "entry_mode": "exact_p100",
+      "status": "pending_recertification"
+    },
+    {
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "entry_mode": "exact_p100",
+      "status": "pending_raw_development_reread_and_recertification"
+    },
+    {
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "entry_mode": "exact_or_delayed_two_sided",
+      "status": "pending_delayed_entry_and_inspection_schedule_audit"
+    },
+    {
+      "source_family_id": "STANFORD_PROCESSED_SELECTED_181",
+      "entry_mode": "exact_p100",
+      "status": "A34_running_scientific_gate_not_evaluated_comparable_increment_zero"
+    },
+    {
+      "source_family_id": "SDU_OPERATIONAL_ROUTINE_CAPACITY",
+      "entry_mode": "not_model_ready",
+      "status": "support_only_analysis_contribution_zero"
+    }
+  ],
+  "harm_rule": {
+    "family_delta_nll_harm_threshold": 0.05,
+    "direction_reversal_or_new_harm_blocks_general_cross_source_claim": true
+  },
+  "model_ready_required_checks": [
+    "ITT_and_variant_flow_conservation",
+    "suffix_invariant_prefix_eligibility_and_bytes",
+    "entry_fields_and_conditioned_likelihood_end_to_end",
+    "measurement_coordinate_reference_and_condition_table_complete",
+    "inspection_assumption_and_sensitivities_executable",
+    "no_imported_lifetime_third_party_split_or_suffix_proxy",
+    "independent_machine_validator_pass"
+  ],
+  "support_pass_equals_comparability": false,
+  "comparability_equals_model_performance": false,
+  "training_authorized": false,
+  "holdout_access_or_scoring_authorized": false,
+  "source_count_increment": 0
+}

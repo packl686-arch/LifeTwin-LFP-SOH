@@ -1,0 +1,8 @@
+{
+  "completion_marker_written_last": true,
+  "payload_manifest_sha256": "90724d9def3176865d788087c6164032800e240492b50d6ca98343a9606e41b4",
+  "protocol_sha256": "3da0fd5541785b1b4d57f953f76e3d24d9f0a70603c2a2f7aa0b6fee6586e0c2",
+  "run_id": "SOURCE_COMPARABILITY_AUDIT_A44_V2_1_A1",
+  "schema_version": "lifetwin.run_complete.v1.a44",
+  "scientific_gate_status": "post_result_source_comparability_audit_complete_no_scientific_increment"
+}

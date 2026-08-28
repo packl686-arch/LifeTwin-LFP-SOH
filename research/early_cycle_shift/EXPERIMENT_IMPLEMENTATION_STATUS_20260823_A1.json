@@ -1,0 +1,51 @@
+{
+  "schema_version": "lifetwin.early_cycle_experiment_implementation_status.v0.1",
+  "generated_at_utc": "2026-08-23T01:03:24.967Z",
+  "status_id": "EXPERIMENT_IMPLEMENTATION_20260823_A1",
+  "design_lock_file_sha256": "cea2ed0411c072885e1d795b5159862449c81e71c7d0e5ae75149653be337583",
+  "design_lock_content_sha256": "30d8a967c01bdf68c39ea4163bee4d92d45bdd02242471c096909d06fc139752",
+  "completed_components": [
+    {
+      "component_id": "selective_evaluation_metrics",
+      "implementation_file": "src/lifetwin/evaluation/selective.py",
+      "implementation_file_sha256": "2296e6a49da2197fe7fd95fcdcebae69484b09755e9cbfd1798c9643efc66ded",
+      "test_file": "tests/test_selective_evaluation.py",
+      "test_file_sha256": "e14da7b3b2d0aa84d7e56765ad548f05448af53194e06031c3e93f0a01a66910",
+      "tests_passed": 10
+    },
+    {
+      "component_id": "shared_early_feature_extractor",
+      "implementation_file": "src/lifetwin/features/early_cycle_landmark.py",
+      "implementation_file_sha256": "ee938001717b84ddf3b80e0ca153a8b9f358ded11030177cf03b3da5866ff085",
+      "test_file": "tests/test_early_cycle_landmark_features.py",
+      "test_file_sha256": "bbde8e6bbb272dc8c8178dd6f9cdd42d4e3925cd0dab392616220aedd5e94837",
+      "tests_passed": 8
+    }
+  ],
+  "pending_required_components": [
+    "family_lodo_experiment_runner",
+    "source_only_model_grid_runner",
+    "ambiguity_domain_uncertainty_score_runner",
+    "source_split_interval_calibrator",
+    "LSTM_and_TCN_with_pinned_torch",
+    "BatteryLife_CyclePatch_exact_replication_adapter"
+  ],
+  "execution_state": {
+    "real_development_package_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "authorization": {
+    "protocol_freeze_record_ready": false,
+    "train_authorization_ready": false,
+    "model_training_authorized": false,
+    "holdout_input_open_authorized": false,
+    "holdout_truth_release_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "status_content_sha256": "9f315829ea4d866cfda32ea0ee0e6734a22a83b608fca17896c3f59ae6aab25a"
+}

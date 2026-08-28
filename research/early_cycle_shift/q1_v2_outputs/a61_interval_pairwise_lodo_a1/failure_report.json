@@ -1,0 +1,11 @@
+{
+  "computation_status": "failed_closed",
+  "current_state_unchanged": true,
+  "exception_message": "pair probabilities must be finite and strictly inside (0,1)",
+  "exception_type": "A61ContractError",
+  "run_id": "A61_INTERVAL_PAIRWISE_LODO_A1_20260827",
+  "schema_version": 1,
+  "scientific_evidence_increment": 0,
+  "tongji_prefix_accessed": false,
+  "tongji_truth_accessed": false
+}

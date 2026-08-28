@@ -1,0 +1,212 @@
+{
+  "schema_version": "lifetwin.early_cycle_h1_analysis.v0.2",
+  "execution_scope": "authorized_development_analysis",
+  "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+  "primary_error": "absolute_natural_log_L80_error",
+  "primary_population": "observed_L80_after_landmark_complete_cases",
+  "prefix_reports": {
+    "50": {
+      "status": "not_estimable_all_primary_units_constant_joint_risk",
+      "h1_supported": false,
+      "primary_unit_count": 10,
+      "primary_unit_reports": [
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082311,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 77
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082312,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 77
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082313,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 77
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082314,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 77
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082315,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 77
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082311,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 198
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082312,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 198
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082313,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 198
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082314,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 198
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082315,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 198
+        }
+      ],
+      "spearman_values_imputed": false,
+      "primary_units_dropped": false,
+      "bootstrap_performed": false,
+      "risk_score_or_support_rule_changed": false,
+      "score_configuration_sha256": "91e638306bbfe8dd72423e2b3d29357c1f1269f62c611f4badb1aa45bc6ea5eb",
+      "risk_score_table_content_sha256": "3bd761ebd1b48a719cb209354eb25355844433d388c68cc0c8b2735ce09dcb13",
+      "ambiguity_weight": 0.25
+    },
+    "100": {
+      "status": "not_estimable_all_primary_units_constant_joint_risk",
+      "h1_supported": false,
+      "primary_unit_count": 10,
+      "primary_unit_reports": [
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082311,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 82
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082312,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 82
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082313,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 83
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082314,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 83
+        },
+        {
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+          "model_seed": 2026082315,
+          "observed_event_count": 83,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 82
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082311,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 202
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082312,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 202
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082313,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 203
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082314,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 202
+        },
+        {
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "campaign_id": "ISU_ILCC_2024",
+          "model_seed": 2026082315,
+          "observed_event_count": 203,
+          "unique_joint_risk_score_count": 1,
+          "unique_absolute_log_error_count": 202
+        }
+      ],
+      "spearman_values_imputed": false,
+      "primary_units_dropped": false,
+      "bootstrap_performed": false,
+      "risk_score_or_support_rule_changed": false,
+      "score_configuration_sha256": "59da98da5546406a2ea10b7754c0b9bf9a0621eee40b40b71b6c55b3e4df60be",
+      "risk_score_table_content_sha256": "3041068be3392314e4a311674cf8c97256d81d3afc963656ccb2eacf20fbf18a",
+      "ambiguity_weight": 0.5
+    }
+  },
+  "h1_supported_for_at_least_one_primary_landmark": false,
+  "supported_primary_landmarks": [],
+  "failure_action_if_unsupported": "remove_forecastability_as_core_contribution_do_not_redefine_score_after_results",
+  "result_status": "not_estimable_constant_joint_risk_in_all_primary_units",
+  "recovery_binding": "FORMAL_H1_H2_20260823_A2",
+  "assertions": {
+    "right_censored_rows_point_scored": false,
+    "target_labels_used_to_construct_risk_scores": false,
+    "risk_score_table_hash_validated_before_label_join": true,
+    "sealed_holdout_rows_received": false,
+    "undefined_spearman_coerced_to_zero": false,
+    "undefined_primary_units_dropped": false,
+    "h1_retuning_performed": false
+  },
+  "analysis_content_sha256": "bb405c6a3e128aef41a445a08ceb3d2865f9071b3a402f1b9669101428301823"
+}

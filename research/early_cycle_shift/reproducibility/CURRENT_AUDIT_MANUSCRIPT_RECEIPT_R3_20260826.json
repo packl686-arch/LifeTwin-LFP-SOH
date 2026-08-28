@@ -1,0 +1,32 @@
+{
+  "schema_version": "lifetwin.current_audit_manuscript.receipt.v0.4",
+  "receipt_id": "CURRENT_AUDIT_MANUSCRIPT_RECEIPT_R3_20260826",
+  "supersedes": "CURRENT_AUDIT_MANUSCRIPT_RECEIPT_R2_20260826",
+  "written_at": "2026-08-26T16:36:00+08:00",
+  "role": "current evidence synthesis and boundary draft; not a Q1 efficacy submission",
+  "files": {
+    "manuscript": {"path": "research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_AUDIT_MANUSCRIPT_V0_20260826.md", "sha256": "952da60ba545716ced3aa109ad640c97a8ed1cec1bdb9f1a7699519dd8d0a0c6"},
+    "a47r14_boundary_notice": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_BOUNDARY_NOTICE_20260826.json", "sha256": "dcfb084e74da36b25a78c172bc94a9cb73798ba6966dcfe11cd30b6de6ed7997"},
+    "a47r14_numeric_audit": {"path": "research/early_cycle_shift/reproducibility/A47R14_NUMERIC_RESULT_AUDIT_20260826.json", "sha256": "79bdf6e814af9677b6d63ab12b21399928450defd9cc3d46b400fb12620eb273"},
+    "a47r14_result_index": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_INDEX_20260826.json", "sha256": "acda791d0a69f5d36429041a09f511c9916555365d0676db8b59aaf8bfff3763"},
+    "post_a44r2_addendum_r3_json": {"path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R3_20260826.json", "sha256": "345aebefad2a4f1d5b2ad07013b5dcaaee310e23bc77ffab428f4c11bdc6f67c"},
+    "post_a44r2_addendum_r3_markdown": {"path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R3_20260826.md", "sha256": "64e233ef311f35c4ee07cc71a0e0acdd09a7117011716b05ddeed2bfecd1d9cf"},
+    "citation_map": {"path": "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_CITATION_MAP_V1_20260824.csv", "sha256": "ada85e7f7b104d4207c222e7b5915f6823f9595678d6cca2d1b048bae774f454"},
+    "deliverables_index": {"path": "research/early_cycle_shift/FINAL_DELIVERABLES_INDEX_V5_20260826.md", "sha256": "4c74d13e7044a916ce56a4103e3011cf11eb8c9375ccddc608c32144c62656e9"}
+  },
+  "scientific_counts": {
+    "current_comparable_development_families": 0,
+    "model_ready_development_families": 0,
+    "interval_holdout_families": 0,
+    "scientific_evidence_increment": 0
+  },
+  "validation": {
+    "a47r14_lock_tests": "7 passed",
+    "a47r14_result_validator_test": "1 passed",
+    "citation_tests": "2 passed",
+    "ruff": "passed",
+    "runtime_bindings": "passed",
+    "current_state_unchanged": true
+  },
+  "submission_boundary": "A clean-clone release manifest, page-level document QA for this manuscript, and a citable archive DOI remain outstanding; current science is not Q1-ready."
+}

@@ -1,0 +1,4202 @@
+[
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 56,
+      "row": 54
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\activate_farasis_a40_construct_overlay.py",
+    "fix": null,
+    "location": {
+      "column": 55,
+      "row": 54
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 54,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 88,
+      "row": 54
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\activate_farasis_a40_construct_overlay.py",
+    "fix": null,
+    "location": {
+      "column": 87,
+      "row": 54
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 54,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F541",
+    "end_location": {
+      "column": 283,
+      "row": 156
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\activate_nasa_a43r1_preexecution.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "\"# A35R1 current status | A43R1 ready\\n\\n- A43R1 is frozen and ready_not_started; no numeric access has started.\\n- Scientific counts remain 4 unique support / 3 current-generation / 3 provisional comparable / 0 model-ready / 0 holdout.\\n\"",
+          "end_location": {
+            "column": 283,
+            "row": 156
+          },
+          "location": {
+            "column": 43,
+            "row": 156
+          }
+        }
+      ],
+      "message": "Remove extraneous `f` prefix"
+    },
+    "location": {
+      "column": 43,
+      "row": 156
+    },
+    "message": "f-string without any placeholders",
+    "noqa_row": 156,
+    "url": "https://docs.astral.sh/ruff/rules/f-string-missing-placeholders"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 52,
+      "row": 24
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 51,
+      "row": 24
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 24,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 84,
+      "row": 24
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 83,
+      "row": 24
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 24,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 63,
+      "row": 28
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 62,
+      "row": 28
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 28,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 106,
+      "row": 28
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 105,
+      "row": 28
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 28,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 133,
+      "row": 28
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 132,
+      "row": 28
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 28,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 125,
+      "row": 29
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 124,
+      "row": 29
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 29,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 50,
+      "row": 34
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 49,
+      "row": 34
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 34,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 118,
+      "row": 34
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 117,
+      "row": 34
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 34,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 37,
+      "row": 35
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 36,
+      "row": 35
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 35,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 52,
+      "row": 36
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 51,
+      "row": 36
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 36,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 102,
+      "row": 36
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 101,
+      "row": 36
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 36,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 180,
+      "row": 36
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 179,
+      "row": 36
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 36,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 235,
+      "row": 36
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 234,
+      "row": 36
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 36,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 303,
+      "row": 36
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 302,
+      "row": 36
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 36,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 335,
+      "row": 36
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 334,
+      "row": 36
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 36,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 456,
+      "row": 36
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\bind_a40_overlay_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 455,
+      "row": 36
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 36,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F841",
+    "end_location": {
+      "column": 19,
+      "row": 60
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\commit_a72r2_current_state.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 22,
+            "row": 60
+          },
+          "location": {
+            "column": 5,
+            "row": 60
+          }
+        }
+      ],
+      "message": "Remove assignment to unused variable `commitment_dir`"
+    },
+    "location": {
+      "column": 5,
+      "row": 60
+    },
+    "message": "Local variable `commitment_dir` is assigned to but never used",
+    "noqa_row": 60,
+    "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+  },
+  {
+    "cell": null,
+    "code": "F841",
+    "end_location": {
+      "column": 17,
+      "row": 299
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\commit_a72r2_current_state.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 20,
+            "row": 299
+          },
+          "location": {
+            "column": 5,
+            "row": 299
+          }
+        }
+      ],
+      "message": "Remove assignment to unused variable `pointer_copy`"
+    },
+    "location": {
+      "column": 5,
+      "row": 299
+    },
+    "message": "Local variable `pointer_copy` is assigned to but never used",
+    "noqa_row": 299,
+    "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 18,
+      "row": 6
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\finalize_a73_rwth_cell_cluster_bootstrap.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 7
+          },
+          "location": {
+            "column": 1,
+            "row": 6
+          }
+        }
+      ],
+      "message": "Remove unused import: `subprocess`"
+    },
+    "location": {
+      "column": 8,
+      "row": 6
+    },
+    "message": "`subprocess` imported but unused",
+    "noqa_row": 6,
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "F541",
+    "end_location": {
+      "column": 236,
+      "row": 64
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\mark_nasa_a43r1_running.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "\"# A35R1 current status | A43R1 running\\n\\n- A43R1 numeric qualification is running in a prior-exposed development-only route.\\n- No model, LODO, holdout, or performance claim is available.\\n\"",
+          "end_location": {
+            "column": 236,
+            "row": 64
+          },
+          "location": {
+            "column": 43,
+            "row": 64
+          }
+        }
+      ],
+      "message": "Remove extraneous `f` prefix"
+    },
+    "location": {
+      "column": 43,
+      "row": 64
+    },
+    "message": "f-string without any placeholders",
+    "noqa_row": 64,
+    "url": "https://docs.astral.sh/ruff/rules/f-string-missing-placeholders"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 52,
+      "row": 24
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 51,
+      "row": 24
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 24,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 84,
+      "row": 24
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 83,
+      "row": 24
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 24,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 63,
+      "row": 28
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 62,
+      "row": 28
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 28,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 106,
+      "row": 28
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 105,
+      "row": 28
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 28,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 133,
+      "row": 28
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 132,
+      "row": 28
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 28,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 74,
+      "row": 29
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 73,
+      "row": 29
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 29,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 255,
+      "row": 29
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 254,
+      "row": 29
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 29,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 79,
+      "row": 30
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 78,
+      "row": 30
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 30,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 252,
+      "row": 30
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 251,
+      "row": 30
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 30,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 99,
+      "row": 31
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 98,
+      "row": 31
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 31,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 285,
+      "row": 31
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 284,
+      "row": 31
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 31,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 37,
+      "row": 32
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 36,
+      "row": 32
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 32,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 52,
+      "row": 33
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 51,
+      "row": 33
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 33,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 102,
+      "row": 33
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 101,
+      "row": 33
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 33,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 180,
+      "row": 33
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 179,
+      "row": 33
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 33,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 235,
+      "row": 33
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 234,
+      "row": 33
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 33,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 303,
+      "row": 33
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 302,
+      "row": 33
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 33,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 335,
+      "row": 33
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 334,
+      "row": 33
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 33,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 514,
+      "row": 33
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\normalize_farasis_a39_a40_current_source.py",
+    "fix": null,
+    "location": {
+      "column": 513,
+      "row": 33
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 33,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 52,
+      "row": 21
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\refresh_source_pointer_after_a40_field_fix.py",
+    "fix": null,
+    "location": {
+      "column": 51,
+      "row": 21
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 21,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 84,
+      "row": 21
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\refresh_source_pointer_after_a40_field_fix.py",
+    "fix": null,
+    "location": {
+      "column": 83,
+      "row": 21
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 21,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 61,
+      "row": 25
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\refresh_source_pointer_after_a40_field_fix.py",
+    "fix": null,
+    "location": {
+      "column": 60,
+      "row": 25
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 25,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 125,
+      "row": 25
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\refresh_source_pointer_after_a40_field_fix.py",
+    "fix": null,
+    "location": {
+      "column": 124,
+      "row": 25
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 25,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 164,
+      "row": 25
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\refresh_source_pointer_after_a40_field_fix.py",
+    "fix": null,
+    "location": {
+      "column": 163,
+      "row": 25
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 25,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 43,
+      "row": 26
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\refresh_source_pointer_after_a40_field_fix.py",
+    "fix": null,
+    "location": {
+      "column": 42,
+      "row": 26
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 26,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 80,
+      "row": 26
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\refresh_source_pointer_after_a40_field_fix.py",
+    "fix": null,
+    "location": {
+      "column": 79,
+      "row": 26
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 26,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 183,
+      "row": 26
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\refresh_source_pointer_after_a40_field_fix.py",
+    "fix": null,
+    "location": {
+      "column": 182,
+      "row": 26
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 26,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 35,
+      "row": 11
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\simulate_source_transport_estimands_v2.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from scipy.stats import beta, t",
+          "end_location": {
+            "column": 38,
+            "row": 11
+          },
+          "location": {
+            "column": 1,
+            "row": 11
+          }
+        }
+      ],
+      "message": "Remove unused import: `scipy.stats.norm`"
+    },
+    "location": {
+      "column": 31,
+      "row": 11
+    },
+    "message": "`scipy.stats.norm` imported but unused",
+    "noqa_row": 11,
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 52,
+      "row": 28
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 51,
+      "row": 28
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 28,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 84,
+      "row": 28
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 83,
+      "row": 28
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 28,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 76,
+      "row": 32
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 75,
+      "row": 32
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 32,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 82,
+      "row": 37
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 81,
+      "row": 37
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 37,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 144,
+      "row": 37
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 143,
+      "row": 37
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 37,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 213,
+      "row": 37
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 212,
+      "row": 37
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 37,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 41,
+      "row": 50
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 40,
+      "row": 50
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 50,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 52
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 52
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 52,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 91,
+      "row": 52
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 90,
+      "row": 52
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 52,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 114,
+      "row": 52
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 113,
+      "row": 52
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 52,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 153,
+      "row": 52
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 152,
+      "row": 52
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 52,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 228,
+      "row": 52
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 227,
+      "row": 52
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 52,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 267,
+      "row": 52
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 266,
+      "row": 52
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 52,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 363,
+      "row": 52
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 362,
+      "row": 52
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 52,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 431,
+      "row": 52
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 430,
+      "row": 52
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 52,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 61,
+      "row": 53
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 60,
+      "row": 53
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 53,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 127,
+      "row": 53
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 126,
+      "row": 53
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 53,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 649,
+      "row": 53
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 648,
+      "row": 53
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 53,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 64,
+      "row": 55
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 63,
+      "row": 55
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 55,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 217,
+      "row": 55
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\start_farasis_a40_construct_state.py",
+    "fix": null,
+    "location": {
+      "column": 216,
+      "row": 55
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 55,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 41,
+      "row": 89
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": null,
+    "location": {
+      "column": 40,
+      "row": 89
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 89,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 91
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 91
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 91,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 91,
+      "row": 91
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": null,
+    "location": {
+      "column": 90,
+      "row": 91
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 91,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 114,
+      "row": 91
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": null,
+    "location": {
+      "column": 113,
+      "row": 91
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 91,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 153,
+      "row": 91
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": null,
+    "location": {
+      "column": 152,
+      "row": 91
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 91,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 243,
+      "row": 91
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": null,
+    "location": {
+      "column": 242,
+      "row": 91
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 91,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 282,
+      "row": 91
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": null,
+    "location": {
+      "column": 281,
+      "row": 91
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 91,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 378,
+      "row": 91
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": null,
+    "location": {
+      "column": 377,
+      "row": 91
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 91,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 446,
+      "row": 91
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": null,
+    "location": {
+      "column": 445,
+      "row": 91
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 91,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F541",
+    "end_location": {
+      "column": 72,
+      "row": 93
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a37r2_structure_complete.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "\"# LifeTwin A35R1 当前状态｜Farasis 结构审计完成、数值资格待开始\"",
+          "end_location": {
+            "column": 72,
+            "row": 93
+          },
+          "location": {
+            "column": 25,
+            "row": 93
+          }
+        }
+      ],
+      "message": "Remove extraneous `f` prefix"
+    },
+    "location": {
+      "column": 25,
+      "row": 93
+    },
+    "message": "f-string without any placeholders",
+    "noqa_row": 93,
+    "url": "https://docs.astral.sh/ruff/rules/f-string-missing-placeholders"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 61,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 60,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 127,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 126,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 41,
+      "row": 62
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 40,
+      "row": 62
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 62,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 64
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 64
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 64,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 91,
+      "row": 64
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 90,
+      "row": 64
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 64,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 114,
+      "row": 64
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 113,
+      "row": 64
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 64,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 153,
+      "row": 64
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 152,
+      "row": 64
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 64,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 244,
+      "row": 64
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 243,
+      "row": 64
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 64,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 283,
+      "row": 64
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 282,
+      "row": 64
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 64,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 379,
+      "row": 64
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 378,
+      "row": 64
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 64,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 447,
+      "row": 64
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 446,
+      "row": 64
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 64,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F541",
+    "end_location": {
+      "column": 72,
+      "row": 66
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "\"# LifeTwin A35R1 当前状态｜Farasis 语义试点完成、坐标审计待开始\"",
+          "end_location": {
+            "column": 72,
+            "row": 66
+          },
+          "location": {
+            "column": 25,
+            "row": 66
+          }
+        }
+      ],
+      "message": "Remove extraneous `f` prefix"
+    },
+    "location": {
+      "column": 25,
+      "row": 66
+    },
+    "message": "f-string without any placeholders",
+    "noqa_row": 66,
+    "url": "https://docs.astral.sh/ruff/rules/f-string-missing-placeholders"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 73,
+      "row": 67
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 72,
+      "row": 67
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 67,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 27,
+      "row": 70
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a38_pilot_complete.py",
+    "fix": null,
+    "location": {
+      "column": 26,
+      "row": 70
+    },
+    "message": "Multiple statements on one line (colon)",
+    "noqa_row": 70,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 41,
+      "row": 95
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 40,
+      "row": 95
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 95,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 102
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 102
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 102,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 91,
+      "row": 102
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 90,
+      "row": 102
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 102,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 114,
+      "row": 102
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 113,
+      "row": 102
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 102,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 153,
+      "row": 102
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 152,
+      "row": 102
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 102,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 250,
+      "row": 102
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 249,
+      "row": 102
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 102,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 289,
+      "row": 102
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 288,
+      "row": 102
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 102,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 385,
+      "row": 102
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 384,
+      "row": 102
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 102,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 453,
+      "row": 102
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 452,
+      "row": 102
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 102,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 61,
+      "row": 103
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 60,
+      "row": 103
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 103,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 127,
+      "row": 103
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 126,
+      "row": 103
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 103,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 658,
+      "row": 103
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a39_coordinate_complete.py",
+    "fix": null,
+    "location": {
+      "column": 657,
+      "row": 103
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 103,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 52,
+      "row": 30
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 51,
+      "row": 30
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 30,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 84,
+      "row": 30
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 83,
+      "row": 30
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 30,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 76,
+      "row": 34
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 75,
+      "row": 34
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 34,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 65,
+      "row": 40
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 64,
+      "row": 40
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 40,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 82,
+      "row": 44
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 81,
+      "row": 44
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 44,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 144,
+      "row": 44
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 143,
+      "row": 44
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 44,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 213,
+      "row": 44
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 212,
+      "row": 44
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 44,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 47,
+      "row": 54
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 46,
+      "row": 54
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 54,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 41,
+      "row": 57
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 40,
+      "row": 57
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 57,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 91,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 90,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 114,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 113,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 153,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 152,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 244,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 243,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 283,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 282,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 379,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 378,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 447,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 446,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 61,
+      "row": 60
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 60,
+      "row": 60
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 60,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 127,
+      "row": 60
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 126,
+      "row": 60
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 60,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 664,
+      "row": 60
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 663,
+      "row": 60
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 60,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 64,
+      "row": 62
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 63,
+      "row": 62
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 62,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 321,
+      "row": 62
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_farasis_a40_construct_complete.py",
+    "fix": null,
+    "location": {
+      "column": 320,
+      "row": 62
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 62,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 39,
+      "row": 78
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_complete.py",
+    "fix": null,
+    "location": {
+      "column": 38,
+      "row": 78
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 78,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 80
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_complete.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 80
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 80,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 85,
+      "row": 80
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_complete.py",
+    "fix": null,
+    "location": {
+      "column": 84,
+      "row": 80
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 80,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 25,
+      "row": 81
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_complete.py",
+    "fix": null,
+    "location": {
+      "column": 24,
+      "row": 81
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 81,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 43,
+      "row": 81
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_complete.py",
+    "fix": null,
+    "location": {
+      "column": 42,
+      "row": 81
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 81,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 114,
+      "row": 81
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_complete.py",
+    "fix": null,
+    "location": {
+      "column": 113,
+      "row": 81
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 81,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 147,
+      "row": 81
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_complete.py",
+    "fix": null,
+    "location": {
+      "column": 146,
+      "row": 81
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 81,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 205,
+      "row": 81
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_complete.py",
+    "fix": null,
+    "location": {
+      "column": 204,
+      "row": 81
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 81,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 39,
+      "row": 65
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_running.py",
+    "fix": null,
+    "location": {
+      "column": 38,
+      "row": 65
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 65,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 68
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_running.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 68
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 68,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 85,
+      "row": 68
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_running.py",
+    "fix": null,
+    "location": {
+      "column": 84,
+      "row": 68
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 68,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 25,
+      "row": 69
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_running.py",
+    "fix": null,
+    "location": {
+      "column": 24,
+      "row": 69
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 69,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 48,
+      "row": 69
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_running.py",
+    "fix": null,
+    "location": {
+      "column": 47,
+      "row": 69
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 69,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 92,
+      "row": 69
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_running.py",
+    "fix": null,
+    "location": {
+      "column": 91,
+      "row": 69
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 69,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 129,
+      "row": 69
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_running.py",
+    "fix": null,
+    "location": {
+      "column": 128,
+      "row": 69
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 69,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 197,
+      "row": 69
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a2r1_running.py",
+    "fix": null,
+    "location": {
+      "column": 196,
+      "row": 69
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 69,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 42,
+      "row": 54
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_a1_failed.py",
+    "fix": null,
+    "location": {
+      "column": 41,
+      "row": 54
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 54,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 72,
+      "row": 57
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_a1_failed.py",
+    "fix": null,
+    "location": {
+      "column": 71,
+      "row": 57
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 57,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 106,
+      "row": 57
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_a1_failed.py",
+    "fix": null,
+    "location": {
+      "column": 105,
+      "row": 57
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 57,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 150,
+      "row": 57
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_a1_failed.py",
+    "fix": null,
+    "location": {
+      "column": 149,
+      "row": 57
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 57,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 196,
+      "row": 57
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_a1_failed.py",
+    "fix": null,
+    "location": {
+      "column": 195,
+      "row": 57
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 57,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 254,
+      "row": 57
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_a1_failed.py",
+    "fix": null,
+    "location": {
+      "column": 253,
+      "row": 57
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 57,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 344,
+      "row": 57
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_a1_failed.py",
+    "fix": null,
+    "location": {
+      "column": 343,
+      "row": 57
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 57,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 412,
+      "row": 57
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_a1_failed.py",
+    "fix": null,
+    "location": {
+      "column": 411,
+      "row": 57
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 57,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 80,
+      "row": 70
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 79,
+      "row": 70
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 70,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 86,
+      "row": 71
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 85,
+      "row": 71
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 71,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 100,
+      "row": 72
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 99,
+      "row": 72
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 72,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 85,
+      "row": 73
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 84,
+      "row": 73
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 73,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 110,
+      "row": 80
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 109,
+      "row": 80
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 80,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 160,
+      "row": 80
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 159,
+      "row": 80
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 80,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 217,
+      "row": 80
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 216,
+      "row": 80
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 80,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 327,
+      "row": 80
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 326,
+      "row": 80
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 80,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 401,
+      "row": 80
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 400,
+      "row": 80
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 80,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 116,
+      "row": 81
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 115,
+      "row": 81
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 81,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 123,
+      "row": 82
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 122,
+      "row": 82
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 82,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 108,
+      "row": 83
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_isu_a35r1_current_state.py",
+    "fix": null,
+    "location": {
+      "column": 107,
+      "row": 83
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 83,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 39,
+      "row": 57
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a1_reference_inconsistent.py",
+    "fix": null,
+    "location": {
+      "column": 38,
+      "row": 57
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 57,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 72,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a1_reference_inconsistent.py",
+    "fix": null,
+    "location": {
+      "column": 71,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 101,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a1_reference_inconsistent.py",
+    "fix": null,
+    "location": {
+      "column": 100,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 124,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a1_reference_inconsistent.py",
+    "fix": null,
+    "location": {
+      "column": 123,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 233,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a1_reference_inconsistent.py",
+    "fix": null,
+    "location": {
+      "column": 232,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 313,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a1_reference_inconsistent.py",
+    "fix": null,
+    "location": {
+      "column": 312,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 387,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a1_reference_inconsistent.py",
+    "fix": null,
+    "location": {
+      "column": 386,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 455,
+      "row": 59
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a1_reference_inconsistent.py",
+    "fix": null,
+    "location": {
+      "column": 454,
+      "row": 59
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 59,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 39,
+      "row": 167
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_complete.py",
+    "fix": null,
+    "location": {
+      "column": 38,
+      "row": 167
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 167,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 175
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_complete.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 175
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 175,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 85,
+      "row": 175
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_complete.py",
+    "fix": null,
+    "location": {
+      "column": 84,
+      "row": 175
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 175,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 30,
+      "row": 176
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_complete.py",
+    "fix": null,
+    "location": {
+      "column": 29,
+      "row": 176
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 176,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 53,
+      "row": 176
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_complete.py",
+    "fix": null,
+    "location": {
+      "column": 52,
+      "row": 176
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 176,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 115,
+      "row": 176
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_complete.py",
+    "fix": null,
+    "location": {
+      "column": 114,
+      "row": 176
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 176,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 148,
+      "row": 176
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_complete.py",
+    "fix": null,
+    "location": {
+      "column": 147,
+      "row": 176
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 176,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 216,
+      "row": 176
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_complete.py",
+    "fix": null,
+    "location": {
+      "column": 215,
+      "row": 176
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 176,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 39,
+      "row": 142
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_running.py",
+    "fix": null,
+    "location": {
+      "column": 38,
+      "row": 142
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 142,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 150
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_running.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 150
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 150,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 36,
+      "row": 152
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_running.py",
+    "fix": null,
+    "location": {
+      "column": 35,
+      "row": 152
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 152,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 65,
+      "row": 152
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_running.py",
+    "fix": null,
+    "location": {
+      "column": 64,
+      "row": 152
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 152,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 114,
+      "row": 152
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_running.py",
+    "fix": null,
+    "location": {
+      "column": 113,
+      "row": 152
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 152,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 157,
+      "row": 152
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_running.py",
+    "fix": null,
+    "location": {
+      "column": 156,
+      "row": 152
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 152,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 231,
+      "row": 152
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\transition_matr_a2_running.py",
+    "fix": null,
+    "location": {
+      "column": 230,
+      "row": 152
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 152,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 12,
+      "row": 11
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\data\\isu_p100_recertification_a35r1_a2_candidate.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 12
+          },
+          "location": {
+            "column": 1,
+            "row": 11
+          }
+        }
+      ],
+      "message": "Remove unused import: `json`"
+    },
+    "location": {
+      "column": 8,
+      "row": 11
+    },
+    "message": "`json` imported but unused",
+    "noqa_row": 11,
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 15,
+      "row": 17
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\data\\isu_p100_recertification_a35r1_a2_candidate.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from lifetwin.data.isu_p100_recertification_a35r1_candidate import (\n    IsuDevelopmentInput,\n    IsuRecertificationResult,\n    _canonical,\n    recertify_isu_development_input as _a1_recertify,\n)",
+          "end_location": {
+            "column": 2,
+            "row": 20
+          },
+          "location": {
+            "column": 1,
+            "row": 14
+          }
+        }
+      ],
+      "message": "Remove unused import: `lifetwin.data.isu_p100_recertification_a35r1_candidate._pseudonym`"
+    },
+    "location": {
+      "column": 5,
+      "row": 17
+    },
+    "message": "`lifetwin.data.isu_p100_recertification_a35r1_candidate._pseudonym` imported but unused",
+    "noqa_row": 17,
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "F405",
+    "end_location": {
+      "column": 37,
+      "row": 30
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\data\\isu_p100_recertification_a35r1_a2_candidate.py",
+    "fix": null,
+    "location": {
+      "column": 15,
+      "row": 30
+    },
+    "message": "`IsuA35R1CandidateError` may be undefined, or defined from star imports",
+    "noqa_row": 30,
+    "url": "https://docs.astral.sh/ruff/rules/undefined-local-with-import-star-usage"
+  },
+  {
+    "cell": null,
+    "code": "F405",
+    "end_location": {
+      "column": 151,
+      "row": 31
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\data\\isu_p100_recertification_a35r1_a2_candidate.py",
+    "fix": null,
+    "location": {
+      "column": 135,
+      "row": 31
+    },
+    "message": "`SOURCE_FAMILY_ID` may be undefined, or defined from star imports",
+    "noqa_row": 31,
+    "url": "https://docs.astral.sh/ruff/rules/undefined-local-with-import-star-usage"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 32,
+      "row": 25
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\data\\matr_p100_recertification_a35r1_nominal_a2_candidate.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from lifetwin.data.matr_p100_recertification_a35r1_candidate import (\n    EXPECTED_ITT_CELL_COUNT,\n    EXPECTED_VARIANT_IDS,\n    LANDMARK_COORDINATE,\n    MATR_NOMINAL_CAPACITY_AH,\n    MatrDevelopmentInput,\n    MatrRecertificationResult,\n    _canonical,\n    _pseudonym,\n    _prefix_record,\n)",
+          "end_location": {
+            "column": 2,
+            "row": 26
+          },
+          "location": {
+            "column": 1,
+            "row": 15
+          }
+        }
+      ],
+      "message": "Remove unused import: `lifetwin.data.matr_p100_recertification_a35r1_candidate.load_matr_development_input`"
+    },
+    "location": {
+      "column": 5,
+      "row": 25
+    },
+    "message": "`lifetwin.data.matr_p100_recertification_a35r1_candidate.load_matr_development_input` imported but unused",
+    "noqa_row": 25,
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 28,
+      "row": 25
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\data\\nasa_ames_aging_qualification_v2.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from lifetwin.experiments.q1_protocol_v2 import (\n    validate_amendment_a1,\n    validate_protocol_bundle,\n)",
+          "end_location": {
+            "column": 2,
+            "row": 28
+          },
+          "location": {
+            "column": 1,
+            "row": 24
+          }
+        }
+      ],
+      "message": "Remove unused import: `lifetwin.experiments.q1_protocol_v2.ProtocolValidationError`"
+    },
+    "location": {
+      "column": 5,
+      "row": 25
+    },
+    "message": "`lifetwin.experiments.q1_protocol_v2.ProtocolValidationError` imported but unused",
+    "noqa_row": 25,
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 72,
+      "row": 31
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\farasis_a40_construct_lock.py",
+    "fix": null,
+    "location": {
+      "column": 71,
+      "row": 31
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 31,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 30,
+      "row": 38
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\farasis_a40_construct_lock.py",
+    "fix": null,
+    "location": {
+      "column": 29,
+      "row": 38
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 38,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 47
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\farasis_a40_construct_lock.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 47
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 47,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 51,
+      "row": 47
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\farasis_a40_construct_lock.py",
+    "fix": null,
+    "location": {
+      "column": 50,
+      "row": 47
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 47,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 31,
+      "row": 23
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\farasis_a40_construct_runner.py",
+    "fix": null,
+    "location": {
+      "column": 30,
+      "row": 23
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 23,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 47,
+      "row": 23
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\farasis_a40_construct_runner.py",
+    "fix": null,
+    "location": {
+      "column": 46,
+      "row": 23
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 23,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 37,
+      "row": 34
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\farasis_a40_construct_runner.py",
+    "fix": null,
+    "location": {
+      "column": 36,
+      "row": 34
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 34,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 36,
+      "row": 35
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\farasis_a40_construct_runner.py",
+    "fix": null,
+    "location": {
+      "column": 35,
+      "row": 35
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 35,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 39,
+      "row": 120
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a2r1_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 38,
+      "row": 120
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 120,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 55,
+      "row": 120
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a2r1_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 54,
+      "row": 120
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 120,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 42,
+      "row": 122
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a2r1_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 41,
+      "row": 122
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 122,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 58,
+      "row": 122
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a2r1_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 57,
+      "row": 122
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 122,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 23,
+      "row": 11
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a35r1_a2_source_lock.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 12
+          },
+          "location": {
+            "column": 1,
+            "row": 11
+          }
+        }
+      ],
+      "message": "Remove unused import: `typing.Any`"
+    },
+    "location": {
+      "column": 20,
+      "row": 11
+    },
+    "message": "`typing.Any` imported but unused",
+    "noqa_row": 11,
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 28,
+      "row": 72
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a35r1_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 27,
+      "row": 72
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 72,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 39,
+      "row": 76
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a35r1_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 38,
+      "row": 76
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 76,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 55,
+      "row": 76
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a35r1_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 54,
+      "row": 76
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 76,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 42,
+      "row": 78
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a35r1_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 41,
+      "row": 78
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 78,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 58,
+      "row": 78
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_a35r1_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 57,
+      "row": 78
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 78,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 28,
+      "row": 61
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_p100_recertification_a35r1_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 27,
+      "row": 61
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 61,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 44,
+      "row": 61
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_p100_recertification_a35r1_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 43,
+      "row": 61
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 61,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F841",
+    "end_location": {
+      "column": 13,
+      "row": 73
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_p100_recertification_a35r1_a2_candidate_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 16,
+            "row": 73
+          },
+          "location": {
+            "column": 5,
+            "row": 73
+          }
+        }
+      ],
+      "message": "Remove assignment to unused variable `inflight`"
+    },
+    "location": {
+      "column": 5,
+      "row": 73
+    },
+    "message": "Local variable `inflight` is assigned to but never used",
+    "noqa_row": 73,
+    "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 82
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_p100_recertification_a35r1_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 82
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 82,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 33,
+      "row": 83
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_p100_recertification_a35r1_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 32,
+      "row": 83
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 83,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 45,
+      "row": 118
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_p100_recertification_a35r1_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 44,
+      "row": 118
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 118,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 84,
+      "row": 118
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_p100_recertification_a35r1_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 83,
+      "row": 118
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 118,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F841",
+    "end_location": {
+      "column": 18,
+      "row": 152
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\isu_p100_recertification_a35r1_candidate_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 21,
+            "row": 152
+          },
+          "location": {
+            "column": 9,
+            "row": 152
+          }
+        }
+      ],
+      "message": "Remove assignment to unused variable `inventory`"
+    },
+    "location": {
+      "column": 9,
+      "row": 152
+    },
+    "message": "Local variable `inventory` is assigned to but never used",
+    "noqa_row": 152,
+    "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 28,
+      "row": 71
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_a35r1_nominal_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 27,
+      "row": 71
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 71,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 39,
+      "row": 76
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_a35r1_nominal_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 38,
+      "row": 76
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 76,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 55,
+      "row": 76
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_a35r1_nominal_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 54,
+      "row": 76
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 76,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 42,
+      "row": 78
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_a35r1_nominal_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 41,
+      "row": 78
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 78,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 58,
+      "row": 78
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_a35r1_nominal_a2_source_lock.py",
+    "fix": null,
+    "location": {
+      "column": 57,
+      "row": 78
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 78,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 28,
+      "row": 54
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_p100_recertification_a35r1_nominal_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 27,
+      "row": 54
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 54,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 44,
+      "row": 54
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_p100_recertification_a35r1_nominal_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 43,
+      "row": 54
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 54,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 35,
+      "row": 70
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_p100_recertification_a35r1_nominal_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 34,
+      "row": 70
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 70,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 33,
+      "row": 71
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_p100_recertification_a35r1_nominal_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 32,
+      "row": 71
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 71,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 45,
+      "row": 109
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_p100_recertification_a35r1_nominal_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 44,
+      "row": 109
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 109,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "E702",
+    "end_location": {
+      "column": 86,
+      "row": 109
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\src\\lifetwin\\experiments\\matr_p100_recertification_a35r1_nominal_a2_candidate_run.py",
+    "fix": null,
+    "location": {
+      "column": 85,
+      "row": 109
+    },
+    "message": "Multiple statements on one line (semicolon)",
+    "noqa_row": 109,
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-semicolon"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 12,
+      "row": 3
+    },
+    "filename": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\tests\\test_q1_protocol_v2_a4.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 4
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Remove unused import: `json`"
+    },
+    "location": {
+      "column": 8,
+      "row": 3
+    },
+    "message": "`json` imported but unused",
+    "noqa_row": 3,
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  }
+]

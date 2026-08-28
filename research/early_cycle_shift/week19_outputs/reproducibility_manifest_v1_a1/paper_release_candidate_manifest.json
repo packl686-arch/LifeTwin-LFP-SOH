@@ -1,0 +1,82 @@
+{
+  "schema_version": "lifetwin.paper_release_candidate_manifest.v1",
+  "policy_id": "EARLY_CYCLE_PAPER_RELEASE_CANDIDATE_V1_20260823",
+  "policy_path": "research/early_cycle_shift/reproducibility/PAPER_RELEASE_POLICY_V1_20260823.json",
+  "policy_sha256": "4D07122916B5FF6B3AB62F6AB9147B2B36E2178568D64ABD940CCA77BB7DFFD9",
+  "action_performed": "hash_only_inventory_no_copy_no_publish_no_git_stage",
+  "file_count": 192,
+  "total_bytes": 5917407,
+  "group_counts": {
+    "aggregate_data_qualification": 14,
+    "aggregate_machine_results": 14,
+    "analysis_source_code": 38,
+    "final_figures_and_release_data": 27,
+    "literature_evidence": 7,
+    "manuscript_and_governance": 19,
+    "protocol_and_failure_lineage": 39,
+    "verification_tests_and_environment": 34
+  },
+  "suffix_counts": {
+    ".bib": 1,
+    ".csv": 17,
+    ".json": 36,
+    ".md": 51,
+    ".pdf": 6,
+    ".png": 6,
+    ".py": 68,
+    ".svg": 6,
+    ".toml": 1
+  },
+  "inventory_file": "paper_release_candidate_inventory.csv",
+  "inventory_sha256": "CC5E61E97AD88055695708BC508F3C7C884FC6C9EA76574AE72998A854B14C91",
+  "explicit_exclusions": [
+    {
+      "category": "sealed_holdout",
+      "examples": [
+        "all Tongji prefix, truth, and scoring packages"
+      ],
+      "reason": "untouched scientific role and no public-release decision"
+    },
+    {
+      "category": "individual_level_derived_data",
+      "examples": [
+        "prefix rows",
+        "individual labels",
+        "outcomes",
+        "fold predictions",
+        "risk-score rows"
+      ],
+      "reason": "redistribution and privacy/provenance review pending; aggregate evidence is sufficient for the candidate package"
+    },
+    {
+      "category": "large_intermediate_models",
+      "examples": [
+        "joblib models",
+        "152000-row robustness prediction table"
+      ],
+      "reason": "large local intermediates are separated from the lightweight paper package"
+    },
+    {
+      "category": "unrelated_workspace_content",
+      "examples": [
+        "competition artefacts",
+        "deliverables",
+        "temporary pytest directories",
+        ".venv"
+      ],
+      "reason": "not part of the paper reproduction contract"
+    }
+  ],
+  "assertions": {
+    "default_exclusion_policy": true,
+    "all_paths_within_workspace": true,
+    "forbidden_markers_absent": true,
+    "sealed_holdout_included": false,
+    "individual_prefix_or_outcome_rows_included": false,
+    "large_model_or_robustness_prediction_files_included": false,
+    "competition_or_temporary_content_included": false,
+    "files_copied": false,
+    "files_published": false,
+    "git_staging_performed": false
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A44R2_CURRENT_COMPARABLE_SEMANTICS_ERRATUM_COMPLETE_MANIFEST_20260826.json",
+  "manifest_sha256": "4d5f5c99f668d9f61907fd4d18d5556d3920fbac326d7ac0ed14d2c8ff11fdab",
+  "overlay_id": "LIFETWIN_Q1_V2_1_A44R2_CURRENT_COMPARABLE_SEMANTICS_ERRATUM_COMPLETE_20260826",
+  "receipt_time": "2026-08-26T08:15:36.954656+08:00",
+  "schema_version": "lifetwin.source_overlay_receipt.v1.a44r2.complete",
+  "scientific_evidence_increased": false
+}

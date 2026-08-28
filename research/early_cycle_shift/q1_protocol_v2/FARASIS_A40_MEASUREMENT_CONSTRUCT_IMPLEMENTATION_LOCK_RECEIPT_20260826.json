@@ -1,0 +1,8 @@
+{
+  "payload_access_before_run": false,
+  "run_id": "FARASIS_A40_MEASUREMENT_CONSTRUCT_GATE_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a40.measurement_construct_lock_receipt.v0.1",
+  "source_implementation_lock_sha256": "26456bca82d2fa49d0bfecc0cfb1b211415a6cf8ff861bf2c1a92aa0eca05386",
+  "status": "construct_lock_ready",
+  "support_or_model_count_increment": 0
+}

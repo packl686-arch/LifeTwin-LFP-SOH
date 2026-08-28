@@ -1,0 +1,83 @@
+{
+  "bindings": {
+    "environment_lock": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+    },
+    "feature_base": {
+      "path": "src/lifetwin/experiments/a59_trajectory_source_within_efficacy.py",
+      "sha256": "c33ac370f9ebe2a4a44df1ddffae19ddb251c4dbad6d2856c7d08e6e9b65938a"
+    },
+    "freeze_script": {
+      "path": "scripts/freeze_a61_interval_pairwise_lodo.py",
+      "sha256": "256feda48aea58562440f86a2e70d8b674c43e5f1ba5613f4b3dd470ff439059"
+    },
+    "module": {
+      "path": "src/lifetwin/experiments/a61_interval_pairwise_lodo.py",
+      "sha256": "2a578705aa25e799cd6d951f7dfd64679d5966dac2b5c89c834809a832c83665"
+    },
+    "prefix_loader": {
+      "path": "src/lifetwin/experiments/a59r2_trajectory_source_within_efficacy.py",
+      "sha256": "e3317ba41deef34ec527083fa3e48b400ed776feb276810a0110e21724bd7031"
+    },
+    "protocol": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A61_INTERVAL_PAIRWISE_LODO_20260827.json",
+      "sha256": "fcbba4bd989738bcadd3cd5562b9bf095a0d5519946c5df14d540b2040d4f2dc"
+    },
+    "run_reservation": {
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609"
+    },
+    "runner": {
+      "path": "scripts/run_a61_interval_pairwise_lodo.py",
+      "sha256": "59ee0023f5425e5fe89943a1e5c28507e5ba1616a7d712922206acdf60561e4a"
+    },
+    "test": {
+      "path": "tests/test_a61_interval_pairwise_lodo.py",
+      "sha256": "6f597e341db81242132b5d77674ad9212af61e1b4a09405554e866ab4fe4fbeb"
+    }
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3"
+    }
+  },
+  "execution_boundary": {
+    "current_pointer_unchanged": true,
+    "development_only": true,
+    "scientific_evidence_increment": 0,
+    "source_family_lodo": true,
+    "target_source_used_for_scaling_or_tuning": false,
+    "tongji_prefix_accessed": false,
+    "tongji_truth_accessed": false
+  },
+  "implementation_bundle_sha256": "407b7992f882f5def9371d23ac7329f8c3d7880f018fda872641d3c53885a171",
+  "lock_type": "A61_INTERVAL_PAIRWISE_LODO_IMPLEMENTATION_LOCK",
+  "post_result_forward_diagnostic": true,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A61_INTERVAL_PAIRWISE_LODO_20260827",
+  "protocol_sha256": "fcbba4bd989738bcadd3cd5562b9bf095a0d5519946c5df14d540b2040d4f2dc",
+  "runtime": {
+    "numpy": "2.5.2",
+    "python": "3.12.13",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "scikit_learn": "1.9.0"
+  },
+  "schema_version": 1,
+  "written_at_local": "2026-08-27T20:04:03.109478+08:00"
+}

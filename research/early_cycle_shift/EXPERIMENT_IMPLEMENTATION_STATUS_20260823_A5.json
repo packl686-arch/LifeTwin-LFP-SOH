@@ -1,0 +1,53 @@
+{
+  "schema_version": "lifetwin.early_cycle_experiment_implementation_status.v0.1",
+  "generated_at_utc": "2026-08-23T03:00:00.000Z",
+  "status_id": "EXPERIMENT_IMPLEMENTATION_20260823_A5",
+  "status": "v1_pre_authorization_implementation_and_protocol_freeze_complete",
+  "supersedes_status_file": "EXPERIMENT_IMPLEMENTATION_STATUS_20260823_A4.json",
+  "supersedes_status_file_sha256": "865fd356dd56edefd65f6fc8e51201140b2a5c81462cf5a0b98ba0590a96d5b0",
+  "protocol_freeze_record_file": "PROTOCOL_FREEZE_RECORD_V1_20260823.json",
+  "protocol_freeze_record_file_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "protocol_freeze_record_content_sha256": "623f62a817c96e6abc71124df4d6273f81a6519b314736021518fbe1f8ee2ecd",
+  "protocol_freeze_machine_valid": true,
+  "completed_component_ids": [
+    "development_release_contract_and_source_adapters",
+    "selective_evaluation_metrics",
+    "shared_early_feature_extractor",
+    "seven_v1_primary_candidate_grid",
+    "source_only_inner_cross_validation",
+    "ambiguity_domain_uncertainty_scores",
+    "source_log_residual_intervals",
+    "development_family_lodo_orchestrator",
+    "truth_free_prediction_commitment",
+    "aggregate_only_sealed_scoring",
+    "v1_environment_lock",
+    "result_free_deep_and_cyclepatch_amendment",
+    "protocol_freeze_record_and_validator"
+  ],
+  "integrated_regression": {
+    "tests_passed": 150,
+    "tests_failed": 0,
+    "warnings": 1,
+    "warning_scope": "synthetic Gaussian-process optimizer lower-bound warning only",
+    "ruff_status": "all_changed_python_checks_passed"
+  },
+  "execution_state": {
+    "synthetic_end_to_end_engineering_complete": true,
+    "real_development_package_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "authorization": {
+    "train_authorization_artifact_exists": false,
+    "model_training_authorized": false,
+    "holdout_input_open_authorized": false,
+    "holdout_truth_release_authorized": false,
+    "holdout_scoring_authorized": false,
+    "next_transition_requires_explicit_user_decision": true
+  },
+  "status_content_sha256": "88c7d87c66800a25e084243a8f3c5ecf5be290ebf37a04893122dc04053f4124"
+}

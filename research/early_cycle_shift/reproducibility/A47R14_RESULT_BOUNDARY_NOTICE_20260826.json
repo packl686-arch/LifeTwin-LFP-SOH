@@ -1,0 +1,24 @@
+{
+  "schema_version": "lifetwin.a47r14.result_boundary_notice.v0.1",
+  "run_id": "A47R14_SOURCE_WITHIN_FINITE_METRIC_DIAGNOSTIC_A1_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R14_20260826",
+  "role": "post_result_forward_correction_source_within_exploratory_only",
+  "terminal_status": "completed_source_within_diagnostic",
+  "source_scope": ["MATR_A123_FASTCHARGE", "UCONN_ISU_ILCC_AGING", "MICHIGAN_BATTERY_LAB_NMC"],
+  "raw_output_schema_caveat": "reused_a47r9_writer_sidecars_do_not_govern_interpretation",
+  "source_model_status": {
+    "MATR_A123_FASTCHARGE": {"lognormal": "NA_nonfinite_inner_nll", "weibull": "complete_delta_minus_0.546133537699176"},
+    "UCONN_ISU_ILCC_AGING": {"lognormal": "complete_delta_minus_0.7904668291480221", "weibull": "complete_delta_minus_0.7563992677362372"},
+    "MICHIGAN_BATTERY_LAB_NMC": {"lognormal": "complete_delta_plus_0.17317425220415839", "weibull": "NA_no_finite_inner_nll"}
+  },
+  "scientific_evidence_increment": 0,
+  "source_gate_increment": 0,
+  "comparable_family_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "tongji_accessed": false,
+  "pooled_or_lodo_claim": false,
+  "cross_source_nll_ranking": false,
+  "current_state_unchanged": true,
+  "raw_output_immutable": true
+}

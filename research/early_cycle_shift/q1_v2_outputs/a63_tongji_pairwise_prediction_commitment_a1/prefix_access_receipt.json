@@ -1,0 +1,18 @@
+{
+  "accessed_path": "research/early_cycle_shift/confirmation_prefix_tongji_2022_process_sealed_v1_20260823/prefix_p100.csv",
+  "fields_accessed": [
+    "opaque_cell_id",
+    "cycle_index",
+    "prefix_p",
+    "discharge_capacity_ah",
+    "q_ref_ah",
+    "soh",
+    "chemistry_domain"
+  ],
+  "model_fit_checkpoint_sha256": "a3d3bcb1dada4e43220ab368950ee4a14a7af0d7aa054ab95f59b8d106c60401",
+  "outcome_or_followup_fields_accessed": false,
+  "run_id": "A63_TONGJI_PAIRWISE_PREDICTION_COMMITMENT_A1_20260827",
+  "schema_version": 1,
+  "tongji_truth_accessed": false,
+  "verified_sha256": "c1937b18a7596b95e63d69d75ab9e8b2e9ac5c2494511fa36d370f4c610624c2"
+}

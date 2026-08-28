@@ -1,0 +1,67 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a56r4_farasis_long_rpt_qualification.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A56R4_FARASIS_LONG_RPT_OBSERVATION_QUALIFICATION_20260827",
+  "status": "frozen_post_A56_A56R2_failures_and_A56R1_A56R3_outcome_free_layout_audits_pre_A56R4_numeric_access",
+  "created_date": "2026-08-27",
+  "standing_user_authorization": "continue_the_full_research_workflow_autonomously",
+  "execution_decision": "authorized_for_one_post_result_development_only_numeric_qualification_run",
+  "lineage": {
+    "A56": "failed_closed_wrong_capacity_alias_no_endpoint_aggregate",
+    "A56R1": "completed_outcome_free_token_inventory",
+    "A56R2": "failed_closed_wrong_wide_orientation_no_endpoint_aggregate",
+    "A56R3": "completed_outcome_free_layout_inventory"
+  },
+  "bound_archive": {
+    "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+    "size_bytes": 1728551,
+    "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+    "expected_workbooks": 123
+  },
+  "long_schema_contract": {
+    "header_row_search": "first_20_rows",
+    "coordinate_header_exact_casefolded": ["rpt number", "rpt"],
+    "capacity_header_exact_casefolded": ["discharge_ah", "discharge_cap"],
+    "exactly_one_header_pair_in_exactly_one_worksheet": true,
+    "data_rows": "all_rows_after_selected_header",
+    "coordinate_cell": "exact_case_insensitive_RPT_followed_by_nonnegative_integer",
+    "capacity_cell": "strictly_positive_finite_numeric_Ah",
+    "both_blank": "ignore_row",
+    "one_sided_blank_or_malformed_pair": "fail_closed_run",
+    "coordinate_order": "strictly_increasing_not_required_consecutive",
+    "interpolation": false,
+    "formula_macro_or_external_link": "fail_closed_run"
+  },
+  "estimand": {
+    "name": "source_specific_observation_defined_C_over_3_RPT_capacity_threshold_crossing_after_fifth_observed_RPT",
+    "not_p100": true,
+    "not_physical_cycle_100": true,
+    "not_EFC": true,
+    "reference": "median_capacity_of_first_five_aligned_RPT_rows",
+    "landmark": "fifth_observed_RPT_row_regardless_of_RPT_ordinal_label",
+    "risk_rule": "first_five_observed_RPT_capacities_all_strictly_above_threshold",
+    "event": "first_post_landmark_RPT_capacity_at_or_below_threshold",
+    "right_censor": "last_post_landmark_RPT_ordinal_if_no_event",
+    "thresholds": [0.79, 0.80, 0.81],
+    "persistence_sensitivity": "two_consecutive_post_landmark_low_RPT_observations"
+  },
+  "qualification": {
+    "minimum_at_risk": 25,
+    "minimum_interval_events": 25,
+    "support_pass_does_not_equal_comparability_or_model_readiness": true,
+    "current_support_family_increment": 0,
+    "current_analysis_eligible_comparable_increment": 0,
+    "current_model_ready_increment": 0,
+    "current_holdout_increment": 0,
+    "training_authorized": false,
+    "Tongji_access_authorized": false
+  },
+  "run_contract": {
+    "run_id": "FARASIS_A56R4_LONG_RPT_OBSERVATION_QUALIFICATION_A1_20260827",
+    "run_basename": "farasis_a56r4_long_rpt_observation_qualification_a1",
+    "RUN_STARTED_before_first_numeric_capacity_read": true,
+    "same_run_id_retry": false,
+    "terminal_marker_last": true
+  },
+  "claim_boundary": "Post-result source-specific support qualification only. It cannot be called p100, physical-cycle L80, comparable/model-ready data, training, LODO, holdout validation, or Q1 efficacy evidence.",
+  "scientific_evidence_increment_by_protocol_creation": 0
+}

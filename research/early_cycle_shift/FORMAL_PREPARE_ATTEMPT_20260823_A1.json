@@ -1,0 +1,29 @@
+{
+  "schema_version": "lifetwin.formal_prepare_attempt.v0.1",
+  "attempt_id": "FORMAL_PREPARE_20260823_A1",
+  "executed_at_utc": "2026-08-23T07:43:54.993Z",
+  "status": "failed_closed_before_model_fit",
+  "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+  "failed_stage": "shared_feature_extraction",
+  "error": "physical cell is not at risk at landmark",
+  "root_cause": "ISU cycling discharge capacity is an operating-cycle quantity while frozen L80 risk eligibility is defined by independent C/5 RPT capacity; rated-capacity normalization made the two measurements look like the same SOH variable",
+  "aggregate_input_diagnostics": {
+    "MATR_p50_end_rated_soh_le_0p8_count": 0,
+    "MATR_p100_end_rated_soh_le_0p8_count": 0,
+    "ISU_p50_end_rated_capacity_ratio_le_0p8_count": 159,
+    "ISU_p50_cell_count": 249,
+    "ISU_p100_end_rated_capacity_ratio_le_0p8_count": 155,
+    "ISU_p100_cell_count": 243,
+    "individual_cell_identities_exported_in_diagnostic": false,
+    "outcome_values_used_to_choose_transform": false
+  },
+  "partial_output_directory": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/prepared_inputs",
+  "partial_output_must_not_be_used": true,
+  "model_training_performed": false,
+  "formal_lodo_performed": false,
+  "h1_h2_performed": false,
+  "tongji_input_opened": false,
+  "tongji_truth_opened": false,
+  "tongji_scoring_performed": false,
+  "attempt_content_sha256": "f2f3ca4d040cee5d9753fee85bf8a4060da56b6cd0ed3bf27dd068b2e401a238"
+}

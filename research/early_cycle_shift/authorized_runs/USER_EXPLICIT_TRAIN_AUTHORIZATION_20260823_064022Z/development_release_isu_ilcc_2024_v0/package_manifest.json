@@ -1,0 +1,86 @@
+{
+  "schema_version": "lifetwin-development-release-v0.1",
+  "package_id": "isu_ilcc_2024_v0",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+  "source_snapshot_sha256": "f45f17ae76833347cd3fba4c88268048aaa693914b1ea54b6a980f0f524030b2",
+  "qualification_summary_sha256": "4754305ebf79dbff9d89656a73ab1a08630bf9550fb4b3681c8b9ca25f55b513",
+  "development_release_plan_sha256": "c9ef4f5e66c6a48285045ba23be77a05b41363116a423f8318b99f21232a8ed6",
+  "generator_sha256": "14791213639dc832727bd9d863e57a1ef6c3bcefb348c0a04c85066ec407d540",
+  "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+  "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+  "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+  "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "created_at_utc": "2026-08-23T07:25:48.611Z",
+  "feature_columns": [
+    "source_family_id",
+    "campaign_id",
+    "snapshot_id",
+    "physical_cell_id",
+    "cycle_index",
+    "prefix_p",
+    "discharge_capacity_ah",
+    "charge_capacity_ah",
+    "discharge_start",
+    "discharge_stop",
+    "q_ref_ah",
+    "q_ref_rule_id",
+    "soh_discharge",
+    "capacity_rule_id",
+    "cycle_index_rule_id",
+    "upstream_snapshot_id"
+  ],
+  "label_columns": [
+    "source_family_id",
+    "campaign_id",
+    "snapshot_id",
+    "physical_cell_id",
+    "prefix_p",
+    "event_observed",
+    "is_right_censored",
+    "l80_cycle",
+    "followup_cycle",
+    "time_to_event_or_censor",
+    "l80_threshold",
+    "q_ref_rule_id",
+    "l80_rule_id"
+  ],
+  "landmark_counts": {
+    "50": {
+      "prefix_p": 50,
+      "physical_cell_count": 249,
+      "prefix_row_count": 12450,
+      "label_row_count": 249,
+      "observed_event_count": 203,
+      "right_censored_count": 46
+    },
+    "100": {
+      "prefix_p": 100,
+      "physical_cell_count": 243,
+      "prefix_row_count": 24300,
+      "label_row_count": 243,
+      "observed_event_count": 203,
+      "right_censored_count": 40
+    }
+  },
+  "common_observed_event_count": 203,
+  "all_file_sha256": {
+    "feature_schema.json": "89f54444b9e118c3e56372e9fb3b6ec44af0d52d8f953e559322b0786c220c57",
+    "label_schema.json": "700c7585ff40b047b7fc2865ad1fd798ce39d70783f394ffa9df47e8e9d51e0d",
+    "prefix_p050.csv": "0fdb27bb231eba236a745fa8e37a8df47827495601692672ecb54d2cb35c0ee2",
+    "prefix_p100.csv": "c05ab7aad573eecdf02f82290d7d9b28d8e3ce71386bbc7212a4c03be637067f",
+    "labels_p050.csv": "d7b73a8b2a37214e9ad5ffe91b5f54730e9b8f04d40987f441dd245d2dd64c75",
+    "labels_p100.csv": "5687f1e74c8c74bd92de422f590acd8cb0bc17a616d9b772f9a668b38095d9d1"
+  },
+  "assertions": {
+    "authorization_verified_before_source_access": true,
+    "prefix_and_label_tables_physically_separate": true,
+    "prefix_tables_contain_no_outcome_fields": true,
+    "p50_and_p100_independent_source_passes": true,
+    "individual_development_labels_released": true,
+    "holdout_input_or_truth_in_package": false,
+    "package_itself_authorizes_training": false
+  },
+  "manifest_content_sha256": "ceda8319c833b15d4fe2953ebc08ba59df5dca2b334e8dbe1ec38bb18b122434"
+}

@@ -1,0 +1,22 @@
+{
+  "amendment_a16_bundle_sha256": "7c0b6c81d607ca6efd10d64d0b0ac4dc82cb9f57cff96d8f9d60d2859b444197",
+  "assertions": {
+    "A15_preserved_and_superseded_pre_execution": true,
+    "exact_A14_custody_evidence_bound": true,
+    "exact_permission_sets_bound": true,
+    "numeric_access_authorized": false,
+    "permission_sets_disjoint": true,
+    "pickle_payload_or_opcode_access_authorized": false,
+    "pre_member_access_timing_disclosed": true,
+    "source_count_increment": 0,
+    "training_authorized": false
+  },
+  "decision": "A15_superseded_and_A16_exact_permission_member_identity_audit_may_be_implemented",
+  "effective_protocol_chain_sha256": "ff3568c8f69735bca25399b8889e270c54de26be58fe283430c89d73741d7e48",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A16_STANFORD_PERMISSION_ERRATUM_20260824.json": "31d46c8ba62b410fa066e7666ead12dddd029cab714cb9e899b9d01a8e808486",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A16_STANFORD_PERMISSION_ERRATUM_20260824.md": "0c0fe27609f77f05104136be4c31719dfe4162d2cc4d393e70389f2f3b833822"
+  },
+  "parent_effective_protocol_chain_sha256": "efc40653ac93a3ef09ece88466f0b0041ddc7262af3a63cdcf7833e455128414",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A16_20260824"
+}

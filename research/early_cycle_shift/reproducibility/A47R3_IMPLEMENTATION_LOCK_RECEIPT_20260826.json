@@ -1,0 +1,14 @@
+{
+  "schema_version": "lifetwin.a47r3.implementation_lock_receipt.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R3_20260826",
+  "run_id": "A47R3_SOURCE_WITHIN_AFT_BASELINE_COMPARISON_20260826",
+  "status": "candidate_preexecution",
+  "protocol_sha256": "a38a11c711bf7af76d27ecd0d5ba5096aa3c44c593e4b4ab47ed660b172504d2",
+  "runner_sha256": "1ae3404d39ae5eb7b80c14d847d2b9f7ef1458101acfc38e3b93fadf51aaea67",
+  "test_sha256": "46b2c645b7adedf339dbeb3970d3d7ee7858c15543773661ec2e0f9d096d918a",
+  "environment_sha256": "768ea33323f51d7a07adc601e14350307556e1a6b6637dd2197f387d9e81590c",
+  "verification": {"command": "PYTHONPATH=src .venv/Scripts/python.exe -m pytest -q tests/test_a47r3_execution_lock.py", "exit_code": 0, "tests_passed": 2, "execution_started": false},
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true,
+  "boundary": "This receipt certifies only lock-helper engineering; it is not a model, endpoint, LODO, holdout or Q1 result."
+}

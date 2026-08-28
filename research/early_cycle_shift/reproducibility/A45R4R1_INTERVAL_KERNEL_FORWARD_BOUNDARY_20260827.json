@@ -1,0 +1,18 @@
+{
+  "note_id": "A45R4R1_INTERVAL_KERNEL_FORWARD_BOUNDARY_20260827",
+  "status": "candidate_non_current_not_executed",
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A45R4R1_INTERVAL_KERNEL_FORWARD_FIX_20260827.json",
+  "protocol_sha256": "6ed3a6670894131ab2674f4466bf21febce7e3dbdf5485d8e2292003b249765a",
+  "receipt_path": "research/early_cycle_shift/reproducibility/A45R4R1_INTERVAL_KERNEL_ENGINEERING_RECEIPT_20260827.json",
+  "receipt_sha256": "b75cd106a4feb0c2523a0f63f64464aebf4a93306656b9e19a2ea8d9598aa706",
+  "current_scientific_state": {
+    "current_protocol": "A44R2",
+    "current_comparable_development_families": 0,
+    "model_ready_development_families": 0,
+    "interval_holdout_families": 0,
+    "project_data_read": false,
+    "training_authorized": false,
+    "scientific_evidence_increment": 0
+  },
+  "interpretation": "Engineering-only synthetic validation; test pass is not scientific evidence."
+}

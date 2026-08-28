@@ -1,0 +1,41 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a12.running",
+  "status_time": "2026-08-24T04:47:00+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A12_20260824",
+  "effective_protocol_chain_sha256": "f0593eca7fef906b7f50ec8aa921ea07b5fe2d1e49b71977172d1a5b9549e220",
+  "source_gate_snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+  "counts": {
+    "support_qualified_development": 4,
+    "analysis_eligible_comparable_development": 3,
+    "interval_internal_holdout": 0
+  },
+  "Farasis": {
+    "run_id": "FARASIS_RAW_ACQUISITION_V2_1_A12_A1",
+    "canonical_role": "development_candidate",
+    "execution_status": "running_raw_byte_download",
+    "started_utc": "2026-08-23T20:38:25.485895+00:00",
+    "partial_exists": true,
+    "completed_archive_exists": false,
+    "partial_size_bytes_observed_at_status": 3531603968,
+    "expected_size_bytes": 8988222015,
+    "byte_identity_verified": false,
+    "member_names_seen": false,
+    "headers_or_rows_seen": false,
+    "numeric_or_outcome_values_seen": false,
+    "development_family_count_increment": 0,
+    "scientific_support_status": "not_evaluated",
+    "measurement_comparability_status": "not_evaluated"
+  },
+  "RWTH": {
+    "canonical_role": "process-sealed internal holdout candidate with validated byte custody; not qualified or scored",
+    "container_metadata_scope": "ZIP64 trailer and central-directory metadata structure internally consistent",
+    "member_payload_CRC_verified": false,
+    "local_header_consistency_verified": false,
+    "source_count_increment": 0
+  },
+  "source_gate_passed": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

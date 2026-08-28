@@ -1,0 +1,74 @@
+{
+  "analysis_eligible_comparable_family_increment": 0,
+  "classification": "engineering_traceability_only_not_scientific_evidence",
+  "common_schedule_sensitivity_executed": false,
+  "current_state_sha256": "c9656c0aeb13e4b4ba1e69f48a2cab52e356a39e142f06cf5c115f68bc337b50",
+  "declared_source_root": "D:/LFPData/ISU_ILCC_Figshare_v2_raw",
+  "effective_manifest_sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "engineering_verification": {
+    "pytest_passed_count": 11,
+    "real_ISU_bytes_read": false,
+    "synthetic_only": true,
+    "tests_are_scientific_evidence": false
+  },
+  "exactly_251_ITT_cells_required": true,
+  "exactly_four_standard_variants_required": true,
+  "execution_order": 3,
+  "holdout_scoring_authorized": false,
+  "implementation_bundle_sha256": "f35c4aa2a1064129dd5834e436412e472920f4f4a6af15358535eec82f827ad1",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/experiments/isu_a35r1_source_lock.py",
+      "sha256": "2682ef4553e54c921d71a74c13b751aed0baccd4e47bed98394dd5aa536c1411",
+      "size_bytes": 9650
+    },
+    {
+      "path": "scripts/freeze_isu_a35r1_source_implementation.py",
+      "sha256": "7e9774bb2118bf9ba8ad4729cae5be14c5a6b9257f71e01b46660d44a6d1a39c",
+      "size_bytes": 1232
+    },
+    {
+      "path": "src/lifetwin/data/isu_p100_recertification_a35r1_candidate.py",
+      "sha256": "084b2857a65698164ff9b1b38904e2217b38507cfab86319435bbfdd5304184f",
+      "size_bytes": 14839
+    },
+    {
+      "path": "src/lifetwin/experiments/isu_p100_recertification_a35r1_candidate_run.py",
+      "sha256": "9717ef499991223aa8df1245df01820743b100a6d257cd96237b35eb16b427d2",
+      "size_bytes": 11464
+    },
+    {
+      "path": "tests/test_isu_p100_recertification_a35r1_candidate.py",
+      "sha256": "0c58864be9053f5a0a97157e58874f1f305a14a1fde178e8c1cf08e5aec0011a",
+      "size_bytes": 2944
+    }
+  ],
+  "inventory_path": "research/early_cycle_shift/ISU_ILCC_RAW_ARCHIVE_INVENTORY_V1.json",
+  "metadata_sha256": {
+    "research/early_cycle_shift/ISU_ILCC_RAW_ARCHIVE_INVENTORY_V1.json": "7d4ad57923a5099ab5176f16d0c53df4a713bcf405f1764972630c0f8d84352c",
+    "research/early_cycle_shift/ISU_ILCC_RAW_ARCHIVE_SNAPSHOT_V0.json": "387931be96ac4835d12990284a507c57c5a501dd7539453101c137ec11b4b265",
+    "research/early_cycle_shift/ISU_ILCC_STREAMING_ACCESS_RULE_V0.json": "f9660ea88b0eef5869d42343bff801fd9648b11bd70b4890f9a43d423d416bd4",
+    "research/early_cycle_shift/q1_protocol_v2/ISU_INTERVAL_RECERTIFICATION_RULE_A6_20260824.json": "804d15f86aa0884e21b74f93d184e43965764d8dd7c3658ad1d7aa71a66641fb"
+  },
+  "model_ready_family_increment": 0,
+  "next_fixed_source": "UCONN_ISU_ILCC_AGING",
+  "planned_inspection_schedule_established": false,
+  "prefix_may_depend_on_post_p100_data": false,
+  "run_basename": "isu35r1a1",
+  "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "same_run_id_retry_resume_or_overwrite_allowed": false,
+  "schema_version": "lifetwin.isu_a35r1.source_lock.v0.1",
+  "snapshot_path": "research/early_cycle_shift/ISU_ILCC_RAW_ARCHIVE_SNAPSHOT_V0.json",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "source_payload_access_before_run_reservation": false,
+  "sparse_entry_likelihood_conditioned_on_S_E": true,
+  "status": "locked_for_single_post_matr_isu_execution",
+  "training_authorized": false,
+  "variant_ids": [
+    "primary_80",
+    "persistence_80",
+    "threshold_79",
+    "threshold_81"
+  ]
+}

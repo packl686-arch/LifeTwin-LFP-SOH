@@ -1,0 +1,15 @@
+{
+  "run_id": "STANFORD_NUMERIC_OPTIONAL_MISSINGNESS_V2_1_A50_A1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A50_STANFORD_OPTIONAL_MISSINGNESS_20260826",
+  "status": "running_non_current_development_only",
+  "started_after_implementation_lock": true,
+  "output_directory": "research/early_cycle_shift/q1_v2_outputs/stanford_numeric_optional_missingness_v2_1_a50_a1",
+  "intermediate_directory_pattern": "stanford_numeric_optional_missingness_v2_1_a50_a1.inprogress-*",
+  "current_scientific_state_unchanged": true,
+  "current_comparable_families": 0,
+  "current_model_ready_families": 0,
+  "current_interval_holdout_families": 0,
+  "training_or_model_selection": false,
+  "holdout_or_Tongji_access": false,
+  "terminal_result_not_available": true
+}

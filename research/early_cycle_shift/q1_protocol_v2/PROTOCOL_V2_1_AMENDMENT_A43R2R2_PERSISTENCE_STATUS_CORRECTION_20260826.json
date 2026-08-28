@@ -1,0 +1,40 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a43r2r2.persistence_status_correction",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A43R2R2_20260826",
+  "status": "post_result_mechanical_correction_frozen",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A43R2R1_20260826",
+  "parent_run_id": "NASA_AMES_ORDINARY_AGEING_COORDINATE_QC_A43R2R1_V2_1_A1",
+  "run_id": "NASA_AMES_ORDINARY_AGEING_PERSISTENCE_STATUS_CORRECTION_A43R2R2_V2_1_A1",
+  "run_basename": "nasa_a43r2r2a1",
+  "source_family_id": "NASA_AMES_18650",
+  "source_campaign_id": "NASA_AMES_ORDINARY_AGEING",
+  "purpose": "Correct the persistence cross-tab without changing the parent flow, endpoint, or scientific eligibility.",
+  "persistence_confirmation_status": {
+    "confirmed_low": "a next valid post-crossing observation is still at or below the frozen threshold; later recovery, if any, is reported separately",
+    "confirmed_recovery": "the next valid post-crossing observation is above the frozen threshold",
+    "no_next_valid_observation": "no next valid post-crossing observation exists; persistence remains unconfirmed",
+    "not_applicable": "the cell has no first crossing"
+  },
+  "required_counts": {
+    "total_cells": 34,
+    "any_first_crossing": 4,
+    "confirmed_low": 3,
+    "confirmed_recovery": 0,
+    "no_next_valid_observation": 1,
+    "not_applicable": 30
+  },
+  "scientific_gate": {
+    "support_qualification_increment": 0,
+    "analysis_eligible_comparable_family_increment": 0,
+    "model_ready_family_increment": 0,
+    "holdout_family_increment": 0,
+    "physical_cycle_p100_claim": false,
+    "endpoint_events_created": false
+  },
+  "output_contract": {
+    "capacity_values_exported": false,
+    "endpoint_rows_exported": false,
+    "parent_per_cell_rows_reused": true,
+    "raw_recheck_only_for_crossing_status": true
+  }
+}

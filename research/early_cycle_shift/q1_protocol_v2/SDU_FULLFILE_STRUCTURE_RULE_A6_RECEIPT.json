@@ -1,0 +1,13 @@
+{
+  "decision": "SDU_A6_postclose_identity_clock_structure_audit_may_run_once",
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/SDU_FULLFILE_STRUCTURE_RULE_A6_20260824.json": "7ecd8ce8db106d8a67cfdfaf0724e6463d0c777b2de1bc322b5b4e52fb31d41f",
+    "research/early_cycle_shift/q1_protocol_v2/SDU_FULLFILE_STRUCTURE_RULE_A6_20260824.md": "45f20eca7a89d3d80f8034b73b904d8093889aea98285309e7fa4628b2e048b2",
+    "scripts/audit_sdu_fullfile_structure_a6.py": "4f6cdc3ee13a0dcf93ee8b28152f3965cddade8ee2197697957d86aeb725719f",
+    "src/lifetwin/data/sdu_fullfile_structure_a6.py": "b79229e67d29c0618663feec56349a4b4be01718f46306fbeb3e7d37f973cbc3",
+    "tests/test_sdu_fullfile_structure_a6.py": "283cf3693cc103150991e9f891fa7ae603930f8225ad16951600e8b084004781"
+  },
+  "rule_bundle_sha256": "ec809988f20430f26a6a63800ab105a57bd9fa49cef0961460f57c92abcd0254",
+  "training_authorized": false
+}

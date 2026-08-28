@@ -1,0 +1,10 @@
+{
+  "schema_version": "lifetwin.a49.payload_manifest.v0.1",
+  "run_id": "A49_OBSERVATION_PROCESS_AUDIT_20260826",
+  "payloads": {
+    "aggregate_observation_process_audit.json": "generated",
+    "observation_process_audit_report.md": "generated",
+    "protocol.json": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A49_OBSERVATION_PROCESS_AUDIT_20260826.json"
+  },
+  "scientific_evidence_increment": 0
+}

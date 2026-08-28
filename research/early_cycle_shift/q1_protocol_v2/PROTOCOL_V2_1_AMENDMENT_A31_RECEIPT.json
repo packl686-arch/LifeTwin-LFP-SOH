@@ -1,0 +1,18 @@
+{
+  "amendment_a31_bundle_sha256": "49f1f35bad6215c5411f5162d4ab3fab123ba723a5f0d459f55ba7dbaf56f870",
+  "assertions": {
+    "A30_prefix_is_diagnostic_only": true,
+    "frozen_after_A30_start_before_A30_aggregate": true,
+    "prefix_eligibility_is_positions_1_to_100_only": true,
+    "suffix_invariance_attacks_are_mandatory": true,
+    "training_or_holdout_access_authorized": false
+  },
+  "decision": "separate_prefix_eligibility_from_all_post_position_100_information",
+  "effective_protocol_chain_sha256": "101598b623e406e22f7cc72135f7fe7b674508796fdb8f26ab6b51aeb4a848dc",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A31_STANFORD_PREFIX_SUFFIX_SELECTION_FIREWALL_20260824.json": "32a250823e9359f58a3122ba0c07dac8236315f30dd9ef9e868047a45c49ebe8",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A31_STANFORD_PREFIX_SUFFIX_SELECTION_FIREWALL_20260824.md": "9436ee7dced62b03cddec7deb18b1e20b9feb5e15b8a710cb6a4786508a20d29"
+  },
+  "parent_effective_protocol_chain_sha256": "3bee706436a5bc689faebd81a880bc44fa6026dd0dbf4163a1b64062bf35a543",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A31_20260824"
+}

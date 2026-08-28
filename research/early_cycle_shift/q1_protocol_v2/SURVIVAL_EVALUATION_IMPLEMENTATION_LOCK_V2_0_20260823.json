@@ -1,0 +1,69 @@
+{
+  "lock_id": "LIFETWIN_Q1_V2_SURVIVAL_EVALUATION_LOCK_20260823",
+  "freeze_time": "2026-08-23T23:45:23+08:00",
+  "status": "mechanical_implementation_lock_before_v2_model_predictions",
+  "timing_disclosure": {
+    "v1_h1_h2_results_seen": true,
+    "michigan_and_nasa_qualification_counts_seen": true,
+    "v2_model_predictions_seen": false,
+    "xjtu_numeric_outcomes_seen": false,
+    "sdu_numeric_outcomes_seen": false,
+    "tongji_model_input_opened": false,
+    "tongji_individual_truth_opened": false,
+    "claim": "not_a_full_preregistration"
+  },
+  "primary_discrete_time_log_loss": {
+    "probability_clip_epsilon": 1e-12,
+    "event_rule": "survive_all_bins_ending_strictly_before_event_then_event_in_first_bin_ending_at_or_after_event",
+    "censor_rule": "survive_all_fully_observed_bins_ending_at_or_before_censor_time",
+    "event_beyond_grid": "hard_failure",
+    "censor_beyond_grid": "administratively_censored_at_grid_horizon",
+    "aggregation_within_family": "unweighted_mean_per_eligible_cell",
+    "aggregation_across_families": "unweighted_mean_of_family_contrasts"
+  },
+  "ipcw": {
+    "censoring_estimator": "reverse_kaplan_meier",
+    "censoring_reference_scope": "development_train_and_validation_rows_only",
+    "holdout_rows_in_censoring_reference": "hard_failure",
+    "support_minimum_g": 0.1,
+    "maximum_weight": 10.0,
+    "minimum_effective_sample_size": 30.0,
+    "minimum_effective_sample_fraction": 0.5,
+    "minimum_event_count_per_time": 5,
+    "minimum_alive_count_per_time": 5,
+    "maximum_clipped_fraction": 0.01,
+    "early_censored_rows": "zero_contribution_after_censoring",
+    "primary_report": "unclipped_integrated_brier_with_clipped_sensitivity_and_gate_status"
+  },
+  "uno_concordance": {
+    "larger_score_means": "earlier_event",
+    "event_weight": "inverse_square_development_censor_survival_at_event_left_limit",
+    "risk_tie_credit": 0.5,
+    "minimum_comparable_pairs": 10,
+    "undefined_or_zero_support": "unavailable_not_imputed"
+  },
+  "fixed_horizon_calibration": {
+    "horizons": "selected_using_inner_development_outcomes_only",
+    "early_censored_rows": "zero_weight",
+    "calibration_logit_clip_epsilon": 1e-6,
+    "calibration_in_the_large": "weighted_logistic_intercept_with_prediction_logit_as_unit_slope_offset",
+    "calibration_intercept_and_slope": "unpenalized_ipcw_weighted_logistic_recalibration",
+    "binning": "stable_equal_count_quantile_bins_over_active_rows",
+    "separation_or_singular_hessian": "unavailable_not_regularized_or_imputed",
+    "minimum_active_rows": 20,
+    "minimum_events": 5,
+    "minimum_alive": 5
+  },
+  "implementation_sha256": {
+    "src/lifetwin/evaluation/survival.py": "6798c372301234b4465192e8dffb832952a618d953b475780534d82ae6af92b4",
+    "src/lifetwin/evaluation/ipcw.py": "752b986fc712528c81955c75ad594c596874625da0389c03441d9d0404837422",
+    "tests/test_survival_evaluation_v2.py": "69c986845a961921b8f2e3e4fcb6a947e8b45c33d2bd627698f67fa99e088dd3",
+    "tests/test_ipcw_evaluation_v2.py": "14cf8f7ff99c67c1b6266383daf0c070ca521a837de9d118c401186ed8eccd57"
+  },
+  "execution_gate": {
+    "targeted_tests_required": 12,
+    "source_gate_still_required": true,
+    "training_authorized_by_this_lock": false,
+    "holdout_scoring_authorized_by_this_lock": false
+  }
+}

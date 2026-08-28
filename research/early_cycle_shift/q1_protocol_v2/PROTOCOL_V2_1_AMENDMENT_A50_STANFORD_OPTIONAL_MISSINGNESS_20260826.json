@@ -1,0 +1,82 @@
+{
+  "protocol_id": "LIFETWIN_Q1_V2_1_A50_STANFORD_OPTIONAL_MISSINGNESS_20260826",
+  "status": "post_result_development_only_forward_correction",
+  "supersedes": "LIFETWIN_Q1_V2_1_A30_STANFORD_NUMERIC_INTERVAL_20260824",
+  "current_pointer_effect": "non_current_a44r2_remains_current",
+  "evidence_role": "processed_selected_181_cell_development_sensitivity",
+  "execution_authorized": true,
+  "authorization_boundary": {
+    "development_only": true,
+    "training_or_model_selection": false,
+    "holdout_prediction_or_scoring": false,
+    "Tongji_individual_truth_or_score_access": false,
+    "third_party_split_labels_used": false,
+    "support_gate_does_not_equal_measurement_comparability": true,
+    "scientific_increment_if_support_pass": 0
+  },
+  "archive_identity": {
+    "path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+    "size_bytes": 6534047028,
+    "sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "expected_pickle_members": 181
+  },
+  "cohort_boundary": {
+    "first_party_186_to_processed_181": "unresolved",
+    "processed_181_is_not_official_186_population": true,
+    "physical_cell_identity_is_anonymized_only": true
+  },
+  "coordinate_and_estimand": {
+    "landmark": 100,
+    "coordinate_class": "BatteryLife_v11_processed_valid_discharge_observation_index",
+    "coordinate_is_physical_cycle_number": false,
+    "measurement_class": "standardized_aging_discharge_capacity_per_valid_recorded_observation",
+    "reference_rule": "median_of_first_10_valid_discharge_observations_at_or_before_landmark",
+    "reference_post_landmark_observations_forbidden": true,
+    "endpoint_rule": "observation_defined_capacity_threshold_crossing_interval",
+    "invalid_capacity_record_action": "retain_member_and_ledger_record_but_exclude_that_observation",
+    "valid_capacity_rule": "finite_positive_maximum_discharge_capacity_with_ratio_at_most_2x_nominal",
+    "optional_temperature_action": "covariate_missingness_only_not_member_failure",
+    "already_spent_cycles_action": "validate_and_report_anonymized_aggregate_only_no_coordinate_shift"
+  },
+  "prefix_suffix_firewall": {
+    "prefix_uses_only_first_100_valid_observations": true,
+    "prefix_identity_and_matrix_digest_are_outcome_free": true,
+    "records_after_valid_observation_100_cannot_change_prefix": true,
+    "endpoint_and_prefix_outputs_physically_separate": true,
+    "suffix_changes_may_change_endpoint_ledger_only": true,
+    "suffix_invariance_attacks_required": [
+      "invalid_capacity_after_landmark",
+      "missing_optional_temperature_after_landmark",
+      "truncation_after_landmark"
+    ]
+  },
+  "flow_requirements": {
+    "terminal_reasons": [
+      "member_schema_or_identity_failure",
+      "reference_incomplete",
+      "landmark_unavailable",
+      "at_risk",
+      "right_censored"
+    ],
+    "flow_conservation": "total=member_schema_or_identity_failure+reference_incomplete+landmark_unavailable+at_risk; at_risk=interval_event+right_censored",
+    "support_gate": "primary at_risk>=25 and interval_event>=25",
+    "support_increment_does_not_change_comparable_or_model_ready_counts": true
+  },
+  "implementation_binding": {
+    "runner": "scripts/audit_stanford_numeric_interval_a50.py",
+    "data_module": "src/lifetwin/data/stanford_numeric_interval_a50.py",
+    "test_module": "tests/test_stanford_numeric_interval_a50.py",
+    "runner_sha256": "6b175aaeb031abb746a76b60504b500ca38e14e557487ef659efc459cd8942bd",
+    "data_module_sha256": "9d51bad6b694ac5bcbd5c34db96afe20165fb6bcb206fea4175295537eda79b6",
+    "test_module_sha256": "d3e94f7b24444e4ab5dff37daa1845526338158144ef5eb234b017d58a1c8112",
+    "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "input_manifest_must_bind_before_member_access": true
+  },
+  "result_boundary": {
+    "prefix_rows_are_not_model_ready": true,
+    "no_lodo_or_external_validation": true,
+    "no_cross_source_nll_ranking": true,
+    "no_claim_of_physical_l80_or_lfp_generalization": true,
+    "measurement_comparability": "blocked_until_observation_process_and_coordinate_harmonization"
+  }
+}

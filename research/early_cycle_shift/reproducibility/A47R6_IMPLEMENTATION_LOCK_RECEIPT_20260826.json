@@ -1,0 +1,23 @@
+{
+  "receipt_id": "A47R6_IMPLEMENTATION_LOCK_RECEIPT_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R6_SOURCE_WITHIN_AFT_LOCK_20260826",
+  "protocol_sha256": "b7480ae8b79326ff800361de86ade8af3e3d7b14340d9a1ef82ed65fc1e45c25",
+  "implementation_sha256": {
+    "src/lifetwin/experiments/a47r6_source_within_aft_runner.py": "dd75419858bff5d16b6ec9513cc16c57b26c6b905f43d82ee7b603d9cf89031d",
+    "tests/test_a47r6_source_within_aft_runner.py": "fb4b8582e8fda8e1f1e63bba87d527f2e07ff2809d01c1e27e8dee3123bf9bd2",
+    "uv.lock": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+  },
+  "test_evidence": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q --basetemp .tmp_pytest_a47r6_unit tests/test_a47r6_source_within_aft_runner.py",
+    "result": "3 passed",
+    "tests_equal_scientific_support": false
+  },
+  "execution": {
+    "execution_authorized": false,
+    "input_jsonl_opened": false,
+    "model_fitted": false,
+    "prediction_or_score": false,
+    "current_source_gate_unchanged": true,
+    "supersedes_a47r5_without_rewriting_it": true
+  }
+}

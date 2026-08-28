@@ -1,0 +1,329 @@
+{
+  "schema_version": "lifetwin.a46.source_within_family_interval_diagnostic.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A46_20260826",
+  "run_id": "A46_SOURCE_WITHIN_FAMILY_INTERVAL_DIAGNOSTIC_A1",
+  "current_state_unchanged": true,
+  "scientific_evidence_increment": 0,
+  "inputs": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\matr35r1a2\\prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\matr35r1a2\\cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\isu35r1a2r1\\prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\isu35r1a2r1\\cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\m35r1a1\\prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\m35r1a1\\cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "sources": {
+    "MATR_A123_FASTCHARGE": {
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "n_at_risk": 134,
+      "n_interval_events": 83,
+      "n_right_censored": 51,
+      "entry_delayed_n": 0,
+      "interval_width_median": 1.0,
+      "qc": {
+        "prefix_invalid": 1,
+        "endpoint_invalid": 0
+      },
+      "selected_penalties": [
+        0.1,
+        0.0,
+        0.1,
+        0.0,
+        0.01
+      ],
+      "outer_folds": [
+        {
+          "outer_fold": 0,
+          "train_n": 107,
+          "test_n": 27,
+          "selected_penalty": 0.1,
+          "inner_nll_by_penalty": {
+            "0.0": 4.481250732130972,
+            "0.01": 4.482286682725584,
+            "0.1": 4.481198051210304,
+            "1.0": 4.484758792140759
+          },
+          "model_nll": 4.021424614598014,
+          "intercept_only_nll": 4.280138791379069,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 1,
+          "train_n": 107,
+          "test_n": 27,
+          "selected_penalty": 0.0,
+          "inner_nll_by_penalty": {
+            "0.0": 4.252055408877103,
+            "0.01": 4.275250628522568,
+            "0.1": 4.277809343007872,
+            "1.0": 4.281026259830568
+          },
+          "model_nll": 4.585895559105686,
+          "intercept_only_nll": 5.313802444417466,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 2,
+          "train_n": 107,
+          "test_n": 27,
+          "selected_penalty": 0.1,
+          "inner_nll_by_penalty": {
+            "0.0": 4.486933238695814,
+            "0.01": 4.400411682639501,
+            "0.1": 4.399533015560845,
+            "1.0": 4.400246445386115
+          },
+          "model_nll": 4.300266256861672,
+          "intercept_only_nll": 4.797481169524594,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 3,
+          "train_n": 107,
+          "test_n": 27,
+          "selected_penalty": 0.0,
+          "inner_nll_by_penalty": {
+            "0.0": 4.1695340280751,
+            "0.01": 4.17771589496629,
+            "0.1": 4.1819345840439635,
+            "1.0": 4.185774824828515
+          },
+          "model_nll": 5.206752954201932,
+          "intercept_only_nll": 5.845095688266985,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 4,
+          "train_n": 108,
+          "test_n": 26,
+          "selected_penalty": 0.01,
+          "inner_nll_by_penalty": {
+            "0.0": 4.539351871200191,
+            "0.01": 4.531341281709752,
+            "0.1": 4.539017989515297,
+            "1.0": 4.546783946926299
+          },
+          "model_nll": 3.635374900353944,
+          "intercept_only_nll": 4.3030898931458,
+          "fit_ok": true
+        }
+      ],
+      "mean_model_nll": 4.34994285702425,
+      "mean_intercept_only_nll": 4.907921597346784,
+      "mean_delta_nll_model_minus_intercept": -0.5579787403225334,
+      "interpretation": "source-within-family diagnostic only; not pooled, LODO, model-ready, holdout, or external validation evidence"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "n_at_risk": 189,
+      "n_interval_events": 174,
+      "n_right_censored": 15,
+      "entry_delayed_n": 181,
+      "interval_width_median": 118.0,
+      "qc": {
+        "prefix_invalid": 4,
+        "endpoint_invalid": 0
+      },
+      "selected_penalties": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outer_folds": [
+        {
+          "outer_fold": 0,
+          "train_n": 151,
+          "test_n": 38,
+          "selected_penalty": 0.1,
+          "inner_nll_by_penalty": {
+            "0.0": 2.2597922471554623,
+            "0.01": 2.257312468676882,
+            "0.1": 2.256102760425263,
+            "1.0": 2.2603712769035185
+          },
+          "model_nll": 2.3605922031635544,
+          "intercept_only_nll": 2.9262810998405806,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 1,
+          "train_n": 151,
+          "test_n": 38,
+          "selected_penalty": 0.0,
+          "inner_nll_by_penalty": {
+            "0.0": 2.2935537422585535,
+            "0.01": 2.329010211123847,
+            "0.1": 2.328585253005976,
+            "1.0": 2.33172471961676
+          },
+          "model_nll": 2.2224947792775978,
+          "intercept_only_nll": 3.0985453217282415,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 2,
+          "train_n": 151,
+          "test_n": 38,
+          "selected_penalty": 0.0,
+          "inner_nll_by_penalty": {
+            "0.0": 2.2844153047924096,
+            "0.01": 2.2891915089755925,
+            "0.1": 2.288263862278423,
+            "1.0": 2.293260253469442
+          },
+          "model_nll": 2.382550581181303,
+          "intercept_only_nll": 3.1131049515478693,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 3,
+          "train_n": 151,
+          "test_n": 38,
+          "selected_penalty": 0.0,
+          "inner_nll_by_penalty": {
+            "0.0": 2.309971533377599,
+            "0.01": 2.327223943610515,
+            "0.1": 2.323618735267698,
+            "1.0": 2.3246287488543382
+          },
+          "model_nll": 2.2567725000719543,
+          "intercept_only_nll": 3.0990764217545244,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 4,
+          "train_n": 152,
+          "test_n": 37,
+          "selected_penalty": 0.0,
+          "inner_nll_by_penalty": {
+            "0.0": 2.2779003785849943,
+            "0.01": 2.2836972540178273,
+            "0.1": 2.279396708637729,
+            "1.0": 2.282591598267067
+          },
+          "model_nll": 2.195338741802776,
+          "intercept_only_nll": 3.146769001946995,
+          "fit_ok": true
+        }
+      ],
+      "mean_model_nll": 2.2835497610994366,
+      "mean_intercept_only_nll": 3.0767553593636423,
+      "mean_delta_nll_model_minus_intercept": -0.7932055982642057,
+      "interpretation": "source-within-family diagnostic only; not pooled, LODO, model-ready, holdout, or external validation evidence"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "n_at_risk": 40,
+      "n_interval_events": 40,
+      "n_right_censored": 0,
+      "entry_delayed_n": 0,
+      "interval_width_median": 1.0,
+      "qc": {
+        "prefix_invalid": 0,
+        "endpoint_invalid": 0
+      },
+      "selected_penalties": [
+        0.1,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outer_folds": [
+        {
+          "outer_fold": 0,
+          "train_n": 32,
+          "test_n": 8,
+          "selected_penalty": 0.1,
+          "inner_nll_by_penalty": {
+            "0.0": 5.832132476584733,
+            "0.01": 5.80206572535486,
+            "0.1": 5.752548254446755,
+            "1.0": 5.766704208941783
+          },
+          "model_nll": 5.479775969471894,
+          "intercept_only_nll": 5.370677097316624,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 1,
+          "train_n": 32,
+          "test_n": 8,
+          "selected_penalty": 1.0,
+          "inner_nll_by_penalty": {
+            "0.0": 5.921220806683928,
+            "0.01": 5.868172096689689,
+            "0.1": 5.728456417219055,
+            "1.0": 5.622077985526765
+          },
+          "model_nll": 5.463585403932203,
+          "intercept_only_nll": 5.4182093504417965,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 2,
+          "train_n": 32,
+          "test_n": 8,
+          "selected_penalty": 1.0,
+          "inner_nll_by_penalty": {
+            "0.0": 5.679354380677246,
+            "0.01": 5.669256696374362,
+            "0.1": 5.635201060625952,
+            "1.0": 5.619774795488477
+          },
+          "model_nll": 5.3817103313181125,
+          "intercept_only_nll": 5.155626409786629,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 3,
+          "train_n": 32,
+          "test_n": 8,
+          "selected_penalty": 1.0,
+          "inner_nll_by_penalty": {
+            "0.0": 6.2109293803253225,
+            "0.01": 6.163334962557341,
+            "0.1": 5.984822013181633,
+            "1.0": 5.814661097681864
+          },
+          "model_nll": 5.34024495949952,
+          "intercept_only_nll": 5.336896423976837,
+          "fit_ok": true
+        },
+        {
+          "outer_fold": 4,
+          "train_n": 32,
+          "test_n": 8,
+          "selected_penalty": 1.0,
+          "inner_nll_by_penalty": {
+            "0.0": 5.542651203734445,
+            "0.01": 5.5029523920150165,
+            "0.1": 5.385563321298474,
+            "1.0": 5.321805287905065
+          },
+          "model_nll": 6.4643826250469285,
+          "intercept_only_nll": 6.360840679401498,
+          "fit_ok": true
+        }
+      ],
+      "mean_model_nll": 5.625939857853733,
+      "mean_intercept_only_nll": 5.528449992184678,
+      "mean_delta_nll_model_minus_intercept": 0.09748986566905504,
+      "interpretation": "source-within-family diagnostic only; not pooled, LODO, model-ready, holdout, or external validation evidence"
+    }
+  }
+}

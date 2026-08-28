@@ -1,0 +1,13 @@
+{
+  "A29_run_id_retired_without_execution": true,
+  "amendment_a30_bundle_sha256": "b5bad7d502e0768d1dd826aa61e963c1f71090faacdeed98b9a8a673181f5d4d",
+  "canonical_archive_path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+  "canonical_archive_sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+  "canonical_archive_size_bytes": 6534047028,
+  "effective_protocol_chain_sha256": "3bee706436a5bc689faebd81a880bc44fa6026dd0dbf4163a1b64062bf35a543",
+  "holdout_numeric_access_or_scoring_authorized": false,
+  "parent_effective_protocol_chain_sha256": "8413ec0f9a727285d28a6ed6943164e03eb36e79bd7154f9abba5d53f2384b86",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A30_20260824",
+  "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+  "training_authorized": false
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "lifetwin.authorized_early_cycle_run.v0.1",
+  "stage": "formal_authorized_week13_robustness",
+  "authorization_receipt": {
+    "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+    "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+    "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+    "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+    "analysis_code_supplement_lock_file_sha256": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e",
+    "execution_supplement_lock_file_sha256": "35bad4f472e3b42f25e3b2a0def34440c70efe5e4c992a4c3642e4e84e1ffeec"
+  },
+  "truth_free_prediction_authorization_receipt": {
+    "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+    "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+    "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+    "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+    "analysis_code_supplement_lock_file_sha256": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e",
+    "execution_supplement_lock_file_sha256": "e095c109f4184b911043a88ce256d414d079d530185c758491c795d4745ab6a2"
+  },
+  "resume_authorization_file_sha256": "5105014304fb48cf85ae32859862c6173b531c98192df7fcf886cf2015759953",
+  "truth_free_manifest_content_sha256": "99e40f99a2a4e5a4703f8936195efe3c74df78bc96dcd9cd4fd93d81f22f1524",
+  "robustness_report_file_sha256": "dc14d346f6867dd9b62ba0a238d3d628995c7a23878c517379ff557a15a697d7",
+  "robustness_report_content_sha256": "56a948203e71b6cbfdfe27febf347c63154d03b7317cdf4bbb19ab89db890c3f",
+  "assertions": {
+    "binary_robustness_success_claim_defined": false,
+    "can_rescue_failed_h1_or_h2": false,
+    "sealed_holdout_rows_received": false,
+    "resumed_from_immutable_truth_free_predictions": true
+  },
+  "manifest_content_sha256": "5a6b9662b6a4c4e619497ca11551187f2fe20b2ac529906daa6e6107ff1a2011"
+}

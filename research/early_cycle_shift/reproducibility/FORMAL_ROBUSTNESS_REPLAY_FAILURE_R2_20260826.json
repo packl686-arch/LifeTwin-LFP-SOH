@@ -1,0 +1,47 @@
+{
+  "artifact_id": "FORMAL_ROBUSTNESS_REPLAY_FAILURE_R2_20260826",
+  "artifact_role": "append_only_failed_reproduction_verification_receipt",
+  "supersedes_for_current_interpretation": [
+    "FORMAL_ROBUSTNESS_REPLAY_FAILURE_20260826",
+    "FORMAL_ROBUSTNESS_REPLAY_FAILURE_CANONICAL_20260826"
+  ],
+  "historical_formal_result": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1",
+  "terminal_status": "failed_closed_reproduction",
+  "exit_code": 1,
+  "sealed_holdout_opened": false,
+  "command": null,
+  "command_provenance": "not_retained_in_execution_receipt",
+  "started_at": null,
+  "ended_at": null,
+  "time_provenance": "execution_times_not_retained; no rounded estimates are supplied",
+  "observed_console_tail": "failed_closed\nKeyError: ('MATR_A123_FASTCHARGE', 'MATR_SEVERSON_FASTCHARGE_2019', 50)",
+  "observed_console_tail_sha256": "c1546109ca7eed56cb323a98ddc6c2a9c283c7c1743c476b39fb62bc2b757ecd",
+  "complete_traceback": null,
+  "complete_traceback_provenance": "not_retained",
+  "inferred_exception_type": "KeyError",
+  "inferred_exception_key_repr": "('MATR_A123_FASTCHARGE', 'MATR_SEVERSON_FASTCHARGE_2019', 50)",
+  "model_refit_or_reselection": "no_model_fit_or_reselection_artifact_was_produced; execution followed a fixed-predictor load path",
+  "old_payload_integrity": {
+    "verification_status": "unchanged",
+    "verification_scope": "read_only post-failure comparison; no historical pre-run byte snapshot was retained",
+    "files": [
+      {
+        "relative_path": "robustness_report.json",
+        "size_bytes": 1936024,
+        "sha256_before_reference": "dc14d346f6867dd9b62ba0a238d3d628995c7a23878c517379ff557a15a697d7",
+        "sha256_after_observed": "dc14d346f6867dd9b62ba0a238d3d628995c7a23878c517379ff557a15a697d7",
+        "last_write_time_utc_after_observed": "2026-08-23T11:54:35.2485204Z"
+      },
+      {
+        "relative_path": "robustness_manifest.json",
+        "size_bytes": 2211,
+        "sha256_before_reference": "353052091a53c3405284a4f2e625afaadd5d81134dfaade6201aaac3cf93690c",
+        "sha256_after_observed": "353052091a53c3405284a4f2e625afaadd5d81134dfaade6201aaac3cf93690c",
+        "last_write_time_utc_after_observed": "2026-08-23T11:54:35.2538391Z"
+      }
+    ]
+  },
+  "historical_result_is_not_overwritten": true,
+  "scientific_interpretation": "This 2026-08-26 invocation is a failed reproduction attempt only. It is not a new robustness result, not a null result, and not a replacement for the immutable 2026-08-23 formal artifact.",
+  "next_execution_rule": "The legacy robustness CLI target is deprecated and must fail before expensive computation when the persisted robustness_v1 directory exists; any real rerun requires a new output directory and execution version."
+}

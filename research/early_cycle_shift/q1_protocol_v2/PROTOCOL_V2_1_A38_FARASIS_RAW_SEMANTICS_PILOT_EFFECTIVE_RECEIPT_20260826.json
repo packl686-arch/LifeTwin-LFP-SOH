@@ -1,0 +1,10 @@
+{
+  "activated_at": "2026-08-26T02:15:49.206199+08:00",
+  "effective_overlay_id": "LIFETWIN_Q1_V2_1_A38_FARASIS_RAW_SEMANTICS_PILOT_20260826",
+  "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A38_FARASIS_RAW_SEMANTICS_PILOT_EFFECTIVE_MANIFEST_20260826.json",
+  "manifest_sha256": "d874cd75f27ecb14382b6c3b581f275438fd9628f9eda718b02f8d9036fe9425",
+  "row_values_read_before_pilot": false,
+  "schema_version": "lifetwin.q1_protocol_v2_1.a38_farasis_raw_semantics_pilot_effective_receipt.v0.1",
+  "status": "effective_pilot_activated",
+  "support_or_model_count_increment": 0
+}

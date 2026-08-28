@@ -1,0 +1,34 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a40_farasis_measurement_construct_gate.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A40_FARASIS_MEASUREMENT_CONSTRUCT_GATE_20260826",
+  "status": "candidate_only_pre_metadata_construct_audit",
+  "amendment_timing": "post_result_forward_amendment_after_A39_coordinate_audit",
+  "parent_run_id": "FARASIS_A39_COORDINATE_AUDIT_V2_1_A1",
+  "parent_result_seen": true,
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "source_role": "development_only_candidate_cannot_be_holdout",
+  "allowed_evidence": {
+    "A39_aggregate_coordinate_diagnostics": true,
+    "A37R2_footer_schema_aggregate": true,
+    "local_published_processing_code_metadata": true,
+    "local_readme_metadata": true,
+    "raw_archive_payload": false,
+    "number_relationship_xlsx": false,
+    "individual_rows_or_lifetime_labels": false
+  },
+  "frozen_decision_rule": {
+    "physical_cycle_route": "accepted only if an explicit noninterpolated cycle index exists and one-to-one mapping is documented; throughput/step/time alone cannot qualify",
+    "efc_time_route": "may be proposed as a separate estimand only in a future cross-source harmonization protocol; not activated by A40",
+    "fallback": "exclude Farasis from the current physical-cycle/p100 main analysis if no physical-cycle equivalence is established",
+    "result_driven_rescue": false
+  },
+  "outputs_allowed": {
+    "metadata_construct_decision": true,
+    "individual_rows_or_raw_values": false,
+    "endpoint_events_or_l80": false,
+    "support_or_model_count_increment": 0,
+    "training_authorized": false
+  },
+  "scientific_boundary": "A40 decides only whether the observed Farasis representation can support the current physical-cycle/p100 construct. It is not a source qualification, endpoint result, model result, or external validation.",
+  "scientific_evidence_increased_by_candidate_creation": false
+}

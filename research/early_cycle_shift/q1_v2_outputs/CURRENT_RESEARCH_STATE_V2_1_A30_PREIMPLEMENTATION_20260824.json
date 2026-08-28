@@ -1,0 +1,54 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a30.preimplementation",
+  "status_time": "2026-08-24T12:53:00+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A30_20260824",
+    "effective_protocol_chain_sha256": "3bee706436a5bc689faebd81a880bc44fa6026dd0dbf4163a1b64062bf35a543",
+    "protocol_pointer_sha256": "014ba98fc24b86e3d4b654b32798b4611376a9759dea073ffeaa8fd2cd2462b7",
+    "implementation_lock_exists": false,
+    "execution_status": "preimplementation_archive_path_identity_corrected"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "execution_status": "completed_181_of_181",
+    "result_sha256": "f55de41202cf0c14330ec89febd40075b42989673e718009f78441cdf78ac066",
+    "manifest_sha256": "40429eb7cb4097b5ab1a0018dcaabc02b04db9463b55007e2f4222c7d62d69c4",
+    "completion_marker_sha256": "9f56a595745f715f390b8322b327a2b8466eb4d970d652b772cb1be45b13c3a4",
+    "evidence_role": "completed_static_edge_path_schema_pass_only"
+  },
+  "A30_correction": {
+    "superseded_A27_path": "D:/LFPData/BatteryLife_v11_Stanford_processed/Stanford.zip",
+    "superseded_path_current_size_bytes": 1353123197,
+    "canonical_A14_A26_archive_path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+    "canonical_size_bytes": 6534047028,
+    "canonical_sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "alternate_archive_selection_allowed": false,
+    "numeric_access_started": false
+  },
+  "A29_rules_still_effective": {
+    "mutually_exclusive_terminal_flow_per_variant": true,
+    "main_coordinate": "processed_sequence_position",
+    "already_spent_cycles_may_shift_main_coordinate": false,
+    "support_increment_if_future_pass": 1,
+    "comparable_increment_under_A30": 0
+  },
+  "scientific_source_gate": {
+    "historical_snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "support_qualified_development_families": 4,
+    "measurement_comparable_provisional_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "evidence_boundaries": {
+    "Stanford_pickle_object_deserialization": false,
+    "Stanford_numeric_semantic_access": false,
+    "Stanford_endpoint_support_or_measurement_comparability_evaluated": false,
+    "Stanford_source_count_increment": 0,
+    "V2_interval_model_results_exist": false,
+    "new_strong_baseline_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

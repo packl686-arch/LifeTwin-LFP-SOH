@@ -1,0 +1,113 @@
+{
+  "schema_version": "lifetwin.protocol.a55.source_specific_endpoint_coarsening.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A55_SOURCE_SPECIFIC_ENDPOINT_COARSENING_20260827",
+  "status": "execution_authorized_development_endpoints_only",
+  "current_pointer_effect": "non_current; A44R2 remains current",
+  "post_result_disclosure": {
+    "status": "post_A49_and_post_A54_forward_mechanism_audit",
+    "known_before_freeze": [
+      "A49 showed source-specific interval-width and delayed-entry heterogeneity",
+      "A54 showed on synthetic data that wider inspections mechanically lower raw interval NLL",
+      "the released development endpoints do not contain a complete planned-visit schedule"
+    ],
+    "decision_rule": "execute all three fixed exposed-development releases and report every source; do not select sources by favorable result"
+  },
+  "input_contract": [
+    {
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "bytes": 628501,
+      "sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    {
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "bytes": 1142652,
+      "sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    {
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "bytes": 199670,
+      "sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  ],
+  "coarsening_contract": {
+    "schedule_id": "A55_source_specific_numeric_remaining_step_100",
+    "coordinate_origin": "remaining_coordinate_zero_at_source_landmark",
+    "start": 0,
+    "stop": 10000,
+    "step": 100,
+    "event_rule": "floor_L_and_ceiling_R_on_fixed_grid_preserving_E_less_than_R",
+    "right_censor_rule": "floor_C_on_fixed_grid_and_fail_if_before_entry",
+    "delayed_entry_rule": "retain_source_entry_coordinate_and_report_L_less_than_E_less_than_R",
+    "cross_source_physical_schedule_claim": false,
+    "common_schedule_sensitivity_executed": false
+  },
+  "implementation_binding": {
+    "source_module": {
+      "path": "src/lifetwin/evaluation/source_specific_endpoint_coarsening.py",
+      "sha256": "8da6ec763aaf3e81559f23900948d585b39dcbc6463b1cbee43b3ec3574f032c"
+    },
+    "inspection_dependency": {
+      "path": "src/lifetwin/evaluation/inspection_schedule_sensitivity.py",
+      "sha256": "e1367420a515ff93202af34d67fbe63fb3152afd977aa99490fda2de64407071"
+    },
+    "interval_kernel_dependency": {
+      "path": "src/lifetwin/evaluation/a45r4_interval_kernel.py",
+      "sha256": "dd21882cc8d0c69fde98a7879aa0201ca3b697c6cabdb2cd200022b400cc52a6"
+    },
+    "runner": {
+      "path": "scripts/run_a55_source_specific_endpoint_coarsening.py",
+      "sha256": "6e2c28547eff95ce39c98ef929579ca4aa5de39c4de599660cf5adc4cb2cb433"
+    },
+    "source_module_test": {
+      "path": "tests/test_source_specific_endpoint_coarsening.py",
+      "sha256": "0e515cde61ff8f57e95e69d962461dfba73f13aac9290001af224e8353d4ce21"
+    },
+    "runner_test": {
+      "path": "tests/test_a55_source_specific_endpoint_coarsening_runner.py",
+      "sha256": "216a96ab58ac05ed1abaa0c7540e66b795374739897a07b6471c727a96f7a29f"
+    },
+    "environment_lock": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+    }
+  },
+  "output_contract": {
+    "aggregate_only": true,
+    "individual_endpoint_rows_exported": false,
+    "required_files": [
+      "RUN_STARTED.json",
+      "aggregate_source_specific_coarsening.json",
+      "source_specific_coarsening_report.md",
+      "PAYLOAD_MANIFEST.json",
+      "COMPLETE.json"
+    ],
+    "completion_marker_last": true,
+    "all_three_sources_required": true
+  },
+  "scientific_scope": {
+    "released_development_endpoint_access": true,
+    "raw_capacity_access": false,
+    "prefix_feature_access": false,
+    "tongji_access": false,
+    "model_training": false,
+    "prediction_or_scoring": false,
+    "source_gate_increment": 0,
+    "current_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "scientific_evidence_increment": 0
+  },
+  "interpretation_boundary": {
+    "allowed": "within-source numeric-coordinate sensitivity of event interval width and censor-bound shift",
+    "forbidden": [
+      "common physical inspection schedule established",
+      "coarsening-at-random established",
+      "measurement comparability established",
+      "cross-source NLL comparability established",
+      "model performance or external validation"
+    ]
+  }
+}

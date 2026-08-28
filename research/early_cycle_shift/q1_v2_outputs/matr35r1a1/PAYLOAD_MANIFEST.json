@@ -1,0 +1,41 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-26T00:33:29.597413+08:00",
+  "finalized_at_utc": "2026-08-25T16:33:29.597413Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_recertification.json",
+      "sha256": "bf87d8826290772ea055ce856f244c1f03c316e8ba7c8fabbb677fae608c5519",
+      "size_bytes": 8156
+    },
+    {
+      "relative_path": "cell_interval_endpoints_development_only.jsonl",
+      "sha256": "c26b9f42d58ca3ea6569b01ae782a1df5c856de8f631c5d77d2530ff732ee9b1",
+      "size_bytes": 608731
+    },
+    {
+      "relative_path": "prefix_inputs_development_only.jsonl",
+      "sha256": "c374f0b201a3b2fbeab3fdbdc42fa91f531fc071517a2b99a622ec6e8f49a868",
+      "size_bytes": 690376
+    },
+    {
+      "relative_path": "recertification_manifest.json",
+      "sha256": "ffc70ca2916c0a8d60208aeeb1a5835b0ec9f77aceece0d8c401e7ea5c4365bf",
+      "size_bytes": 1385
+    },
+    {
+      "relative_path": "recertification_report.md",
+      "sha256": "a54b76bda42d2a24b37c69a6d4a9f0ce90f60fd7e4bc6981ce25c96d796ed869",
+      "size_bytes": 422
+    }
+  ],
+  "payload_file_count": 5,
+  "payload_total_size_bytes": 1309070,
+  "relative_path_encoding": "posix",
+  "reservation_id": "534126c0bd8f4af3bd6a66fe4f9b3a8d",
+  "run_basename": "matr35r1a1",
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": 1
+}

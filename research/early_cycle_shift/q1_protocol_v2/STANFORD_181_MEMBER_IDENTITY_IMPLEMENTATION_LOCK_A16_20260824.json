@@ -1,0 +1,35 @@
+{
+  "lock_id": "STANFORD_181_MEMBER_IDENTITY_IMPLEMENTATION_LOCK_A16_20260824",
+  "freeze_time": "2026-08-24T08:21:36+08:00",
+  "timing_class": "post_A16_effective_receipt_post_implementation_tests_pre_first_Stanford_181_member_access",
+  "protocol_effective_sha256": "ff3568c8f69735bca25399b8889e270c54de26be58fe283430c89d73741d7e48",
+  "protocol_receipt_sha256": "cb09546da162cb91cdbaf397d0764ab21fba3370ae26d2b449d181683af986b5",
+  "protocol_manifest_sha256": "3d8bd94b10f6f7cbcaa73a12e75fa1aab1e01a38ea57482f32ac2e5561622f79",
+  "run_id": "STANFORD_181_MEMBER_IDENTITY_V2_1_A16_A1",
+  "implementation_sha256": {
+    "src/lifetwin/data/stanford_member_identity_a16.py": "38b2afeef933d81da49cb1cf544e6e299989866cf55e52d406e365e652376723",
+    "scripts/audit_stanford_member_identity_a16.py": "f262f1869965974b5419005e58f7aa647d22955b0a9a91d1a853ef09cedd02c5",
+    "tests/test_stanford_member_identity_a16.py": "2bb526d38c490fa83e8f76bfdc140baaa82b4c415380692b909bbd0c18f860c9",
+    "tests/test_q1_protocol_v2_a16.py": "63f099af2509d274c09f3edb019868607e02b4b4de92a0c81ab0fc149e5c2e34"
+  },
+  "pre_execution_test_evidence": {
+    "result": "13 passed",
+    "ruff_result": "passed",
+    "covered_cases": [
+      "exact permission-set mutation rejection",
+      "181-member and 41-subset aggregate fixture",
+      "path-traversal rejection",
+      "duplicate anonymous identity-token rejection",
+      "non-Pickle member representation-gate failure without payload access"
+    ]
+  },
+  "A15_implementation_lock_exists": false,
+  "A15_execution_output_exists": false,
+  "Stanford_181_member_names_seen_before_lock": false,
+  "Stanford_181_member_payloads_or_pickle_opcodes_seen_before_lock": false,
+  "Stanford_181_numeric_or_outcome_values_seen_before_lock": false,
+  "individual_member_name_or_identity_token_export_authorized": false,
+  "pickle_payload_or_opcode_access_authorized": false,
+  "numeric_access_authorized": false,
+  "training_authorized": false
+}

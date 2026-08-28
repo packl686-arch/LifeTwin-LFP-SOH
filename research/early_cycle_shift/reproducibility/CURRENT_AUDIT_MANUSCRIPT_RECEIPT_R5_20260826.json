@@ -1,0 +1,44 @@
+{
+  "schema_version": "lifetwin.current_audit_manuscript.receipt.v0.6",
+  "receipt_id": "CURRENT_AUDIT_MANUSCRIPT_RECEIPT_R5_20260826",
+  "supersedes": "CURRENT_AUDIT_MANUSCRIPT_RECEIPT_R4_20260826",
+  "written_at": "2026-08-26T16:44:14.5585932+08:00",
+  "time_provenance": "observed by Get-Date immediately before append-only receipt creation; not a planned/future label",
+  "role": "current evidence synthesis and boundary draft; not a Q1 efficacy submission",
+  "files": {
+    "manuscript": {"path": "research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_AUDIT_MANUSCRIPT_V0_20260826.md", "sha256": "94ce7b8ce74bebaccecdf3d074f41dbc71c1611ca9e060281baa135364f3a561"},
+    "competitor_matrix": {"path": "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_MATRIX_V2_20260826.csv", "sha256": "525fcf46178b1778237ff26bd79d0dd19f295041d06bb5d54717101a885b3682"},
+    "citation_map": {"path": "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_CITATION_MAP_V2_20260826.csv", "sha256": "00b2d08dcccdd5f9f593e0d23c00eca888e3a73e4e20f1fde1f1fd5a93a73d8e"},
+    "a47r14_boundary_notice": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_BOUNDARY_NOTICE_20260826.json", "sha256": "dcfb084e74da36b25a78c172bc94a9cb73798ba6966dcfe11cd30b6de6ed7997"},
+    "a47r14_numeric_audit": {"path": "research/early_cycle_shift/reproducibility/A47R14_NUMERIC_RESULT_AUDIT_20260826.json", "sha256": "79bdf6e814af9677b6d63ab12b21399928450defd9cc3d46b400fb12620eb273"},
+    "a47r14_result_index": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_INDEX_20260826.json", "sha256": "acda791d0a69f5d36429041a09f511c9916555365d0676db8b59aaf8bfff3763"},
+    "post_a44r2_addendum_r3_json": {"path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R3_20260826.json", "sha256": "345aebefad2a4f1d5b2ad07013b5dcaaee310e23bc77ffab428f4c11bdc6f67c"},
+    "deliverables_index": {"path": "research/early_cycle_shift/FINAL_DELIVERABLES_INDEX_V7_20260826.md", "sha256": "6ed5155f28e90b023ce4d21f0765b3c7ea299e0d5ff5d00e122c4325e1772c0f"},
+    "release_candidate_manifest": {"path": "research/early_cycle_shift/reproducibility/CURRENT_RELEASE_CANDIDATE_MANIFEST_R2_20260826.json", "sha256": "1d33fa3dec4377deacbb34ac4620a6546928e9532012d07db7c982aa47b2fc0e"}
+  },
+  "scientific_counts": {
+    "current_comparable_development_families": 0,
+    "model_ready_development_families": 0,
+    "interval_holdout_families": 0,
+    "scientific_evidence_increment": 0
+  },
+  "validation": {
+    "a47r14_lock_tests": "7 passed",
+    "a47r14_result_validator_test": "1 passed",
+    "citation_tests": "3 passed",
+    "release_manifest_tests": "2 passed",
+    "release_manifest_path_hash_check": "passed",
+    "release_closure": "open_untracked_or_unarchived",
+    "ruff": "passed",
+    "runtime_bindings": "passed",
+    "current_state_unchanged": true,
+    "full_suite_note": "full historical suite 2509 passed, 109 failed, 7 skipped; failures are retained frozen hash/environment/state fixtures and are not relabeled as success"
+  },
+  "boundary_notes": [
+    "A47R14 is a separate read-only automated validator in the same repository, not an external or third-party independent audit.",
+    "The raw output writer retains a historical R9 schema label; canonical R14 boundary/index files govern interpretation.",
+    "D:/LFPData diagnostics do not increase current source, comparable, model-ready, or holdout counts.",
+    "Current A44R2 state remains unchanged; no LODO, external validation, or Q1 efficacy claim is made."
+  ],
+  "submission_boundary": "A clean-clone release archive, page-level document QA, and citable archive DOI remain outstanding; current science is not Q1-ready."
+}

@@ -1,0 +1,11 @@
+{
+  "computation_status": "failed",
+  "exception_message": "unexpected Farasis member path: raw_data/PB-b1/2_MP/029_single_parquet_with_soc_and_corrections_updated.parquet",
+  "failure_stage": "FarasisA37R1StructureError",
+  "row_values_read": false,
+  "run_id": "FARASIS_A37R1_STRUCTURE_AUDIT_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a37r1.structure_audit.failure.v0.1",
+  "scientific_support_gate_status": "not_evaluable_execution_failure",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "training_authorized": false
+}

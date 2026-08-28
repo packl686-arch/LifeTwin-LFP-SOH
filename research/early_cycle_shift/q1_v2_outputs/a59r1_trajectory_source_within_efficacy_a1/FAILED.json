@@ -1,0 +1,61 @@
+{
+  "details": {
+    "computation_status": "failed_closed",
+    "current_state_unchanged": true,
+    "scientific_evidence_increment": 0
+  },
+  "event": "FAILED",
+  "finalized_at_local": "2026-08-27T19:14:22.019525+08:00",
+  "finalized_at_utc": "2026-08-27T11:14:22.019525Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 1,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "ad2374c9f53aae17df0bcdbf532e2609342ec75a3197d13b175646da9e6ce271",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a59r1_trajectory_source_within_efficacy_a1.reservation",
+    "reservation_id": "61cd263577524879ad54e62042b6c8bb",
+    "run_started": {
+      "argv": [
+        "scripts/run_a59r1_trajectory_source_within_efficacy.py",
+        "--workspace-root",
+        ".",
+        "--output-root",
+        "research/early_cycle_shift/q1_v2_outputs",
+        "--stdout-path",
+        "research/early_cycle_shift/q1_v2_outputs/a59r1_stdout.log",
+        "--stderr-path",
+        "research/early_cycle_shift/q1_v2_outputs/a59r1_stderr.log"
+      ],
+      "command": "scripts/run_a59r1_trajectory_source_within_efficacy.py --workspace-root . --output-root research/early_cycle_shift/q1_v2_outputs --stdout-path research/early_cycle_shift/q1_v2_outputs/a59r1_stdout.log --stderr-path research/early_cycle_shift/q1_v2_outputs/a59r1_stderr.log",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a59r1_trajectory_source_within_efficacy_a1",
+      "implementation_sha256": "2264c16020d972f43a10342a97b217e3b291b4ec49aae95db8de6d76529881a5",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a59r1_trajectory_source_within_efficacy_a1.inprogress-61cd263577524879ad54e62042b6c8bb",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 63924,
+      "protocol_sha256": "0032d03e498de6233e96da22013d076bebe119f5dd4a399c077d24bb47fc4ac0",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a59r1_trajectory_source_within_efficacy_a1.reservation",
+      "reservation_id": "61cd263577524879ad54e62042b6c8bb",
+      "run_basename": "a59r1_trajectory_source_within_efficacy_a1",
+      "run_id": "A59R1_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+      "schema_version": 1,
+      "started_at_local": "2026-08-27T19:14:21.968717+08:00",
+      "started_at_utc": "2026-08-27T11:14:21.968717Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a59r1_stderr.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a59r1_stdout.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a59r1_trajectory_source_within_efficacy_a1.reservation\\RUN_STARTED.json",
+    "sha256": "31e2efb73a6306f5e1e83e15aa255f9ea7a1aa8716c2948f6acda0d5bbfd1d73"
+  },
+  "reservation_id": "61cd263577524879ad54e62042b6c8bb",
+  "reservation_integrity_verified": true,
+  "run_basename": "a59r1_trajectory_source_within_efficacy_a1",
+  "run_id": "A59R1_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

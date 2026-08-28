@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T17:51:43.474658+08:00",
+  "finalized_at_utc": "2026-08-27T09:51:43.474658Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "9cb75fc370834dc4a022872521c540cb",
+  "reservation_sha256": "d75de5aef2a909f52c10a578cde6d0e833d3b2c01022c5030ab4f134f7badae6",
+  "run_basename": "farasis_a56r5_rpt_coordinate_sequence_audit_a1",
+  "run_id": "FARASIS_A56R5_RPT_COORDINATE_SEQUENCE_AUDIT_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

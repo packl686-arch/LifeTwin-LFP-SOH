@@ -1,0 +1,33 @@
+{
+  "schema_version": "lifetwin.post_a44r2.diagnostic_evidence_addendum.r5",
+  "date": "2026-08-27",
+  "supersedes_for_current_interpretation": {
+    "path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R4_20260826.json",
+    "sha256": "15c495e615bc0a345b1b78b7f67a3b91ab3c40bec74a7c281d6777371bbbbccc"
+  },
+  "current_state": "A44R2_unchanged",
+  "retained_A47R14_interpretation": "source-within exploratory finite-metric diagnostic only; no cross-source ranking",
+  "a54_synthetic_mechanism": {
+    "result_index_path": "research/early_cycle_shift/reproducibility/A54_SYNTHETIC_INSPECTION_SCHEDULE_RESULT_INDEX_20260827.json",
+    "result_index_sha256": "808435d2c6f6e42bbdd7738283fd8e31ec258f4119d508db66be131644b1ab6d",
+    "finding": "under the same true exponential survival model, a step-100 inspection grid yielded lower raw interval NLL than a step-1 grid because wider intervals accumulate more probability mass",
+    "scientific_role": "synthetic mechanism diagnostic only"
+  },
+  "a55r2_development_endpoint_sensitivity": {
+    "result_index_path": "research/early_cycle_shift/reproducibility/A55R2_SOURCE_SPECIFIC_COARSENING_RESULT_INDEX_20260827.json",
+    "result_index_sha256": "ecfae68570e931313f2f69d0a5d0225527dfef74cdef6412d3f267dce1e543ed",
+    "MATR_event_width_median_raw_to_coarsened": "1_to_100",
+    "ISU_event_width_median_raw_to_coarsened": "118_to_200",
+    "Michigan_event_width_median_raw_to_coarsened": "1_to_100",
+    "ISU_no_post_entry_grid_visit": 1,
+    "ISU_coarsened_L_lt_E_lt_R": 4,
+    "scientific_role": "within-source numeric-coordinate sensitivity only"
+  },
+  "observation_process_conclusion": "Raw interval NLL and delayed-entry geometry are observation-schedule dependent. A common physical schedule, CAR, and cross-source measurement/coordinate comparability remain unestablished.",
+  "next_model_lock_rule": "No pooled or cross-source model ranking. Any next fit remains source-specific and must use the A45R4R1 delayed-entry interval kernel; common-horizon aggregation is NA until a physically defensible measurement/schedule bridge is frozen.",
+  "scientific_evidence_increment": 0,
+  "current_comparable_increment": 0,
+  "model_ready_increment": 0,
+  "interval_holdout_increment": 0,
+  "tongji_accessed": false
+}

@@ -1,0 +1,21 @@
+{
+  "amendment_a23_bundle_sha256": "5bbcd8f5e4fb469447cae01dfcbfd0b593b880998b4b60e18128a320ea8f8a14",
+  "assertions": {
+    "A22_pathless_inventory_only": true,
+    "cycle_data_nonempty_direct_list_of_mappings": true,
+    "forbidden_keys_block_recursively": true,
+    "frozen_before_A22_final_aggregate": true,
+    "numeric_semantic_access_authorized": false,
+    "root_and_cycle_record_layers_separate": true,
+    "source_count_increment": 0,
+    "training_authorized": false
+  },
+  "decision": "after_A22_closes_path_aware_hierarchical_static_audit_may_run_once",
+  "effective_protocol_chain_sha256": "511524c036d4c5b2df30f78bc2c5fd51639e040c5e929afb8ade5eb1f944d05a",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A23_STANFORD_HIERARCHICAL_SCHEMA_CORRECTION_20260824.json": "f1dc5cb66d62bb0e4730a3af1e1e86001849ec7d3e2fd8f832fc27e703b293b2",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A23_STANFORD_HIERARCHICAL_SCHEMA_CORRECTION_20260824.md": "a84ddefa01cf6dae6b8ada65d2ee9841dcd390a5112b2e248eb9d6eb26afc4db"
+  },
+  "parent_effective_protocol_chain_sha256": "622f47121e3cab3522feb42748c39c3614ae7e6b481264fa14852a363682e66e",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A23_20260824"
+}

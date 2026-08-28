@@ -1,0 +1,140 @@
+{
+  "bindings": {
+    "a65_module": {
+      "path": "src/lifetwin/experiments/a65_four_source_pairwise_ood_lodo.py",
+      "sha256": "a0a304bb7e24e2ebd4ad41f94e77d3b2034756a48c85f1d117c4f19431becda6",
+      "size_bytes": 33788
+    },
+    "a65_tests": {
+      "path": "tests/test_a65_four_source_pairwise_ood_lodo.py",
+      "sha256": "0fc3e7511f70f9186f1301341d930f344be231d81bec1efea00b76502591020b",
+      "size_bytes": 5257
+    },
+    "a66_aggregate": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a66_pooled_confidence_selector_a1/aggregate_confidence_selector.json",
+      "sha256": "9081eee465640a17eb1b0058bfda8711bf761b0a9b83a7a77aa07ceff4bde954",
+      "size_bytes": 7753
+    },
+    "a66_complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a66_pooled_confidence_selector_a1/COMPLETE.json",
+      "sha256": "2f9e77cd185044cca632646eeb868b4f4ba1c775e5039a8eec1ab8e8bf3dd245",
+      "size_bytes": 3760
+    },
+    "a66_lock": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/A66_POOLED_CONFIDENCE_SELECTOR_IMPLEMENTATION_LOCK_20260828.json",
+      "sha256": "072ee41c576829c8e57d40d01377baf5626a0fe10ee9c70aefe10beebd563d4f",
+      "size_bytes": 3351
+    },
+    "environment": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    "farasis_endpoint": {
+      "path": "src/lifetwin/data/farasis_rpt_observation_a56.py",
+      "sha256": "b26c3055d6f88fc54b413b1bb612dc11959c70319631441f714e37af487894f2",
+      "size_bytes": 21957
+    },
+    "farasis_grouped_reducer": {
+      "path": "src/lifetwin/data/farasis_grouped_rpt_a56r6.py",
+      "sha256": "6c80d967d62b82933758ae38c595aa2c5ba6a1385f0ef1c79b1517a1a5992ab1",
+      "size_bytes": 12524
+    },
+    "farasis_loader": {
+      "path": "src/lifetwin/data/farasis_rpt_prefix_a58.py",
+      "sha256": "de9b9a8be925720e255f642daab86fb4b580abc7669f1247532ffd0325858d45",
+      "size_bytes": 6775
+    },
+    "freezer": {
+      "path": "scripts/freeze_a67_final_four_source_model.py",
+      "sha256": "f8953af552a846b77cba42c95052027ec550e55a2d5cf2ed3d5ace60119bbb20",
+      "size_bytes": 6272
+    },
+    "module": {
+      "path": "src/lifetwin/experiments/a67_final_four_source_model.py",
+      "sha256": "8dffc05a8950217ee4518ffbf29b03161ed9eb1a5e959dc14e86ef602a841057",
+      "size_bytes": 5812
+    },
+    "p100_feature_base": {
+      "path": "src/lifetwin/experiments/a59_trajectory_source_within_efficacy.py",
+      "sha256": "c33ac370f9ebe2a4a44df1ddffae19ddb251c4dbad6d2856c7d08e6e9b65938a",
+      "size_bytes": 19952
+    },
+    "p100_loader": {
+      "path": "src/lifetwin/experiments/a59r2_trajectory_source_within_efficacy.py",
+      "sha256": "e3317ba41deef34ec527083fa3e48b400ed776feb276810a0110e21724bd7031",
+      "size_bytes": 6221
+    },
+    "pair_contract": {
+      "path": "src/lifetwin/experiments/a61_interval_pairwise_lodo.py",
+      "sha256": "2a578705aa25e799cd6d951f7dfd64679d5966dac2b5c89c834809a832c83665",
+      "size_bytes": 19278
+    },
+    "protocol": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A67_FINAL_FOUR_SOURCE_MODEL_20260828.json",
+      "sha256": "5be9ab155ee1dceb60511246bed11965aaa0ff1d0334022506835da47088dc22",
+      "size_bytes": 5962
+    },
+    "run_reservation": {
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+      "size_bytes": 26111
+    },
+    "runner": {
+      "path": "scripts/run_a67_final_four_source_model.py",
+      "sha256": "48bdf6ccb501256b3ad96e3dbfb840dd03ee59deeecf5a3ea60c33d38418ec70",
+      "size_bytes": 10055
+    },
+    "tests": {
+      "path": "tests/test_a67_final_four_source_model.py",
+      "sha256": "5ae8f8b40a352cf091463aea900d557a45379f75ab6788343348afb46d84bd3f",
+      "size_bytes": 1995
+    }
+  },
+  "exact_development_inputs": {
+    "FARASIS_COMMERCIAL_NMC": {
+      "archive_path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "archive_sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "archive_size_bytes": 1728551
+    },
+    "MATR_A123_FASTCHARGE": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3"
+    }
+  },
+  "execution_boundary": {
+    "current_pointer_unchanged": true,
+    "final_model_before_RWTH_member_access": true,
+    "rwth_any_access": false,
+    "scientific_evidence_increment": 0,
+    "tongji_any_access": false
+  },
+  "implementation_bundle_sha256": "6b509eaa371c9ba521471683415e0723908cb4ea4a88127e0357673aabd7bed3",
+  "lock_type": "A67_FINAL_FOUR_SOURCE_MODEL_IMPLEMENTATION_LOCK",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A67_FINAL_FOUR_SOURCE_MODEL_20260828",
+  "protocol_sha256": "5be9ab155ee1dceb60511246bed11965aaa0ff1d0334022506835da47088dc22",
+  "runtime": {
+    "joblib": "1.5.3",
+    "numpy": "2.5.2",
+    "python": "3.12.13",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "scikit_learn": "1.9.0"
+  },
+  "schema_version": 1,
+  "written_at_local": "2026-08-28T09:33:41.319489+08:00"
+}

@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T20:23:06.080399+08:00",
+  "finalized_at_utc": "2026-08-27T12:23:06.080399Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "8e9ae9a8f8764b71b2d016fa91c1f84c",
+  "reservation_sha256": "43f9eecec090c2423427fd752f27bd899f73e2fc8e2fc8e122b922a67fdbbcd4",
+  "run_basename": "a62_selective_pairwise_lodo_a1",
+  "run_id": "A62_SELECTIVE_PAIRWISE_LODO_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

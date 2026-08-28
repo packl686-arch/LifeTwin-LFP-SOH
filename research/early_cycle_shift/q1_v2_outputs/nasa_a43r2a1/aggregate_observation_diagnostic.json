@@ -1,0 +1,50 @@
+{
+  "analysis_eligible_comparable_family_increment": 0,
+  "candidate_mat_path_count": 38,
+  "chemistry_status": "unknown_li_ion_not_lfp_confirmed",
+  "common_schedule_sensitivity_executed": false,
+  "coordinate_mapping": {
+    "discharge_observation_count": 2794,
+    "official_cycle_number_available_cell_count": 0,
+    "official_cycle_number_scalar_count": 0,
+    "raw_operation_count": 7565
+  },
+  "coordinate_mapping_scope": "aggregate only; official cycle number not inferred",
+  "duplicate_path_ids": [
+    "B0025",
+    "B0026",
+    "B0027",
+    "B0028"
+  ],
+  "estimand": "stored_discharge_observation_sequence_diagnostic_not_physical_cycle_l80",
+  "holdout_family_increment": 0,
+  "individual_rows_exported": false,
+  "interval_width_summary": {
+    "count": 4,
+    "max": 1,
+    "median": 1.0
+  },
+  "model_ready_family_increment": 0,
+  "persistence_confirmed_event_count": 3,
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A43R2_NASA_OBSERVATION_SEQUENCE_DIAGNOSTIC_20260826.json",
+  "protocol_sha256": "696d2dec008444305eebbe7b899a189f8f9e0f17b2bc0292a4acc157845ae10d",
+  "random_walk_payload_opened": false,
+  "recovery_after_single_crossing_count": 1,
+  "run_id": "NASA_AMES_ORDINARY_AGEING_OBSERVATION_DIAGNOSTIC_A43R2_V2_1_A1",
+  "schedule_provenance": "not_established",
+  "schema_version": "lifetwin.nasa.a43r2.observation_diagnostic.aggregate.v0.1",
+  "single_crossing_count": 4,
+  "source_campaign_id": "NASA_AMES_ORDINARY_AGEING",
+  "source_family_id": "NASA_AMES_18650",
+  "support_qualification_increment": 0,
+  "terminal_reason_counts": {
+    "already_failed_before_diagnostic_index": 2,
+    "landmark_unavailable": 20,
+    "persistence_confirmed_event": 3,
+    "reference_incomplete": 4,
+    "right_censored": 4,
+    "single_crossing_event": 1
+  },
+  "training_authorized": false,
+  "unique_cell_count": 34
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "lifetwin.early_cycle_protocol_amendment.v0.2",
+  "amendment_id": "EARLY_CYCLE_ANALYSIS_INTERFACE_AMENDMENT_V2_20260823",
+  "generated_at_utc": "2026-08-23T05:16:32.994Z",
+  "status": "result_free_post_freeze_analysis_interface_closure_training_no_go",
+  "upstream_protocol_freeze_record_file": "PROTOCOL_FREEZE_RECORD_V1_20260823.json",
+  "upstream_protocol_freeze_record_file_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "upstream_result_free_amendment_file": "PROTOCOL_AMENDMENT_V1_20260823.json",
+  "upstream_result_free_amendment_file_sha256": "6ad0a16dfd40fbf857741560988b0ac14cddd6151cca7f39e1928c02d45c09a4",
+  "reason_for_amendment": "close_week9_12_analysis_input_output_and_cross_landmark_decision_details_before_any_real_development_release_training_or_scoring",
+  "result_exposure_state_at_amendment": {
+    "train_authorization_artifact_exists": false,
+    "real_development_package_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_performed": false,
+    "formal_h1_performed": false,
+    "formal_h2_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false,
+    "scientific_result_used_to_choose_this_amendment": false
+  },
+  "h1_interface_closure": {
+    "risk_score_and_outcome_inputs_physically_separate": true,
+    "score_hash_and_zero_target_label_receipt_checked_before_label_join": true,
+    "score_outcome_identity_set_exact_match_required": true,
+    "common_p50_p100_outcome_consistency_required": true,
+    "within_campaign_risk_quartiles_with_ties_reported": true,
+    "bootstrap_unit": "physical_cell_within_campaign_paired_across_model_seeds",
+    "bootstrap_resamples": 2000,
+    "h1_support_rule_changed": false,
+    "zero_ambiguity_weight_action": "not_estimable_do_not_substitute_new_score"
+  },
+  "h2_interface_closure": {
+    "development_role": "configuration_evidence_only_not_confirmatory",
+    "method_ids_unchanged": [
+      "no_rejection",
+      "random_rejection",
+      "uncertainty_only",
+      "domain_only",
+      "ambiguity_only",
+      "joint_ambiguity_domain_uncertainty"
+    ],
+    "development_score_scale": "source_cross_fitted_empirical_percentiles",
+    "joint_formula_verified_against_frozen_simplex_weights": true,
+    "risk_score_and_outcome_inputs_physically_separate": true,
+    "source_threshold_actions_computed_on_all_eligible_rows_before_outcomes": true,
+    "ranked_aurc_population": "observed_L80_after_landmark_complete_cases",
+    "ranked_aurc_interpretation": "post_outcome_complete_case_diagnostic_not_an_executable_target_batch_action",
+    "process_sealed_per_baseline_rule": "joint_has_strictly_lower_point_AURC_and_80pct_risk_or_one_paired_bootstrap_95pct_upper_delta_is_below_zero_with_the_other_point_delta_not_above_zero",
+    "process_sealed_per_prefix_rule": "all_three_single_nonrandom_baselines_must_pass",
+    "process_sealed_cross_landmark_rule": "both_p50_and_p100_must_pass",
+    "negative_delta_favors_joint": true,
+    "process_sealed_bootstrap_unit": "physical_cell_paired_across_methods",
+    "process_sealed_bootstrap_resamples": 2000,
+    "v1_commitment_source_threshold_limitation": "only_the_joint_committed_action_is_present_so_all_method_source_threshold_comparison_must_be_not_estimable_unless_a_truth_free_supplement_is_frozen_before_input_open",
+    "uncertainty_single_score_in_v1_sealed_ranking": "precommitted_raw_log_scale_uncertainty_whose_order_is_invariant_under_monotone_source_percentile_mapping",
+    "source_threshold_limitation_allowed_to_change_h2_ranked_support_rule": false,
+    "h2_failure_action": "report_negative_result_and_do_not_change_weights_thresholds_or_holdout"
+  },
+  "unchanged_frozen_elements": {
+    "primary_landmarks": [
+      50,
+      100
+    ],
+    "target_selective_coverage": 0.8,
+    "primary_error": "absolute_natural_log_L80_error",
+    "model_seeds_changed": false,
+    "bootstrap_seed_changed": false,
+    "tie_break_seed_changed": false,
+    "random_rejection_seed_changed": false,
+    "model_grid_changed": false,
+    "source_family_roles_changed": false,
+    "development_family_lodo_split_changed": false,
+    "tongji_process_sealed_role_changed": false,
+    "h3_role_or_sample_grid_created": false
+  },
+  "new_analysis_code_at_amendment": {
+    "h1_file": "src/lifetwin/experiments/early_cycle_h1.py",
+    "h1_file_sha256": "86576b1abebc5d8e2d79fa2064226e4f7e3f3e6ae8f26e9c50d2be7cba06522b",
+    "h1_test_file_sha256": "9789020d95f949aa0cd951b2f57c8bcb6253ef1786c6b66bcff941a331aaece2",
+    "h2_development_file": "src/lifetwin/experiments/early_cycle_h2.py",
+    "h2_development_file_sha256": "d22ffc7e662dde86e45abcfeb244df9d8616f4673ff87ee77825ef16ca61f123",
+    "h2_development_test_file_sha256": "6efca4d56873572bbb39a81f5e37d4ac69ade48ef4083e7ebf5a01e5d90c26f4",
+    "h2_sealed_scoring_file": "src/lifetwin/experiments/early_cycle_h2_sealed_scoring.py",
+    "h2_sealed_scoring_file_sha256": "5454f4717002b0f54676b1b2fb4087c31ee19da355d75f96944cdd863b78b57d",
+    "h2_sealed_scoring_test_file_sha256": "026bde5f9a8bcba036c7fd0c7ae357df7286bfbc408847975b831b6333ba75c6"
+  },
+  "authorization_boundary": {
+    "this_amendment_authorizes_training": false,
+    "this_amendment_authorizes_real_h1_or_h2": false,
+    "this_amendment_authorizes_holdout_input_open": false,
+    "this_amendment_authorizes_truth_release_or_scoring": false,
+    "supplemental_analysis_code_lock_required_before_real_execution": true,
+    "exact_train_authorization_still_required": true,
+    "separate_one_time_scoring_authorization_still_required": true
+  },
+  "amendment_content_sha256": "be10b14044a3a93d6f54864bb836108452bee690053d1921a0ae2255501beec7"
+}

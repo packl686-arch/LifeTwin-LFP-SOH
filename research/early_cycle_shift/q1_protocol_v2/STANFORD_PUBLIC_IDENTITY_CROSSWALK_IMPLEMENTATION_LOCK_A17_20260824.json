@@ -1,0 +1,18 @@
+{
+  "HTTP_sources_exactly_two": true,
+  "additional_blob_fetch_authorized": false,
+  "freeze_time": "2026-08-24T08:38:00+08:00",
+  "implementation_sha256": {
+    "scripts/audit_stanford_public_crosswalk_a17.py": "d66aaab0ecc8f9c4740d35f2568eb6c915451dc63c144835272d3f3656ebb123",
+    "src/lifetwin/data/stanford_public_crosswalk_a17.py": "f7dc9142378eedf3220673ad287f250eb39344f5cdd6e4d3c8ff64a92359b3e6",
+    "tests/test_stanford_public_crosswalk_a17.py": "75192e568488a3b3a5f86567e34e904015a6fbf678f4f93c3caaeacd1f8a7242"
+  },
+  "individual_name_or_token_export_authorized": false,
+  "local_member_payload_access_authorized": false,
+  "numeric_or_outcome_access_authorized": false,
+  "protocol_effective_sha256": "d9663c1eda7c139d63b59b6a2f0e9a9c19c126e6a7a7bb66e428cc2942488d97",
+  "run_id": "STANFORD_PUBLIC_IDENTITY_CROSSWALK_V2_1_A17_A1",
+  "source_count_increment": 0,
+  "timing_class": "post_A17_protocol_receipt_pre_first_pinned_HTTP_GET",
+  "training_authorized": false
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a65.four_source_pairwise_ood_lodo",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_20260828",
+  "status": "post_a64_result_informed_four_source_development_lock_preexecution",
+  "frozen_at": "2026-08-28T09:13:47.9422894+08:00",
+  "standing_user_objective": "produce a positive, scientifically defensible SCI JCR Q1 efficacy paper rather than a negative audit paper",
+  "scientific_scope": {
+    "development_only": true,
+    "execution_authorized": true,
+    "post_result_design": true,
+    "current_pointer_effect": "non_current; A44R2 remains the scientific current state",
+    "current_scientific_increment": 0,
+    "tongji_prefix_accessed": false,
+    "tongji_truth_accessed": false,
+    "tongji_reused_as_unseen_holdout": false,
+    "rwth_numeric_or_outcome_accessed": false,
+    "rwth_truth_access_authorized": false,
+    "external_validation_claim": false
+  },
+  "parent_failure_boundary": {
+    "path": "research/early_cycle_shift/reproducibility/A64_TONGJI_PAIRWISE_SCORE_RESULT_INDEX_20260827.json",
+    "sha256": "0fab0bc87b919e5197ad1dd400c91604badaea8199c3082294de775d11e99ee4",
+    "known_at_freeze": [
+      "the A63 selective rule failed its one-time Tongji score",
+      "selective accuracy was 0.11819887429643527 and selective risk was worse than unselective risk",
+      "a read-only code audit found no first-versus-second label sign inversion",
+      "Tongji is consumed and can never again be called unseen, external, blinded, or independent validation"
+    ],
+    "selection_bias_disclosure": "A65 is explicitly motivated by the exposed A64 failure; it is development evidence only and may not rehabilitate the Tongji score"
+  },
+  "primary_question": "Can a unit-invariant first-five capacity representation, source-specific experts, and an outcome-free OOD/agreement gate transport relative threshold-crossing order across four complete development source families without pooling incompatible lifetime coordinates?",
+  "source_families": [
+    "MATR_A123_FASTCHARGE",
+    "MICHIGAN_BATTERY_LAB_NMC",
+    "UCONN_ISU_ILCC_AGING",
+    "FARASIS_COMMERCIAL_NMC"
+  ],
+  "estimand_and_pair_lock": {
+    "target": "within-source relative order of observation-defined 80-percent capacity-threshold crossing among interval/right-censor identifiable pairs",
+    "event_event_rule": "identified only when R_i <= L_j or R_j <= L_i",
+    "event_censor_rule": "identified only when event R <= the other cell censor bound C",
+    "excluded": [
+      "censor-censor pairs",
+      "overlapping event intervals",
+      "unidentified event-censor pairs",
+      "cross-source cell pairs",
+      "midpoint-imputed or censor-as-event labels"
+    ],
+    "minimum_identifiable_pairs_per_outer_family": 25,
+    "time_coordinate_boundary": "lifetime coordinates remain source-specific and are used only to identify within-source pair order; their numerical magnitudes never enter pooled features or cross-source loss"
+  },
+  "common_feature_lock": {
+    "feature_count": 9,
+    "observations": "first five canonical positive capacity observations available before each source-specific landmark",
+    "within_cell_reference": "median of those exact first five observations",
+    "features": [
+      "normalized capacity positions 1 through 5",
+      "normalized position-5 minus position-1 delta",
+      "OLS slope over positions 1 through 5",
+      "linear-method interquartile range over positions 1 through 5",
+      "valid count fixed at 5"
+    ],
+    "unit_invariance": "multiplying every capacity in a cell by any finite positive constant must leave all nine features unchanged",
+    "p100_sources": "use released prefix positions 1..5; positions 6..100 and all suffix/endpoint values are forbidden from feature construction",
+    "farasis": "use the already frozen grouped C/3 RPT positions 1..5 and grouped-RPT-ordinal endpoint; do not rename it physical cycle 100 or p100",
+    "forbidden_predictors": [
+      "source lifetime coordinate",
+      "event/censor status or bounds",
+      "suffix observations",
+      "raw source or member identity tokens",
+      "Tongji or RWTH records",
+      "absolute Ah capacity"
+    ]
+  },
+  "outer_and_inner_design": {
+    "outer": "leave one complete source family out; held-out labels are used only once for outer development scoring",
+    "inner": "within the three outer-training families, leave one complete source family out for deterministic hyperparameter selection; fit only on the other two",
+    "scaling": "source-specific experts fit population mean/SD on their own cell prefixes; pooled baselines fit mean/SD on outer-training families only",
+    "family_equal_training": true,
+    "pair_dependency_boundary": "pairs sharing cells are not treated as statistically independent replicates; A65 reports development point estimates and no confirmatory p-values"
+  },
+  "primary_model_lock": {
+    "expert": "one no-intercept L2 logistic pairwise expert per fitting source family",
+    "solver": "scikit-learn LogisticRegression lbfgs, l1_ratio=0.0, max_iter=5000",
+    "C_grid": [0.001, 0.01, 0.1, 1.0],
+    "OOD_distance": "sqrt(mean(z_feature^2)) for each cell under each source-expert scaler; pair distance is max of its two cell distances",
+    "OOD_training_quantile_grid": [0.95, 0.99, 1.0],
+    "minimum_supported_expert_fraction_grid": [0.5, 1.0],
+    "agreement": "all supported experts must vote for the same class at probability 0.5",
+    "confidence": "minimum abs(probability-0.5) among supported experts",
+    "margin_grid": [0.0, 0.05, 0.1, 0.2],
+    "ensemble": "mean supported-expert logits followed by sigmoid",
+    "minimum_selection_pair_count_each_inner_family": 25,
+    "minimum_selection_coverage_each_inner_family": 0.1,
+    "selection_order": [
+      "retain candidates satisfying pair-count, coverage, and two-label AUC on every inner validation family",
+      "maximize minimum-family accuracy",
+      "maximize family-macro AUC",
+      "maximize family-macro accuracy",
+      "minimize family-macro log loss",
+      "maximize family-macro coverage",
+      "lowest fixed grid index"
+    ],
+    "predeclared_fallback": "if no candidate satisfies the minimum contract, use the same lexicographic order over the full fixed grid and label the selection fallback; the outer advance gate remains allowed to fail",
+    "probability_clip": [1e-12, 0.999999999999]
+  },
+  "strong_baselines": [
+    {
+      "model_id": "family_equal_pooled_logistic_first5",
+      "lock": "same nine features, no intercept, family-equal pair weights, C selected by inner family-macro log loss with 1e-12 tie tolerance and smaller C tie break"
+    },
+    {
+      "model_id": "family_equal_random_forest_first5",
+      "lock": "500 trees, max_depth=4, min_samples_leaf=5, max_features=sqrt, random_state=20260828, family-equal pair weights, antisymmetric forward/reverse probability"
+    },
+    {
+      "model_id": "direct_normalized_pos5_capacity_rank",
+      "lock": "outcome-free position-5 difference divided by outer-training population SD, then sigmoid"
+    }
+  ],
+  "evaluation_lock": {
+    "per_outer_family": [
+      "at-risk cells and identifiable pairs",
+      "selected candidate and complete inner-family audit",
+      "selected coverage, accuracy, AUC, log loss, and selective risk",
+      "unselective expert-ensemble metrics",
+      "all three baseline accuracy, AUC, and log loss",
+      "anonymous pair-level probabilities, support decisions, and labels"
+    ],
+    "cross_family": "family-macro and worst-family summaries only; never compare absolute lifetime NLL across source coordinates",
+    "inference_boundary": "development point estimates only; no algorithm-level confidence interval, external-validation, or independent-test claim"
+  },
+  "advance_gate": {
+    "purpose": "authorize a separate immutable final four-source model and RWTH prediction commitment, never direct RWTH truth access",
+    "all_required": [
+      "four unique bound development families and at least 25 identifiable pairs per held-out family",
+      "at least three held-out families issue predictions",
+      "each issued family has at least 25 accepted pairs and at least 0.10 coverage",
+      "issued-family macro accuracy at least 0.75",
+      "issued-family macro AUC at least 0.80",
+      "worst issued-family accuracy at least 0.65",
+      "selective risk is not worse than unselective expert risk by more than 0.02 on any issued family",
+      "all identity, numerical, input-hash, and terminal contracts pass"
+    ],
+    "failure_action": "preserve the failure, do not open RWTH, and select the next predeclared development strategy without changing this run"
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "FARASIS_COMMERCIAL_NMC": {
+      "archive_path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "archive_sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "archive_size_bytes": 1728551
+    }
+  },
+  "interpretation_boundary": "A65 is a post-A64, result-informed four-family development benchmark. Passing is necessary but not sufficient for a positive Q1 efficacy claim; only a later byte-locked model and prediction commitment scored once on still-unopened RWTH can provide prospective holdout evidence."
+}

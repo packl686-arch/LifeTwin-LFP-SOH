@@ -1,0 +1,8 @@
+{
+  "aggregate_sha256": "ad159c9da32d05eb1256294004f47d12d55870fbb49f072b3253deda54fc562a",
+  "completion_marker_written_last": true,
+  "computation_status": "completed",
+  "manifest_sha256": "b3803d2c8c00c0a42abb5606fb31fee6741d9d6a52caca1b7b680de28a47a43c",
+  "run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A8_A3",
+  "scientific_gate_status": "passed_support_gate"
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "lifetwin.train_authorization.v0.1",
+  "authorization_id": "NOT_ISSUED_BLOCKED_TEMPLATE_V0",
+  "status": "blocked",
+  "issued_at_utc": null,
+  "protocol_freeze_record_sha256": null,
+  "development_release_plan_sha256": "c9ef4f5e66c6a48285045ba23be77a05b41363116a423f8318b99f21232a8ed6",
+  "authorized_campaign_ids": [],
+  "authorized_source_family_ids": [],
+  "development_release_generator_sha256_by_campaign": {
+    "MATR_SEVERSON_FASTCHARGE_2019": "a3314002b8522bca72cd74af14f92d9f3c236d705b7be39b4473a2cc7fb3caab",
+    "ISU_ILCC_2024": "14791213639dc832727bd9d863e57a1ef6c3bcefb348c0a04c85066ec407d540"
+  },
+  "development_label_release_authorized": false,
+  "model_training_authorized": false,
+  "formal_lodo_authorized": false,
+  "holdout_input_open_authorized": false,
+  "holdout_truth_release_authorized": false,
+  "holdout_scoring_authorized": false,
+  "authorization_content_sha256": "93f00280eb92fd1082acb476b7fa6b0400bbe11625b1d4e4a482da3f67db01de"
+}

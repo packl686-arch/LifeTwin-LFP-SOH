@@ -1,0 +1,28 @@
+{
+  "schema_version": "lifetwin.a35r1.matr_reference_erratum.v0.1",
+  "status": "forward_effective_development_only_erratum",
+  "created_at": "2026-08-26T00:59:00+08:00",
+  "parent_effective_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "parent_effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "superseded_attempt": {
+    "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+    "run_basename": "matr35r1a1",
+    "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a1/aggregate_recertification.json",
+    "complete_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a1/COMPLETE.json",
+    "aggregate_sha256": "bf87d8826290772ea055ce856f244c1f03c316e8ba7c8fabbb677fae608c5519",
+    "scientific_status": "endpoint_reference_rule_internally_inconsistent_not_usable_for_current_claims",
+    "current_evidence_map_role": "historical_engineering_terminal_superseded"
+  },
+  "reference_rule_correction": {
+    "old_code_behavior": "cell_specific_median_of_positions_1_through_10",
+    "old_declared_metadata": "frozen_nominal_1p1_Ah",
+    "new_run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+    "new_run_basename": "matr35r1a2",
+    "new_code_behavior": "frozen_nominal_1p1_Ah_for_all_cells",
+    "endpoint_rules_changed": false,
+    "threshold_variants_changed": false,
+    "source_assignment_changed": false,
+    "training_or_holdout_authorized": false
+  },
+  "evidence_boundary": "A1 counts are retained for audit only. A2 must produce a new aggregate before any MATR support statement is reinstated; comparable/model-ready increment remains zero pending inspection-process and measurement-construct gates."
+}

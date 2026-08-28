@@ -1,0 +1,11 @@
+{
+  "computation_status": "failed",
+  "exception_message": "Snapshot manifest top-level keys changed",
+  "failure_stage": "SnapshotManifestError",
+  "holdout_scoring_authorized": false,
+  "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": "lifetwin.isu_a35r1.failure.v0.1",
+  "scientific_support_gate_status": "not_evaluable_execution_failure",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "training_authorized": false
+}

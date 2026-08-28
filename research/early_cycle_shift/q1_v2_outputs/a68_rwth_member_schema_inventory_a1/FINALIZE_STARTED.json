@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-28T09:43:11.735871+08:00",
+  "finalized_at_utc": "2026-08-28T01:43:11.735871Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "96f9ac1b36c84ab2a61b4cc94c11d885",
+  "reservation_sha256": "055e03bfc4df3065ec2fcd65ea042b0c38a72e51580edbc04106d2fe9e42d0a1",
+  "run_basename": "a68_rwth_member_schema_inventory_a1",
+  "run_id": "A68_RWTH_MEMBER_SCHEMA_INVENTORY_A1_20260828",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

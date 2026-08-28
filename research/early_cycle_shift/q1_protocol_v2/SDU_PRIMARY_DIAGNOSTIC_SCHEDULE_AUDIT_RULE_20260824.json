@@ -1,0 +1,83 @@
+{
+  "rule_id": "SDU_PRIMARY_DIAGNOSTIC_SCHEDULE_AUDIT_RULE_20260824",
+  "run_id": "SDU_PRIMARY_DIAGNOSTIC_SCHEDULE_AUDIT_20260824",
+  "freeze_time": "2026-08-24T03:05:30+08:00",
+  "timing": "post_A8_result_post_construct_audit",
+  "classification": "post_result_aggregate_measurement_schedule_audit_not_endpoint_recalculation",
+  "known_at_freeze": {
+    "A8_support_gate_passed": true,
+    "A8_primary_at_risk": 66,
+    "A8_primary_interval_events": 66,
+    "A8_primary_first_crossing_recovery": 43,
+    "A8_measurement_comparability_established": false,
+    "A8_construct_eligible_cycles": 49181,
+    "A8_construct_mean_current_RPT_cycles": 12667,
+    "A8_construct_capacity_step_unresolved_fraction": 0.7242634350663875
+  },
+  "official_evidence": {
+    "snapshot_json": "research/early_cycle_shift/q1_protocol_v2/SDU_OFFICIAL_MEASUREMENT_EVIDENCE_SNAPSHOT_20260824.json",
+    "snapshot_json_sha256": "6181a90c9a483cb314ed90b3db7f8709cd0a0309acd2d7f37d2d6c6b6548a495",
+    "snapshot_markdown": "research/early_cycle_shift/q1_protocol_v2/SDU_OFFICIAL_MEASUREMENT_EVIDENCE_SNAPSHOT_20260824.md",
+    "snapshot_markdown_sha256": "f7724b227803e0093502efe758ed0254aa58bf0dd99d4e7180316319306861be",
+    "primary_diagnostic_period": "one diagnostic after every four operational cycles",
+    "second_life_code_cycle_residue": 1,
+    "second_life_code_capacity_step": 15,
+    "second_life_mapping_assumed_for_primary": false
+  },
+  "archive": {
+    "path": "D:/LFPData/SDU_Zenodo_14859405_V1/Primary_use_phase.zip",
+    "size_bytes": 2694002794,
+    "sha256": "1424a2e3ce551ad79a44679e827f99ef13fa5fdb5f6eec4c4b65d5d0caa56c20",
+    "member_count": 86,
+    "member_identity_sha256": "0e678620b3166691cf917833b9eb0c9be458a8d2d1bf7df69df81f39a0a8cfcd"
+  },
+  "crosswalk": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/sdu_identity_crosswalk_a5_a1/member_identity_crosswalk.csv",
+    "sha256": "737bb69c1d71872f201cb70e73df7d02b96e26a1a18ab8a151de534ecfd9124a"
+  },
+  "selected_raw_columns": [
+    "Cycle_Index",
+    "Step_Index",
+    "Current(A)",
+    "Discharge_Capacity(Ah)",
+    "Battery_ID",
+    "Protocol_ID"
+  ],
+  "audit_method": {
+    "raw_record_order_preserved": true,
+    "Cycle_Index_nondecreasing_required": true,
+    "schedule_modulus": 5,
+    "RPT_current_band_A": [-0.51, -0.45],
+    "capacity_step_inspected": 15,
+    "step15_capacity_value": "last finite nonnegative discharge capacity in raw Step_Index 15 rows",
+    "A8_eligible_cycle_definition": "finite nonnegative maximum discharge capacity in (0,3.6] and at least one negative-current row",
+    "protocol_residue_rows": 80,
+    "individual_member_or_cycle_rows": false
+  },
+  "frozen_structure_gate": {
+    "minimum_each_protocol_dominant_RPT_residue_share": 0.9,
+    "all_16_protocols_must_share_one_dominant_residue": true,
+    "minimum_each_protocol_RPT_to_step15_capacity_binding_rate": 0.9,
+    "passing_action": "may_design_a_new_post_result_A9_RPT_endpoint_before_any_A9_conversion",
+    "failing_action": "SDU_remains_measurement_diagnostic_and_not_analysis_countable",
+    "automatic_A9_endpoint_creation": false,
+    "automatic_source_family_count_increment": false
+  },
+  "output_contract": {
+    "protocol_count": 16,
+    "protocol_residue_row_count": 80,
+    "protocols_count_as_source_families": 1,
+    "individual_member_rows_allowed": false,
+    "individual_cycle_rows_allowed": false,
+    "A8_endpoint_recalculation_allowed": false,
+    "A9_endpoint_creation_allowed_in_this_run": false,
+    "source_family_count_increment_allowed": false
+  },
+  "implementation_sha256": {
+    "src/lifetwin/data/sdu_primary_diagnostic_schedule_audit.py": "e49917f8640b22b0a7ef948f22381d8b92b8864bfac99b056707417533ae254c",
+    "scripts/audit_sdu_primary_diagnostic_schedule.py": "bfca42fab6def010d1bb3318ca1317358de6425a39e0eaf975bf781bfd4d6886",
+    "tests/test_sdu_primary_diagnostic_schedule_audit.py": "10159b58f555c04cd727c003806f9fced34865c023ff8007ef325522be772b4b"
+  },
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

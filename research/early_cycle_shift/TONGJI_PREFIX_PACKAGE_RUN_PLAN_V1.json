@@ -1,0 +1,158 @@
+{
+  "schema_version": "lifetwin.tongji_prefix_package_run_plan.v0.2",
+  "generated_at_utc": "2026-08-22T23:59:12.275Z",
+  "run_plan_id": "TONGJI_PROCESS_SEALED_PREFIX_PACKAGE_V1_20260823",
+  "supersedes_run_plan_id": "TONGJI_PROCESS_SEALED_PREFIX_PACKAGE_V0_20260823",
+  "route_amendment_id": "EARLY_CYCLE_MULTI_CHEMISTRY_ROUTE_V0_20260823",
+  "prefix_access_amendment_id": "TONGJI_PREFIX_ACCESS_RULE_V1_20260823",
+  "role_lock_revision": "SOURCE_FAMILY_ROLE_LOCK_V1.csv",
+  "role": "process_sealed_same_path_holdout",
+  "freeze_timing": {
+    "frozen_before_first_real_v1_prefix_package_member_read": true,
+    "v0_failed_attempt_preserved": true,
+    "v0_package_id_retired": true,
+    "v0_failure_before_package_and_prediction_commitment": true,
+    "v0_restricted_diagnostic_identity_or_outcome_exported": false,
+    "prior_full_qualification_passes_completed": true,
+    "prior_individual_l80_materialized_inside_aggregate_guardian": true,
+    "prior_individual_identity_or_outcome_exported": false,
+    "prior_aggregate_p50_observed_l80_count": 85,
+    "prior_aggregate_p100_observed_l80_count": 63,
+    "prior_aggregate_common_observed_l80_count": 63,
+    "model_training_or_tuning_performed": false,
+    "target_prediction_or_error_accessed": false
+  },
+  "paths": {
+    "source_root": "D:/LFPData/TONGJI_Zenodo_6405084_raw",
+    "package_directory": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/confirmation_prefix_tongji_2022_process_sealed_v1_20260823",
+    "custody_directory": "D:/LFPData/LifeTwin_process_custody/TONGJI_2022_PREFIX_V1_20260823",
+    "audit_output": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/TONGJI_PREFIX_PACKAGE_AUDIT_V1.json",
+    "validation_output": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/TONGJI_PREFIX_PACKAGE_VALIDATION_V1.json",
+    "snapshot_artifact": "research/early_cycle_shift/TONGJI_RAW_ARCHIVE_SNAPSHOT_V0.json",
+    "qualification_rule_artifact": "research/early_cycle_shift/TONGJI_QUALIFICATION_RULE_V0.json",
+    "qualification_summary_artifact": "research/early_cycle_shift/TONGJI_QUALIFICATION_SUMMARY_V0.csv"
+  },
+  "frozen_artifacts": {
+    "src/lifetwin/data/tongji_prefix_package.py": "2c60b30fe749bff6472ae759cafb3e925234b630c92e7329e1406a476e6ad9cc",
+    "scripts/build_tongji_confirmation_prefix_package.py": "6cf2b5dcfdcbf9e3695cded5c2765f5dd8e835a713640c56fe9a0c0d6167b66a",
+    "tests/test_tongji_prefix_package.py": "70e4e84617e28845f338328cb219a5daf842e1c5e145d58f433740c7b65c36db",
+    "scripts/validate_confirmation_prefix_package.py": "73d23951eb73fc1cf46c364c4621cdb57dadd85277567b2a9e39cff4f8eb0177",
+    "tests/test_confirmation_prefix_package_validator.py": "b606230c52e1ac49be8ca36a5cd87791d56675402c0ea8a6a47111b3def66013",
+    "research/early_cycle_shift/CONFIRMATION_PREFIX_PACKAGE_SPEC.md": "8cae2886f213428d6d5ecf370fa1afe00f71472d488dc3710d3073e31dd8188b",
+    "research/early_cycle_shift/TONGJI_PREFIX_PACKAGE_ATTEMPT_V0.json": "e5045340d5d26b717bc1418e844d8f8cfc861794e042b098c66e6b366083a7aa",
+    "research/early_cycle_shift/TONGJI_PREFIX_ACCESS_RULE_AMENDMENT_V1.json": "9779057bea0954d16f6af51054c684eb5ee63627ec67f7b198ed3b8e21fc956d",
+    "research/early_cycle_shift/MULTI_CHEMISTRY_ROUTE_AMENDMENT_V0.json": "f2e1885f2a341a2f6a950182da7688baf2a77927f2bdd19ab1fd6e58d7f0a9e5",
+    "research/early_cycle_shift/SOURCE_FAMILY_ROLE_LOCK_V1.csv": "abfbbc2dab9c166f7ce3d7b99cbaee1a4f32a5ccbe7de96a25d15a1aebae2310",
+    "research/early_cycle_shift/INTERIM_DATA_GATE_STATUS_20260823_A3.json": "c1ef72f9b8ac0d79e900aa9ae2ca009fb558a9536ac4de595d0b2d6c82b72e54",
+    "research/early_cycle_shift/TONGJI_RAW_ARCHIVE_SNAPSHOT_V0.json": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+    "research/early_cycle_shift/TONGJI_QUALIFICATION_RULE_V0.json": "6ad3ac6d7ffdc5cb7e57f51d3ac7c85547b1b64fda594e7cce1c21a291418636",
+    "research/early_cycle_shift/TONGJI_QUALIFICATION_SUMMARY_V0.csv": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+    "research/early_cycle_shift/TONGJI_ZENODO_6405084_METADATA_AUDIT_V0.json": "e197a246a732979a126f6cb7f4ea216b9487bc2b8442d77e95e80dc1d404e0c0",
+    "research/early_cycle_shift/SOURCE_LINEAGE_CROSSWALK_V0.csv": "870fae0514fe7f36a8682d7ab44c4a8e801059e02a39d9b7034a53f944ba4b8a",
+    "research/early_cycle_shift/DATA_ACCESS_LOG_20260822.csv": "60d692a1221d444df443d5674ffe5a0569c64c47f8d7617999fb38026ce6da4d",
+    "pyproject.toml": "4a092631591cd90ca4341ccea39810d618284cde88f65b52ecce50dac0dee28b",
+    "uv.lock": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+  },
+  "package_metadata": {
+    "package_schema_version": "confirmation-prefix-v0.4",
+    "package_id": "tongji_2022_process_sealed_v1_20260823",
+    "role_lock_id": "EARLY_CYCLE_MULTI_CHEMISTRY_ROLE_LOCK_V1_20260823",
+    "campaign_id": "TONGJI_MULTI_CHEM_2022",
+    "source_family_id": "TONGJI_COMMERCIAL_18650",
+    "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+    "snapshot_sha256_or_md5": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+    "qualification_summary_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+    "rights_record_id": "ZENODO_6405084_REVISION_2_CC_BY_4_0",
+    "crosswalk_sha256": "870fae0514fe7f36a8682d7ab44c4a8e801059e02a39d9b7034a53f944ba4b8a",
+    "feature_schema_id": "TONGJI_RAW_CSV_PREFIX_FEATURE_SCHEMA_V1_20260823",
+    "opaque_id_namespace": "tongji-process-sealed-v1-20260823",
+    "gate_executor_id": "lifetwin.tongji_prefix_package.v0.2",
+    "generator_artifact_sha256": "2c60b30fe749bff6472ae759cafb3e925234b630c92e7329e1406a476e6ad9cc",
+    "environment_lock_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "access_log_sha256": "60d692a1221d444df443d5674ffe5a0569c64c47f8d7617999fb38026ce6da4d",
+    "access_exposure_record_ids": [
+      "ACCESS-20260823-052",
+      "ACCESS-20260823-053",
+      "ACCESS-20260823-054",
+      "ACCESS-20260823-055",
+      "ACCESS-20260823-056",
+      "ACCESS-20260823-057",
+      "ACCESS-20260823-058",
+      "ACCESS-20260823-059"
+    ]
+  },
+  "expected_identity_count_by_archive": {
+    "Dataset_1_NCA_battery.zip": 66,
+    "Dataset_2_NCM_battery.zip": 55,
+    "Dataset_3_NCM_NCA_battery.zip": 9
+  },
+  "expected_prefix_only_at_risk_count_by_landmark": {
+    "50": 100,
+    "100": 78
+  },
+  "chemistry_domain_ids_by_archive": {
+    "Dataset_1_NCA_battery.zip": "nca",
+    "Dataset_2_NCM_battery.zip": "ncm",
+    "Dataset_3_NCM_NCA_battery.zip": "ncm_nca_blend"
+  },
+  "direct_read_rules": {
+    "independent_source_pass_per_landmark": true,
+    "full_snapshot_sha256_verification_before_each_landmark": true,
+    "full_member_byte_stream_scanned_for_cycle_control_only": true,
+    "each_member_drained_to_eof_and_crc": true,
+    "prefix_cycle_coordinate": "exact_positive_raw_cycle_number",
+    "all_valid_rows_cycle_number_control_field_parsed": true,
+    "capacity_numeric_parse_condition": "cycle_number_at_or_before_active_landmark",
+    "per_cycle_prefix_capacity": "maximum_positive_finite_Q_discharge_mAh",
+    "post_prefix_capacity_or_other_numeric_field_parsed": false,
+    "post_prefix_capacity_aggregated_cached_or_exported": false,
+    "post_prefix_row_count_max_cycle_or_followup_exported": false,
+    "full_target_capacity_trajectory_materialized": false,
+    "cycle_renumbering": false,
+    "missing_cycle_imputation": false,
+    "at_risk_rule": "exact cycles 1 through p present and every aggregated prefix capacity is strictly greater than stratum L80 threshold",
+    "p100_eligible_set_must_be_subset_of_p50_eligible_set": true,
+    "minimum_common_opaque_cell_count": 25
+  },
+  "output_schema": {
+    "columns": [
+      "opaque_cell_id",
+      "cycle_index",
+      "prefix_p",
+      "discharge_capacity_ah",
+      "q_ref_ah",
+      "soh",
+      "chemistry_domain"
+    ],
+    "individual_raw_identity_in_package": false,
+    "individual_l80_event_censor_followup_or_total_length_in_package": false,
+    "target_batch_statistics_included": false,
+    "fitted_transform_in_package": false
+  },
+  "custody": {
+    "mode": "process_sealed_same_path",
+    "opaque_id_method": "HMAC-SHA256 over namespace NUL source-composite-identity",
+    "key_generation": "secrets.token_bytes(32)",
+    "key_and_map_outside_modeling_workspace": true,
+    "mapping_contains_outcomes": false,
+    "custody_files_marked_read_only_after_write": true,
+    "independent_external_custodian": false,
+    "evidence_name": "process-sealed retrospective holdout evaluation"
+  },
+  "failure_policy": {
+    "any_hash_schema_count_projection_or_package_validation_failure": "fail_closed_and_preserve_attempt",
+    "overwrite_or_retry_same_package_id": false,
+    "role_or_snapshot_change_requires_new_revision": true,
+    "switch_candidate_requires_full_independent_qualification": true,
+    "failure_after_prediction_commitment": "terminal_holdout_attempt_no_substitute_or_method_revision"
+  },
+  "authorization": {
+    "confirmation_prefix_release_authorized": false,
+    "development_label_release_authorized": false,
+    "model_training_authorized": false,
+    "formal_lodo_authorized": false,
+    "holdout_scoring_authorized": false,
+    "training_authorized": false
+  },
+  "run_plan_content_sha256": "cd345dbe9391dd598912d42b016f3c67282d9f95054cf58aa4a907617588881b"
+}

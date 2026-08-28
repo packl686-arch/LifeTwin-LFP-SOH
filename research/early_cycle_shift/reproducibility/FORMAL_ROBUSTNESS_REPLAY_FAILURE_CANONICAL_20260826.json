@@ -1,0 +1,28 @@
+{
+  "canonical_artifact_id": "FORMAL_ROBUSTNESS_REPLAY_FAILURE_CANONICAL_20260826",
+  "supersedes_for_interpretation": "FORMAL_ROBUSTNESS_REPLAY_FAILURE_20260826",
+  "replay_role": "independent_replay_attempt_of_historical_week13_robustness",
+  "terminal_status": "failed_closed",
+  "exit_code": 1,
+  "started_at": null,
+  "ended_at": null,
+  "time_provenance": "unknown_not_retained; prior rounded timestamps are unsupported",
+  "command": null,
+  "command_provenance": "not_retained",
+  "observed_terminal_text": "failed_closed\nKeyError: ('MATR_A123_FASTCHARGE', 'MATR_SEVERSON_FASTCHARGE_2019', 50)",
+  "observed_terminal_text_sha256": "c1546109ca7eed56cb323a98ddc6c2a9c283c7c1743c476b39fb62bc2b757ecd",
+  "exception_type": "KeyError",
+  "exception_key_repr": "('MATR_A123_FASTCHARGE', 'MATR_SEVERSON_FASTCHARGE_2019', 50)",
+  "sealed_holdout_opened": false,
+  "model_refit_or_reselection": "no_model_fit_or_reselection_artifact_was_produced",
+  "fixed_predictor_load_path": true,
+  "historical_formal_result": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1",
+  "historical_result_is_not_overwritten": true,
+  "input_hashes": {
+    "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+    "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+    "historical_robustness_report_file_sha256": "dc14d346f6867dd9b62ba0a238d3d628995c7a23878c517379ff557a15a697d7",
+    "historical_robustness_report_content_sha256": "56a948203e71b6cbfdfe27febf347c63154d03b7317cdf4bbb19ab89db890c3f"
+  },
+  "scientific_interpretation": "replay_failure_is_not_a_null_result_and_does_not_replace_the_historical_formal_robustness_artifact"
+}

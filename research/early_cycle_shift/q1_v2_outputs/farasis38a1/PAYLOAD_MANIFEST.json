@@ -1,0 +1,26 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-26T02:16:09.633148+08:00",
+  "finalized_at_utc": "2026-08-25T18:16:09.633148Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "pilot_report.md",
+      "sha256": "68ee8d420f7d770679e68da1802f87e124246f6f80034d09952e3a46a069cc6b",
+      "size_bytes": 198
+    },
+    {
+      "relative_path": "pilot_semantics_aggregate.json",
+      "sha256": "7aad859f35e6726551910438c86322769ac1ff0758f55f62e6dcb99dc3b185c6",
+      "size_bytes": 5799
+    }
+  ],
+  "payload_file_count": 2,
+  "payload_total_size_bytes": 5997,
+  "relative_path_encoding": "posix",
+  "reservation_id": "fcc6b7d9aa2043f8bcdd509d250de151",
+  "run_basename": "farasis38a1",
+  "run_id": "FARASIS_A38_RAW_SEMANTICS_PILOT_V2_1_A1",
+  "schema_version": 1
+}

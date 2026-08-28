@@ -1,0 +1,161 @@
+{
+  "schema_version": "lifetwin.a53.matlab_mat_header_inventory.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A53R2_D_LFPDATA_MATLAB_HEADER_INVENTORY_20260826",
+  "run_id": "A53R2_D_LFPDATA_MATLAB_HEADER_INVENTORY_A1_20260826",
+  "status": "completed_outcome_free_matlab_header_inventory",
+  "scope": "D:/LFPData MATLAB v7.3 candidates; MATLAB whos-file metadata only",
+  "files": [
+    {
+      "path": "D:\\LFPData\\2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+      "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+      "file_size_bytes": 2022599329,
+      "metadata_read_status": "completed_header_only",
+      "variables": [
+        {
+          "name": "batch",
+          "shape_text": "[1 47]",
+          "matlab_class": "struct",
+          "bytes": 2015724346
+        },
+        {
+          "name": "batch_date",
+          "shape_text": "[1 10]",
+          "matlab_class": "char",
+          "bytes": 20
+        }
+      ],
+      "matlab_exit_code": 0,
+      "payload_values_read": false
+    },
+    {
+      "path": "D:\\LFPData\\2018-04-03_varcharge_batchdata_updated_struct_errorcorrect.mat",
+      "sha256": "348626d881c273847405f6cf87de4f3a998f181322d8aae2b62c3c38f0d76995",
+      "file_size_bytes": 89125795,
+      "metadata_read_status": "completed_header_only",
+      "variables": [
+        {
+          "name": "batch",
+          "shape_text": "[1 2]",
+          "matlab_class": "struct",
+          "bytes": 90082830
+        },
+        {
+          "name": "batch_date",
+          "shape_text": "[1 20]",
+          "matlab_class": "char",
+          "bytes": 40
+        }
+      ],
+      "matlab_exit_code": 0,
+      "payload_values_read": false
+    },
+    {
+      "path": "D:\\LFPData\\initialdata_all.mat",
+      "sha256": "6749aee75bee6f6efc0218ecf7dfa58515350ded91e4dd7f6d2c447049c6680d",
+      "file_size_bytes": 12611247,
+      "metadata_read_status": "completed_header_only",
+      "variables": [
+        {
+          "name": "charge_2C",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 6704637
+        },
+        {
+          "name": "charge_3pt6C_80per",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 2803797
+        },
+        {
+          "name": "charge_3pt6C_9per_5C",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 5432829
+        },
+        {
+          "name": "charge_4C",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 4913613
+        },
+        {
+          "name": "charge_4pt8C_80per",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 2760141
+        },
+        {
+          "name": "charge_5pt2C_58per_4C",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 5241333
+        },
+        {
+          "name": "charge_6C",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 5279829
+        },
+        {
+          "name": "charge_8C",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 5140773
+        }
+      ],
+      "matlab_exit_code": 0,
+      "payload_values_read": false
+    },
+    {
+      "path": "D:\\LFPData\\finaldata_4.mat",
+      "sha256": "a84a4fc6203e9b9ad5ef626aef334fe66576e06aeac7a825b23b314c8373bf41",
+      "file_size_bytes": 74727,
+      "metadata_read_status": "completed_header_only",
+      "variables": [
+        {
+          "name": "final_4C",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 186179
+        }
+      ],
+      "matlab_exit_code": 0,
+      "payload_values_read": false
+    },
+    {
+      "path": "D:\\LFPData\\finaldata_6and8.mat",
+      "sha256": "bf69dc8c4301b9380f0889db5e0773a196b3f3aa5cf4fb689aece1810c3b4574",
+      "file_size_bytes": 150568,
+      "metadata_read_status": "completed_header_only",
+      "variables": [
+        {
+          "name": "final_6C",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 185747
+        },
+        {
+          "name": "final_8C",
+          "shape_text": "[]",
+          "matlab_class": "table",
+          "bytes": 185891
+        }
+      ],
+      "matlab_exit_code": 0,
+      "payload_values_read": false
+    }
+  ],
+  "candidate_assessment": {
+    "qualification_attempted": false,
+    "measurement_comparability_evaluated": false,
+    "endpoint_events_evaluated": false,
+    "source_family_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false
+  },
+  "payload_values_read": false,
+  "individual_rows_exported": false,
+  "scientific_evidence_increment": 0
+}

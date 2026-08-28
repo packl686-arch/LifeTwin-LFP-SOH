@@ -1,0 +1,101 @@
+{
+  "rule_id": "XJTU_A5_ITT_AND_SENSITIVITY_RULE_20260824",
+  "freeze_time": "2026-08-24T00:34:17.666+08:00",
+  "effective_A5_protocol_chain_sha256": "32292c94d4a78e62cb08ec2acfa8ae456f46b170cd948b2673f6193532d89f6c",
+  "timing": {
+    "A4_A1_started": true,
+    "A4_A1_aggregate_result_seen_by_rule_designer": false,
+    "A4_A1_individual_truth_seen_by_rule_designer": false,
+    "V2_model_prediction_seen": false,
+    "Tongji_input_truth_or_score_seen": false
+  },
+  "source_family_id": "XJTU_NMC",
+  "evidence_role": "process_sealed_internal_holdout_with_aggregate_qualification_exposure",
+  "primary_cohort": {
+    "definition": "original_55_physical_cell_files_intent_to_evaluate",
+    "count": 55,
+    "proxy_exposed_member": "Battery Dataset/Batch-1/2C_battery-1.mat",
+    "proxy_exposure_flag": "custody_compromised_proxy_exposure",
+    "proxy_exposed_member_included": true
+  },
+  "sensitivity_cohort": {
+    "definition": "exclude_only_proxy_exposed_member",
+    "count": 54,
+    "primary": false,
+    "direction_disagreement_action": "downgrade_to_descriptive_process_specific_claim"
+  },
+  "A4_A1_relationship": {
+    "A4_A1_must_close_before_A5_A2": true,
+    "A4_A1_files_overwritten": false,
+    "A4_A1_54_cell_result_role": "preserved_exclusion_sensitivity",
+    "A4_A1_values_may_change_A5_algorithm": false,
+    "A5_A2_run_id": "XJTU_INTERVAL_QUALIFICATION_V2_1_A5_A2"
+  },
+  "endpoint_variants": [
+    {
+      "id": "primary_first_crossing_80",
+      "threshold_fraction": 0.8,
+      "persistence_required": false,
+      "role": "primary"
+    },
+    {
+      "id": "sensitivity_persistence_confirmed_80",
+      "threshold_fraction": 0.8,
+      "persistence_required": true,
+      "role": "sensitivity"
+    },
+    {
+      "id": "sensitivity_first_crossing_79",
+      "threshold_fraction": 0.79,
+      "persistence_required": false,
+      "role": "sensitivity"
+    },
+    {
+      "id": "sensitivity_first_crossing_81",
+      "threshold_fraction": 0.81,
+      "persistence_required": false,
+      "role": "sensitivity"
+    }
+  ],
+  "persistence_rule": {
+    "candidate": "first qualifying visit at or below threshold after p100",
+    "confirmation": "immediately next qualifying visit also at or below threshold",
+    "confirmed_event_interval": "last prior qualifying visit above threshold to candidate visit",
+    "candidate_followed_by_recovery": "continue to next candidate",
+    "candidate_without_next_visit": "right_censored_at_last_above_threshold_for_this_sensitivity"
+  },
+  "measurement_contract_inherited_from_A4": {
+    "description_contains": "test capacity",
+    "full_trace_voltage_min_at_most_V": 2.55,
+    "full_trace_voltage_max_at_least_V": 4.15,
+    "summary_capacity_field_position": 1,
+    "imported_cycle_life_field_position_forbidden": 8,
+    "interpolation": false,
+    "extrapolation": false,
+    "repair": false
+  },
+  "scientific_gate": {
+    "applies_to": "55_cell_primary_first_crossing_80",
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "both_required": true,
+    "threshold_reduction_allowed": false
+  },
+  "output_contract": {
+    "repository": "aggregate_only",
+    "custody": "restricted_55_row_opaque_id_truth_vault",
+    "execution_fields": ["execution_status", "computation_status"],
+    "scientific_fields": ["scientific_gate_status", "support_status"],
+    "ambiguous_top_level_status_allowed": false,
+    "individual_truth_to_modeling_path": false
+  },
+  "implementation_sha256": {
+    "src/lifetwin/data/xjtu_interval_qualification_v2.py": "43a118491ebf9beaa6659698228c3ef0546e4c1ecde8f9112db5fc99d9df3ad1",
+    "src/lifetwin/data/xjtu_interval_qualification_a5.py": "7a4de717b56b130c3c6daeb818694d03ac83dc46840ac2eff8a25b9eb6c74436",
+    "tests/test_xjtu_interval_qualification_a5.py": "dbb35c8b1ffee4398ee557337312b304e8cc2d43494bcc62a4ae94d1ca3a27b4",
+    "scripts/qualify_xjtu_interval_holdout_a5.py": "650e19edd86af1ef06ea786757020637621cc53a9df9bf729bfc896bceb2e09a"
+  },
+  "same_run_id_retry_allowed": false,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

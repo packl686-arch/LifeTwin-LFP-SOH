@@ -1,0 +1,278 @@
+{
+  "computation_status": "completed_final_development_model_sealed_pre_RWTH_access",
+  "current_pointer_unchanged": "A44R2",
+  "development_training_performed": true,
+  "direct_baseline": {
+    "feature_index": 4,
+    "model_id": "DIRECT_NORMALIZED_POS5_CAPACITY_RANK",
+    "training_population_scale": 0.009889333335771735
+  },
+  "logistic_model": {
+    "C": 0.001,
+    "acceptance_margin": 0.1,
+    "acceptance_rule": "abs(probability-0.5)>=0.1",
+    "coefficient": [
+      -0.5854653058884258,
+      -0.006625948437368179,
+      0.2125518275298163,
+      -0.0797574648611692,
+      0.811193842728101,
+      0.6214274193941569,
+      0.625193088435711,
+      -0.12261657462103312,
+      0.0
+    ],
+    "family_equal_pair_weights": true,
+    "feature_count": 9,
+    "feature_names": [
+      "capacity_norm_first5_pos_01",
+      "capacity_norm_first5_pos_02",
+      "capacity_norm_first5_pos_03",
+      "capacity_norm_first5_pos_04",
+      "capacity_norm_first5_pos_05",
+      "capacity_norm_first5_delta_01_to_05",
+      "capacity_norm_first5_slope_01_to_05",
+      "capacity_norm_first5_iqr_01_to_05",
+      "capacity_valid_count_first5"
+    ],
+    "intercept": 0.0,
+    "model_digest": "c996e42f11c15f1e69d98c0ed5f297ed4680e31c6c2bcbc56353704dc5f6ddeb",
+    "model_id": "A67_FINAL_FAMILY_EQUAL_POOLED_LOGISTIC_FIRST5",
+    "probability_rule": "sigmoid((x_first-x_second) dot coefficient)",
+    "rwth_used": false,
+    "scaler_mean": [
+      1.1738885727600634,
+      1.0021896739100424,
+      1.0000520767933394,
+      0.9965906150577872,
+      0.9941942781965315,
+      -0.17969429456353306,
+      -0.03649876479793201,
+      0.00758548723947664,
+      5.0
+    ],
+    "scaler_scale": [
+      0.2820171543286387,
+      0.009812003228906121,
+      0.0019336878047481805,
+      0.009893312659924387,
+      0.009889333335771744,
+      0.2786060293320421,
+      0.05526977286747274,
+      0.009139147661360723,
+      1.0
+    ],
+    "schema_version": "lifetwin.a67.final_pairwise_logistic.v1",
+    "tongji_used": false,
+    "training_pair_count_by_source": {
+      "FARASIS_COMMERCIAL_NMC": 3329,
+      "MATR_A123_FASTCHARGE": 7024,
+      "MICHIGAN_BATTERY_LAB_NMC": 777,
+      "UCONN_ISU_ILCC_AGING": 14813
+    },
+    "training_pair_count_total": 25943,
+    "training_row_count_by_source": {
+      "FARASIS_COMMERCIAL_NMC": 117,
+      "MATR_A123_FASTCHARGE": 134,
+      "MICHIGAN_BATTERY_LAB_NMC": 40,
+      "UCONN_ISU_ILCC_AGING": 189
+    },
+    "training_source_families": [
+      "FARASIS_COMMERCIAL_NMC",
+      "MATR_A123_FASTCHARGE",
+      "MICHIGAN_BATTERY_LAB_NMC",
+      "UCONN_ISU_ILCC_AGING"
+    ]
+  },
+  "protocol_id": "LIFETWIN_Q1_V2_1_A67_FINAL_FOUR_SOURCE_MODEL_20260828",
+  "random_forest_joblib_path": "final_random_forest_bundle.joblib",
+  "random_forest_joblib_sha256": "e143bf9dc62e64b5dcc741f746aa054c6442a75bda9109ea76fc489b50a269c6",
+  "random_forest_model": {
+    "family_equal_pair_weights": true,
+    "feature_names": [
+      "capacity_norm_first5_pos_01",
+      "capacity_norm_first5_pos_02",
+      "capacity_norm_first5_pos_03",
+      "capacity_norm_first5_pos_04",
+      "capacity_norm_first5_pos_05",
+      "capacity_norm_first5_delta_01_to_05",
+      "capacity_norm_first5_slope_01_to_05",
+      "capacity_norm_first5_iqr_01_to_05",
+      "capacity_valid_count_first5"
+    ],
+    "max_depth": 4,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5,
+    "model_id": "A67_FINAL_FAMILY_EQUAL_RANDOM_FOREST_FIRST5",
+    "n_estimators": 500,
+    "random_state": 20260828,
+    "scaler_mean": [
+      1.1738885727600634,
+      1.0021896739100424,
+      1.0000520767933394,
+      0.9965906150577872,
+      0.9941942781965315,
+      -0.17969429456353306,
+      -0.03649876479793201,
+      0.00758548723947664,
+      5.0
+    ],
+    "scaler_scale": [
+      0.2820171543286387,
+      0.009812003228906121,
+      0.0019336878047481805,
+      0.009893312659924387,
+      0.009889333335771744,
+      0.2786060293320421,
+      0.05526977286747274,
+      0.009139147661360723,
+      1.0
+    ]
+  },
+  "run_id": "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260828",
+  "rwth_member_listing_access": false,
+  "rwth_payload_or_numeric_access": false,
+  "rwth_qualification_or_truth_access": false,
+  "schema_version": "lifetwin.a67.final_four_source_model.commitment.v1",
+  "scientific_evidence_increment": 0,
+  "source_qc": {
+    "FARASIS_COMMERCIAL_NMC": {
+      "at_risk_complete_prefix_count": 117,
+      "common_feature_observations": 5,
+      "common_feature_reference": "within_cell_median_first_five_grouped_RPT",
+      "common_feature_schema": [
+        "capacity_norm_first5_pos_01",
+        "capacity_norm_first5_pos_02",
+        "capacity_norm_first5_pos_03",
+        "capacity_norm_first5_pos_04",
+        "capacity_norm_first5_pos_05",
+        "capacity_norm_first5_delta_01_to_05",
+        "capacity_norm_first5_slope_01_to_05",
+        "capacity_norm_first5_iqr_01_to_05",
+        "capacity_valid_count_first5"
+      ],
+      "event_count": 58,
+      "lifetime_coordinate_not_pooled_across_sources": true,
+      "right_censored_count": 59,
+      "source_specific_coordinate": "grouped_RPT_ordinal_after_fifth_unique_RPT",
+      "terminal_reason_counts": {
+        "already_failed_at_or_before_RPT5": 6,
+        "at_risk": 117
+      }
+    },
+    "MATR_A123_FASTCHARGE": {
+      "at_risk_complete_prefix_count": 134,
+      "common_feature_observations": 5,
+      "common_feature_reference": "within_cell_median_first_five",
+      "common_feature_schema": [
+        "capacity_norm_first5_pos_01",
+        "capacity_norm_first5_pos_02",
+        "capacity_norm_first5_pos_03",
+        "capacity_norm_first5_pos_04",
+        "capacity_norm_first5_pos_05",
+        "capacity_norm_first5_delta_01_to_05",
+        "capacity_norm_first5_slope_01_to_05",
+        "capacity_norm_first5_iqr_01_to_05",
+        "capacity_valid_count_first5"
+      ],
+      "lifetime_coordinate_not_pooled_across_sources": true,
+      "non_primary_endpoint_count": 405,
+      "not_at_risk_complete_prefix_count": 0,
+      "prefix_count_complete": 134,
+      "prefix_count_total": 135,
+      "prefix_incomplete_exclusion_count": 1,
+      "prefix_incomplete_exclusions": [
+        {
+          "anonymous_cell_key": "7d0020182425fd85ae8dfc95d78484cac602b0acede08cd6a1ab6e9b638c5476",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 1,
+          "record_index": 127
+        }
+      ],
+      "primary_endpoint_count": 135
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "at_risk_complete_prefix_count": 40,
+      "common_feature_observations": 5,
+      "common_feature_reference": "within_cell_median_first_five",
+      "common_feature_schema": [
+        "capacity_norm_first5_pos_01",
+        "capacity_norm_first5_pos_02",
+        "capacity_norm_first5_pos_03",
+        "capacity_norm_first5_pos_04",
+        "capacity_norm_first5_pos_05",
+        "capacity_norm_first5_delta_01_to_05",
+        "capacity_norm_first5_slope_01_to_05",
+        "capacity_norm_first5_iqr_01_to_05",
+        "capacity_valid_count_first5"
+      ],
+      "lifetime_coordinate_not_pooled_across_sources": true,
+      "non_primary_endpoint_count": 120,
+      "not_at_risk_complete_prefix_count": 0,
+      "prefix_count_complete": 40,
+      "prefix_count_total": 40,
+      "prefix_incomplete_exclusion_count": 0,
+      "prefix_incomplete_exclusions": [],
+      "primary_endpoint_count": 40
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "at_risk_complete_prefix_count": 189,
+      "common_feature_observations": 5,
+      "common_feature_reference": "within_cell_median_first_five",
+      "common_feature_schema": [
+        "capacity_norm_first5_pos_01",
+        "capacity_norm_first5_pos_02",
+        "capacity_norm_first5_pos_03",
+        "capacity_norm_first5_pos_04",
+        "capacity_norm_first5_pos_05",
+        "capacity_norm_first5_delta_01_to_05",
+        "capacity_norm_first5_slope_01_to_05",
+        "capacity_norm_first5_iqr_01_to_05",
+        "capacity_valid_count_first5"
+      ],
+      "lifetime_coordinate_not_pooled_across_sources": true,
+      "non_primary_endpoint_count": 753,
+      "not_at_risk_complete_prefix_count": 58,
+      "prefix_count_complete": 247,
+      "prefix_count_total": 251,
+      "prefix_incomplete_exclusion_count": 4,
+      "prefix_incomplete_exclusions": [
+        {
+          "anonymous_cell_key": "2607ae0c1049668ccdc927463f56a6a96ee303e0312e31d1a254df581fc9022d",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 62,
+          "record_index": 4
+        },
+        {
+          "anonymous_cell_key": "491ed1767037fc5ccb14eb4e39b8385d1e8ca59c3ae9986ece223258e84b71b9",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 86,
+          "record_index": 230
+        },
+        {
+          "anonymous_cell_key": "d043f515bc2a31f37c8ef4fbd8aed7d42c439b1a9975ad3f789d607cc037853b",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 63,
+          "record_index": 231
+        },
+        {
+          "anonymous_cell_key": "1c7ec42a7e17e7006b8534d6c57347f14ceb1af84757fbf074a44ef2bb13920e",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 62,
+          "record_index": 232
+        }
+      ],
+      "primary_endpoint_count": 251
+    }
+  },
+  "tongji_any_access": false,
+  "training_label_balance": {
+    "label_0": 12964,
+    "label_1": 12979
+  }
+}

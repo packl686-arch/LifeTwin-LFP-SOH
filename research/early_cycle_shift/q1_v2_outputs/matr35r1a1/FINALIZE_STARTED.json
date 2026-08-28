@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-26T00:33:29.554955+08:00",
+  "finalized_at_utc": "2026-08-25T16:33:29.554955Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "534126c0bd8f4af3bd6a66fe4f9b3a8d",
+  "reservation_sha256": "52df1038d1131c79832fa9ec7d1806ca863fdadaf10e48ba9bed38c89539201d",
+  "run_basename": "matr35r1a1",
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

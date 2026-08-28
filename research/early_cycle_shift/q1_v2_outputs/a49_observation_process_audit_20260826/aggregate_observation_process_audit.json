@@ -1,0 +1,136 @@
+{
+  "schema_version": "lifetwin.a49.observation_process_audit.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A49_20260826",
+  "run_id": "A49_OBSERVATION_PROCESS_AUDIT_20260826",
+  "sources": {
+    "MATR_A123_FASTCHARGE": {
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_rows": 135,
+      "endpoint_rows_primary_80": 135,
+      "unique_cells_in_prefix": 135,
+      "at_risk": 134,
+      "interval_events": 83,
+      "right_censored": 51,
+      "measurement_class_counts": {
+        "BEEP_summary_discharge_capacity_per_recorded_cycle": 135
+      },
+      "coordinate_class_counts": {
+        "one_based_concatenated_BEEP_summary_position": 135
+      },
+      "landmark_mode_counts": {
+        "dense_exact_p100": 135
+      },
+      "entry_mode_counts": {
+        "exact_p100_entry": 134
+      },
+      "terminal_reason_counts": {
+        "at_risk": 134,
+        "prefix_incomplete": 1
+      },
+      "interval_width": {
+        "median": 1.0,
+        "q90": 1.0,
+        "max": 1.0
+      },
+      "post_landmark_observation_count": {
+        "median": 693.0,
+        "q90": 1216.0,
+        "max": 2139.0
+      },
+      "high_level_group_fields_present": [],
+      "planned_schedule_provenance": "not_established",
+      "CAR_assumption_supported": false,
+      "common_schedule_sensitivity_executed": false,
+      "measurement_comparability_status": "blocked"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_rows": 251,
+      "endpoint_rows_primary_80": 251,
+      "unique_cells_in_prefix": 251,
+      "at_risk": 189,
+      "interval_events": 174,
+      "right_censored": 15,
+      "measurement_class_counts": {
+        "raw_sparse_RPT_C5_discharge_capacity_Ah": 251
+      },
+      "coordinate_class_counts": {
+        "RPT_timestamp_mapped_to_documented_raw_cycling_position": 251
+      },
+      "landmark_mode_counts": {
+        "sparse_rpt_exact_or_two_sided_above": 251
+      },
+      "entry_mode_counts": {
+        "exact_p100_entry": 8,
+        "sparse_two_sided_delayed_entry": 181
+      },
+      "terminal_reason_counts": {
+        "at_risk": 189,
+        "landmark_unavailable_or_ambiguous": 58,
+        "semantic_QC_fail": 4
+      },
+      "interval_width": {
+        "median": 118.0,
+        "q90": 357.0,
+        "max": 741.0
+      },
+      "post_landmark_observation_count": {
+        "median": 13.0,
+        "q90": 24.0,
+        "max": 58.0
+      },
+      "high_level_group_fields_present": [],
+      "planned_schedule_provenance": "not_established",
+      "CAR_assumption_supported": false,
+      "common_schedule_sensitivity_executed": false,
+      "measurement_comparability_status": "blocked"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "prefix_rows": 40,
+      "endpoint_rows_primary_80": 40,
+      "unique_cells_in_prefix": 40,
+      "at_risk": 40,
+      "interval_events": 40,
+      "right_censored": 0,
+      "measurement_class_counts": {
+        "BatteryLife_v11_published_standardized_discharge_capacity": 40
+      },
+      "coordinate_class_counts": {
+        "BatteryLife_v11_published_standardized_post_cleaning_cycle_coordinate": 40
+      },
+      "landmark_mode_counts": {
+        "dense_exact_p100": 40
+      },
+      "entry_mode_counts": {
+        "exact_p100_entry": 40
+      },
+      "terminal_reason_counts": {
+        "at_risk": 40
+      },
+      "interval_width": {
+        "median": 1.0,
+        "q90": 1.0,
+        "max": 1.0
+      },
+      "post_landmark_observation_count": {
+        "median": 392.0,
+        "q90": 474.0,
+        "max": 489.0
+      },
+      "high_level_group_fields_present": [],
+      "planned_schedule_provenance": "not_established",
+      "CAR_assumption_supported": false,
+      "common_schedule_sensitivity_executed": false,
+      "measurement_comparability_status": "blocked"
+    }
+  },
+  "raw_payload_access": false,
+  "holdout_access": false,
+  "tongji_accessed": false,
+  "support_increment": 0,
+  "analysis_eligible_increment": 0,
+  "model_ready_increment": 0,
+  "scientific_evidence_increment": 0,
+  "interpretation": "descriptive source-specific observation-process audit; no pooled or cross-source model claim"
+}

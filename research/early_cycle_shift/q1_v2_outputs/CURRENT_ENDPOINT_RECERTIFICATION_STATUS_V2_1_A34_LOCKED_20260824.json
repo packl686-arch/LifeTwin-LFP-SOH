@@ -1,0 +1,28 @@
+{
+  "schema_version": "lifetwin.endpoint_recertification_status.v2.1.a34.locked",
+  "status_time": "2026-08-24T20:46:10+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824",
+  "effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+  "Stanford_A30": {
+    "status": "completed_diagnostic_scientific_gate_failed",
+    "prefix_model_eligible": false,
+    "source_increment": 0
+  },
+  "Stanford_A33": {
+    "status": "interrupted_scientific_gate_not_evaluated",
+    "last_public_progress_ordinal": 70,
+    "aggregate_or_release_seen": false,
+    "same_run_retried_or_resumed": false,
+    "source_increment": 0
+  },
+  "Stanford_A34": {
+    "status": "implementation_locked_ready_not_started",
+    "scientific_engine": "unchanged_A32_positional_prefix_suffix_firewall",
+    "maximum_support_increment_if_future_gate_passes": 1,
+    "comparable_increment_under_protocol": 0
+  },
+  "corrected_endpoint_model_ready_family_count": 0,
+  "interval_internal_holdout_family_count": 0,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

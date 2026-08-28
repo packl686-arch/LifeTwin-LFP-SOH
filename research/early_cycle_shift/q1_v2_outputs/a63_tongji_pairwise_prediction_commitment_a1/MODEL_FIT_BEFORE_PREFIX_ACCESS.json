@@ -1,0 +1,8 @@
+{
+  "locked_final_model_path": "locked_final_model.json",
+  "locked_final_model_sha256": "a3d3bcb1dada4e43220ab368950ee4a14a7af0d7aa054ab95f59b8d106c60401",
+  "run_id": "A63_TONGJI_PAIRWISE_PREDICTION_COMMITMENT_A1_20260827",
+  "schema_version": 1,
+  "tongji_prefix_accessed": false,
+  "tongji_truth_accessed": false
+}

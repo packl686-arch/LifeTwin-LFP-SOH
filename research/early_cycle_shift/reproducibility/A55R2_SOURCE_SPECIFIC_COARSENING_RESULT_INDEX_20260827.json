@@ -1,0 +1,93 @@
+{
+  "schema_version": "lifetwin.a55r2.result_index.v0.1",
+  "index_id": "A55R2_SOURCE_SPECIFIC_COARSENING_RESULT_INDEX_20260827",
+  "canonical_run_id": "A55R2_SOURCE_SPECIFIC_ENDPOINT_COARSENING_A1",
+  "canonical_status": "completed_exploratory_development_endpoint_diagnostic",
+  "current_scientific_state": "A44R2 remains current",
+  "lineage": [
+    {
+      "run_id": "A55_SOURCE_SPECIFIC_ENDPOINT_COARSENING_A1",
+      "status": "failed_closed_execution_contract",
+      "reason": "coarsened censor before delayed entry",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/a55_source_specific_endpoint_coarsening_a1/FAILED.json",
+      "terminal_sha256": "2697eb53f0d41c39c83770c4cd5c052c22c1d882ee2673d2b5eaba06bb826fbc"
+    },
+    {
+      "run_id": "A55R1_SOURCE_SPECIFIC_ENDPOINT_COARSENING_A1",
+      "status": "failed_before_run_started",
+      "reason": "direct CLI scripts-namespace import failure; no endpoint semantic read",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/a55r1_source_specific_endpoint_coarsening_a1/FAILED.json",
+      "terminal_sha256": "e6e3d4519303c9c01af776cf7a3d2864f27ed80a3cbea60925ed9f829c4edb6e"
+    },
+    {
+      "run_id": "A55R2_SOURCE_SPECIFIC_ENDPOINT_COARSENING_A1",
+      "status": "completed_source_specific_coordinate_diagnostic",
+      "result_directory": "research/early_cycle_shift/q1_v2_outputs/a55r2_source_specific_endpoint_coarsening_a1"
+    }
+  ],
+  "canonical_bindings": {
+    "protocol": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A55R2_SOURCE_SPECIFIC_ENDPOINT_COARSENING_20260827.json",
+      "sha256": "051034cce40ee3c40d395f93599caeea9a260e13cea3db4baf9334f82d4cb5d1"
+    },
+    "runner": {
+      "path": "scripts/run_a55r2_source_specific_endpoint_coarsening.py",
+      "sha256": "44b8d95ca60cb87c74bd624b8a6908289a175618d44a323c9b052f274b60de77"
+    },
+    "aggregate": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a55r2_source_specific_endpoint_coarsening_a1/aggregate_source_specific_coarsening.json",
+      "sha256": "3904e19840ce5b56bbe929901cce4966d83cc05d28e3827f20e7662914c43bdf"
+    },
+    "payload_manifest": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a55r2_source_specific_endpoint_coarsening_a1/PAYLOAD_MANIFEST.json",
+      "sha256": "95b2be7504daf4f7f2846d0e47f738a0e2a094af8b90804170d1e3f292a4ec0d"
+    },
+    "complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a55r2_source_specific_endpoint_coarsening_a1/COMPLETE.json",
+      "sha256": "51ec4367eebb4ae96db1830bed1beb7ee01312c2099567a31c0b2d8cb7dc4bbf"
+    },
+    "semantic_audit": {
+      "path": "research/early_cycle_shift/reproducibility/A55R2_PAYLOAD_SEMANTIC_AUDIT_20260827.json",
+      "sha256": "198a6dc0304ebaf3737722ecc4bbe338116e107f54c073b49dcc1d6cb4155a92",
+      "status": "passed"
+    }
+  },
+  "results": {
+    "MATR_A123_FASTCHARGE": {
+      "raw_at_risk_event_censor": "134/83/51",
+      "raw_event_width_median": 1.0,
+      "coarsened_event_width_median": 100.0,
+      "coarsening_nonevaluable_no_post_entry_visit": 0,
+      "coarsened_L_lt_E_lt_R": 0
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "raw_at_risk_event_censor": "189/174/15",
+      "raw_event_width_median": 118.0,
+      "coarsened_event_width_median": 200.0,
+      "coarsening_nonevaluable_no_post_entry_visit": 1,
+      "coarsened_L_lt_E_lt_R": 4
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "raw_at_risk_event_censor": "40/40/0",
+      "raw_event_width_median": 1.0,
+      "coarsened_event_width_median": 100.0,
+      "coarsening_nonevaluable_no_post_entry_visit": 0,
+      "coarsened_L_lt_E_lt_R": 0
+    }
+  },
+  "interpretation_boundary": {
+    "established": "fixed step-100 coarsening materially changes within-source interval width and can create delayed-entry overlap or sensitivity nonevaluability",
+    "not_established": [
+      "a shared physical inspection schedule",
+      "coarsening at random or non-informative inspection",
+      "measurement or coordinate comparability",
+      "cross-source NLL comparability",
+      "model performance, LODO, or external validation"
+    ]
+  },
+  "source_gate_increment": 0,
+  "current_comparable_increment": 0,
+  "model_ready_increment": 0,
+  "interval_holdout_increment": 0,
+  "scientific_evidence_increment": 0
+}

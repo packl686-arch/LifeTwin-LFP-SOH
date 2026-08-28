@@ -1,0 +1,63 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a70.rwth_session_leaf_schema",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A70_RWTH_SESSION_LEAF_SCHEMA_20260828",
+  "status": "post_A69_2217_session_ZIP_discovery_outcome_free_preexecution",
+  "frozen_at": "2026-08-28T09:51:45.2501687+08:00",
+  "source_role": {
+    "source_family_id": "RWTH_NMC",
+    "declared_physical_cells": 48,
+    "role": "irreversible_process_sealed_internal_holdout_candidate",
+    "development_role_allowed": false,
+    "external_blinded_or_independent_external_validation": false
+  },
+  "sealed_model": {
+    "A67_model_digest": "c996e42f11c15f1e69d98c0ed5f297ed4680e31c6c2bcbc56353704dc5f6ddeb",
+    "sealed_before_all_RWTH_access": true
+  },
+  "A69_parent": {
+    "directory": "research/early_cycle_shift/q1_v2_outputs/a69_rwth_nested_schema_inventory_a1",
+    "COMPLETE_sha256": "101b1d6a2afc97f79ec133ea5729fc8de4f3666124a3eed521b42eb5dbc58b94",
+    "PAYLOAD_MANIFEST_sha256": "331233579df3d638c13b4b3672d8ebecc52a01d905c627a4b65fd889973a752e",
+    "result_sha256": "e51cdf63fcfa5e7e73c50f9a490403f292de397e1d9134dc3b16c0ae9bcc29b5",
+    "nested_member_name": "RWTH-2021-04545_818642/Rawdata.zip",
+    "session_archive_count": 2217,
+    "stored_session_count": 1569,
+    "deflated_session_count": 648,
+    "empty_session_count": 1,
+    "maximum_deflated_uncompressed_bytes": 3147720,
+    "numeric_rows_read": false
+  },
+  "archive_binding": {
+    "path": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "size_bytes": 5444154862,
+    "sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f"
+  },
+  "execution_scope": {
+    "standing_user_authorization": true,
+    "execution_authorized": true,
+    "RUN_STARTED_required_before_archive_open": true,
+    "all_2217_session_central_directories_authorized": true,
+    "leaf_member_name_decode_and_export_authorized": true,
+    "one_bounded_header_or_16_magic_bytes_per_leaf_authorized": true,
+    "known_zero_byte_session_recorded_not_interpreted": true,
+    "numeric_row_or_array_access_authorized": false,
+    "capacity_or_current_value_access_authorized": false,
+    "endpoint_or_lifetime_access_authorized": false,
+    "qualification_counts_authorized": false,
+    "prediction_generation_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "reader_contract": {
+    "stored_sessions": "direct bounded window without extraction",
+    "deflated_sessions": "bounded materialization at no more than 8388608 uncompressed bytes per A69-observed session",
+    "unexpected_non_ZIP_or_invalid_nonempty_session": "fail closed",
+    "known_empty_session": "record separately and continue structure inventory without scientific inference",
+    "safe_paths": "reject absolute, empty, traversal, and duplicates at session and leaf levels",
+    "text_probe": "one logical line at most 65536 bytes",
+    "binary_probe": "first 16 uncompressed bytes"
+  },
+  "next_step_if_complete": "freeze the exact cell identity crosswalk, standardized 2-A capacity record class, first-five prefix extractor, anonymous prediction schema, and suffix firewall before any numeric row is read",
+  "scientific_evidence_increment": 0,
+  "current_pointer_effect": "none_A44R2_remains_current",
+  "interpretation_boundary": "A70 is the final structure-only layer needed to write a non-guessing numeric prefix contract. It cannot qualify, predict, or score RWTH."
+}

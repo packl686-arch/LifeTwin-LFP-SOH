@@ -1,0 +1,15 @@
+{
+  "analysis_role": "prospective_design_planning_not_empirical_battery_evidence",
+  "battery_rows_read": false,
+  "family_counts": [
+    30,
+    40
+  ],
+  "master_seed": 20260823,
+  "new_source_outcomes_read": false,
+  "relationship_to_original": "forward extension of the preserved 5/8/10/20-family 128-scenario output; no original file was modified",
+  "replicates_per_scenario": 4000,
+  "scenario_count": 64,
+  "schema_version": "lifetwin.source_transport_planning.extension.v2_30_40",
+  "scientific_evidence_grade_changed": false
+}

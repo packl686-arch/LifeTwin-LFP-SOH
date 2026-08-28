@@ -1,0 +1,47 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a45r4r1.interval_kernel",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A45R4R1_INTERVAL_KERNEL_20260827",
+  "status": "post_result_forward_engineering_candidate_preexecution",
+  "amendment_timing": "forward correction after A45R3/A45R4 review; no project-data access or model execution",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A45R4_20260826",
+  "supersedes_protocol_id": "LIFETWIN_Q1_V2_1_A45R4_20260826",
+  "current_pointer_effect": "non_current; A44R2 remains the current scientific state",
+  "scientific_scope": {
+    "execution_authorized": false,
+    "project_data_read": false,
+    "training_authorized": false,
+    "source_gate_increment": 0,
+    "current_analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "scientific_evidence_increment": 0
+  },
+  "grid_contract": {
+    "finite_interval_convention": "[edges[i], edges[i+1])",
+    "finite_rate_count": "len(finite_rates) == len(edges)-1",
+    "overflow_rate": "one separate finite non-negative scalar",
+    "overflow_interval": "[edges[-1], infinity)",
+    "final_edge_rule": "time == edges[-1] has zero overflow exposure; time > edges[-1] uses overflow_rate*(time-edges[-1])",
+    "invalid_actions": ["non-increasing edges", "dimension mismatch", "non-finite/negative time", "non-finite/negative rates"],
+    "golden_boundaries": ["just_before_final_edge", "exactly_final_edge", "just_after_final_edge"]
+  },
+  "delayed_entry_interval_contract": {
+    "time_origin": "all coordinates are finite and on or after the frozen origin",
+    "event_admissibility": "L < R and E < R; L may be below E",
+    "event_probability": "[S(max(L,E))-S(R)]/S(E)",
+    "right_censor_admissibility": "C == L and C >= E",
+    "right_censor_probability": "S(C)/S(E)",
+    "entry_at_or_after_right": "fail closed; event is not identifiable",
+    "survival_invariants": ["0 <= probability <= 1", "S(E)>0", "survival is non-increasing"]
+  },
+  "implementation_binding": {
+    "module_path": "src/lifetwin/evaluation/a45r4_interval_kernel.py",
+    "module_sha256": "dd21882cc8d0c69fde98a7879aa0201ca3b697c6cabdb2cd200022b400cc52a6",
+    "test_path": "tests/test_a45r4_interval_kernel.py",
+    "test_sha256": "c614cc35544739f0fbe85c482156c6f65a4eeb59915c3554a9e41379a360c1c4",
+    "python": "3.12.13",
+    "test_command": ".\\.venv\\Scripts\\python.exe -m pytest -q tests/test_a45r4_interval_kernel.py",
+    "execution_authorized": false
+  },
+  "interpretation_boundary": "This candidate validates only a data-independent likelihood/grid kernel. It is not a source qualification, endpoint result, model fit, LODO result, holdout score, or Q1 evidence. A45R3 and A45R4 remain immutable historical candidate artifacts."
+}

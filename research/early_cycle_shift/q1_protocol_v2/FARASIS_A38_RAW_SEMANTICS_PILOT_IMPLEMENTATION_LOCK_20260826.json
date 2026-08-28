@@ -1,0 +1,51 @@
+{
+  "classification": "pilot_semantics_only_not_endpoint_or_science_evidence",
+  "endpoint_qualification": false,
+  "engineering_verification": {
+    "targeted_tests_passed": 2,
+    "tests_are_scientific_evidence": false,
+    "verification_time": "2026-08-26T04:30:00+08:00"
+  },
+  "implementation_bundle_sha256": "840fde590721ec6a74df3b7c3246f78440cdf768913b18ecbf7cfa1d47ebdd64",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/experiments/farasis_a38_pilot_lock.py",
+      "sha256": "25e7b20a19480fbdf3777881fce32019369c621110ac1b172641881bf7338d0e",
+      "size_bytes": 4526
+    },
+    {
+      "path": "src/lifetwin/experiments/farasis_a38_pilot_runner.py",
+      "sha256": "47bde8fb8089e7502be845dc339a384191f7b0fb347410de4a8fd8ec8abcee6f",
+      "size_bytes": 8949
+    },
+    {
+      "path": "scripts/freeze_farasis_a38_pilot_implementation.py",
+      "sha256": "b87f0deca72687dc2ebca1e260022053840a8fa641efa6b593680077c24108a2",
+      "size_bytes": 1277
+    },
+    {
+      "path": "scripts/run_farasis_a38_pilot.py",
+      "sha256": "6fb0f092192aef1ff06508af1d39498714037baae4acbab2a5dbb5b08e9d0360",
+      "size_bytes": 827
+    },
+    {
+      "path": "tests/test_farasis_a38_pilot_runner.py",
+      "sha256": "d16d93b08bb1ae2954ff9fd0fea65c6423211cd9f41f80fa0c2c86833d0b00e0",
+      "size_bytes": 475
+    }
+  ],
+  "individual_rows_persisted": false,
+  "overlay_manifest_sha256": "d874cd75f27ecb14382b6c3b581f275438fd9628f9eda718b02f8d9036fe9425",
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A38_FARASIS_RAW_SEMANTICS_PILOT_20260826.json",
+  "protocol_sha256": "039f7e397573252b861c082fe0d52c1d3fdc989064b62593f6c6460c9544a983",
+  "representative_count": 8,
+  "run_basename": "farasis38a1",
+  "run_id": "FARASIS_A38_RAW_SEMANTICS_PILOT_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a38.pilot_lock.v0.1",
+  "source_archive_path": "D:/LFPData/_lifetwin_custody/FARASIS_RAW_ACQUISITION_V2_1_A12_A1/raw_data.zip",
+  "source_archive_sha256": "12f5dbbc4c00196c23c3b5d1a3df58c9681b1918e1b04253d24f5c6c8811b2e0",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "status": "locked_for_single_numeric_semantics_pilot",
+  "support_or_model_count_increment": 0,
+  "training_authorized": false
+}

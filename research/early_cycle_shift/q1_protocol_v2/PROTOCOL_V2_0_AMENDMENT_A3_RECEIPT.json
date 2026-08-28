@@ -1,0 +1,20 @@
+{
+  "amendment_a2_bundle_sha256": "ce861259d2840c32e364d84595135bf4b31a7320fa09276dde0ef95355ef705f",
+  "amendment_a3_bundle_sha256": "4d17af9370600cda7626146d7d18513565fe881c5fff93c0599bce4793122af9",
+  "amendment_id": "LIFETWIN_Q1_V2_0_A3_20260823",
+  "assertions": {
+    "imported_life_labels_forbidden": true,
+    "mich_40_candidate": true,
+    "mich_exp_12_excluded_pending_crosswalk": true,
+    "michigan_one_source_family": true,
+    "readme_only_timing": true,
+    "scientific_gates_unchanged": true,
+    "training_still_no_go": true
+  },
+  "decision": "a3_valid_mich_zip_metadata_audit_may_continue_no_numeric_until_source_rule_freeze",
+  "files": {
+    "PROTOCOL_V2_0_AMENDMENT_A3_20260823.json": "ea22720c1c3d950bcf0055b3a677360c7d5e27617dddf1543241513ce660beda",
+    "PROTOCOL_V2_0_AMENDMENT_A3_MICHIGAN_CROSSWALK_20260823.md": "10ff0558123720506f316e6699665c369e5bd9d83bd1682c088ec550fb7c15f4",
+    "SOURCE_ROLE_LOCK_V2_0A3_OVERLAY_20260823.csv": "e41053ef247e6a679841c25f67873420baac74c237bb7c5f74fbc1978029d2cd"
+  }
+}

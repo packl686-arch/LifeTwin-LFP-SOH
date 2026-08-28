@@ -1,0 +1,60 @@
+{
+  "schema_version": "lifetwin.s2_manuscript_validation.v1",
+  "validation_id": "S2_MANUSCRIPT_AND_SUPPLEMENT_VALIDATION_A74R2_20260828",
+  "status": "passed",
+  "validated_at_utc": "2026-08-28T06:42:38.428934+00:00",
+  "scientific_evidence_increment": 0,
+  "new_model_fit_or_statistical_test": false,
+  "scope": "S2 manuscript, supplement, provenance map, citations, and generated table/figure assets",
+  "files": {
+    "manuscript": {
+      "path": "research/early_cycle_shift/manuscript/LIFETWIN_JES_FULL_MANUSCRIPT_A74R2_20260828.md",
+      "sha256": "8cac436562fff0de55704fec71fbc3ee89d7c0ded4f5202b222a59190930fcc8"
+    },
+    "supplement": {
+      "path": "research/early_cycle_shift/manuscript/LIFETWIN_JES_SUPPLEMENT_A74R2_20260828.md",
+      "sha256": "95d976ae0b4f8332660a9f190712db640b0b7760595b38fecbc97eaf698f667d"
+    },
+    "claim_map": {
+      "path": "research/early_cycle_shift/manuscript/LIFETWIN_JES_CLAIM_EVIDENCE_MAP_A74R2_20260828.json",
+      "sha256": "f62eb190f9b5fb3b67667e060767b9af007b8f82df6998f5e4d221d9419c67f9"
+    },
+    "asset_manifest": {
+      "path": "research/early_cycle_shift/manuscript/a74r2_assets/asset_manifest.json",
+      "sha256": "977f10f9a9a96b52633dedb77da12e24de5575b86a4820a3ad0b30094bf9a126"
+    },
+    "references": {
+      "path": "research/early_cycle_shift/literature/references.bib",
+      "sha256": "b11f7ea1bd884e9c46506b1ae2db5f7c31759adc7b1c5edaf96ad6ad49563aaa"
+    }
+  },
+  "checks": {
+    "manuscript_contract": {
+      "claim_marker_count": 23,
+      "required_phrase_count": 20,
+      "main_figure_count": 4,
+      "forbidden_positioning_hits": {}
+    },
+    "claim_map": {
+      "claim_count": 23,
+      "evidence_file_checks": 46
+    },
+    "assets": {
+      "asset_count": 14,
+      "margin_record_count": 40,
+      "difficulty_record_count": 38,
+      "difficulty_source_counts": {
+        "FARASIS_COMMERCIAL_NMC": 7,
+        "MATR_A123_FASTCHARGE": 7,
+        "MICHIGAN_BATTERY_LAB_NMC": 5,
+        "RWTH_NMC": 12,
+        "UCONN_ISU_ILCC_AGING": 7
+      }
+    },
+    "citations": {
+      "citation_key_count": 12,
+      "unresolved_keys": []
+    }
+  },
+  "interpretation_boundary": "Passing validates internal consistency and frozen-evidence provenance only; it does not add a model fit, statistical test, external validation, or scientific-evidence increment."
+}

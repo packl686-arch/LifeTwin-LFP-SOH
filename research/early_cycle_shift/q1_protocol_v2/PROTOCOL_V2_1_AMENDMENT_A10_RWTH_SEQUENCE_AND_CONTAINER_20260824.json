@@ -1,0 +1,124 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A10_RWTH_SEQUENCE_AND_CONTAINER_20260824",
+  "freeze_time": "2026-08-24T03:42:30+08:00",
+  "timing_class": "post_RWTH_raw_byte_acquisition_pre_ZIP_container_validation_pre_member_listing_pre_model_lock_pre_qualification",
+  "classification": "forward_sequence_erratum_and_byte_container_integrity_lock_not_endpoint_or_model_preregistration",
+  "parent_effective_protocol_chain_sha256": "133f71a053c2c7537c08dd1f358ba38b6aa91bd39c2e85eac2402ed6cfa28a6a",
+  "forward_correction": {
+    "historical_file_preserved": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A9_RWTH_CUSTODY_20260824.json",
+    "historical_field": "next_step_after_success.qualification_must_precede_any_prediction_commitment",
+    "historical_value": true,
+    "current_value": false,
+    "reason": "aggregate qualification before the development-only model lock would expose holdout event support and could influence model or source decisions",
+    "A9_may_be_described_as_complete_preregistration": false
+  },
+  "known_at_freeze": {
+    "interval_support_qualified_development_families": 4,
+    "interval_analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0,
+    "source_gate_snapshot": "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "source_gate_snapshot_sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "RWTH_raw_archive_acquired": true,
+    "RWTH_archive_size_bytes": 5444154862,
+    "RWTH_archive_sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+    "RWTH_leading_magic_hex": "504b0304",
+    "RWTH_download_referrer_url": "https://publications.rwth-aachen.de/record/818642/",
+    "RWTH_download_host_url": "https://publications.rwth-aachen.de/record/818642/files/Rawdata.zip",
+    "RWTH_http_status_or_response_headers_exposed_by_browser": false,
+    "RWTH_ZIP_structure_integrity_verified": false,
+    "RWTH_member_names_seen": false,
+    "RWTH_CSV_headers_or_rows_seen": false,
+    "RWTH_numeric_values_seen": false,
+    "RWTH_individual_outcomes_seen": false,
+    "RWTH_aggregate_at_risk_or_event_counts_seen": false,
+    "RWTH_prediction_commitment_exists": false,
+    "development_only_model_lock_exists": false
+  },
+  "source_role_lock": {
+    "source_family_id": "RWTH_NMC",
+    "physical_cell_count_declared_by_first_party": 48,
+    "source_family_count": 1,
+    "frozen_role": "process_sealed_internal_holdout_candidate",
+    "role_change_to_development_allowed": false,
+    "role_change_after_structure_or_qualification_failure_allowed": false,
+    "source_may_be_called_external_blinded_or_independent_external_validation": false
+  },
+  "byte_and_container_integrity_contract": {
+    "run_id": "RWTH_RAW_BYTE_AND_CONTAINER_VALIDATION_V2_1_A10_A1",
+    "input_archive": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "expected_size_bytes": 5444154862,
+    "expected_sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+    "expected_leading_magic_hex": "504b0304",
+    "allowed_reads": [
+      "filesystem byte size",
+      "streaming SHA256 of the complete archive",
+      "first four magic bytes",
+      "Windows Zone.Identifier download provenance when present",
+      "ZIP or ZIP64 EOCD fixed fields",
+      "ZIP or ZIP64 central-directory fixed record fields",
+      "skip central-directory variable fields by declared byte lengths without decoding names"
+    ],
+    "forbidden_reads_or_outputs": [
+      "decode or return ZIP member names",
+      "extract or open ZIP member payloads",
+      "read CSV headers or rows",
+      "read cell features or labels",
+      "derive individual or aggregate endpoint support",
+      "copy archive into the modeling path"
+    ],
+    "required_output_status_fields": [
+      "download_success",
+      "byte_identity_verified",
+      "zip_structure_integrity_verified"
+    ],
+    "missing_browser_HTTP_headers_must_be_reported_as_not_exposed": true,
+    "container_failure_must_be_preserved_as_a_failed_immutable_run": true
+  },
+  "implementation_lock": {
+    "src/lifetwin/data/zip_container_integrity.py": "03c201aec3cfb4de5950bc5a4c5ddc3cd09c05dc48a8e309acf8a7f6ea99b894",
+    "scripts/validate_rwth_zip_container_a10.py": "be3e0c9ebcdd023772e0322488e09c0fcad6c7553162cfe5972ee2c29bd74fb3",
+    "tests/test_zip_container_integrity.py": "7443964c9af1d8647d6f3dcf87490b466b07c3286a742488988807ad2ad754ac"
+  },
+  "prospective_sequence_lock": {
+    "ordered_stages": [
+      "validate_RWTH_byte_identity_and_ZIP_container_without_member_names",
+      "freeze_separate_outcome_free_schema_and_identity_feasibility_rule_before_any_member_access",
+      "obtain_fourth_independent_measurement_comparable_development_family_without_RWTH_or_SDU_routine_endpoint",
+      "freeze_complete_development_only_model_and_evaluation_contract_by_hash",
+      "generate_sealed_predictions_for_all_first_party_declared_RWTH_cell_IDs_before_endpoint_eligibility_release_when_technically_feasible",
+      "custodian_applies_frozen_RWTH_endpoint_eligibility_and_returns_only_minimum_source_eligibility_bit_to_modeling_path",
+      "custodian_scores_only_after_prediction_commitment_and releases_frozen_aggregate_results"
+    ],
+    "fourth_development_family_candidates_under_frozen_registry": [
+      "STANFORD_FORMATION_NMC_full_representation",
+      "FARASIS_COMMERCIAL_NMC_raw_RPT",
+      "CALCE_LIFETIME"
+    ],
+    "fourth_development_family_must_precede_RWTH_endpoint_qualification": true,
+    "RWTH_may_supply_fourth_development_family": false,
+    "SDU_A8_routine_endpoint_may_supply_fourth_comparable_development_family": false,
+    "model_lock_must_precede_RWTH_at_risk_or_event_aggregate": true,
+    "prediction_commitment_should_precede_RWTH_scored_subset_selection": true,
+    "qualification_thresholds_may_be_lowered_after_visibility": false,
+    "qualification_failure_may_trigger_role_change": false,
+    "if_precommit_aggregate_counts_become_technically_unavoidable": "downgrade_to_process_sealed_internal_holdout_with_aggregate_qualification_exposure_and_retain_another_unexposed_holdout"
+  },
+  "future_model_lock_minimum_components": [
+    "feature contract and missingness handling",
+    "candidate models and strong baselines",
+    "hyperparameter search budget and source-level nested selection",
+    "random seeds",
+    "interval-censored loss and survival metrics",
+    "source-family equal weighting",
+    "common inspection sparsity and leave-one-measurement-class sensitivities",
+    "calibration and risk-coverage metrics",
+    "multiplicity handling",
+    "identifiability-first rejection rule"
+  ],
+  "member_listing_authorized": false,
+  "numeric_access_authorized": false,
+  "RWTH_qualification_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

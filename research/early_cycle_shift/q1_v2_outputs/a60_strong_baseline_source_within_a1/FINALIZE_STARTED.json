@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T19:43:20.763735+08:00",
+  "finalized_at_utc": "2026-08-27T11:43:20.763735Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "a8fd53dca89345eebedd6ac0c1d13e6c",
+  "reservation_sha256": "36f33325bc4f09572cafaf9653b52c20253663e4598804efc4dcbe7b5070f33e",
+  "run_basename": "a60_strong_baseline_source_within_a1",
+  "run_id": "A60_STRONG_BASELINE_SOURCE_WITHIN_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

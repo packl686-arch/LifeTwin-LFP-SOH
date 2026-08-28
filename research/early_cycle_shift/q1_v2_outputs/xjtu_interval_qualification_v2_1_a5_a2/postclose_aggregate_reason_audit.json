@@ -1,0 +1,233 @@
+{
+  "analysis_timing": "post_A4_and_post_A5_support_result_descriptive_only",
+  "computation_status": "completed",
+  "custody_evidence": {
+    "custody_manifest_sha256": "6addb2ad2b7cbe1350a88fce0e9961fcf3a2fa48e486b76cb191d4b076ac7694",
+    "restricted_row_count": 55,
+    "restricted_truth_vault_sha256": "b8ed59e94946472fd11d487bd6ec702fcf749401e9ea8b0600f2735dd2065213"
+  },
+  "exclusion_sensitivity_54": {
+    "persistence_80": {
+      "eligible_event_or_censor_count": 0,
+      "endpoint_dependent_not_at_risk_count": 0,
+      "fixed_primary80_risk_set": {
+        "censor_type_change_count": 0,
+        "comparator_state_counts": {},
+        "count": 0,
+        "left_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        },
+        "right_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        }
+      },
+      "qualification_state_count_sum": 54,
+      "qualification_state_counts": {
+        "reference_observations_below_5": 54
+      },
+      "risk_set_added_vs_primary80_count": 0,
+      "risk_set_count": 0,
+      "risk_set_overlap_with_primary80_count": 0,
+      "risk_set_removed_vs_primary80_count": 0,
+      "structural_or_measurement_ineligible_count": 54
+    },
+    "primary_80": {
+      "eligible_event_or_censor_count": 0,
+      "endpoint_dependent_not_at_risk_count": 0,
+      "qualification_state_count_sum": 54,
+      "qualification_state_counts": {
+        "reference_observations_below_5": 54
+      },
+      "risk_set_added_vs_primary80_count": 0,
+      "risk_set_count": 0,
+      "risk_set_overlap_with_primary80_count": 0,
+      "risk_set_removed_vs_primary80_count": 0,
+      "structural_or_measurement_ineligible_count": 54
+    },
+    "threshold_79": {
+      "eligible_event_or_censor_count": 0,
+      "endpoint_dependent_not_at_risk_count": 0,
+      "fixed_primary80_risk_set": {
+        "censor_type_change_count": 0,
+        "comparator_state_counts": {},
+        "count": 0,
+        "left_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        },
+        "right_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        }
+      },
+      "qualification_state_count_sum": 54,
+      "qualification_state_counts": {
+        "reference_observations_below_5": 54
+      },
+      "risk_set_added_vs_primary80_count": 0,
+      "risk_set_count": 0,
+      "risk_set_overlap_with_primary80_count": 0,
+      "risk_set_removed_vs_primary80_count": 0,
+      "structural_or_measurement_ineligible_count": 54
+    },
+    "threshold_81": {
+      "eligible_event_or_censor_count": 0,
+      "endpoint_dependent_not_at_risk_count": 0,
+      "fixed_primary80_risk_set": {
+        "censor_type_change_count": 0,
+        "comparator_state_counts": {},
+        "count": 0,
+        "left_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        },
+        "right_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        }
+      },
+      "qualification_state_count_sum": 54,
+      "qualification_state_counts": {
+        "reference_observations_below_5": 54
+      },
+      "risk_set_added_vs_primary80_count": 0,
+      "risk_set_count": 0,
+      "risk_set_overlap_with_primary80_count": 0,
+      "risk_set_removed_vs_primary80_count": 0,
+      "structural_or_measurement_ineligible_count": 54
+    }
+  },
+  "execution_status": "completed",
+  "holdout_family_count_increment": 0,
+  "individual_rows_or_ids_exported": false,
+  "pre_known_support_bound": {
+    "A4_54_cell_at_risk": 0,
+    "A5_primary_at_risk_upper_bound": 1,
+    "A5_restored_cell_count": 1,
+    "known_before_A5_run_launch": true
+  },
+  "primary_55": {
+    "persistence_80": {
+      "eligible_event_or_censor_count": 0,
+      "endpoint_dependent_not_at_risk_count": 0,
+      "fixed_primary80_risk_set": {
+        "censor_type_change_count": 0,
+        "comparator_state_counts": {},
+        "count": 0,
+        "left_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        },
+        "right_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        }
+      },
+      "qualification_state_count_sum": 55,
+      "qualification_state_counts": {
+        "reference_observations_below_5": 55
+      },
+      "risk_set_added_vs_primary80_count": 0,
+      "risk_set_count": 0,
+      "risk_set_overlap_with_primary80_count": 0,
+      "risk_set_removed_vs_primary80_count": 0,
+      "structural_or_measurement_ineligible_count": 55
+    },
+    "primary_80": {
+      "eligible_event_or_censor_count": 0,
+      "endpoint_dependent_not_at_risk_count": 0,
+      "qualification_state_count_sum": 55,
+      "qualification_state_counts": {
+        "reference_observations_below_5": 55
+      },
+      "risk_set_added_vs_primary80_count": 0,
+      "risk_set_count": 0,
+      "risk_set_overlap_with_primary80_count": 0,
+      "risk_set_removed_vs_primary80_count": 0,
+      "structural_or_measurement_ineligible_count": 55
+    },
+    "threshold_79": {
+      "eligible_event_or_censor_count": 0,
+      "endpoint_dependent_not_at_risk_count": 0,
+      "fixed_primary80_risk_set": {
+        "censor_type_change_count": 0,
+        "comparator_state_counts": {},
+        "count": 0,
+        "left_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        },
+        "right_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        }
+      },
+      "qualification_state_count_sum": 55,
+      "qualification_state_counts": {
+        "reference_observations_below_5": 55
+      },
+      "risk_set_added_vs_primary80_count": 0,
+      "risk_set_count": 0,
+      "risk_set_overlap_with_primary80_count": 0,
+      "risk_set_removed_vs_primary80_count": 0,
+      "structural_or_measurement_ineligible_count": 55
+    },
+    "threshold_81": {
+      "eligible_event_or_censor_count": 0,
+      "endpoint_dependent_not_at_risk_count": 0,
+      "fixed_primary80_risk_set": {
+        "censor_type_change_count": 0,
+        "comparator_state_counts": {},
+        "count": 0,
+        "left_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        },
+        "right_bound_shift": {
+          "max_abs": null,
+          "median": null,
+          "n": 0,
+          "q90_abs": null
+        }
+      },
+      "qualification_state_count_sum": 55,
+      "qualification_state_counts": {
+        "reference_observations_below_5": 55
+      },
+      "risk_set_added_vs_primary80_count": 0,
+      "risk_set_count": 0,
+      "risk_set_overlap_with_primary80_count": 0,
+      "risk_set_removed_vs_primary80_count": 0,
+      "structural_or_measurement_ineligible_count": 55
+    }
+  },
+  "same_run_retry_allowed": false,
+  "schema_version": "lifetwin.xjtu_a5_postclose_aggregate.v1",
+  "scientific_gate_status": "failed_support_gate_preserved",
+  "scoring_authorized": false,
+  "training_authorized": false
+}

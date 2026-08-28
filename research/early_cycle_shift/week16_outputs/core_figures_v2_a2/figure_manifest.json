@@ -1,0 +1,204 @@
+{
+  "schema_version": "lifetwin.week16_core_figures.v1",
+  "created_utc": "2026-08-23T12:39:36.389970+00:00",
+  "analysis_role": "development_descriptive_and_explicit_post_result_supplement",
+  "source_files": [
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/selection_record.json",
+      "bytes": 25826,
+      "sha256": "C25BE457BCAA442F81047F8C9D711C0CB41DF7AC5BE66827016755DF907E7692"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h2_development_report.json",
+      "bytes": 138010,
+      "sha256": "CC631173480CC38D496DD846BC029ABDD22A0AB586E017183A97E7E754E36E15"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/truth_free/h2_risk_scores.csv",
+      "bytes": 498320,
+      "sha256": "9E33687782FDA49E1F809404E8FA52717AF067B98FA41BA45E0DCEAAAB4269AB"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/truth_free/lodo_predictions.csv",
+      "bytes": 1008627,
+      "sha256": "5BE901BDFC92AD2D0E7B90BAFE44C7E4D879D3C3FF06FCAA7336E88341C05610"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/prepared_inputs_v1/outcomes.csv",
+      "bytes": 57572,
+      "sha256": "4A40B663061E3541A95D1C8B9DBB81DE5830BDDD62959DFEF9E528E1C012CB68"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_report.json",
+      "bytes": 1936024,
+      "sha256": "DC14D346F6867DD9B62BA0A238D3D628995C7A23878C517379FF557A15A697D7"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h1_report.json",
+      "bytes": 8439,
+      "sha256": "54511352822B2D23CFFD45A34589302E3E84D2028E55D1B367D80A56278CDBE8"
+    },
+    {
+      "path": "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_report.json",
+      "bytes": 5455,
+      "sha256": "05B5501E7DD2297D0D0702E5297CE8C83C6BD65527ABDB638390116DB8D32B55"
+    },
+    {
+      "path": "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_summary.csv",
+      "bytes": 3123,
+      "sha256": "05BD9EBA05DC817CECE3AF30982429FDEFA92DCE0057A31E6751C2E46BA19A4B"
+    }
+  ],
+  "generator": {
+    "path": "scripts/generate_week16_core_figures.py",
+    "sha256": "57871B09B57A5FB3954D22B2AAFD5E11CCEADDBC55C532A91DB1F4C32E15DC00",
+    "python": "3.12.13",
+    "matplotlib": "3.11.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "outputs": [
+    {
+      "path": "data/fig1_evidence_roles.csv",
+      "bytes": 244,
+      "sha256": "2D29FE57417C383D3DF102EA981573EEAF06A1CDF4FD06F716BA20470FFA27AA"
+    },
+    {
+      "path": "data/fig2_model_baselines.csv",
+      "bytes": 1242,
+      "sha256": "91A48F10FEA77025FC4720CCEF97DC81EE1CA8ED886C7A6C07F5EBA605E84990"
+    },
+    {
+      "path": "data/fig3_aurc_summary.csv",
+      "bytes": 431,
+      "sha256": "9469A5E890494696F9ADB7F2C4B90431F0607E7209440D9F66508D8B74B31F28"
+    },
+    {
+      "path": "data/fig3_risk_coverage.csv",
+      "bytes": 29566,
+      "sha256": "2D5F6B8668C6680EF9D1EFC52A16E3091E8BD632984E73672000CA5C350C53D4"
+    },
+    {
+      "path": "data/fig4_interval_coverage_width.csv",
+      "bytes": 2731,
+      "sha256": "18741CFE61CC4D0B5DB89299CC25F57D1B194FF1E2CAE66428C8C56A020AC975"
+    },
+    {
+      "path": "data/fig5_decision_stability.csv",
+      "bytes": 200,
+      "sha256": "E5B30E8B014E8448BA72712E35001CB7E27E52B6ACE2C95A721AD47EC1CCDD61"
+    },
+    {
+      "path": "data/fig5_robustness_deltas.csv",
+      "bytes": 1228,
+      "sha256": "064768C15059B41B18E886C57F26E86A877C6AF477767E2191DF225939845507"
+    },
+    {
+      "path": "data/fig6_failure_modes.csv",
+      "bytes": 771,
+      "sha256": "78112B6C84651745D3AE7481C938526C6F8DB95A01DD9AFFD40068E535DD5BA9"
+    },
+    {
+      "path": "fig1_evidence_roles.pdf",
+      "bytes": 36532,
+      "sha256": "4F6D768412D5728B258E62B5E9770EA62FA938FF75863765A3D4982CA2E1FD87"
+    },
+    {
+      "path": "fig1_evidence_roles.png",
+      "bytes": 196070,
+      "sha256": "D63EE39D769E896EBDBB98966C19A3523D05977492E06ED486FC1D2E2E6734C1"
+    },
+    {
+      "path": "fig1_evidence_roles.svg",
+      "bytes": 101103,
+      "sha256": "9DDA00C9ADC86755FDAF91451BF5F361DF04A63D6F7A202852B6D4FAB2A2DD08"
+    },
+    {
+      "path": "fig2_model_baselines.pdf",
+      "bytes": 26634,
+      "sha256": "36A3048D59486CC11311DA9E5C1C0A29014B3EDBC6FFA7BFDC0AF129576D7455"
+    },
+    {
+      "path": "fig2_model_baselines.png",
+      "bytes": 137871,
+      "sha256": "08ED49D99266CB313D4A9FF74F4F89F9CD6F1BB418F7CBDD55373BE6D7644377"
+    },
+    {
+      "path": "fig2_model_baselines.svg",
+      "bytes": 87713,
+      "sha256": "393C2823A461F6E8D0D163594A77CFC44EB7A025E088B78E498A73B25EAD1657"
+    },
+    {
+      "path": "fig3_risk_coverage.pdf",
+      "bytes": 26640,
+      "sha256": "3E09F41576B3597A40A25C315023B73EECAB4CEFD35FCA31B1C09AF88AF8BA54"
+    },
+    {
+      "path": "fig3_risk_coverage.png",
+      "bytes": 282464,
+      "sha256": "DC826ED50416B064DBA17E792D61DCF9C6F32B2715F24868239514EF7E3C1D15"
+    },
+    {
+      "path": "fig3_risk_coverage.svg",
+      "bytes": 91136,
+      "sha256": "FEA586D08CDC7E93CB3B3107F340DCCA02B0AD3CA8586991C1ADE6C25625A55E"
+    },
+    {
+      "path": "fig4_interval_coverage_width.pdf",
+      "bytes": 25855,
+      "sha256": "CBEC134584FA4AC5F1D0C2345DE00A4BA7D28CD4D0F3C283F81EBBC74DE35F0B"
+    },
+    {
+      "path": "fig4_interval_coverage_width.png",
+      "bytes": 111158,
+      "sha256": "BA15BACE6919CCEFECCE38849D77A0A015D2A5CD1C31A260AABE3FB6AC59E58B"
+    },
+    {
+      "path": "fig4_interval_coverage_width.svg",
+      "bytes": 79373,
+      "sha256": "DCD5147C305C2713F15B90406172112F665971F4CA89D7AEF9D3657BBF9FE673"
+    },
+    {
+      "path": "fig5_robustness_and_stability.pdf",
+      "bytes": 40151,
+      "sha256": "39ECF2A1E579577CED1DF75E2F9D159CF8D6F640790092B967F3CA76459AE753"
+    },
+    {
+      "path": "fig5_robustness_and_stability.png",
+      "bytes": 270510,
+      "sha256": "998A2383284094BE14191B0E14D89FE910BEA2DE1C13A6F0F870B76483E60A2B"
+    },
+    {
+      "path": "fig5_robustness_and_stability.svg",
+      "bytes": 146601,
+      "sha256": "74199A4C1DEDE6BF8C7AB76E0A92668D9BA4F157D99673640AF09C7CC320E2D3"
+    },
+    {
+      "path": "fig6_failure_chain.pdf",
+      "bytes": 46423,
+      "sha256": "538FED89AB6263FBC0F8AE658284D0468D250F219BCD58C05B599C751B68D2A2"
+    },
+    {
+      "path": "fig6_failure_chain.png",
+      "bytes": 216941,
+      "sha256": "51739563983B1742EF8C674DA4EA8A7C07A9317EFB4E385A743C385C480533B1"
+    },
+    {
+      "path": "fig6_failure_chain.svg",
+      "bytes": 132126,
+      "sha256": "78B38AC1F86994BBB8AD21575B40C7EA2750466D705BDA8AD5728BA509C280FC"
+    }
+  ],
+  "assertions": {
+    "tongji_input_read": false,
+    "tongji_truth_read": false,
+    "tongji_scored": false,
+    "right_censored_rows_point_scored": false,
+    "development_families_campaign_macro_aggregated": true,
+    "h2_aurc_recomputed_matches_formal_report": true,
+    "interval_summary_matches_formal_robustness_baseline": true,
+    "original_outputs_overwritten": false,
+    "post_result_decision_stability_labeled": true
+  }
+}

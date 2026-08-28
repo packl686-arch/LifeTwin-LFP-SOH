@@ -1,0 +1,70 @@
+{
+  "development_family_count_increment": 0,
+  "execution_status": "completed",
+  "implementation_lock": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/STANFORD_181_MEMBER_IDENTITY_IMPLEMENTATION_LOCK_A16_20260824.json",
+    "sha256": "143cade923ddbce446b1812fee5a56f8d26f07ed9b7ed876428db277b90963b8"
+  },
+  "individual_member_names_or_identity_tokens_exported": false,
+  "member_identity_audit": {
+    "aggregate_L80_support_seen": false,
+    "aggregate_first_party_minus_processed_count": 5,
+    "all_41_reference_tokens_present_in_181": false,
+    "anonymous_identity_overlap_count": 38,
+    "computation_status": "completed",
+    "development_family_count_increment": 0,
+    "first_party_activity_cell_count": 186,
+    "individual_member_names_or_identity_tokens_exported": false,
+    "measurement_comparability_status": "not_evaluated",
+    "member_names_decoded_in_restricted_process": true,
+    "member_payloads_decompressed_or_read": false,
+    "numeric_or_outcome_values_seen": false,
+    "pickletools_or_opcode_stream_inspected": false,
+    "primary_181_wrapper": {
+      "compression_method_counts": {
+        "0": 1,
+        "8": 181
+      },
+      "directory_count": 1,
+      "encrypted_member_count": 0,
+      "file_count": 181,
+      "identity_token_set_sha256": "4a23ba13b2a85f3a5ebc8e6ac4c21b2981723f50aa4ac37d904043c59fd7d244",
+      "member_count": 182,
+      "normalized_member_name_set_sha256": "b5b14f455dc1faf7d1454ccb26b8f55a677dc7276d88664018e1e66f4dbada69",
+      "pkl_file_count": 181,
+      "unique_identity_token_count": 181
+    },
+    "primary_tokens_not_in_reference_count": 143,
+    "processed_wrapper_advertised_cell_count": 181,
+    "reference_41_wrapper": {
+      "compression_method_counts": {
+        "0": 1,
+        "8": 41
+      },
+      "directory_count": 1,
+      "encrypted_member_count": 0,
+      "file_count": 41,
+      "identity_token_set_sha256": "0b08b6afa47b6508c4de49c2ee6463eb4c901a70462aacc3ea2ee19f8ca3d2f2",
+      "member_count": 42,
+      "normalized_member_name_set_sha256": "af5cc43032bf51d28e70ec3bac8e798e52a28700b2ef5ba544f33777ccd670b3",
+      "pkl_file_count": 41,
+      "unique_identity_token_count": 41
+    },
+    "representation_metadata_gate_status": "failed_advertised_181_member_representation_gate",
+    "scientific_support_status": "not_evaluated",
+    "selection_and_censoring_boundary_status": "unresolved_five_first_party_cells_not_represented",
+    "training_authorized": false
+  },
+  "member_payloads_or_pickle_opcodes_read": false,
+  "numeric_or_outcome_values_seen": false,
+  "primary_archive_identity": {
+    "sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "size_bytes": 6534047028
+  },
+  "reference_archive_identity": {
+    "sha256": "6e367548ea413cdc837d93b92b9d264e060ce39ba994f4aa8a0b422f810c24b5",
+    "size_bytes": 1353123197
+  },
+  "run_id": "STANFORD_181_MEMBER_IDENTITY_V2_1_A16_A1",
+  "training_authorized": false
+}

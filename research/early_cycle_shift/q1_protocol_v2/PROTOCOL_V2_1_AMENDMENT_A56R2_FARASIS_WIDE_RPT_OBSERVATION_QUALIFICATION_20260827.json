@@ -1,0 +1,91 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a56r2_farasis_wide_rpt_qualification.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A56R2_FARASIS_WIDE_RPT_OBSERVATION_QUALIFICATION_20260827",
+  "status": "frozen_post_A56_failure_and_A56R1_outcome_free_header_inventory_pre_A56R2_numeric_access",
+  "created_date": "2026-08-27",
+  "supersedes_for_next_execution_only": "LIFETWIN_Q1_V2_1_A56_FARASIS_RPT_OBSERVATION_QUALIFICATION_20260827",
+  "A56_failure_boundary": "row_oriented_alias_contract_failed_closed_before_any_endpoint_aggregate",
+  "A56R1_basis": {
+    "artifact": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r1_rpt_header_inventory_a1/header_inventory_aggregate.json",
+    "access_scope": "first_20_rows_string_tokens_only_no_numeric_values",
+    "workbooks": 123,
+    "coordinate_label_frequency": {
+      "rpt number": 120,
+      "rpt": 3
+    },
+    "capacity_label_frequency": {
+      "discharge_ah": 81,
+      "discharge_cap": 42
+    }
+  },
+  "standing_user_authorization": "continue_the_full_research_workflow_autonomously",
+  "execution_decision": "authorized_for_one_post_result_development_only_numeric_qualification_run",
+  "source": {
+    "source_family_id": "FARASIS_COMMERCIAL_NMC",
+    "physical_cells": 123,
+    "family_count": 1,
+    "role": "development_only_source_specific_RPT_candidate_never_holdout"
+  },
+  "bound_archive": {
+    "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+    "size_bytes": 1728551,
+    "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+    "expected_xlsx_members": 123
+  },
+  "wide_schema_contract": {
+    "coordinate_row_label_exact_casefolded": [
+      "rpt number",
+      "rpt"
+    ],
+    "capacity_row_label_exact_casefolded": [
+      "discharge_ah",
+      "discharge_cap"
+    ],
+    "exactly_one_coordinate_and_one_capacity_label_per_workbook": true,
+    "same_worksheet_and_same_label_column": true,
+    "aligned_observation_columns": "strictly_to_the_right_of_the_shared_label_column",
+    "coordinate_cell": "exact_case_insensitive_RPT_followed_by_nonnegative_integer",
+    "coordinate_order": "strictly_increasing_not_required_consecutive",
+    "capacity_cell": "strictly_positive_finite_numeric_Ah",
+    "both_coordinate_and_capacity_blank": "ignore_column",
+    "one_sided_blank_or_malformed_pair": "fail_closed_run",
+    "formula_macro_or_external_link": "fail_closed_run",
+    "interpolation": false
+  },
+  "estimand": {
+    "name": "source_specific_observation_defined_C_over_3_RPT_capacity_threshold_crossing_after_fifth_observed_RPT",
+    "not_p100": true,
+    "not_physical_cycle_100": true,
+    "not_EFC": true,
+    "reference": "median_capacity_of_first_five_aligned_RPT_observations",
+    "landmark": "fifth_aligned_RPT_observation_whose_label_need_not_be_RPT5",
+    "risk_rule": "all_first_five_aligned_RPT_capacities_strictly_above_threshold",
+    "primary_event": "first_post_landmark_aligned_RPT_capacity_at_or_below_0p8_reference",
+    "event_interval": "last_prior_above_RPT_ordinal_open_to_first_below_or_equal_RPT_ordinal_closed",
+    "right_censor": "last_post_landmark_aligned_RPT_ordinal_if_no_event",
+    "sensitivities": [
+      "first_crossing_79",
+      "first_crossing_81",
+      "persistence_confirmed_80"
+    ]
+  },
+  "qualification": {
+    "minimum_at_risk": 25,
+    "minimum_interval_events": 25,
+    "support_pass_does_not_equal_comparability_or_model_readiness": true,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_increment": 0,
+    "training_authorized": false,
+    "Tongji_access_authorized": false
+  },
+  "run_contract": {
+    "run_id": "FARASIS_A56R2_WIDE_RPT_OBSERVATION_QUALIFICATION_A1_20260827",
+    "run_basename": "farasis_a56r2_wide_rpt_observation_qualification_a1",
+    "RUN_STARTED_before_first_numeric_capacity_read": true,
+    "same_run_id_retry": false,
+    "terminal_marker_last": true
+  },
+  "claim_boundary": "Post-result development qualification under an observation-index estimand. Even a support pass creates zero current comparable/model-ready/holdout increment and cannot be presented as p100, physical-cycle L80, LODO, external validation, or Q1 efficacy evidence.",
+  "scientific_evidence_increment_by_protocol_creation": 0
+}

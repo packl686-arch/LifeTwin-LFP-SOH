@@ -1,0 +1,36 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-28T10:51:18.492611+08:00",
+  "finalized_at_utc": "2026-08-28T02:51:18.492611Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "failure_report.json",
+      "sha256": "33d9e1c2ee84349a5a12ecf0a3d14898b3848f398b687a426cd944e65cf4e0bb",
+      "size_bytes": 673
+    },
+    {
+      "relative_path": "rwth_accepted_pair_truth_and_scores.jsonl",
+      "sha256": "a032ed4d3d1a5f6360d48cb4e472b8bb534f436a153dee44468f210145133831",
+      "size_bytes": 292149
+    },
+    {
+      "relative_path": "rwth_endpoint_ledger.jsonl",
+      "sha256": "54fd8efad77ab49efb57ae7caccf6fb5c2ffd38995b606c332ed212218d8d9dd",
+      "size_bytes": 44687
+    },
+    {
+      "relative_path": "rwth_later_session_access_receipt.jsonl",
+      "sha256": "04601dbf0aeddbbd21a73504a4c0f69e8e98db844fdb28256d1c682f6a55a829",
+      "size_bytes": 166229
+    }
+  ],
+  "payload_file_count": 4,
+  "payload_total_size_bytes": 503738,
+  "relative_path_encoding": "posix",
+  "reservation_id": "3ee38b7baf7145bf83104d52d849d202",
+  "run_basename": "a72r1_rwth_endpoint_qualification_and_holdout_score_a1",
+  "run_id": "A72R1_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_A1_20260828",
+  "schema_version": 1
+}

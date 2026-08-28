@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-26T02:41:54.970037+08:00",
+  "finalized_at_utc": "2026-08-25T18:41:54.970037Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "fdefed782c2e43baac278322d8f6a2f6",
+  "reservation_sha256": "5f38a11822a5ac603859b354b36f7dce0c4f42a11ef06a7627303ae9258d1b48",
+  "run_basename": "farasis40a1",
+  "run_id": "FARASIS_A40_MEASUREMENT_CONSTRUCT_GATE_V2_1_A1",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

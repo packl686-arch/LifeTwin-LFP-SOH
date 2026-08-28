@@ -1,0 +1,63 @@
+{
+  "details": {
+    "computation_status": "completed",
+    "individual_rows_persisted": false,
+    "scientific_support_gate_status": "not_evaluated_coordinate_diagnostic",
+    "support_or_model_count_increment": 0,
+    "training_authorized": false
+  },
+  "event": "COMPLETE",
+  "finalized_at_local": "2026-08-26T02:34:48.304093+08:00",
+  "finalized_at_utc": "2026-08-25T18:34:48.304093Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 2,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "b4570d9ff2a5d01f3d8208910c20cea978bc56a32186c0ebae6405465ef0f901",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis39a1.reservation",
+    "reservation_id": "f19731e089294bf29f3466bdebc61739",
+    "run_started": {
+      "argv": [
+        "scripts/run_farasis_a39_coordinate_audit.py",
+        "--workspace-root",
+        ".",
+        "--output-root",
+        "research/early_cycle_shift/q1_v2_outputs",
+        "--stdout-path",
+        "research/early_cycle_shift/q1_v2_outputs/farasis39a1.stdout.log",
+        "--stderr-path",
+        "research/early_cycle_shift/q1_v2_outputs/farasis39a1.stderr.log"
+      ],
+      "command": "scripts/run_farasis_a39_coordinate_audit.py --workspace-root . --output-root research/early_cycle_shift/q1_v2_outputs --stdout-path research/early_cycle_shift/q1_v2_outputs/farasis39a1.stdout.log --stderr-path research/early_cycle_shift/q1_v2_outputs/farasis39a1.stderr.log",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis39a1",
+      "implementation_sha256": "96381455e521d1bcf2a6ce4ca76a168070dc66173a8564c594c796fc994e615e",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis39a1.inprogress-f19731e089294bf29f3466bdebc61739",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 268116,
+      "protocol_sha256": "512f85d02c12553ccbd9fa82bbeb976ab41e0e0eb8485c44d7f1e81353d2a338",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis39a1.reservation",
+      "reservation_id": "f19731e089294bf29f3466bdebc61739",
+      "run_basename": "farasis39a1",
+      "run_id": "FARASIS_A39_COORDINATE_AUDIT_V2_1_A1",
+      "schema_version": 1,
+      "started_at_local": "2026-08-26T02:33:04.456189+08:00",
+      "started_at_utc": "2026-08-25T18:33:04.456189Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis39a1.stderr.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis39a1.stdout.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis39a1.reservation\\RUN_STARTED.json",
+    "sha256": "77b594b159cc9a59fb849163d37292a553d6e3db64da4b3706aef65c8c6724c3"
+  },
+  "reservation_id": "f19731e089294bf29f3466bdebc61739",
+  "reservation_integrity_verified": true,
+  "run_basename": "farasis39a1",
+  "run_id": "FARASIS_A39_COORDINATE_AUDIT_V2_1_A1",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

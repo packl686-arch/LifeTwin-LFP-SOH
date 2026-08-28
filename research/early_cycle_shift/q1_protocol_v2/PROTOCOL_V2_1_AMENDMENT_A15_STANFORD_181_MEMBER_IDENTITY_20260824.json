@@ -1,0 +1,92 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A15_STANFORD_181_MEMBER_IDENTITY_20260824",
+  "freeze_time": "2026-08-24T05:44:09+08:00",
+  "timing_class": "post_A14_verified_byte_custody_pre_first_Stanford_181_member_name_or_payload_access",
+  "classification": "prospective_outcome_free_processed_wrapper_member_identity_audit_not_endpoint_or_model_preregistration",
+  "parent_effective_protocol_chain_sha256": "100e40b6e77a94af130b92729eed648d4a38a1f7cfe226d684ed85ee86e1a4dd",
+  "known_at_freeze": {
+    "Stanford_181_archive_path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+    "Stanford_181_archive_size_bytes": 6534047028,
+    "Stanford_181_archive_md5": "3484565dc7c1dd2baa3df02352bbe8a5",
+    "Stanford_181_archive_sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "Stanford_181_member_names_seen": false,
+    "Stanford_181_member_payloads_or_pickle_opcodes_seen": false,
+    "Stanford_181_schema_coordinates_numeric_or_outcomes_seen": false,
+    "Stanford_181_aggregate_qualification_seen": false,
+    "Stanford_41_member_names_seen_in_prior_failed_representation_audit": true,
+    "Stanford_41_pickle_deserialized": false,
+    "first_party_activity_cell_count": 186,
+    "processed_wrapper_advertised_cell_count": 181,
+    "analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0,
+    "V2_interval_model_predictions_seen": false
+  },
+  "frozen_A14_custody_evidence": {
+    "byte_custody_receipt": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/BYTE_CUSTODY_RECEIPT.json",
+    "byte_custody_receipt_sha256": "b8e2ceb147acc7f792323668d8121bb2cbb2a58bfd5ca18db824bed6f5623a7f",
+    "byte_custody_manifest": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/BYTE_CUSTODY_MANIFEST.json",
+    "byte_custody_manifest_sha256": "56b9d8a741bb3561618b22d4db47cf736611fe043d0d97e939dfaee36104be05",
+    "completion_marker": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/COMPLETE.json",
+    "completion_marker_sha256": "e941be11f1ebeffe6c514017c9c1957878d8f205a39574a975988a560991e384"
+  },
+  "frozen_Stanford_41_reference": {
+    "archive_path": "D:/LFPData/BatteryLife_v11_Stanford_processed/Stanford.zip",
+    "archive_size_bytes": 1353123197,
+    "archive_md5": "6d6892eb5bd1b836635e5786c2b90c6a",
+    "archive_sha256": "6e367548ea413cdc837d93b92b9d264e060ce39ba994f4aa8a0b422f810c24b5",
+    "member_count": 41,
+    "member_identity_sha256_from_prior_audit": "cf292cf51c8a6b3fd5fa87b2bb3edaa7fd8c967de236ba91eb39373b427fe7f1",
+    "numeric_or_individual_outcome_values_seen": false
+  },
+  "member_identity_audit_contract": {
+    "run_id": "STANFORD_181_MEMBER_IDENTITY_V2_1_A15_A1",
+    "allowed_archive_reads": [
+      "revalidate both archive byte identities",
+      "read ZIP trailer central-directory and local-header metadata",
+      "decode member paths inside the restricted process for safety and anonymous identity aggregation",
+      "derive a case-folded basename-without-.pkl token only after requiring a .pkl file suffix",
+      "compare anonymous 41-wrapper and 181-wrapper token sets",
+      "validate compressed-data bounds and non-overlap without opening payloads"
+    ],
+    "allowed_aggregate_outputs": [
+      "member file directory and .pkl counts",
+      "compression-method and encrypted-member counts",
+      "normalized member-name and identity-token set SHA256 without names",
+      "unique identity-token counts",
+      "41-to-181 anonymous overlap count and subset boolean",
+      "advertised 181 representation-count gate",
+      "aggregate difference between first-party 186 and processed 181 counts"
+    ],
+    "forbidden_reads_or_outputs": [
+      "extract or decompress member payloads",
+      "run pickletools or inspect Pickle opcode streams",
+      "deserialize Pickle objects",
+      "output individual member paths or identity tokens",
+      "read schema keys cycle coordinates capacities currents temperatures or lifetimes",
+      "derive individual or aggregate L80 support",
+      "open Life Labels.zip or any imported Stanford lifetime summary"
+    ],
+    "path_safety_fail_closed": true,
+    "casefold_duplicate_member_names_fail_closed": true,
+    "casefold_duplicate_identity_tokens_fail_closed": true,
+    "encrypted_members_fail_closed": true,
+    "local_header_or_compressed_bound_failure_fail_closed": true,
+    "CRC_or_member_payload_integrity_claim_allowed": false
+  },
+  "post_audit_decision_rule": {
+    "member_identity_pass_does_not_increment_source_count": true,
+    "expected_processed_file_count": 181,
+    "all_files_must_have_pkl_suffix": true,
+    "all_41_reference_tokens_must_be_present_in_181_for_subset_consistency": true,
+    "five_unrepresented_first_party_cells_require_exclusion_crosswalk_or_selection_sensitivity": true,
+    "separate_static_pickle_schema_coordinate_and_endpoint_rule_required_before_payload_access": true,
+    "support_pass_alone_may_establish_measurement_comparability_or_censoring_representativeness": false,
+    "Stanford_41_181_186_may_count_as_separate_families": false
+  },
+  "Stanford_development_family_count_increment": 0,
+  "pickle_payload_or_opcode_access_authorized": false,
+  "numeric_access_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

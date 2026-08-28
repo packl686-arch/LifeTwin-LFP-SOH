@@ -1,0 +1,34 @@
+{
+  "execution_status": "completed",
+  "holdout_scoring_authorized": false,
+  "individual_truth_in_repository_output": false,
+  "repository_files": {
+    "aggregate_qualification.json": {
+      "sha256": "c49b9bf0b7df7c24f0c5492739cca05c885a65bd292a76a98682aec11f556ce7",
+      "size_bytes": 1463
+    },
+    "qualification_report.md": {
+      "sha256": "ab76f34efc72c4dcdd0d511f5b3eea580cb7a14789afd0415c524701cc5f2d68",
+      "size_bytes": 624
+    }
+  },
+  "restricted_custody_files": {
+    "custody_manifest.json": {
+      "sha256": "3fbc3ef44c707112507b1c2efed35c6eab4816aad8b8f364dad0428db16cf545",
+      "size_bytes": 806
+    },
+    "opaque_id_salt.bin": {
+      "sha256": "fb72b6ec743e8fb11efaff412f799d369f684835562635a9dd7eebdfa60d4416",
+      "size_bytes": 32
+    },
+    "restricted_interval_truth_vault.csv": {
+      "sha256": "ca2c8032aac01485b2d27bf03d31f6ca4e296eefa904d159f651b45626579187",
+      "size_bytes": 17702
+    }
+  },
+  "restricted_custody_row_count": 55,
+  "run_id": "XJTU_INTERVAL_QUALIFICATION_V2_1_A4_A1",
+  "scientific_gate_status": "failed_support_gate",
+  "source_rule_bundle_sha256": "ea819895bda5b35517049ea64d8b63fb589a14267cd8634d09ecb10367dbc89a",
+  "training_authorized": false
+}

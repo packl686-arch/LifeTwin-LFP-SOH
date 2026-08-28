@@ -1,0 +1,47 @@
+{
+  "schema_version": "lifetwin.a52r1.result_index.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_20260826",
+  "run_id": "A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_A1_20260826",
+  "terminal_status": "completed_outcome_free_container_metadata_inventory",
+  "protocol": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_20260826.json",
+    "sha256": "727d9fc3e694ae8d04d64e8be04f2b3fb5cda41362b8cdf3422cf21cd02f4590"
+  },
+  "implementation": {
+    "runner_path": "src/lifetwin/experiments/mat_structure_inventory_a52.py",
+    "runner_sha256": "dc4d87f2f0acca03510d4edd4204ea0ec43ec75bb893ffbecd1d95fc9158bb98",
+    "test_path": "tests/test_mat_structure_inventory_a52.py",
+    "test_sha256": "e179938352744e8c9b2b380c0fe52329899ce50ec74b6f83c856adc9e1c7fe65"
+  },
+  "execution_receipt": {
+    "path": "research/early_cycle_shift/reproducibility/A52R1_EXECUTION_RECEIPT_20260826.json",
+    "sha256": "6c082612f1928f3f43ce204ae16c478881d598db22f964487d628603828848e6",
+    "exit_code": 0
+  },
+  "payload": {
+    "output_dir": "research/early_cycle_shift/q1_v2_outputs/a52r1_d_lfpdata_mat_structure_inventory_a1",
+    "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/a52r1_d_lfpdata_mat_structure_inventory_a1/aggregate_structure_inventory.json",
+    "aggregate_sha256": "deda58b97e25e3a721863e687ea17067cdbe092b024e0f01f7b688910e54ecb8",
+    "report_path": "research/early_cycle_shift/q1_v2_outputs/a52r1_d_lfpdata_mat_structure_inventory_a1/structure_inventory_report.md",
+    "report_sha256": "ca0480b32d8d55d76493e054edcdb45b3e7354c9628282fd1b07dbcd91bcfc6c",
+    "manifest_path": "research/early_cycle_shift/q1_v2_outputs/a52r1_d_lfpdata_mat_structure_inventory_a1/PAYLOAD_MANIFEST.json",
+    "manifest_sha256": "33364e10cc29f167a296add97c10b773e3d558b5f9663eefb1df0e1d6c7e5c3b",
+    "complete_path": "research/early_cycle_shift/q1_v2_outputs/a52r1_d_lfpdata_mat_structure_inventory_a1/COMPLETE.json",
+    "complete_sha256": "13d2f227fb5a9c3c3a30b73551983357784d3199d2ab9d36da01b16c9928a085"
+  },
+  "superseded_attempt": {
+    "path": "research/early_cycle_shift/reproducibility/A52_A1_FAILURE_20260826.json",
+    "reason": "single malformed header stopped the first implementation before aggregate write; A52R1 records the same header-only scope with per-file continuation"
+  },
+  "scientific_boundary": {
+    "payload_values_read": false,
+    "individual_rows_exported": false,
+    "qualification_attempted": false,
+    "source_family_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false,
+    "scientific_evidence_increment": 0
+  },
+  "canonical_interpretation": "D-drive structure screen only; no candidate is eligible for current V2 endpoint/model use without a new outcome-free protocol and a validated reader for the observed MATLAB container"
+}

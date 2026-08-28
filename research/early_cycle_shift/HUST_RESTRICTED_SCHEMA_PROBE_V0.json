@@ -1,0 +1,110 @@
+{
+  "access_assertions": {
+    "capacity_array_values_inspected_by_probe_logic": false,
+    "direct_prefix_capable": false,
+    "full_object_materialized_in_restricted_process": true,
+    "individual_curve_or_l80_exported": false,
+    "model_training_performed": false,
+    "per_cell_cycle_count_exported": false,
+    "training_authorized": false
+  },
+  "archive_sha256": "d6e0be705b3d74bbac2034feb267a0e50ef28c7ae08392ef4c1d847bd633a73c",
+  "identity": {
+    "filename_internal_id_match_count": 77,
+    "filename_internal_id_mismatch_count": 0
+  },
+  "physical_cell_count": 77,
+  "prefix_presence_before_soh_and_l80_screen": {
+    "observed_l80_checked": false,
+    "p100_sequence_available_count": 77,
+    "p50_sequence_available_count": 77,
+    "soh_at_landmark_checked": false
+  },
+  "remaining_gate": "derive prefix-only development packages and aggregate L80/censoring eligibility in a separate guarded release",
+  "restricted_pickle": {
+    "global_resolution_allowed": false,
+    "maximum_uncompressed_entry_bytes": 90000000,
+    "persistent_reference_allowed": false,
+    "pkl_entry_open_count": 77,
+    "primitive_deserialization_count": 77
+  },
+  "schema": {
+    "canonical_cycle_index_rule": "one_based_sequence_order_not_stored_number",
+    "charge_protocol_variants": [
+      {
+        "keys": [
+          "current_in_A",
+          "end_soc",
+          "end_voltage_in_V",
+          "power_in_W",
+          "rate_in_C",
+          "start_soc",
+          "start_voltage_in_V",
+          "voltage_in_V"
+        ],
+        "physical_cell_count": 77
+      }
+    ],
+    "cycle_variants": [
+      {
+        "keys": [
+          "charge_capacity_in_Ah",
+          "current_in_A",
+          "cycle_number",
+          "discharge_capacity_in_Ah",
+          "internal_resistance_in_ohm",
+          "temperature_in_C",
+          "time_in_s",
+          "voltage_in_V"
+        ],
+        "physical_cell_count": 77
+      }
+    ],
+    "discharge_protocol_variants": [
+      {
+        "keys": [
+          "current_in_A",
+          "end_soc",
+          "end_voltage_in_V",
+          "power_in_W",
+          "rate_in_C",
+          "start_soc",
+          "start_voltage_in_V",
+          "voltage_in_V"
+        ],
+        "physical_cell_count": 77
+      }
+    ],
+    "stored_cycle_numbers_consecutive_count": 77,
+    "stored_cycle_numbers_start_at_one_count": 76,
+    "top_level_variants": [
+      {
+        "keys": [
+          "SOC_interval",
+          "already_spent_cycles",
+          "anode_material",
+          "cathode_material",
+          "cell_id",
+          "charge_protocol",
+          "cycle_data",
+          "depth_of_charge",
+          "depth_of_discharge",
+          "description",
+          "discharge_protocol",
+          "electrolyte_material",
+          "form_factor",
+          "max_current_limit_in_A",
+          "max_voltage_limit_in_V",
+          "min_current_limit_in_A",
+          "min_voltage_limit_in_V",
+          "nominal_capacity_in_Ah",
+          "reference"
+        ],
+        "physical_cell_count": 77
+      }
+    ]
+  },
+  "schema_version": "lifetwin.hust_restricted_schema_probe.v0.1",
+  "snapshot_id": "ZENODO_19688272_HUST_MD5_DE6B6D1B0B20616FBB96C72F3231C082",
+  "status": "passed_schema_and_internal_id_only"
+}

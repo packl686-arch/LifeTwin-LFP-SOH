@@ -1,0 +1,37 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a20.complete",
+  "status_time": "2026-08-24T09:28:40+08:00",
+  "latest_completed_execution": {
+    "run_id": "STANFORD_EXTERNAL_HTML_LINEAGE_V2_1_A20_A1",
+    "execution_status": "completed",
+    "result_sha256": "cefdd00f9f5f7f3443df0686803c5b7cbd7641863436b91c0694738a9e9762a3",
+    "publication_PII": "S2542435124003532",
+    "publication_HTML_access": "ScienceDirect_403_body_not_read",
+    "first_party_186_to_processed_181_boundary": "unresolved",
+    "cohort_wording": "processed_selected_181_cell_cohort",
+    "source_count_increment": 0
+  },
+  "A19_failed_execution": {
+    "run_id": "STANFORD_FIRST_PARTY_DOI_LINEAGE_V2_1_A19_A1",
+    "status": "failed_immutable_before_publication_page_fetch",
+    "failed_artifact_sha256": "c0cdd09ddb2286327236ab2db4f5b29469e3ad4b357933e6f80bbd96654a8267"
+  },
+  "current_effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A22_20260824",
+    "effective_protocol_chain_sha256": "622f47121e3cab3522feb42748c39c3614ae7e6b481264fa14852a363682e66e",
+    "execution_status": "implementation_locked_waiting_for_A21_close"
+  },
+  "A21_in_flight": {
+    "run_id": "STANFORD_STATIC_PICKLE_SCHEMA_V2_1_A21_A1",
+    "status": "running_to_natural_close",
+    "scientific_interpretation": "token_and_opcode_inventory_only_not_schema_or_safety_pass"
+  },
+  "source_gate_counts": {
+    "support_qualified_development": 4,
+    "analysis_eligible_comparable_development": 3,
+    "interval_internal_holdout": 0
+  },
+  "training_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

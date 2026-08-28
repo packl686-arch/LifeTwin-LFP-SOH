@@ -1,0 +1,94 @@
+{
+  "schema_version": "lifetwin.stanford_formation_metadata_audit.v0.1",
+  "generated_at_utc": "2026-08-22T19:00:51.000Z",
+  "campaign_id": "STANFORD_FORMATION_2024",
+  "source_family_id": "STANFORD_FORMATION_NMC",
+  "record_snapshot_id": "MATR_PROJECT_8_METADATA_20260823",
+  "official_page": {
+    "uri": "https://data.matr.io/8/",
+    "title": "Data-driven analysis of battery formation reveals the role of electrode utilization in extending cycle life",
+    "license_id": "CC-BY-NC-4.0",
+    "current_upload_date": "2025-03-03",
+    "original_upload_date": "2024-07-31",
+    "raw_formation_data_present": true,
+    "structured_aging_data_present": true,
+    "structured_aging_processing": "TRI-AMDD BEEP cycle summaries and interpolated cycling data"
+  },
+  "official_archives": [
+    {
+      "version_role": "current",
+      "name": "data_03032025.tgz",
+      "uri": "https://data.matr.io/8/data_03032025.tgz",
+      "content_length_bytes": 15639357254,
+      "last_modified": "2025-03-03T20:46:43Z",
+      "etag": "48419d76adfbe2df715b4358b5bce7bc-911",
+      "etag_is_cryptographic_file_md5": false
+    },
+    {
+      "version_role": "original",
+      "name": "data.tar.gz",
+      "uri": "https://data.matr.io/8/data.tar.gz",
+      "content_length_bytes": 3254154716,
+      "last_modified": "2024-08-01T04:54:09Z",
+      "etag": "6aaf31ec4771f7a6c1a0018b23e356d7-388",
+      "etag_is_cryptographic_file_md5": false
+    }
+  ],
+  "primary_paper": {
+    "doi": "10.1016/j.joule.2024.07.024",
+    "physical_cells_reported": 186,
+    "formation_protocol_count": 62,
+    "replicates_per_protocol": 3,
+    "cell_format": "single-layer pouch",
+    "chemistry": "SC-NMC532/artificial graphite",
+    "nominal_capacity_ah": 0.24,
+    "voltage_window_v": [
+      3.0,
+      4.4
+    ],
+    "aging_condition_relation": "different formation protocols followed by the same cycling-aging condition",
+    "published_cycle_life_range": [
+      400,
+      1300
+    ],
+    "published_cycle_life_is_aggregate_outcome_exposure": true
+  },
+  "identity_and_version_state": {
+    "paper_cell_count": 186,
+    "later_processed_count_reported_elsewhere": 181,
+    "battery_life_v7_count": 41,
+    "count_mapping_verified": false,
+    "current_archive_member_manifest_verified": false,
+    "original_archive_member_manifest_verified": false,
+    "current_and_original_may_count_as_separate_campaigns": false,
+    "processed_wrappers_may_count_separately": false
+  },
+  "qualification_state": {
+    "raw_or_official_structured_capacity_role_resolved": false,
+    "p50_p100_exact_prefix_verified": false,
+    "q_ref_rule_frozen": false,
+    "individual_observed_l80_and_censoring_verified": false,
+    "minimum_25_event_gate_run": false,
+    "qualified_as_lodo_fold_now": false,
+    "confirmation_eligible_now": false,
+    "counts_as_lfp_source_family": false
+  },
+  "rights_boundary": {
+    "research_use_with_attribution_allowed": true,
+    "commercial_use_allowed_by_deposited_license": false,
+    "redistribution_must_preserve_cc_by_nc_terms": true,
+    "cannot_be_represented_as_unrestricted_enterprise_data": true
+  },
+  "access_assertions": {
+    "official_page_metadata_opened": true,
+    "primary_paper_public_page_opened": true,
+    "head_only_archive_metadata_opened": true,
+    "archive_downloaded": false,
+    "archive_member_opened": false,
+    "individual_capacity_l80_lifetime_or_followup_opened": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "gate_status": "metadata_protocol_rights_and_archive_transport_identity_passed_version_count_prefix_and_l80_pending",
+  "next_gate": "do not download 15.64 GB by default; first close ISU and Tongji decisions, then pin current versus original, pass a storage gate, freeze bytes and member identities, and resolve the 186/181/41 mapping before any outcomes"
+}

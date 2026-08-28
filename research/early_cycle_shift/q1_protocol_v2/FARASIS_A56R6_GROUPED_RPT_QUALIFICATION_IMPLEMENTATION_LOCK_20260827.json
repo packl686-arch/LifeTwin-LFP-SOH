@@ -1,0 +1,117 @@
+{
+  "bound_files": [
+    {
+      "key": "protocol",
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A56R6_FARASIS_GROUPED_RPT_QUALIFICATION_20260827.json",
+      "sha256": "d8997b3743fcf63def4d907e55f409b4e3ac6d98f0575190793db25f5be50900",
+      "size_bytes": 3583
+    },
+    {
+      "key": "A56_dependency",
+      "path": "src/lifetwin/data/farasis_rpt_observation_a56.py",
+      "sha256": "b26c3055d6f88fc54b413b1bb612dc11959c70319631441f714e37af487894f2",
+      "size_bytes": 21957
+    },
+    {
+      "key": "data_module",
+      "path": "src/lifetwin/data/farasis_grouped_rpt_a56r6.py",
+      "sha256": "6c80d967d62b82933758ae38c595aa2c5ba6a1385f0ef1c79b1517a1a5992ab1",
+      "size_bytes": 12524
+    },
+    {
+      "key": "run_reservation",
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+      "size_bytes": 26111
+    },
+    {
+      "key": "runner",
+      "path": "scripts/audit_farasis_grouped_rpt_a56r6.py",
+      "sha256": "7f88ec92363b05aade502c3e21adcdcec8750eaf2b046d9cd15cd721ab0e7d5f",
+      "size_bytes": 4699
+    },
+    {
+      "key": "freezer",
+      "path": "scripts/freeze_farasis_a56r6_grouped_rpt_implementation.py",
+      "sha256": "99863c3d74d35a1a8e68c647d579e57b46383050df3662d48138573fab569816",
+      "size_bytes": 4872
+    },
+    {
+      "key": "test",
+      "path": "tests/test_farasis_grouped_rpt_a56r6.py",
+      "sha256": "fe410260303d735ab45963c7cb0e236fab7bf3488288b8cd77ef6cc9bb603690",
+      "size_bytes": 2658
+    },
+    {
+      "key": "environment",
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    {
+      "key": "A56_failed",
+      "path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56_rpt_observation_qualification_a1/FAILED.json",
+      "sha256": "49254a215e99a5330a7a866e3b0aea389b77f77d8bf1bcf7fce2a376ca299d4c",
+      "size_bytes": 4514
+    },
+    {
+      "key": "A56R1_header_audit",
+      "path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r1_rpt_header_inventory_a1/header_inventory_aggregate.json",
+      "sha256": "f9c5ae38506b3c61b7d7ec8016a9a37bcb8424c225566bd800d4e2510899f25d",
+      "size_bytes": 15705
+    },
+    {
+      "key": "A56R2_failed",
+      "path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r2_wide_rpt_observation_qualification_a1/FAILED.json",
+      "sha256": "7bb2951fafe21ef736ef922af81e01d497d8acfdd131e2315b79c42fc57e4537",
+      "size_bytes": 4530
+    },
+    {
+      "key": "A56R3_layout_audit",
+      "path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r3_rpt_layout_inventory_a1/layout_inventory_aggregate.json",
+      "sha256": "1bf1d9807b1005364be3b83eb70dd5889773f3818c45002cbb294354ea1bb4ec",
+      "size_bytes": 11782
+    },
+    {
+      "key": "A56R4_failed",
+      "path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r4_long_rpt_observation_qualification_a1/FAILED.json",
+      "sha256": "7cfc95777e42d8c7e5fcf9ac3df9a221a596de68cdc604610bd2c14a5e25a8a0",
+      "size_bytes": 4539
+    },
+    {
+      "key": "A56R5_coordinate_audit",
+      "path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r5_rpt_coordinate_sequence_audit_a1/coordinate_sequence_audit.json",
+      "sha256": "668a341394487ecccd0bf31929d76e92cc6ca15fbf5d232f563f9d3d948a0ac5",
+      "size_bytes": 110692
+    },
+    {
+      "key": "official_readme",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/readme.txt",
+      "sha256": "b515699ac44e3b5bc81b9b60a6b78ed4b2afc8811f5a1dc4f2a7362097867ef7",
+      "size_bytes": 1760
+    },
+    {
+      "key": "official_supplement",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/Nature_2026_supplementary.pdf",
+      "sha256": "430bba9558f3097492eda63f780c585a5f8a4f3392458813a31ebbf8e7e274c1",
+      "size_bytes": 9461874
+    },
+    {
+      "key": "archive",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "size_bytes": 1728551
+    }
+  ],
+  "engineering_verification": {
+    "targeted_tests_passed": 2,
+    "tests_are_scientific_evidence": false,
+    "verification_time": "2026-08-27T18:02:12.7156196+08:00"
+  },
+  "implementation_bundle_sha256": "e809ada000f5372fc10beb20c3bcf6a01c82a281b19a76e582d9ea677a6062b4",
+  "protocol_sha256": "d8997b3743fcf63def4d907e55f409b4e3ac6d98f0575190793db25f5be50900",
+  "run_basename": "farasis_a56r6_grouped_rpt_qualification_a1",
+  "run_id": "FARASIS_A56R6_GROUPED_RPT_QUALIFICATION_A1_20260827",
+  "schema_version": "lifetwin.farasis.a56r6.grouped_rpt.lock.v1",
+  "status": "locked_pre_grouped_RPT_numeric_access"
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "lifetwin.current_endpoint_recertification_status.v2.1.a33",
+  "status_time": "2026-08-24T14:35:19+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A33_20260824",
+  "effective_protocol_chain_sha256": "bc79e4744e8fcc100e6029dcfdf3c51dbf2dc3da576f82117683641d0523a6a8",
+  "inherited_endpoint_contract": {
+    "p100_left_truncation_and_mutually_exclusive_flow_remain_in_force": true,
+    "historical_endpoint_outputs_remain_pending_recertification": true,
+    "primary_reference_requires_10_of_10_positions": true
+  },
+  "Stanford": {
+    "A30_status": "completed_diagnostic_scientific_support_failed",
+    "A30_prefix_rows": 0,
+    "A30_endpoint_rows": 181,
+    "A30_semantic_QC_failure_members": 181,
+    "A30_prefix_model_eligible": false,
+    "A32_status": "failed_before_main_scientific_gate_not_evaluated",
+    "A33_status": "locked_ready_not_started",
+    "A33_prefix_eligibility_scope": "identity_plus_positions_1_to_100_only",
+    "A33_support_increment_if_future_pass": 1,
+    "A33_comparable_increment": 0
+  },
+  "source_status": {
+    "Michigan": "pending_hashed_all_variant_left_truncation_recertification",
+    "MATR": "pending_hashed_all_variant_left_truncation_recertification",
+    "ISU-ILCC": "pending_hashed_all_variant_left_truncation_recertification",
+    "Stanford": "A30_diagnostic_failed_A32_pre_main_failed_A33_locked_not_started"
+  },
+  "corrected_endpoint_model_ready_family_count": 0,
+  "interval_internal_holdout_family_count": 0,
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

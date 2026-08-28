@@ -1,0 +1,60 @@
+{
+  "rule_id": "MICHIGAN_INTERVAL_RECERTIFICATION_RULE_A5_20260824",
+  "effective_A5_protocol_chain_sha256": "32292c94d4a78e62cb08ec2acfa8ae456f46b170cd948b2673f6193532d89f6c",
+  "run_id": "MICHIGAN_INTERVAL_RECERTIFICATION_A5_A1",
+  "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+  "role": "development_only",
+  "timing_and_evidence": {
+    "legacy_first_recorded_40_at_risk_40_events_seen": true,
+    "V1_model_results_seen": true,
+    "post_result_mechanical_recertification": true,
+    "prospective_performance_claim_allowed": false,
+    "V2_model_prediction_seen": false
+  },
+  "input_contract": {
+    "capacity_observations": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/michigan_formation_qualification_v2_a1/capacity_observations_development_only.csv",
+      "sha256": "016c2f813f276dfbb2d11b121a24cf324d66d1b10ee63338feba9f89e946bebe"
+    },
+    "cell_qualification": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/michigan_formation_qualification_v2_a1/cell_qualification_development_only.csv",
+      "sha256": "e27bbc1886b7397f0f81fc17760cf84bcebf0dce057f4d7f5cc7d73a4f4b994c"
+    },
+    "cell_count": 40,
+    "all_subgroups_one_source_family": true
+  },
+  "coordinate_and_measurement": {
+    "coordinate_class": "BatteryLife_v11_published_standardized_post_cleaning_cycle_coordinate",
+    "measurement_class": "BatteryLife_v11_published_standardized_discharge_capacity",
+    "raw_Maccor_operation_count_claim_allowed": false,
+    "eligible_capacity_rows_only": true,
+    "sort_or_repair": false,
+    "interpolate_or_extrapolate": false
+  },
+  "reference": {
+    "rule": "median of eligible capacities at exact stored cycles 1 to 10",
+    "minimum_observations": 5,
+    "must_equal_historical_frozen_reference_within_absolute_1e_12": true
+  },
+  "endpoint_variants": [
+    ["primary_80", 0.8, false],
+    ["persistence_80", 0.8, true],
+    ["threshold_79", 0.79, false],
+    ["threshold_81", 0.81, false]
+  ],
+  "scientific_gate": {
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "both_required": true,
+    "threshold_reduction_allowed": false
+  },
+  "implementation_sha256": {
+    "src/lifetwin/data/interval_endpoint_variants_a5.py": "25ebc09ed31aac60d8f0b854e126c412efe0fd53125111e2309a2b8ed39d0049",
+    "tests/test_interval_endpoint_variants_a5.py": "c5521e1d67733c1f717583b50f7d69eb75ee006f9c52686194f7e26fa5bbf63e",
+    "src/lifetwin/data/michigan_interval_recertification_a5.py": "78dbbaf516a5e19f08b63a5d3137d0670dc6f222c1998029828e3aea3e173de5",
+    "tests/test_michigan_interval_recertification_a5.py": "0dccd89e1d0af8a8e5039c4e99cf33e279dc061e04abbbf9360730919024cd6d",
+    "scripts/recertify_michigan_interval_a5.py": "fd2a4b69a8a47a6edfd1d0de40590310c5d334d62a19b887555be4699f1c148d"
+  },
+  "same_run_id_retry_allowed": false,
+  "training_authorized": false
+}

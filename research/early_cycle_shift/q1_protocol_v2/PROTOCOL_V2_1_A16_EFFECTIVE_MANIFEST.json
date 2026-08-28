@@ -1,0 +1,22 @@
+{
+  "chain": [
+    {
+      "sha256": "efc40653ac93a3ef09ece88466f0b0041ddc7262af3a63cdcf7833e455128414",
+      "stage": "A15_effective_but_superseded_pre_execution_parent"
+    },
+    {
+      "sha256": "7c0b6c81d607ca6efd10d64d0b0ac4dc82cb9f57cff96d8f9d60d2859b444197",
+      "stage": "A16_exact_permission_contract_erratum"
+    }
+  ],
+  "effective_protocol_chain_sha256": "ff3568c8f69735bca25399b8889e270c54de26be58fe283430c89d73741d7e48",
+  "exact_permission_sets_bound": true,
+  "individual_member_name_export_authorized": false,
+  "numeric_access_authorized": false,
+  "pickle_payload_or_opcode_access_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A16_20260824",
+  "replacement_run_id": "STANFORD_181_MEMBER_IDENTITY_V2_1_A16_A1",
+  "source_count_increment": 0,
+  "superseded_run_id": "STANFORD_181_MEMBER_IDENTITY_V2_1_A15_A1",
+  "training_authorized": false
+}

@@ -1,0 +1,23 @@
+{
+  "amendment_a3_bundle_sha256": "4d17af9370600cda7626146d7d18513565fe881c5fff93c0599bce4793122af9",
+  "assertions": {
+    "exact_processed_snapshot_locked": true,
+    "mich_exp_excluded": true,
+    "michigan_development_only": true,
+    "no_capacity_repair_or_imported_label": true,
+    "p100_25_25_gate_unchanged": true,
+    "pre_numeric_rule": true,
+    "prior_aggregate_exposure_disclosed": true,
+    "stored_cycle_coordinate_preserved": true,
+    "tongji_boundary_unchanged": true,
+    "training_still_no_go": true
+  },
+  "decision": "michigan_rule_frozen_exact_archive_qualification_may_start_development_only",
+  "files": {
+    "MICHIGAN_FORMATION_KNOWN_INFORMATION_20260823.md": "1b014f7a7760c6493e8855ef1c49ae130e2a08b6d5be037a23c3887109dfef77",
+    "MICHIGAN_FORMATION_QUALIFICATION_RULE_V2_0_20260823.json": "b9858115aeeb232e1f6e3cb0f656ec1a322d0f7c01daeeb7ff6077a27a51222d",
+    "MICHIGAN_FORMATION_QUALIFICATION_RULE_V2_0_20260823.md": "ebb6026167e8ca5ba1f28e23d55f3d964b6407c5329a476dd1a646dcc3759ae0"
+  },
+  "rule_bundle_sha256": "6eabdd676bb059640aa889ceda3293f9269f41ae1b5149042a374ba72f713a96",
+  "rule_id": "LIFETWIN_Q1_V2_MICHIGAN_FORMATION_QUALIFICATION_20260823"
+}

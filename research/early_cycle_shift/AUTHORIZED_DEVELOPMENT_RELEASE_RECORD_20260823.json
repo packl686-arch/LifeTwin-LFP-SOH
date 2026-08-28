@@ -1,0 +1,49 @@
+{
+  "schema_version": "lifetwin.authorized_development_release_record.v0.1",
+  "record_id": "AUTHORIZED_MATR_ISU_DEVELOPMENT_RELEASE_20260823",
+  "generated_at_utc": "2026-08-23T07:26:45.152Z",
+  "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+  "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+  "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+  "protocol_freeze_record_file_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "development_release_plan_file_sha256": "c9ef4f5e66c6a48285045ba23be77a05b41363116a423f8318b99f21232a8ed6",
+  "packages": [
+    {
+      "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "relative_directory": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_matr_severson_fastcharge_2019_v0",
+      "package_manifest_file_sha256": "7e6f211ebccc89ab1a76b2ac6779cddde18aea1557b9687a3d7ea95a0f0f2e2f",
+      "manifest_content_sha256": "7df0fc6bb80bca9471dfbff5628d012ba96041b9c177065dbb441e9d53e511ed",
+      "hashes_file_sha256": "d2201f5a8f50efa5e284f0f833f4ba29f0a9bb0a709b88d58d74291be35f8d42",
+      "p50_physical_cell_count": 134,
+      "p100_physical_cell_count": 134,
+      "common_observed_event_count": 83,
+      "machine_package_valid": true,
+      "validation_issues": []
+    },
+    {
+      "campaign_id": "ISU_ILCC_2024",
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "relative_directory": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_isu_ilcc_2024_v0",
+      "package_manifest_file_sha256": "25eb4e06e1ff061741c65c10320af703fbf80943d7db96393b3731cde269d2ac",
+      "manifest_content_sha256": "ceda8319c833b15d4fe2953ebc08ba59df5dca2b334e8dbe1ec38bb18b122434",
+      "hashes_file_sha256": "611a891a300825becf827d04b9fd49887f85a2c770ec29fc1f9808704eb5c7c8",
+      "p50_physical_cell_count": 249,
+      "p100_physical_cell_count": 243,
+      "common_observed_event_count": 203,
+      "machine_package_valid": true,
+      "validation_issues": []
+    }
+  ],
+  "assertions": {
+    "authorization_validated_before_raw_source_access": true,
+    "p50_and_p100_generated_by_independent_source_passes": true,
+    "prefix_and_label_tables_physically_separate": true,
+    "all_package_hashes_revalidated_after_generation": true,
+    "model_training_performed_during_release": false,
+    "tongji_input_opened": false,
+    "tongji_truth_opened": false,
+    "tongji_scoring_performed": false
+  },
+  "record_content_sha256": "2cc88f9f0a76bb51a6a0bfcf21dc1588501d4b905ca163ca41c2281c6a70f27c"
+}

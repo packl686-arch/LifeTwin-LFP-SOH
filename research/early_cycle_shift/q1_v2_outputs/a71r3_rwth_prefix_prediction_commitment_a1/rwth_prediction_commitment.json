@@ -1,0 +1,53 @@
+{
+  "A67_model_digest": "c996e42f11c15f1e69d98c0ed5f297ed4680e31c6c2bcbc56353704dc5f6ddeb",
+  "accepted_pair_count": 818,
+  "all_unordered_pair_count": 1128,
+  "archive_sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+  "cell_features_and_scores": {
+    "path": "rwth_prefix_features_and_scores.jsonl",
+    "row_count": 48,
+    "sha256": "6cc9ee4945fbd236a40b701417993b08ab580b9c5f298e6375c8f293fd1f7fdb"
+  },
+  "computation_status": "completed_prefix_only_prediction_commitment_pretruth",
+  "current_pointer_unchanged": "A44R2",
+  "endpoint_or_truth_accessed": false,
+  "feature_matrix_sha256": "3c5ed31c0567b7ec71ee9bab602e18e7953b0639a8d449e25f6258d0b86772d7",
+  "minimum_family_coverage_to_issue": 0.2,
+  "minimum_pair_margin": 0.1,
+  "model_or_threshold_reselection_after_prefix": false,
+  "pairwise_predictions": {
+    "path": "rwth_pairwise_prediction_commitment.jsonl",
+    "row_count": 1128,
+    "sha256": "a36310f0ec80e51bd0a5ceaf2e1408d63d92ed4719c67d33965d4816f1cdbce8"
+  },
+  "prediction_commitment_created": true,
+  "prefix_access_receipt": {
+    "path": "prefix_access_receipt.jsonl",
+    "row_count": 240,
+    "sha256": "1a453783ee1e8266a47348fa0d8c126db17f00452c8c6d69bb5b272d127987bf"
+  },
+  "prefix_only_pair_coverage": 0.725177304964539,
+  "prefix_qc": {
+    "capacity_field": "AhStep",
+    "declared_cell_count": 48,
+    "endpoint_or_truth_accessed": false,
+    "later_capacity_sessions_opened": false,
+    "opened_session_count": 240,
+    "selected_session_count": 240,
+    "selected_session_digest": "70840b0c811146d725fbdbef3f733ebedc4137f89aa015cedaa878625cde741d",
+    "units_rows_skipped": 240,
+    "unselected_session_payloads_opened": false
+  },
+  "protocol_id": "LIFETWIN_Q1_V2_1_A71R3_RWTH_PREFIX_PREDICTION_COMMITMENT_20260828",
+  "qualification_counts_computed": false,
+  "run_id": "A71R3_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828",
+  "schema_version": "lifetwin.a71r2.rwth_prefix_prediction_commitment.result.v1",
+  "scientific_evidence_increment_before_score": 0,
+  "scoring_performed": false,
+  "sixth_or_later_session_payload_opened": false,
+  "source_family_decision": "issue_selected_pairs",
+  "supersedes_run_id": "A71R1_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828",
+  "target_cell_count": 48,
+  "target_source_family_id": "RWTH_NMC",
+  "truth_or_endpoint_accessed": false
+}

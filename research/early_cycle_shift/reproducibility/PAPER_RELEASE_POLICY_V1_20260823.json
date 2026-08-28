@@ -1,0 +1,187 @@
+{
+  "schema_version": "lifetwin.paper_release_policy.v1",
+  "policy_id": "EARLY_CYCLE_PAPER_RELEASE_CANDIDATE_V1_20260823",
+  "purpose": "Build a hash-only candidate inventory; do not copy, publish, commit, or upload files.",
+  "default_action": "exclude_unless_explicitly_allowlisted",
+  "groups": [
+    {
+      "group_id": "manuscript_and_governance",
+      "evidence_role": "paper_text_and_current_claim_boundaries",
+      "patterns": [
+        "research/early_cycle_shift/manuscript/*.md",
+        "research/early_cycle_shift/CURRENT_STATUS.md",
+        "research/early_cycle_shift/CLAIMS_REGISTER_V0.md",
+        "research/early_cycle_shift/INNOVATION_COMPARISON_V0.md",
+        "research/early_cycle_shift/RESEARCH_QUESTION_AND_HYPOTHESES_V0.md",
+        "research/early_cycle_shift/MULTI_CHEMISTRY_ROUTE_AMENDMENT_V0.*",
+        "research/early_cycle_shift/reproducibility/PAPER_RELEASE_POLICY_V1_20260823.json",
+        "research/early_cycle_shift/reproducibility/PUBLIC_REPRODUCIBILITY_README_V0_20260823.md",
+        "research/early_cycle_shift/reproducibility/FIGURE_TABLE_EVIDENCE_MAP_V1_20260823.csv"
+      ]
+    },
+    {
+      "group_id": "protocol_and_failure_lineage",
+      "evidence_role": "design_timing_amendments_and_fail_closed_attempts",
+      "patterns": [
+        "research/early_cycle_shift/EXPERIMENT_DESIGN_LOCK_V0.*",
+        "research/early_cycle_shift/PROTOCOL_FREEZE_RECORD_V1_20260823.*",
+        "research/early_cycle_shift/PROTOCOL_AMENDMENT_V?_20260823.*",
+        "research/early_cycle_shift/ROBUSTNESS_ANALYSIS_PLAN_V0.*",
+        "research/early_cycle_shift/POST_RESULT_DECISION_STABILITY_PLAN_V1_20260823.md",
+        "research/early_cycle_shift/FORMAL_H1_H2_ATTEMPT_20260823_A?.*",
+        "research/early_cycle_shift/FORMAL_ROBUSTNESS_ATTEMPT_20260823_A?.*",
+        "research/early_cycle_shift/FORMAL_WEEK16_DECISION_STABILITY_ATTEMPT_20260823_A1.md",
+        "research/early_cycle_shift/WEEK9_H1_IMPLEMENTATION_STATUS_20260823.md",
+        "research/early_cycle_shift/WEEK10_12_H2_IMPLEMENTATION_STATUS_20260823.md",
+        "research/early_cycle_shift/WEEK13_ROBUSTNESS_IMPLEMENTATION_STATUS_20260823.md",
+        "research/early_cycle_shift/WEEK16_CORE_FIGURE_SPEC_V1_20260823.md",
+        "research/early_cycle_shift/WEEK16_FIGURE_LAYOUT_AMENDMENT_V2_20260823.md",
+        "research/early_cycle_shift/WEEK16_CORE_FIGURES_REPORT_20260823.md",
+        "research/early_cycle_shift/WEEK16_CORE_FIGURES_V3_QA_20260823.md"
+      ]
+    },
+    {
+      "group_id": "aggregate_data_qualification",
+      "evidence_role": "source_rules_counts_and_validation_without_individual_outcomes",
+      "patterns": [
+        "research/early_cycle_shift/MATR_QUALIFICATION_RULE_V0.*",
+        "research/early_cycle_shift/MATR_QUALIFICATION_RESULT_V0.md",
+        "research/early_cycle_shift/MATR_QUALIFICATION_SUMMARY_V0.csv",
+        "research/early_cycle_shift/MATR_QUALIFICATION_VALIDATION_V0.json",
+        "research/early_cycle_shift/ISU_ILCC_QUALIFICATION_RULE_V0.*",
+        "research/early_cycle_shift/ISU_ILCC_QUALIFICATION_RESULT_V0.md",
+        "research/early_cycle_shift/ISU_ILCC_QUALIFICATION_SUMMARY_V0.csv",
+        "research/early_cycle_shift/ISU_ILCC_QUALIFICATION_VALIDATION_V0.json",
+        "research/early_cycle_shift/MATR_CAMPAIGN_ASSIGNMENT_V0.*",
+        "research/early_cycle_shift/SOURCE_FAMILY_ROLE_LOCK_V1.csv",
+        "research/early_cycle_shift/SOURCE_LINEAGE_CROSSWALK_V0.csv"
+      ]
+    },
+    {
+      "group_id": "aggregate_machine_results",
+      "evidence_role": "formal_development_aggregate_reports_and_hash_receipts",
+      "patterns": [
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_matr_severson_fastcharge_2019_v0/package_manifest.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_isu_ilcc_2024_v0/package_manifest.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/prepared_inputs_v1/prepare_manifest.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/selection_record.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/lodo_manifest.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/analysis_manifest.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h1_report.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h2_development_report.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_report.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_manifest.json",
+        "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_report.json",
+        "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_manifest.json",
+        "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_summary.csv",
+        "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_units.csv"
+      ]
+    },
+    {
+      "group_id": "final_figures_and_release_data",
+      "evidence_role": "journal_figures_and_analysis_ready_aggregate_plot_data",
+      "patterns": [
+        "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/data/*.csv",
+        "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/*.png",
+        "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/*.svg",
+        "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/*.pdf",
+        "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/figure_manifest.json"
+      ]
+    },
+    {
+      "group_id": "literature_evidence",
+      "evidence_role": "bibliography_search_lineage_and_comparison_matrix",
+      "patterns": [
+        "research/early_cycle_shift/literature/references.bib",
+        "research/early_cycle_shift/literature/literature_matrix.csv",
+        "research/early_cycle_shift/literature/SEARCH_LOG_20260822.md",
+        "research/early_cycle_shift/literature/SELECTIVE_PREDICTION_TRACE_V0.md",
+        "research/early_cycle_shift/literature/CONFORMAL_TRANSFER_ASSUMPTIONS_V0.md",
+        "research/early_cycle_shift/literature/BATLINET_SUPPLEMENT_NOTE_20260822.md",
+        "research/early_cycle_shift/literature/BATTERYLIFE_V7_FULLTEXT_NOTE_20260822.md"
+      ]
+    },
+    {
+      "group_id": "analysis_source_code",
+      "evidence_role": "executable_implementation_without_data",
+      "patterns": [
+        "src/lifetwin/features/early_cycle_landmark.py",
+        "src/lifetwin/features/early_cycle_relative_retention.py",
+        "src/lifetwin/evaluation/selective.py",
+        "src/lifetwin/data/development_release.py",
+        "src/lifetwin/data/integrity.py",
+        "src/lifetwin/data/l80_labels.py",
+        "src/lifetwin/data/matr_development_release.py",
+        "src/lifetwin/data/isu_ilcc_development_release.py",
+        "src/lifetwin/experiments/early_cycle_*.py",
+        "scripts/run_authorized_early_cycle_development.py",
+        "scripts/resume_authorized_early_cycle_robustness_scoring.py",
+        "scripts/generate_week16_core_figures.py",
+        "scripts/generate_week16_decision_stability.py",
+        "scripts/assemble_early_cycle_manuscript.py",
+        "scripts/revise_week19_manuscript.py",
+        "scripts/build_week19_reproducibility_manifest.py",
+        "scripts/validate_early_cycle_manuscript.py"
+      ]
+    },
+    {
+      "group_id": "verification_tests_and_environment",
+      "evidence_role": "automated_checks_and_dependency_declaration",
+      "patterns": [
+        "tests/test_early_cycle_*.py",
+        "tests/test_selective_evaluation.py",
+        "tests/test_week16_decision_stability.py",
+        "pyproject.toml",
+        "research/early_cycle_shift/ENVIRONMENT_LOCK_V1_20260823.*",
+        "research/early_cycle_shift/week19_outputs/reproducibility_manifest_v1_a1/manuscript_audit.json"
+      ]
+    }
+  ],
+  "forbidden_path_markers": [
+    ".venv/",
+    ".tmp",
+    ".pytest",
+    "competition/",
+    "deliverables/",
+    "confirmation_prefix",
+    "tongji_",
+    "prefix_p050.csv",
+    "prefix_p100.csv",
+    "labels_p050.csv",
+    "labels_p100.csv",
+    "features_matr.csv",
+    "features_isu_ilcc.csv",
+    "labels_matr.csv",
+    "labels_isu_ilcc.csv",
+    "outcomes.csv",
+    "lodo_predictions.csv",
+    "risk_scores.csv",
+    "robustness_predictions.csv",
+    ".joblib",
+    ".pkl",
+    ".pickle",
+    ".zip"
+  ],
+  "explicit_exclusions": [
+    {
+      "category": "sealed_holdout",
+      "examples": ["all Tongji prefix, truth, and scoring packages"],
+      "reason": "untouched scientific role and no public-release decision"
+    },
+    {
+      "category": "individual_level_derived_data",
+      "examples": ["prefix rows", "individual labels", "outcomes", "fold predictions", "risk-score rows"],
+      "reason": "redistribution and privacy/provenance review pending; aggregate evidence is sufficient for the candidate package"
+    },
+    {
+      "category": "large_intermediate_models",
+      "examples": ["joblib models", "152000-row robustness prediction table"],
+      "reason": "large local intermediates are separated from the lightweight paper package"
+    },
+    {
+      "category": "unrelated_workspace_content",
+      "examples": ["competition artefacts", "deliverables", "temporary pytest directories", ".venv"],
+      "reason": "not part of the paper reproduction contract"
+    }
+  ]
+}

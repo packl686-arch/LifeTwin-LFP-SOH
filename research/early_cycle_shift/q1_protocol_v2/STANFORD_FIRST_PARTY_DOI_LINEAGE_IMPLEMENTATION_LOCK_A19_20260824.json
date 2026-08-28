@@ -1,0 +1,16 @@
+{
+  "PDF_supplement_payload_access_authorized": false,
+  "freeze_time": "2026-08-24T08:56:44+08:00",
+  "implementation_sha256": {
+    "scripts/audit_stanford_publication_lineage_a19.py": "b6330120d3a87f96cdaf0dee0e55942270b25ffa86ae6cb28570a197bf57972b",
+    "src/lifetwin/data/stanford_publication_lineage_a19.py": "3e8eb0c9920fee91b9cc67bffd341451f98d4493ac7844db92c5a7cbac011882",
+    "tests/test_stanford_publication_lineage_a19.py": "6e0c4ab92f82209b0faeeb85b6baae48591e8956b66124feb2e998a5e5281a56"
+  },
+  "local_payload_or_numeric_access_authorized": false,
+  "non_DOI_link_follow_authorized": false,
+  "protocol_effective_sha256": "e87e82005dced664afb8302dbf020fd5095cf00c645f3afbe86a5206b76a84fb",
+  "run_id": "STANFORD_FIRST_PARTY_DOI_LINEAGE_V2_1_A19_A1",
+  "source_count_increment": 0,
+  "timing_class": "post_A19_receipt_pre_DOI_resolution",
+  "training_authorized": false
+}

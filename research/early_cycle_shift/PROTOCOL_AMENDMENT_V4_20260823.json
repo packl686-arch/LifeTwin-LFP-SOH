@@ -1,0 +1,89 @@
+{
+  "schema_version": "lifetwin.early_cycle_protocol_amendment.v0.4",
+  "amendment_id": "EARLY_CYCLE_RELATIVE_RETENTION_FEATURE_AMENDMENT_V4_20260823",
+  "generated_at_utc": "2026-08-23T07:43:54.993Z",
+  "status": "outcome_free_structural_input_correction_before_first_real_model_fit",
+  "upstream_protocol_amendment_v3_file": "PROTOCOL_AMENDMENT_V3_20260823.json",
+  "upstream_protocol_amendment_v3_file_sha256": "77c287e0f243f474dd5424ce032203ed3abe8083020207bf9a55937895b6863d",
+  "upstream_analysis_code_supplement_lock_v2_file": "ANALYSIS_CODE_SUPPLEMENT_LOCK_V2_20260823.json",
+  "upstream_analysis_code_supplement_lock_v2_file_sha256": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e",
+  "trigger_attempt_file": "FORMAL_PREPARE_ATTEMPT_20260823_A1.json",
+  "reason_for_amendment": "the frozen cross-source feature extractor incorrectly treated ISU operating-cycle discharge capacity divided by rated capacity as the same SOH measurement used by the independent C5 RPT L80 label",
+  "result_exposure_state": {
+    "train_authorization_exists": true,
+    "real_development_packages_exist": true,
+    "individual_development_labels_released": true,
+    "aggregate_outcome_counts_known": true,
+    "individual_outcome_values_used_for_this_amendment": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_performed": false,
+    "formal_h1_performed": false,
+    "formal_h2_performed": false,
+    "real_robustness_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false,
+    "scientific_model_result_used_to_choose_this_amendment": false
+  },
+  "structural_failure": {
+    "failed_assertion": "canonical feature SOH at cycle p must exceed 0.8",
+    "why_redundant": "at-risk eligibility is already frozen and enforced by each source-specific L80 label rule and release population",
+    "why_invalid_for_isu": "ISU early operating-cycle discharge capacity reflects protocol depth and is not the C5 RPT capacity used to define L80",
+    "unsafe_actions_prohibited": [
+      "drop the ISU rows whose operating-cycle capacity is below 0.8 times rated capacity",
+      "change or recompute any L80 label",
+      "lower the minimum event gate",
+      "tune a transform using model error or H1 H2 results"
+    ]
+  },
+  "corrected_feature_rule": {
+    "rule_id": "EARLY_CYCLE_DISCHARGE_CAPACITY_RELATIVE_TO_CYCLE1_V0_20260823",
+    "input": "source released discharge_capacity_ah at exact raw cycle positions 1 through p",
+    "per_cell_transform": "discharge_capacity_ah_at_cycle_t divided by the same cell discharge_capacity_ah_at_cycle_1",
+    "cycle_1_value": 1.0,
+    "shared_interpretation": "early operating-cycle relative discharge-capacity retention proxy rather than laboratory SOH",
+    "legacy_engineered_feature_column_names_retained": true,
+    "legacy_soh_name_interpretation": "relative_retention_proxy_only",
+    "post_landmark_rows_allowed": false,
+    "target_or_source_outcome_columns_allowed": false,
+    "cell_deletion_based_on_proxy_crossing_0p8_allowed": false,
+    "source_specific_l80_labels_changed": false,
+    "source_specific_release_cohorts_changed": false
+  },
+  "unchanged_frozen_elements": {
+    "development_family_ids": [
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "primary_landmarks": [50, 100],
+    "family_lodo_folds_changed": false,
+    "model_inventory_or_hyperparameter_values_changed": false,
+    "model_seeds_changed": false,
+    "split_seeds_changed": false,
+    "selective_score_grid_changed": false,
+    "h1_support_rule_changed": false,
+    "h2_support_rule_changed": false,
+    "tongji_role_changed": false,
+    "confirmation_sequence_changed": false
+  },
+  "implementation": {
+    "feature_module": "src/lifetwin/features/early_cycle_relative_retention.py",
+    "feature_module_sha256": "fe44d771202d09ff7eaa1db2e8ac7adbcc65d3e6bcc3541422252750e76f4ac2",
+    "feature_test": "tests/test_early_cycle_relative_retention.py",
+    "feature_test_sha256": "1c725a92ae8587a418053ec0f7490ca26b346993ec2c45d2207596872c59e4fc",
+    "prepared_input_manifest_content_sha256": "bf2371e0efc1eb69754dca352ea8f46b09790cf6d0f1bf1c5c1f709f9f115e70",
+    "prepared_input_manifest_file_sha256": "069b2bb122b0095361fe1e3060d01e0f773a921dd81d7f4cabbff28d67d86b7e",
+    "targeted_tests_passed": 6,
+    "targeted_tests_failed": 0,
+    "ruff_status": "passed"
+  },
+  "authorization_boundary": {
+    "user_authorized_weeks_1_through_20": true,
+    "this_amendment_itself_authorizes_execution": false,
+    "exact_train_authorization_still_required": true,
+    "supplemental_execution_code_lock_required_before_first_real_fit": true,
+    "holdout_input_may_open_before_prediction_commitment": false,
+    "holdout_truth_or_scoring_may_open_before_one_time_authorization": false
+  },
+  "amendment_content_sha256": "40e8aa0e993112fbd5097796b142f2d0155c659aa5dab9a9dc4670b3a9126b45"
+}

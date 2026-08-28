@@ -1,0 +1,109 @@
+{
+  "schema_version": "lifetwin.tongji_qualification_rule.v0.1",
+  "generated_at_utc": "2026-08-22T22:35:16.514Z",
+  "rule_id": "TONGJI_RAW_CSV_P50_P100_NOMINAL_QREF_OBSERVED_L80_V0_20260823",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "snapshot_file_sha256": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+  "archive_inventory_file_sha256": "ef3ea0212ee0fb3ac73aac6e859aec4b153765111b432741b7cdd480959ebe0d",
+  "header_probe_file_sha256": "60fddd3706c7bdfe68d4f9f21cfdfab5ead5f14488429e1f7aeece1a2b25e29c",
+  "rule_frozen_before_first_numeric_csv_data_row_access": true,
+  "source_evidence": {
+    "primary_article_doi": "10.1038/s41467-022-29837-w",
+    "primary_article_method": "constant-current discharge capacity is treated as residual capacity during cycling",
+    "published_total_cell_count": 130,
+    "published_followup_boundary": "three datasets generated down to 71 percent nominal capacity",
+    "public_aggregate_outcome_exposure_before_rule": "article reports aggregate cycle ranges at 71 percent but no project-specific individual L80 was opened",
+    "raw_shared_header_sha256": "3f0c08f8738548401efb43adada68c0d5c4f1b0616a6bd484948aae19affe411"
+  },
+  "archive_strata": {
+    "Dataset_1_NCA_battery.zip": {
+      "stratum_id": "dataset_1_nca_lg_inr18650_35e",
+      "chemistry": "NCA/graphite+silicon",
+      "q_ref_mah": 3500.0,
+      "l80_threshold_mah": 2800.0
+    },
+    "Dataset_2_NCM_battery.zip": {
+      "stratum_id": "dataset_2_ncm_samsung_inr18650_mj1",
+      "chemistry": "NCM/graphite+silicon",
+      "q_ref_mah": 3500.0,
+      "l80_threshold_mah": 2800.0
+    },
+    "Dataset_3_NCM_NCA_battery.zip": {
+      "stratum_id": "dataset_3_ncm_nca_samsung_inr18650_25r",
+      "chemistry": "NCM+NCA blend/graphite",
+      "q_ref_mah": 2500.0,
+      "l80_threshold_mah": 2000.0
+    }
+  },
+  "csv_rules": {
+    "encoding": "utf-8-sig-strict",
+    "delimiter": ",",
+    "expected_header": [
+      "time/s",
+      "control/V/mA",
+      "Ecell/V",
+      "<I>/mA",
+      "Q discharge/mA.h",
+      "Q charge/mA.h",
+      "control/V",
+      "control/mA",
+      "cycle number"
+    ],
+    "cycle_number_field": "cycle number",
+    "discharge_capacity_field": "Q discharge/mA.h",
+    "blank_rows": "ignore_and_count",
+    "nonblank_wrong_width_or_nonintegral_cycle_number": "mark_cell_structurally_invalid",
+    "nonpositive_cycle_number": "exclude_from_research_cycle_coordinate_and_count",
+    "invalid_nonfinite_or_nonpositive_discharge_capacity_row": "ignore_for_cycle_capacity_and_count",
+    "per_cycle_capacity_aggregation": "maximum_positive_finite_Q_discharge_mAh_within_exact_raw_cycle_number",
+    "duplicate_rows_within_cycle": "allowed_only_through_frozen_maximum_aggregation",
+    "cycle_renumbering": false,
+    "missing_cycle_imputation": false
+  },
+  "landmark_and_outcome_rules": {
+    "prefixes": [
+      50,
+      100
+    ],
+    "prefix_complete": "every exact positive raw cycle number 1 through p has a valid aggregated discharge capacity",
+    "at_risk_at_landmark": "prefix complete and no aggregated capacity at cycles 1 through p is at or below the stratum L80 threshold",
+    "not_at_risk_at_landmark": "prefix complete and first observed threshold crossing is at or before p",
+    "observed_l80_after_landmark": "minimum exact raw cycle number c greater than p with aggregated discharge capacity at or below threshold",
+    "right_censored": "at risk with at least one valid post-landmark aggregated capacity and no observed threshold crossing",
+    "outcome_missing": "at risk with no valid post-landmark aggregated capacity",
+    "future_cycle_gaps": "do not impute or renumber; first observed crossing remains labeled by its exact raw cycle number and gap counts stay aggregate-only",
+    "threshold_inclusive": true,
+    "interpolation": false,
+    "extrapolation": false,
+    "monotonic_repair": false,
+    "paper_cycle_range_as_individual_label": false,
+    "wrapper_or_precomputed_life_label_allowed": false
+  },
+  "qualification_gates": {
+    "minimum_gate_id": "MAIN_LODO_MIN25_V0_20260822",
+    "minimum_at_risk_cells_per_prefix": 25,
+    "minimum_observed_l80_after_landmark_per_prefix": 25,
+    "minimum_common_p50_p100_observed_l80": 25,
+    "three_archives_count_as_one_campaign": true,
+    "three_archives_count_as_one_source_family": true
+  },
+  "execution_and_custody": {
+    "independent_full_archive_reread_per_prefix": true,
+    "full_snapshot_rehash_between_prefix_passes": true,
+    "individual_identity_prefix_capacity_l80_total_length_or_followup_exported": false,
+    "aggregate_summary_only": true,
+    "confirmation_eligible": false,
+    "training_authorized_by_rule": false,
+    "formal_lodo_authorized_by_rule": false
+  },
+  "pre_rule_access_assertions": {
+    "csv_member_open_count": 3,
+    "csv_member_data_row_read_count": 0,
+    "csv_numeric_value_parsed_count": 0,
+    "individual_capacity_l80_lifetime_or_followup_accessed": false,
+    "model_training_performed": false
+  },
+  "rule_content_sha256": "d43c3c8af6c4706622605e59dfcdf04ccd2d1f3b6630ece2dc9f5a7883b2f5b6"
+}

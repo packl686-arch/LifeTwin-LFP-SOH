@@ -1,0 +1,26 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-28T09:56:33.582746+08:00",
+  "finalized_at_utc": "2026-08-28T01:56:33.582746Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "rwth_session_leaf_schema_inventory.json",
+      "sha256": "c58623475c2a5dcbe9a0a33cdce3d59aefb16b39c1298fa8cbcf8f3a284ada7d",
+      "size_bytes": 3847782
+    },
+    {
+      "relative_path": "rwth_session_leaf_schema_inventory.md",
+      "sha256": "975c3c2d443861e0c69e1677d92889a2e5cdb103d4b32c1aaee74127479ad919",
+      "size_bytes": 34604
+    }
+  ],
+  "payload_file_count": 2,
+  "payload_total_size_bytes": 3882386,
+  "relative_path_encoding": "posix",
+  "reservation_id": "0cb490662ab4494abe7115a826c6cb3d",
+  "run_basename": "a70_rwth_session_leaf_schema_a1",
+  "run_id": "A70_RWTH_SESSION_LEAF_SCHEMA_A1_20260828",
+  "schema_version": 1
+}

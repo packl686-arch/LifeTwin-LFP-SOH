@@ -1,0 +1,78 @@
+{
+  "assignment_path": "research/early_cycle_shift/MATR_CAMPAIGN_ASSIGNMENT_V0.csv",
+  "assignment_sha256": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+  "classification": "engineering_traceability_only_not_scientific_evidence",
+  "common_schedule_sensitivity_executed": false,
+  "current_state_sha256": "cac0286eab8eb29973a2f670c2ae5257d17645e122153901e4de18fdfb173bce",
+  "declared_source_root": "D:/LFPData/FastCharge",
+  "effective_manifest_sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "engineering_verification": {
+    "pytest_passed_count": 4,
+    "real_MATR_bytes_read": false,
+    "synthetic_only": true,
+    "tests_are_scientific_evidence": false
+  },
+  "exactly_135_ITT_cells_required": true,
+  "exactly_four_standard_variants_required": true,
+  "execution_order": 2,
+  "holdout_scoring_authorized": false,
+  "implementation_bundle_sha256": "c8721ef93466855b1893c5bbddfdb27e379c986233672114342ed463192fd618",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/experiments/matr_a35r1_source_lock.py",
+      "sha256": "9bf5e967f5140be4bfc570cdd5a49dfc2d36cb0bf77a442d82d632f94fa588ef",
+      "size_bytes": 10346
+    },
+    {
+      "path": "scripts/freeze_matr_a35r1_source_implementation.py",
+      "sha256": "7a53748af75ea72a6d62e3026a6b92d67cb06b6097f307dbc94982d17b586118",
+      "size_bytes": 1267
+    },
+    {
+      "path": "src/lifetwin/data/matr_p100_recertification_a35r1_candidate.py",
+      "sha256": "22b1efb0b5f8e3f0970086377d071726fb4d911e215cc255ab74b885880216d3",
+      "size_bytes": 11284
+    },
+    {
+      "path": "src/lifetwin/experiments/matr_p100_recertification_a35r1_candidate_run.py",
+      "sha256": "b2520e03891ac19a402f7afbe95c85c480988863ccd9401e5d079b7f2f71f96c",
+      "size_bytes": 11843
+    },
+    {
+      "path": "tests/test_matr_a35r1_source_lock.py",
+      "sha256": "9a782bcfa24096fd15d3cc085e5fbfeec9784cfeaf5d2178a7ded6074cc4d563",
+      "size_bytes": 2625
+    }
+  ],
+  "input_contract": {
+    "ITT_cell_count": 135,
+    "full_curve_payload_parsed": false,
+    "raw_manifest_entries_are_metadata_only_until_reservation": true,
+    "summary_reader_stops_before_cycles_interpolated": true,
+    "variant_ids": [
+      "primary_80",
+      "persistence_80",
+      "threshold_79",
+      "threshold_81"
+    ]
+  },
+  "measurement_comparability_increment": 0,
+  "model_ready_family_increment": 0,
+  "next_fixed_source": "MATR_A123_FASTCHARGE",
+  "plain_cell_identity_may_be_exported": false,
+  "planned_inspection_schedule_established": false,
+  "prediction_commitment_authorized": false,
+  "prefix_may_depend_on_post_p100_data": false,
+  "run_basename": "matr35r1a1",
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "same_run_id_retry_resume_or_overwrite_allowed": false,
+  "schema_version": "lifetwin.matr_a35r1.source_lock.v0.1",
+  "snapshot_manifest_content_sha256": "7f4c9bd6c65c344aa73b97cd305ac3e24893195adc75e061d84ba0f315f47416",
+  "snapshot_manifest_path": "research/early_cycle_shift/MATR_FASTCHARGE_SNAPSHOT_MANIFEST_V0.json",
+  "snapshot_manifest_sha256": "0e5f3fef73129df75fbe8405d6220e311f983057f5789340c849d1e75d7b71ef",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "source_payload_access_before_run_reservation": false,
+  "status": "locked_for_single_post_michigan_matr_execution",
+  "training_authorized": false
+}

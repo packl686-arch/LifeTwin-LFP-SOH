@@ -1,0 +1,26 @@
+{
+  "schema_version": "lifetwin.current_audit_manuscript.receipt.v0.2",
+  "receipt_id": "CURRENT_AUDIT_MANUSCRIPT_RECEIPT_R1_20260826",
+  "written_at": "2026-08-26T16:23:00+08:00",
+  "role": "current evidence synthesis and boundary draft; not a Q1 efficacy submission",
+  "files": {
+    "manuscript": {"path": "research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_AUDIT_MANUSCRIPT_V0_20260826.md", "sha256": "b1d93f93941b800ff0f5daabc1bd122547a89fd3fb83546cd6a8c74e6fdb7a11"},
+    "a47r14_boundary_notice": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_BOUNDARY_NOTICE_20260826.json", "sha256": "dcfb084e74da36b25a78c172bc94a9cb73798ba6966dcfe11cd30b6de6ed7997"},
+    "a47r14_numeric_audit": {"path": "research/early_cycle_shift/reproducibility/A47R14_NUMERIC_RESULT_AUDIT_20260826.json", "sha256": "79bdf6e814af9677b6d63ab12b21399928450defd9cc3d46b400fb12620eb273"},
+    "a47r14_result_index": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_INDEX_20260826.json", "sha256": "acda791d0a69f5d36429041a09f511c9916555365d0676db8b59aaf8bfff3763"},
+    "citation_map": {"path": "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_CITATION_MAP_V1_20260824.csv", "sha256": "ada85e7f7b104d4207c222e7b5915f6823f9595678d6cca2d1b048bae774f454"}
+  },
+  "scientific_counts": {
+    "current_comparable_development_families": 0,
+    "model_ready_development_families": 0,
+    "interval_holdout_families": 0,
+    "scientific_evidence_increment": 0
+  },
+  "validation": {
+    "citation_tests": "2 passed",
+    "a47r14_tests": "7 passed",
+    "ruff": "passed",
+    "current_state_unchanged": true
+  },
+  "submission_boundary": "A clean-clone release manifest, page-level document QA for this manuscript, and a citable archive DOI remain outstanding; current science is not Q1-ready."
+}

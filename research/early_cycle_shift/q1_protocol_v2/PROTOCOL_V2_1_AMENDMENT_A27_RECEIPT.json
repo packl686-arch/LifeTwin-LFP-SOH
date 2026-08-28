@@ -1,0 +1,21 @@
+{
+  "amendment_a27_bundle_sha256": "0d00c31c5ad3382641d844e4a474bd17c8ef4364b6db34fe26b4f6413a45608b",
+  "assertions": {
+    "A26_pass_required_before_numeric_access": true,
+    "all_181_members_ITT": true,
+    "frozen_before_A26_final_aggregate": true,
+    "holdout_numeric_access_or_scoring_authorized": false,
+    "p100_left_truncation_explicit": true,
+    "prefix_endpoint_physical_separation": true,
+    "source_support_gate": "25_at_risk_and_25_interval_events",
+    "training_authorized": false
+  },
+  "decision": "after_A26_pass_run_one_181_member_nonexecuting_numeric_semantic_and_interval_support_qualification_before_any_model_lock",
+  "effective_protocol_chain_sha256": "f23d0c8b5e4b626aca1c9ee912e80288a5267397789a1f1e696d969e363fe74d",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A27_STANFORD_NUMERIC_SEMANTIC_INTERVAL_QUALIFICATION_20260824.json": "5c9dc784fa9ee00a989d758afc7a02294d8e6ad1460a024d830c001d76d4d144",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A27_STANFORD_NUMERIC_SEMANTIC_INTERVAL_QUALIFICATION_20260824.md": "6c56d8ed463ae080e78a1a7f947eec90dd0cf890ac010bfd2f58edca2e09d7b5"
+  },
+  "parent_effective_protocol_chain_sha256": "5968f4db8a09a3eb6899cad5c8bb29e523fad6b1981dddcb475178b6f860fd9f",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A27_20260824"
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "lifetwin.tongji_raw_archive_snapshot.v0.1",
+  "generated_at_utc": "2026-08-22T22:17:15.969Z",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "upstream_metadata_snapshot_id": "ZENODO_RECORD_6405084_REVISION_2_20260823",
+  "transport_plan_file_sha256": "1be93ad58f86e0e636634493de6393a87978af38d1817732871d3afba78a3e31",
+  "external_root": "D:/LFPData/TONGJI_Zenodo_6405084_raw",
+  "archives": [
+    {
+      "zenodo_file_id": "deda961f-f471-4294-94bc-9ccc845b6831",
+      "name": "Dataset_1_NCA_battery.zip",
+      "semantic_role": "raw_cycling_dataset_1_nca",
+      "source_uri": "https://zenodo.org/api/records/6405084/files/Dataset_1_NCA_battery.zip/content",
+      "size_bytes": 579629324,
+      "md5": "cbd6d7eab2a296b52385e025e8d0f42a",
+      "sha256": "0d58f6f09f4ada76c2c3ab038ce98926ebdba7d18aaa31a9d7bebdccc9a834ac"
+    },
+    {
+      "zenodo_file_id": "cb8ebfd5-296b-4e8a-94d0-6ff0f33f415a",
+      "name": "Dataset_2_NCM_battery.zip",
+      "semantic_role": "raw_cycling_dataset_2_ncm",
+      "source_uri": "https://zenodo.org/api/records/6405084/files/Dataset_2_NCM_battery.zip/content",
+      "size_bytes": 737047539,
+      "md5": "a05c485df92f4af560d1d8d7f659ce1b",
+      "sha256": "942e1dc6cdaf900be350dd36dcb2b310cc49872775f1650e7b3306667e439d0f"
+    },
+    {
+      "zenodo_file_id": "fd511fa7-0832-401d-a314-d8779651fe7b",
+      "name": "Dataset_3_NCM_NCA_battery.zip",
+      "semantic_role": "raw_cycling_dataset_3_ncm_nca_blend",
+      "source_uri": "https://zenodo.org/api/records/6405084/files/Dataset_3_NCM_NCA_battery.zip/content",
+      "size_bytes": 356066478,
+      "md5": "d11e68e410a638058906af5e2f5f60f3",
+      "sha256": "a82e33ada100f91ab6cf99a654bb9f0572ce48ee7edbc5dad9d0665e7eccfe3a"
+    }
+  ],
+  "total_archive_bytes": 1672743341,
+  "post_transport_free_bytes_on_d_drive": 38771212288,
+  "transport_status": "complete_verified",
+  "assertions": {
+    "official_size_and_md5_verified": true,
+    "local_sha256_computed": true,
+    "resumable_part_files_remaining": false,
+    "optional_impedance_archive_downloaded": false,
+    "zip_central_directory_opened": false,
+    "zip_member_payload_opened": false,
+    "zip_member_extracted": false,
+    "individual_identity_capacity_or_l80_accessed": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "snapshot_content_sha256": "f8bed1b2c42d72f38b75478038416103ed7bd036cca927237c0d3b845e9fd95a"
+}

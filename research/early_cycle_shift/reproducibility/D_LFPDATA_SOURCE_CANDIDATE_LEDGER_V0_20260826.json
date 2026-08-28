@@ -1,0 +1,703 @@
+{
+  "already_audited_or_crosswalked_entry_count": 9,
+  "candidate_count": 18,
+  "entries": [
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 1196790062,
+      "candidate_name": "11. Randomized Battery Usage Data Set",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".html": 7,
+        ".m": 7,
+        ".mat": 28,
+        ".rda": 28,
+        ".rmd": 7
+      },
+      "file_count": 77,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-06T16:27:04.744037+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 2022599329,
+      "candidate_name": "2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-05T12:03:18.077861+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 89125795,
+      "candidate_name": "2018-04-03_varcharge_batchdata_updated_struct_errorcorrect.mat",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-05T12:07:23.383497+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 209671599,
+      "candidate_name": "5. Battery Data Set",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".mat": 38,
+        ".txt": 10
+      },
+      "file_count": 48,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-06T16:27:13.006815+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "not a scientific source candidate",
+      "byte_count": 20966585551,
+      "candidate_name": "_lifetwin_custody",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".bin": 2,
+        ".csv": 1,
+        ".json": 10,
+        ".jsonl": 1,
+        ".zip": 3
+      },
+      "file_count": 17,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-24T05:40:24.731974+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "excluded_project_scratch_or_custody",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "not a scientific source candidate",
+      "byte_count": 35365584,
+      "candidate_name": "_lifetwin_docqa",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".docx": 8,
+        ".pdf": 2,
+        ".png": 86,
+        ".txt": 8
+      },
+      "file_count": 104,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-24T21:27:42.085400+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "excluded_project_scratch_or_custody",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "not a scientific source candidate",
+      "byte_count": 40996892,
+      "candidate_name": "_lifetwin_docx_qa",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".png": 254,
+        ".txt": 1
+      },
+      "file_count": 255,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-24T14:50:34.923558+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "excluded_project_scratch_or_custody",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "not a scientific source candidate",
+      "byte_count": 30156,
+      "candidate_name": "_lifetwin_docx_work",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".docx": 2
+      },
+      "file_count": 2,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-24T15:12:04.396313+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "excluded_project_scratch_or_custody",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "not a scientific source candidate",
+      "byte_count": 185030301,
+      "candidate_name": "_lifetwin_pytest",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".csv": 628,
+        ".json": 9749,
+        ".jsonl": 300,
+        ".lock": 61,
+        ".md": 942,
+        ".partial": 8,
+        ".py": 3758,
+        ".sample": 238,
+        ".sha256": 309,
+        ".txt": 440,
+        ".zip": 929,
+        "<none>": 294
+      },
+      "file_count": 17656,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-26T01:21:15.957182+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "excluded_project_scratch_or_custody",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "not a scientific source candidate",
+      "byte_count": 60139,
+      "candidate_name": "_lifetwin_verification",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".csv": 2,
+        ".json": 2
+      },
+      "file_count": 4,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T23:21:13.105426+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "excluded_project_scratch_or_custody",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "wrapper provenance only; not a source family",
+      "byte_count": 75127629,
+      "candidate_name": "BatteryLife_code_3b17bb5",
+      "existing_artifacts": [
+        "research/early_cycle_shift/q1_v2_outputs/stanford_mapping_key_a22_a1"
+      ],
+      "extension_counts": {
+        ".idx": 4,
+        ".ipynb": 11,
+        ".jpg": 2,
+        ".json": 3,
+        ".md": 12,
+        ".pack": 4,
+        ".pkl": 1,
+        ".png": 2,
+        ".promisor": 4,
+        ".py": 37,
+        ".rev": 4,
+        ".sample": 14,
+        ".txt": 1,
+        ".worktree": 1,
+        "<none>": 15
+      },
+      "file_count": 115,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-24T21:54:01.263226+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "wrapper_provenance_only_not_a_source_family",
+      "role": "known_or_audited_non_open_candidate",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": "BATTERYLIFE_WRAPPER_PROVENANCE"
+    },
+    {
+      "boundary": "Michigan support computation already completed; measurement comparability remains blocked",
+      "byte_count": 127508758,
+      "candidate_name": "BatteryLife_v11_Michigan_processed",
+      "existing_artifacts": [
+        "research/early_cycle_shift/q1_v2_outputs/m35r1a1/COMPLETE.json"
+      ],
+      "extension_counts": {
+        ".part": 1,
+        ".zip": 2
+      },
+      "file_count": 3,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T22:46:36.487152+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "current_A35R1_support_only",
+      "role": "known_or_audited_non_open_candidate",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC"
+    },
+    {
+      "boundary": "Stanford representation candidate; no numeric endpoint qualification",
+      "byte_count": 5890048,
+      "candidate_name": "BatteryLife_v11_Stanford2_processed",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".part": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T23:29:21.510593+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "known_or_audited_non_open_candidate",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "Stanford representation audits exist; no numeric endpoint qualification",
+      "byte_count": 1353123197,
+      "candidate_name": "BatteryLife_v11_Stanford_processed",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".zip": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T23:26:50.755971+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "known_or_audited_non_open_candidate",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 396945778,
+      "candidate_name": "BatteryLife_v11_XJTU_processed",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".zip": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T23:11:03.256614+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 268683400,
+      "candidate_name": "CALCE_A123",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".xls": 2,
+        ".xlsx": 37
+      },
+      "file_count": 39,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-06T02:09:16.626266+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 11210402,
+      "candidate_name": "Farasis_Discovery_Learning_Zenodo_17654407_v1",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".pdf": 1,
+        ".py": 1,
+        ".txt": 1,
+        ".xlsx": 1,
+        ".zip": 1
+      },
+      "file_count": 5,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T23:05:39.738992+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "MATR A2 support computation already completed; do not re-open under this ledger",
+      "byte_count": 27946112408,
+      "candidate_name": "FastCharge",
+      "existing_artifacts": [
+        "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/COMPLETE.json"
+      ],
+      "extension_counts": {
+        ".json": 140
+      },
+      "file_count": 140,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-05T12:10:52.827530+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "current_A35R1_nominal_support_only",
+      "role": "known_or_audited_non_open_candidate",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": "MATR_A123_FASTCHARGE"
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 74727,
+      "candidate_name": "finaldata_4.mat",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-05T12:07:46.616934+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 150568,
+      "candidate_name": "finaldata_6and8.mat",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-05T12:07:54.843743+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 1454647343,
+      "candidate_name": "HUST_Mendeley_v2_original",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".part1": 1,
+        ".part2": 1,
+        ".part3": 1,
+        ".part4": 1,
+        ".txt": 4,
+        ".zip": 1
+      },
+      "file_count": 9,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T01:00:30.115838+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "historical_auxiliary_event_gate_failed",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS"
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 12611247,
+      "candidate_name": "initialdata_all.mat",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".mat": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-05T10:48:23.886469+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 660108,
+      "candidate_name": "ISU_ILCC_Figshare_v2_metadata",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".csv": 1,
+        ".json": 1,
+        ".pdf": 1,
+        ".py": 1
+      },
+      "file_count": 4,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T02:25:59.030716+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "ISU A2R1 support computation already completed; do not re-open under this ledger",
+      "byte_count": 11137495369,
+      "candidate_name": "ISU_ILCC_Figshare_v2_raw",
+      "existing_artifacts": [
+        "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/COMPLETE.json"
+      ],
+      "extension_counts": {
+        ".zip": 2
+      },
+      "file_count": 2,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T03:18:20.746404+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "current_A35R1_support_only",
+      "role": "known_or_audited_non_open_candidate",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": "UCONN_ISU_ILCC_AGING"
+    },
+    {
+      "boundary": "not a scientific source candidate",
+      "byte_count": 15743,
+      "candidate_name": "LifeTwin_process_custody",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".bin": 1,
+        ".csv": 1,
+        ".json": 1
+      },
+      "file_count": 3,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T08:18:36.919604+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "excluded_project_scratch_or_custody",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 266242526,
+      "candidate_name": "Oxford",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".mat": 2,
+        ".txt": 1
+      },
+      "file_count": 3,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-06T02:20:54.284570+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 2694002794,
+      "candidate_name": "SDU_Zenodo_14859405_V1",
+      "existing_artifacts": [
+        "research/early_cycle_shift/q1_v2_outputs/sdu_interval_qualification_v2_1_a8_a3/COMPLETE.json",
+        "research/early_cycle_shift/q1_v2_outputs/sdu_a8_postclose_measurement_construct_audit_20260824/measurement_construct_audit.json"
+      ],
+      "extension_counts": {
+        ".zip": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-24T00:00:30.747792+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "historical_operational_support_measurement_comparability_blocked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": "SDU_MULTI_STAGE_NMC"
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 1157422326,
+      "candidate_name": "SNL LFP",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".csv": 60
+      },
+      "file_count": 60,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-05T12:08:20.620514+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "historical_auxiliary_event_gate_failed",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": "SNL_COMMERCIAL_18650"
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 13996,
+      "candidate_name": "SNL Metadata.xlsx",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".xlsx": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-05T12:00:12.758346+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "Stanford raw/formation candidate; endpoint identity unresolved",
+      "byte_count": 18079744,
+      "candidate_name": "Stanford_Formation_original_20240731",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".part": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T22:42:04.182021+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "known_or_audited_non_open_candidate",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "Tongji metadata only; not external validation",
+      "byte_count": 6901,
+      "candidate_name": "TONGJI_Zenodo_6405084_metadata",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".json": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T02:51:39.021702+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "known_or_audited_non_open_candidate",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "process-sealed internal holdout candidate with aggregate exposure; individual truth closed",
+      "byte_count": 1672743341,
+      "candidate_name": "TONGJI_Zenodo_6405084_raw",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".zip": 3
+      },
+      "file_count": 3,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T06:16:53.759207+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "process_sealed_internal_holdout_with_aggregate_exposure_individual_truth_closed",
+      "role": "known_or_audited_non_open_candidate",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": "TONGJI_COMMERCIAL_18650"
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 4426380,
+      "candidate_name": "XJTU_preprocess_official",
+      "existing_artifacts": [],
+      "extension_counts": {
+        ".idx": 1,
+        ".ipynb": 3,
+        ".md": 1,
+        ".pack": 1,
+        ".png": 1,
+        ".py": 6,
+        ".rev": 1,
+        ".sample": 14,
+        "<none>": 12
+      },
+      "file_count": 40,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T23:12:28.538562+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "no_prior_project_artifact_linked",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": null
+    },
+    {
+      "boundary": "identity, license, measurement construct, endpoint, and leakage audits not performed",
+      "byte_count": 2438769934,
+      "candidate_name": "XJTU_Zenodo_10963339_V1",
+      "existing_artifacts": [
+        "research/early_cycle_shift/q1_v2_outputs/xjtu_interval_qualification_v2_1_a5_a2/aggregate_qualification.json"
+      ],
+      "extension_counts": {
+        ".zip": 1
+      },
+      "file_count": 1,
+      "individual_truth_opened_by_this_ledger": false,
+      "inventory_evaluation_status": "not_evaluated_in_this_inventory",
+      "latest_mtime": "2026-08-23T23:59:40.274291+08:00",
+      "payload_bytes_opened_by_this_ledger": false,
+      "project_evidence_status": "historical_A5_support_gate_failed_process_sealed_holdout",
+      "role": "candidate_requires_new_protocol",
+      "scientific_qualification_status": "not_evaluated",
+      "source_family_id": "XJTU_NMC"
+    }
+  ],
+  "generated_at": "2026-08-26T01:58:30.198145+08:00",
+  "inventory_path": "research/early_cycle_shift/reproducibility/D_LFPDATA_OUTCOME_FREE_INVENTORY_V0_20260826.json",
+  "inventory_sha256": "441f4e1c6ddacefea3d19d9e1d1a862c9f943aed31b52d0c3add489db7395bbf",
+  "new_candidate_entry_count": 14,
+  "next_protocol_rule": "choose a candidate only after a dated source-specific identity/measurement/endpoint contract; no result-driven rescue or role switching",
+  "schema_version": "lifetwin.d_lfpdata.source_candidate_ledger.v0.1",
+  "status": "outcome_free_candidate_ledger_not_scientific_result",
+  "support_or_model_count_increment": 0
+}

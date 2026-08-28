@@ -1,0 +1,25 @@
+{
+  "A26_evidence_sha256": {
+    "research/early_cycle_shift/q1_v2_outputs/stanford_edge_path_alias_v2_1_a26_a1/COMPLETE.json": "9f56a595745f715f390b8322b327a2b8466eb4d970d652b772cb1be45b13c3a4",
+    "research/early_cycle_shift/q1_v2_outputs/stanford_edge_path_alias_v2_1_a26_a1/manifest.json": "40429eb7cb4097b5ab1a0018dcaabc02b04db9463b55007e2f4222c7d62d69c4",
+    "research/early_cycle_shift/q1_v2_outputs/stanford_edge_path_alias_v2_1_a26_a1/stanford_edge_path_alias_audit.json": "f55de41202cf0c14330ec89febd40075b42989673e718009f78441cdf78ac066"
+  },
+  "amendment_a29_bundle_sha256": "57a0fbce6f687e7287508f6ed7ea280c998cebbd5fd0d5e624372842b30db4bc",
+  "assertions": {
+    "A28_run_retired_unexecuted": true,
+    "already_spent_cycles_does_not_shift_main_coordinate": true,
+    "frozen_before_any_Stanford_numeric_access": true,
+    "initial_pure_endpoint_source_disclosed": true,
+    "main_coordinate_is_processed_sequence_position": true,
+    "terminal_flow_is_mutually_exclusive": true,
+    "training_or_holdout_access_authorized": false
+  },
+  "decision": "supersede_A28_ambiguous_flow_and_lock_processed_sequence_coordinate_semantics_before_numeric_access",
+  "effective_protocol_chain_sha256": "8413ec0f9a727285d28a6ed6943164e03eb36e79bd7154f9abba5d53f2384b86",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A29_STANFORD_FLOW_AND_PROCESSED_SEQUENCE_COORDINATE_ERRATUM_20260824.json": "f48fb7a9b006ad03b1f0d2089d60e2c042f41dae912c0721898bfdcfc7f2519e",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A29_STANFORD_FLOW_AND_PROCESSED_SEQUENCE_COORDINATE_ERRATUM_20260824.md": "629658acc0e47a2c9dc5f171949bb7fcd57d7c9994376220c3742c974085fb9b"
+  },
+  "parent_effective_protocol_chain_sha256": "a918da40032ebd081172ec375c2afaa192efb25611e5135530a44e238926c5c3",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A29_20260824"
+}

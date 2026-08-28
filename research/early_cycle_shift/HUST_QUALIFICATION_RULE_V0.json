@@ -1,0 +1,58 @@
+{
+  "schema_version": "lifetwin.hust_qualification_rule.v0.1",
+  "rule_id": "HUST_PREFIX_AND_L80_QUALIFICATION_V0_20260822",
+  "campaign_id": "HUST_DEEP_TRANSFER_2022",
+  "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS",
+  "source_snapshot_id": "ZENODO_19688272_HUST_MD5_DE6B6D1B0B20616FBB96C72F3231C082",
+  "source_archive_sha256": "d6e0be705b3d74bbac2034feb267a0e50ef28c7ae08392ef4c1d847bd633a73c",
+  "evidence": {
+    "primary_paper_doi": "10.1039/D2EE01676A",
+    "primary_dataset_doi": "10.17632/nsc7hnsg4s.2",
+    "processed_snapshot_doi": "10.5281/zenodo.19688272",
+    "published_nominal_capacity_ah": 1.1,
+    "published_failure_definition": "maximum discharge capacity first reaches 80 percent of nominal",
+    "official_preprocessor_commit_observed": "3b17bb53202e10711deae0448c91f84144bb3dd9",
+    "official_preprocessor_sha256": "88c2dc696d20b1fe08d56aa0d3f13783567775e72b14bbbfc08f5fa71040bd5e",
+    "exact_zenodo_producer_commit_proven": false
+  },
+  "rules": {
+    "landmark_cycles": [
+      50,
+      100
+    ],
+    "cycle_index_rule_id": "HUST_ONE_BASED_SEQUENCE_ORDER_V0",
+    "cycle_index_definition": "one-based order in processed cycle_data; stored cycle_number is not used as the canonical coordinate",
+    "q_ref_rule_id": "HUST_NOMINAL_1P1AH_RSC_D2EE01676A_V0",
+    "q_ref_ah": 1.1,
+    "q_ref_definition": "fixed published nominal capacity for all 77 cells",
+    "capacity_rule_id": "HUST_MAX_DISCHARGE_CAPACITY_PER_SEQUENCE_CYCLE_V0",
+    "per_cycle_capacity_definition": "maximum finite non-negative value in discharge_capacity_in_Ah",
+    "invalid_capacity_policy": "reject the complete qualification run on bool, non-numeric, non-finite, negative, empty, or non-positive cycle maximum",
+    "soh_definition": "per_cycle_discharge_capacity_ah / 1.1",
+    "l80_rule_id": "first_observed_soh_le_0p8_no_interpolation_v1",
+    "l80_definition": "first observed sequence cycle with SOH <= 0.8",
+    "threshold_inclusive": true,
+    "interpolation": false,
+    "extrapolation": false,
+    "monotonic_repair": false,
+    "recovery_policy": "an earlier observed SOH <= 0.8 remains the L80 event even if a later recorded capacity recovers",
+    "right_censor_definition": "no observed L80 and at least one recorded sequence cycle after p",
+    "outcome_missing_definition": "at risk at p but no recorded sequence cycle after p",
+    "complete_prefix_definition": "exact sequence positions 1 through p",
+    "at_risk_definition": "complete prefix, SOH(p) > 0.8, and no observed L80 at or before p",
+    "release_population_definition": "at risk at p with observed post-p L80 or right-censored post-p follow-up",
+    "separate_prefix_rule": "p50 and p100 are each reread from the frozen source archive and written to different prefix-only packages; p50 is never cut from the p100 package",
+    "minimum_sample_gate_id": "MAIN_LODO_MIN25_V0_20260822",
+    "minimum_at_risk_per_prefix": 25,
+    "minimum_observed_l80_after_landmark_per_prefix": 25,
+    "minimum_common_p50_p100_observed_l80": 25
+  },
+  "custody": {
+    "allowed_role": "development",
+    "full_object_guardian_materialization": true,
+    "prefix_release_direct_read_capable_after_derivation": true,
+    "confirmation_eligible": false,
+    "individual_l80_exported": false,
+    "training_authorized_by_rule": false
+  }
+}

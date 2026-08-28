@@ -1,0 +1,30 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a73.rwth_cell_cluster_bootstrap",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828",
+  "status": "post_result_exploratory_supplementary",
+  "supersedes": null,
+  "source_role": {
+    "source_family_id": "RWTH_NMC",
+    "role": "prospective_process_sealed_internal_holdout_already_scored",
+    "external_or_blinded": false,
+    "model_reselection": false,
+    "current_pointer_increment": 0
+  },
+  "inputs": {
+    "score_directory": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2",
+    "pair_file": "rwth_accepted_pair_truth_and_scores.jsonl",
+    "endpoint_file": "rwth_endpoint_ledger.jsonl",
+    "truth_identifiable_only": true
+  },
+  "estimand": "conditional uncertainty of the already committed A72R2 predictions under physical-cell cluster resampling",
+  "unit": "physical_cell",
+  "algorithm": {
+    "replicates": 5000,
+    "seed": 20260828,
+    "sampling": "sample the 48 physical cells with replacement; weight pair (i,j) by multiplicity(i)*multiplicity(j)",
+    "interval": "percentile 2.5% and 97.5%",
+    "degenerate_replicates": "record and exclude from percentile quantiles",
+    "metrics": ["accuracy", "auc", "primary_minus_direct_auc", "primary_minus_rf_auc"]
+  },
+  "interpretation_boundary": "conditional fixed-prediction cluster bootstrap; not an algorithm-level CI, not external generalization inference, and not a model-selection or significance gate"
+}

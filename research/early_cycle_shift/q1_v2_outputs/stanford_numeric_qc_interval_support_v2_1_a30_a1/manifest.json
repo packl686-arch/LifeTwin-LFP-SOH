@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+  "completion_marker_written_last": true,
+  "endpoint_release_sha256": "b0ec974abad3776b0f42f93c4398efb98588bb7aacb750fc1f3b0629bfa9e2ec",
+  "endpoint_row_count": 181,
+  "implementation_lock_sha256": "1d58ada1f68b6ea77f29ee98ab2cb786151b3194c7b75c40af1aa0c2e4777a77",
+  "model_or_holdout_access": false,
+  "prefix_release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "prefix_row_count": 0,
+  "protocol_effective_sha256": "3bee706436a5bc689faebd81a880bc44fa6026dd0dbf4163a1b64062bf35a543",
+  "public_release_authorized": false,
+  "result_sha256": "f6d37f5778645609d0f94b25c8e66b5763199ef1ba3107f119bdc45968d60e3a",
+  "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1"
+}

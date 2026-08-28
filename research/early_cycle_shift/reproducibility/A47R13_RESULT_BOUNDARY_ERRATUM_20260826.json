@@ -1,0 +1,16 @@
+{
+  "schema_version": "lifetwin.a47r13.result_boundary_erratum.v0.1",
+  "erratum_id": "A47R13_RESULT_BOUNDARY_ERRATUM_20260826",
+  "supersedes_for_metric_interpretation": "A47R13_RESULT_BOUNDARY_NOTICE_20260826.json",
+  "raw_result_unchanged": true,
+  "numeric_audit_path": "research/early_cycle_shift/reproducibility/A47R13_NUMERIC_RESULT_AUDIT_20260826.json",
+  "numeric_audit_sha256": "cdb1a7411c932d4cdd685e2bdde8c690e4bb1569e7a1d11892be68e2a5cc5e76",
+  "correction": "The raw aggregate has six null inner-selection NLL entries in MATR/lognormal while the parent source-model is marked complete. These entries have no failure-stage or nonfinite reason.",
+  "metric_interpretation": "A47R13 source-within NLL values are not accepted as clean finite performance evidence; retain the source-specific diagnostic boundary and report this audit failure.",
+  "scientific_evidence_increment": 0,
+  "source_gate_increment": 0,
+  "comparable_family_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "current_pointer": "A44R2 unchanged"
+}

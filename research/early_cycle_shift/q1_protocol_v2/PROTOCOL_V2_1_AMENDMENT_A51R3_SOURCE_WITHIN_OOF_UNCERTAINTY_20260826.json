@@ -1,0 +1,75 @@
+{
+  "protocol_id": "LIFETWIN_Q1_V2_1_A51R3_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826",
+  "run_id": "A51R3_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "parent_run_id": "A51R2_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "supersedes": "A51R2_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "status": "post_result_exploratory_analysis_preexecution",
+  "scope": "source-within paired OOF uncertainty addendum; canonical report rendering; no refit and no cross-source ranking",
+  "sources": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING",
+    "MICHIGAN_BATTERY_LAB_NMC"
+  ],
+  "models": ["lognormal", "weibull"],
+  "input": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/a47r14_source_within_finite_metric_diagnostic_a1/aggregate_source_within_censor_aware.json",
+    "sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2"
+  },
+  "row_contract": {
+    "one_row_per_physical_cell_and_source_model": true,
+    "required_fields": [
+      "source_family_id",
+      "anonymous_cell_key",
+      "outer_fold",
+      "model_log_probability",
+      "baseline_log_probability",
+      "model"
+    ],
+    "source_family_id_must_equal_bound_source": true,
+    "model_must_equal_bound_model": true,
+    "duplicate_cell_keys_fail_closed": true,
+    "nonfinite_or_boolean_metrics_fail_closed": true
+  },
+  "estimand": {
+    "model_nll": "-mean(model_log_probability) over paired OOF cell rows",
+    "baseline_nll": "-mean(baseline_log_probability) over the same paired OOF cell rows",
+    "delta_nll": "model_nll - baseline_nll = mean(baseline_log_probability - model_log_probability); negative favors model",
+    "model_better_fraction": "fraction of paired cells with model_log_probability > baseline_log_probability; higher favors model",
+    "aggregation": "row-pooled within source and model; no cross-source ranking",
+    "na_policy": "non-complete parent unit remains structured NA and is excluded from ranking",
+    "no_refit": true
+  },
+  "bootstrap": {
+    "sampling_unit": "anonymous_physical_cell",
+    "interpretation": "conditional fixed-OOF-row bootstrap; not an algorithmic performance CI",
+    "reason_cluster_bootstrap_unavailable": "campaign/protocol/batch groups are not available in A47R14 OOF rows",
+    "replicates": 2000,
+    "seed": 20260826,
+    "confidence_level": 0.95,
+    "percentile_method": "linear",
+    "failure_policy": "any nonfinite bootstrap result fails the unit; no silent replicate deletion"
+  },
+  "semantic_audit": {
+    "report_generator": "render_report(output) in bound runner",
+    "json_markdown_exact_match_required": true,
+    "asymmetric_direction_test_required": true,
+    "canonical_entrypoint": "aggregate_oof_uncertainty.json"
+  },
+  "execution_boundary": {
+    "current_state_pointer_effect": "none",
+    "scientific_evidence_increment": 0,
+    "source_gate_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false,
+    "tongji_accessed": false,
+    "cross_source_ranking_performed": false,
+    "interpretation": "same-source exploratory uncertainty only; not LODO, external validation, or model-ready evidence"
+  },
+  "implementation_binding": {
+    "runner_path": "src/lifetwin/experiments/a51_source_within_oof_uncertainty.py",
+    "runner_sha256": "3b4a158e340b02d3826b000c894d4d2c652df75e5bf89ba23a9a299cde009b52",
+    "test_path": "tests/test_a51_source_within_oof_uncertainty.py",
+    "test_sha256": "4cb5ee55498cd255424e5a382e1acdc6e623df198e2d0e4afe8d932f1e7f5ae2"
+  }
+}

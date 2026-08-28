@@ -1,0 +1,30 @@
+{
+  "computation_status": "completed",
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "execution_status": "completed",
+  "files": {
+    "aggregate_recertification.json": {
+      "sha256": "195078e0e47aa3bdfadd882850e91e5c8e119a0902727bbee41d740295f8c5b1",
+      "size_bytes": 2621
+    },
+    "cell_interval_endpoints_development_only.jsonl": {
+      "sha256": "824ab5fd312821c50df5a20b1c7c4da1bd57146c7b665937aa4c2f884b77ded0",
+      "size_bytes": 361594
+    },
+    "recertification_report.md": {
+      "sha256": "551d739aad39f6d1c2bb3da355c89375ddfc4e8e5efa88b0a81670b847e10d4b",
+      "size_bytes": 314
+    }
+  },
+  "input_sha256": {
+    "assignment": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+    "snapshot_manifest": "0e5f3fef73129df75fbe8405d6220e311f983057f5789340c849d1e75d7b71ef"
+  },
+  "post_result_mechanical_recertification": true,
+  "run_id": "MATR_INTERVAL_RECERTIFICATION_A6_A1",
+  "same_run_id_retry_allowed": false,
+  "scientific_gate_status": "passed_support_gate",
+  "source_rule_bundle_sha256": "a6a633f000e320c8e32e37a1f86a16f7b97e75047de304ba49fa8abc753bf237",
+  "support_status": "sufficient_25_25",
+  "training_authorized": false
+}

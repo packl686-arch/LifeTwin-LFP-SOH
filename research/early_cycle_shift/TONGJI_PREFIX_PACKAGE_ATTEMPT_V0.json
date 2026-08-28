@@ -1,0 +1,55 @@
+{
+  "schema_version": "lifetwin.tongji_prefix_package_attempt.v0.1",
+  "attempt_id": "TONGJI_PROCESS_SEALED_PREFIX_PACKAGE_V0_ATTEMPT_1_20260823",
+  "started_at_utc_not_separately_recorded": true,
+  "failed_at_utc": "2026-08-22T23:53:50.788Z",
+  "run_plan_id": "TONGJI_PROCESS_SEALED_PREFIX_PACKAGE_V0_20260823",
+  "run_plan_file_sha256": "2315d9e644b4462e8c5d4d61890f561e51653bc74a3065287372e40fcfc1d0bf",
+  "run_plan_content_sha256": "06b37c98b21b265c77dadb709757a2c9d1c09143167475b06ab9db91e54e6ef8",
+  "package_id": "tongji_2022_process_sealed_v0_20260823",
+  "status": "failed_closed_before_package_creation",
+  "process_exit_code": 1,
+  "failure_stage": "p50_direct_prefix_member_read",
+  "deterministic_failure_ordinal": 15,
+  "individual_identity_exported": false,
+  "primary_error": "Tongji p50 direct read failed at deterministic ordinal 15; identity suppressed",
+  "restricted_diagnostic": {
+    "diagnostic_scope": "rerun the unchanged frozen direct-prefix reader on deterministic ordinal 15 only and print exception type and message without identity",
+    "exception_type": "TongjiPrefixPackageError",
+    "exception_message": "positive raw cycles are not nondecreasing before the direct cap",
+    "diagnosis": "the source CSV row order does not satisfy the V0 stop-at-first-cycle-greater-than-p assumption",
+    "capacity_or_other_numeric_value_after_p_parsed": false,
+    "individual_identity_exported": false,
+    "individual_outcome_exported": false
+  },
+  "access_accounting": {
+    "full_three_archive_snapshot_sha256_verification_before_p50": true,
+    "p50_member_open_count_before_failure_including_failed_member": 15,
+    "p50_member_success_count_before_failure": 14,
+    "p100_pass_started": false,
+    "random_opaque_key_generated_in_memory": true,
+    "random_opaque_key_persisted": false,
+    "opaque_identity_map_persisted": false,
+    "package_directory_created": false,
+    "custody_directory_created": false,
+    "audit_output_created_by_failed_runner": false,
+    "validation_output_created": false,
+    "model_training_or_tuning_performed": false,
+    "target_prediction_or_error_accessed": false
+  },
+  "decision": {
+    "retry_same_package_id": false,
+    "lower_sample_gate": false,
+    "switch_to_wrapper_or_extrapolated_labels": false,
+    "next_action": "freeze a V1 role-lock revision and a row-order-independent full-control-column-scan prefix rule before any new real prefix pass",
+    "new_rule_may_parse_future_capacity_or_outcome": false,
+    "tongji_role_changed_based_on_model_performance": false
+  },
+  "authorization": {
+    "confirmation_prefix_release_authorized": false,
+    "model_training_authorized": false,
+    "formal_lodo_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "attempt_content_sha256": "7aaa98e5eb30a373df12381e3db183da50806e963df73f78a33bb7e4004296f7"
+}

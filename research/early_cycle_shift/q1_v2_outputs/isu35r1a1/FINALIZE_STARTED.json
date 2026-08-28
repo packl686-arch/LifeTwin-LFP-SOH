@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-26T00:52:57.245799+08:00",
+  "finalized_at_utc": "2026-08-25T16:52:57.245799Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "68f673a3b72447be9837e7b537a4c580",
+  "reservation_sha256": "6f895d311b9da94604ca76a67d69b5e400d400ce839c542d004bdea9b176292d",
+  "run_basename": "isu35r1a1",
+  "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": 1,
+  "terminal_status": "FAILED"
+}

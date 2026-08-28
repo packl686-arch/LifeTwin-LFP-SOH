@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.a47.payload_manifest.v0.1",
+  "run_id": "A47_INTERVAL_AFT_BASELINE_COMPARISON_A1",
+  "payloads": {
+    "aggregate_baseline_comparison.json": "c457dad3f9f43b57d4bed06bfa43f76ccce75bf8ccdad05d63d5d23aef3fde50",
+    "baseline_comparison_report.md": "2e0f426c6c6e2cc92683500b159abfdeee1a55ce87b2aa1cda9eb6d3a3d71ad8",
+    "protocol.json": "21a3d9f02aa5a54b9506651ade1fc7521954605f78db82b7935782bf3115abdc"
+  },
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true
+}

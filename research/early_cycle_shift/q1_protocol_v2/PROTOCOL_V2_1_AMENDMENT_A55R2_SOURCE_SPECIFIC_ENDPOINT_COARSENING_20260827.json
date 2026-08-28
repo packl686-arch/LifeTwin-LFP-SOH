@@ -1,0 +1,70 @@
+{
+  "schema_version": "lifetwin.protocol.a55r2.source_specific_endpoint_coarsening.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A55R2_SOURCE_SPECIFIC_ENDPOINT_COARSENING_20260827",
+  "status": "execution_authorized_development_endpoints_only",
+  "supersedes": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A55R1_SOURCE_SPECIFIC_ENDPOINT_COARSENING_20260827",
+    "run_id": "A55R1_SOURCE_SPECIFIC_ENDPOINT_COARSENING_A1",
+    "terminal_status": "failed_before_run_started",
+    "reason": "direct CLI could not import scripts namespace"
+  },
+  "current_pointer_effect": "non_current; A44R2 remains current",
+  "incorporated_scientific_contract": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A55R1_SOURCE_SPECIFIC_ENDPOINT_COARSENING_20260827.json",
+    "sha256": "7d74fb39d9cbd3d556f3d34d2c1d49009989a45107c10b3c8ed86f87570d78cd"
+  },
+  "implementation_binding": {
+    "runner": {
+      "path": "scripts/run_a55r2_source_specific_endpoint_coarsening.py",
+      "sha256": "44b8d95ca60cb87c74bd624b8a6908289a175618d44a323c9b052f274b60de77"
+    },
+    "runner_test": {
+      "path": "tests/test_a55r2_source_specific_endpoint_coarsening_runner.py",
+      "sha256": "2df6a7b96cf576e2c1be053641ecf7bd43e12545156626e45bb4d70eb908ed2f"
+    },
+    "r1_module": {
+      "path": "src/lifetwin/evaluation/source_specific_endpoint_coarsening_a55r1.py",
+      "sha256": "35aea795fdb07cf8fe8b02a1efb937e2339e0420ecc81538e23fac3b04096256"
+    },
+    "base_module": {
+      "path": "src/lifetwin/evaluation/source_specific_endpoint_coarsening.py",
+      "sha256": "8da6ec763aaf3e81559f23900948d585b39dcbc6463b1cbee43b3ec3574f032c"
+    },
+    "inspection_dependency": {
+      "path": "src/lifetwin/evaluation/inspection_schedule_sensitivity.py",
+      "sha256": "e1367420a515ff93202af34d67fbe63fb3152afd977aa99490fda2de64407071"
+    },
+    "interval_kernel_dependency": {
+      "path": "src/lifetwin/evaluation/a45r4_interval_kernel.py",
+      "sha256": "dd21882cc8d0c69fde98a7879aa0201ca3b697c6cabdb2cd200022b400cc52a6"
+    },
+    "environment_lock": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+    }
+  },
+  "scientific_scope": {
+    "released_development_endpoint_access": true,
+    "raw_capacity_access": false,
+    "prefix_feature_access": false,
+    "tongji_access": false,
+    "model_training": false,
+    "prediction_or_scoring": false,
+    "source_gate_increment": 0,
+    "current_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "scientific_evidence_increment": 0
+  },
+  "interpretation_boundary": {
+    "execution_change_only": "self-contained direct CLI with no scripts namespace dependency",
+    "scientific_contract_unchanged": true,
+    "forbidden": [
+      "common physical inspection schedule established",
+      "coarsening-at-random established",
+      "measurement comparability established",
+      "cross-source NLL comparability established",
+      "model performance or external validation"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-28T10:19:07.342253+08:00",
+  "finalized_at_utc": "2026-08-28T02:19:07.342253Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "05353db9c06a4655bd34e90bbd62f26b",
+  "reservation_sha256": "a8ea8e961e490554f96fd5cc79866a92b2385c5c06c3ea7d72a69a1a2cd39017",
+  "run_basename": "a71r1_rwth_prefix_prediction_commitment_a1",
+  "run_id": "A71R1_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828",
+  "schema_version": 1,
+  "terminal_status": "FAILED"
+}

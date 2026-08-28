@@ -1,0 +1,131 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a63.tongji_pairwise_prediction_commitment",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A63_TONGJI_PAIRWISE_PREDICTION_COMMITMENT_20260827",
+  "status": "final_model_and_tongji_prefix_commitment_lock_preaccess",
+  "frozen_at": "2026-08-27T20:24:58+08:00",
+  "standing_user_authorization": "continue the full research workflow autonomously while preserving frozen protocol and holdout boundaries",
+  "development_gate": {
+    "a62_protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A62_SELECTIVE_PAIRWISE_LODO_20260827.json",
+    "a62_protocol_sha256": "2772e406a1532de08bbe010ce69eb797853ae3e4f4932b861825093ac207e593",
+    "a62_complete_path": "research/early_cycle_shift/q1_v2_outputs/a62_selective_pairwise_lodo_a1/COMPLETE.json",
+    "a62_complete_sha256": "64c5bc9de8787edd9a7c116a6f1b467fae4dbbfb7bde7c2ac77a5bd9a4b3197a",
+    "a62_aggregate_path": "research/early_cycle_shift/q1_v2_outputs/a62_selective_pairwise_lodo_a1/aggregate_selective_pairwise_lodo.json",
+    "a62_aggregate_sha256": "2e34dc95523b74ff42d0b69d13f01ec6818bc0d8e86ed8b412f580f7ed302267",
+    "a62_advance_gate_passed": true,
+    "interpretation": "result-informed development gate only; it authorizes this immutable prefix-only commitment path, not a scientific efficacy claim"
+  },
+  "scientific_scope": {
+    "final_development_model_fit_authorized": true,
+    "tongji_prefix_p100_open_authorized_after_implementation_lock": true,
+    "tongji_truth_open_authorized_by_a63": false,
+    "scoring_authorized_by_a63": false,
+    "model_reselection_after_prefix_open": false,
+    "source_gate_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment_before_truth_score": 0,
+    "interval_holdout_increment_before_truth_score": 0,
+    "current_pointer_effect": "A44R2 remains current until a separate canonical score transaction"
+  },
+  "final_model_lock": {
+    "training_source_families": [
+      "MATR_A123_FASTCHARGE",
+      "MICHIGAN_BATTERY_LAB_NMC",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "architecture": "three independent source-specific early10 pairwise logistic experts",
+    "features": [
+      "capacity_norm_pos_10",
+      "delta_1_10",
+      "OLS_slope_1_10",
+      "mean_1_10",
+      "valid_count_1_10"
+    ],
+    "fixed_C": 0.01,
+    "intercept": false,
+    "penalty": "L2 via l1_ratio=0.0",
+    "solver": "scikit-learn lbfgs, max_iter=5000",
+    "scaling": "one mean/population-SD scaler fitted only within each expert's development source; zero-variance columns use scale 1",
+    "training_pairs": "all interval/right-censor identifiable within-source pairs under the locked A61 rules",
+    "training_after_target_prefix": "forbidden"
+  },
+  "tongji_prefix_binding": {
+    "package_role": "process-sealed internal holdout candidate with prior aggregate qualification exposure",
+    "package_directory": "research/early_cycle_shift/confirmation_prefix_tongji_2022_process_sealed_v1_20260823",
+    "package_manifest_path": "research/early_cycle_shift/confirmation_prefix_tongji_2022_process_sealed_v1_20260823/package_manifest.json",
+    "package_manifest_sha256": "0db51c07887a51497a914dfbfdcf553c216a8ecae089ee62f390adf04d7bb0bf",
+    "feature_schema_path": "research/early_cycle_shift/confirmation_prefix_tongji_2022_process_sealed_v1_20260823/feature_schema.json",
+    "feature_schema_sha256": "b0bf507c397b2adff42fc329ada94cc1f816b3ea88aac994dc613692f7a0521c",
+    "prefix_path": "research/early_cycle_shift/confirmation_prefix_tongji_2022_process_sealed_v1_20260823/prefix_p100.csv",
+    "prefix_sha256": "c1937b18a7596b95e63d69d75ab9e8b2e9ac5c2494511fa36d370f4c610624c2",
+    "expected_rows": 7800,
+    "expected_cells": 78,
+    "expected_cycles_per_cell": 100,
+    "no_individual_outcomes_in_package": true
+  },
+  "prefix_feature_contract": {
+    "columns_exact": [
+      "opaque_cell_id",
+      "cycle_index",
+      "prefix_p",
+      "discharge_capacity_ah",
+      "q_ref_ah",
+      "soh",
+      "chemistry_domain"
+    ],
+    "cell_identity": "nonempty unique opaque ID; no raw identity export",
+    "coordinate": "each included cell must have exactly cycle_index 1..100 and prefix_p=100",
+    "capacity": "finite positive discharge_capacity_ah and finite positive cell-constant q_ref_ah",
+    "normalization": "discharge_capacity_ah/q_ref_ah; supplied soh must match within absolute tolerance 1e-9",
+    "chemistry": "nonempty and cell-constant; may be reported only as aggregate counts",
+    "feature_formula": "identical early10 formulas locked in A62; cycles 11..100 do not change the early10 feature vector",
+    "forbidden": [
+      "target outcomes",
+      "follow-up length",
+      "L80 cycle",
+      "right-censor status",
+      "target-label calibration",
+      "target-feature-based coefficient or threshold selection"
+    ]
+  },
+  "prediction_commitment": {
+    "cell_order": "sort opaque_cell_id lexicographically",
+    "pair_set": "all unordered pairs among the 78 p100 cells",
+    "pair_orientation": "SHA-256('A63|TONGJI_COMMERCIAL_18650|cell_i|cell_j') low-bit orientation",
+    "expert_cell_score": "beta_s' standardized_feature_s; larger means later predicted threshold crossing",
+    "ensemble_cell_score": "arithmetic mean of the three expert cell scores",
+    "pair_probability": "sigmoid of the difference in ensemble cell scores, clipped to [1e-12,1-1e-12]",
+    "expert_agreement": "all three expert pair probabilities lie on the same side of 0.5",
+    "minimum_expert_margin": "minimum over experts of abs(pair_probability-0.5)",
+    "pair_accept": "unanimous expert agreement and minimum margin >=0.10",
+    "family_issue": "accepted all-prefix-pair coverage >=0.20",
+    "if_family_rejected": "commit scores and rejection decision but keep Tongji truth sealed",
+    "required_payload": [
+      "locked expert parameters and scalers",
+      "identity-bound feature-matrix digest",
+      "one cell-score row per opaque cell",
+      "one prediction row per unordered pair",
+      "prefix-only coverage and family issue/reject decision",
+      "payload manifest and immutable COMPLETE marker"
+    ]
+  },
+  "sealed_scoring_contract_frozen_before_truth": {
+    "truth_pair_event_event": "observed cell i is earlier when l80_i < l80_j; exact ties are unidentified",
+    "truth_pair_event_censor": "observed cell is provably earlier only when l80_observed <= followup_censored",
+    "truth_pair_censor_censor": "unidentified",
+    "primary_population": "truth-identifiable p100 pairs that were accepted in the immutable commitment, provided the prefix-only family decision was issue",
+    "primary_metrics": ["pair accuracy", "pair AUC", "pair log loss", "coverage among truth-identifiable pairs"],
+    "comparison": "same committed ensemble on all truth-identifiable pairs without rejection",
+    "success_all_required": [
+      "prefix-only family decision is issue",
+      "at least 25 truth-identifiable accepted pairs",
+      "truth-identifiable accepted-pair coverage >=0.20",
+      "accepted-pair accuracy >=0.80",
+      "accepted-pair AUC >=0.90",
+      "accepted selective risk is at least 0.05 lower than unselective risk",
+      "no commitment, identity, truth-schema, or numeric contract failure"
+    ],
+    "scorer_boundary": "a separate custody scorer may open truth only after A63 COMPLETE and must return aggregate metrics plus a truth-free audit receipt; A63 code has no truth path"
+  },
+  "development_input_bindings": "inherit the exact six paths and SHA-256 hashes from the A62 implementation lock; they are reverified after RUN_STARTED",
+  "interpretation_boundary": "A63 creates a prediction commitment, not a validation result. Tongji is an internal process-sealed holdout with aggregate exposure, not external, blinded, or independent external validation."
+}

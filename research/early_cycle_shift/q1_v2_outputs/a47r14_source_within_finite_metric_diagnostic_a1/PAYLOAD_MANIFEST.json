@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.a47r9.payload_manifest.v0.1",
+  "run_id": "A47R14_SOURCE_WITHIN_FINITE_METRIC_DIAGNOSTIC_A1_20260826",
+  "payloads": {
+    "aggregate_source_within_censor_aware.json": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2",
+    "diagnostic_report.md": "d966794601b2569b5ef90e98e996b83dc6e6ec28b12c8f69013a571559235d5f",
+    "protocol.json": "a019f54de88a38a5925eb6b4e2a43cd3c6711c9fc562ece8f5490f740252db36"
+  },
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true
+}

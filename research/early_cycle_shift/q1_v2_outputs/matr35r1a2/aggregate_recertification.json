@@ -1,0 +1,237 @@
+{
+  "ITT_physical_cell_count": 135,
+  "analysis_eligible_comparable_family_increment": 0,
+  "coordinate_class": "one_based_observation_order_pending_real_cycle_audit",
+  "endpoint_row_count": 540,
+  "evidence_role": "forward_reference_rule_correction_development_only_not_confirmation",
+  "holdout_family_increment": 0,
+  "holdout_scoring_authorized": false,
+  "inspection_process_diagnostics": {
+    "coarsening_at_random_assumption_empirically_proven": false,
+    "common_schedule_sensitivity_executed": false,
+    "planned_schedule_provenance": "not_established_by_candidate_adapter",
+    "post_p100_gap_distribution": {
+      "max": 1,
+      "median": 1,
+      "min": 1
+    },
+    "post_p100_schedule_used_as_prediction_feature": false,
+    "qualified_visit_count_distribution": {
+      "max": 2239,
+      "median": 789,
+      "min": 1
+    }
+  },
+  "measurement_class": "BEEP_summary_discharge_capacity_per_recorded_cycle",
+  "model_performance_evidence": false,
+  "model_ready_family_increment": 0,
+  "prediction_commitment_authorized": false,
+  "prefix_record_count": 135,
+  "primary_support_gate": {
+    "minimum_at_risk": 25,
+    "minimum_interval_events": 25,
+    "observed_at_risk": 134,
+    "observed_interval_events": 83,
+    "observed_right_censored": 51,
+    "scientific_support_gate_status": "passed_support_gate"
+  },
+  "reference_capacity_Ah": 1.1,
+  "reference_rule": "frozen_nominal_1p1_Ah",
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+  "schema_version": "lifetwin.matr_a35r1_nominal_a2.aggregate.v0.1",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "standard_variant_ids": [
+    "primary_80",
+    "persistence_80",
+    "threshold_79",
+    "threshold_81"
+  ],
+  "support_pass_equals_measurement_comparability": false,
+  "training_authorized": false,
+  "variant_flows": {
+    "persistence_80": {
+      "at_risk_event_censor_equation_passed": true,
+      "endpoint_variant_id": "persistence_80",
+      "interval_event": 43,
+      "right_censored": 91,
+      "source_family_ids": [
+        "MATR_A123_FASTCHARGE"
+      ],
+      "stage_denominators": {
+        "after_crossing_at_p100_exclusion": 134,
+        "after_crossing_before_p100_exclusion": 134,
+        "after_landmark_available": 134,
+        "after_p100_above_requirement": 134,
+        "after_post_p100_followup_requirement": 134,
+        "after_prefix_complete": 134,
+        "after_reference_complete": 134,
+        "after_semantic_QC": 135,
+        "at_risk": 134,
+        "total_physical_cells": 135
+      },
+      "stage_denominators_nonincreasing": true,
+      "terminal_reason_counts": {
+        "at_risk": 134,
+        "crossing_at_p100": 0,
+        "crossing_before_p100": 0,
+        "landmark_unavailable_or_ambiguous": 0,
+        "no_post_p100_followup": 0,
+        "p100_not_above_without_confirmed_event": 0,
+        "prefix_incomplete": 1,
+        "reference_incomplete": 0,
+        "semantic_QC_fail": 0
+      },
+      "terminal_reason_priority": [
+        "semantic_QC_fail",
+        "prefix_incomplete",
+        "reference_incomplete",
+        "landmark_unavailable_or_ambiguous",
+        "crossing_before_p100",
+        "crossing_at_p100",
+        "p100_not_above_without_confirmed_event",
+        "no_post_p100_followup",
+        "at_risk"
+      ],
+      "total": 135,
+      "total_terminal_reason_equation_passed": true
+    },
+    "primary_80": {
+      "at_risk_event_censor_equation_passed": true,
+      "endpoint_variant_id": "primary_80",
+      "interval_event": 83,
+      "right_censored": 51,
+      "source_family_ids": [
+        "MATR_A123_FASTCHARGE"
+      ],
+      "stage_denominators": {
+        "after_crossing_at_p100_exclusion": 134,
+        "after_crossing_before_p100_exclusion": 134,
+        "after_landmark_available": 134,
+        "after_p100_above_requirement": 134,
+        "after_post_p100_followup_requirement": 134,
+        "after_prefix_complete": 134,
+        "after_reference_complete": 134,
+        "after_semantic_QC": 135,
+        "at_risk": 134,
+        "total_physical_cells": 135
+      },
+      "stage_denominators_nonincreasing": true,
+      "terminal_reason_counts": {
+        "at_risk": 134,
+        "crossing_at_p100": 0,
+        "crossing_before_p100": 0,
+        "landmark_unavailable_or_ambiguous": 0,
+        "no_post_p100_followup": 0,
+        "p100_not_above_without_confirmed_event": 0,
+        "prefix_incomplete": 1,
+        "reference_incomplete": 0,
+        "semantic_QC_fail": 0
+      },
+      "terminal_reason_priority": [
+        "semantic_QC_fail",
+        "prefix_incomplete",
+        "reference_incomplete",
+        "landmark_unavailable_or_ambiguous",
+        "crossing_before_p100",
+        "crossing_at_p100",
+        "p100_not_above_without_confirmed_event",
+        "no_post_p100_followup",
+        "at_risk"
+      ],
+      "total": 135,
+      "total_terminal_reason_equation_passed": true
+    },
+    "threshold_79": {
+      "at_risk_event_censor_equation_passed": true,
+      "endpoint_variant_id": "threshold_79",
+      "interval_event": 43,
+      "right_censored": 91,
+      "source_family_ids": [
+        "MATR_A123_FASTCHARGE"
+      ],
+      "stage_denominators": {
+        "after_crossing_at_p100_exclusion": 134,
+        "after_crossing_before_p100_exclusion": 134,
+        "after_landmark_available": 134,
+        "after_p100_above_requirement": 134,
+        "after_post_p100_followup_requirement": 134,
+        "after_prefix_complete": 134,
+        "after_reference_complete": 134,
+        "after_semantic_QC": 135,
+        "at_risk": 134,
+        "total_physical_cells": 135
+      },
+      "stage_denominators_nonincreasing": true,
+      "terminal_reason_counts": {
+        "at_risk": 134,
+        "crossing_at_p100": 0,
+        "crossing_before_p100": 0,
+        "landmark_unavailable_or_ambiguous": 0,
+        "no_post_p100_followup": 0,
+        "p100_not_above_without_confirmed_event": 0,
+        "prefix_incomplete": 1,
+        "reference_incomplete": 0,
+        "semantic_QC_fail": 0
+      },
+      "terminal_reason_priority": [
+        "semantic_QC_fail",
+        "prefix_incomplete",
+        "reference_incomplete",
+        "landmark_unavailable_or_ambiguous",
+        "crossing_before_p100",
+        "crossing_at_p100",
+        "p100_not_above_without_confirmed_event",
+        "no_post_p100_followup",
+        "at_risk"
+      ],
+      "total": 135,
+      "total_terminal_reason_equation_passed": true
+    },
+    "threshold_81": {
+      "at_risk_event_censor_equation_passed": true,
+      "endpoint_variant_id": "threshold_81",
+      "interval_event": 127,
+      "right_censored": 7,
+      "source_family_ids": [
+        "MATR_A123_FASTCHARGE"
+      ],
+      "stage_denominators": {
+        "after_crossing_at_p100_exclusion": 134,
+        "after_crossing_before_p100_exclusion": 134,
+        "after_landmark_available": 134,
+        "after_p100_above_requirement": 134,
+        "after_post_p100_followup_requirement": 134,
+        "after_prefix_complete": 134,
+        "after_reference_complete": 134,
+        "after_semantic_QC": 135,
+        "at_risk": 134,
+        "total_physical_cells": 135
+      },
+      "stage_denominators_nonincreasing": true,
+      "terminal_reason_counts": {
+        "at_risk": 134,
+        "crossing_at_p100": 0,
+        "crossing_before_p100": 0,
+        "landmark_unavailable_or_ambiguous": 0,
+        "no_post_p100_followup": 0,
+        "p100_not_above_without_confirmed_event": 0,
+        "prefix_incomplete": 1,
+        "reference_incomplete": 0,
+        "semantic_QC_fail": 0
+      },
+      "terminal_reason_priority": [
+        "semantic_QC_fail",
+        "prefix_incomplete",
+        "reference_incomplete",
+        "landmark_unavailable_or_ambiguous",
+        "crossing_before_p100",
+        "crossing_at_p100",
+        "p100_not_above_without_confirmed_event",
+        "no_post_p100_followup",
+        "at_risk"
+      ],
+      "total": 135,
+      "total_terminal_reason_equation_passed": true
+    }
+  }
+}

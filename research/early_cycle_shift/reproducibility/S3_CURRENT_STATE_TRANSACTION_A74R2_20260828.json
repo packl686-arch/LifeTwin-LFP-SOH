@@ -1,0 +1,35 @@
+{
+  "schema_version": "lifetwin.s3.current_state_transaction.v1",
+  "transaction_id": "S3_CURRENT_STATE_TRANSACTION_A74R2_20260828",
+  "written_at": "2026-08-28T17:24:33.8702683+08:00",
+  "status": "s3_reproduction_closure_complete_candidate_not_published",
+  "current_pointer": "research/early_cycle_shift/reproducibility/S3_CURRENT_REPLAY_AND_RELEASE_POINTER_20260828.json",
+  "current_pointer_sha256": "c5c62baab29e7bf599ba6108813cf8d0258a089024e8ea903a442b70b0660186",
+  "release_manifest": "research/early_cycle_shift/reproducibility/S3_PUBLIC_RELEASE_CANDIDATE_MANIFEST_A74R2_R1_20260828.json",
+  "release_manifest_sha256": "533bfb989c3cb197547d9a90e284239c347d5665684f0ab5067254c7b5702e8d",
+  "archive": "research/early_cycle_shift/reproducibility/LIFETWIN_S3_PUBLIC_RELEASE_CANDIDATE_A74R2_20260828.zip",
+  "archive_sha256": "e6a21ce4cb61f5337d2f3034f12d9ad3d0fc96ab120f3bc31f070d2ebc3ccef2",
+  "clean_extract_replay": {
+    "path": "research/early_cycle_shift/reproducibility/S3_CLEAN_EXTRACT_REPLAY_A1_20260828/replay_receipt.json",
+    "sha256": "938fb921630e64c99ec2210adfccdddc9b3250e32f816cd90f8b36099633bcda",
+    "status": "passed"
+  },
+  "engineering": {
+    "targeted_preflight": "passed_6_tests",
+    "ruff": "passed_with_explicit_historical_frozen_file_exceptions",
+    "full_pytest": "failed_65_historical_suite_tests",
+    "linux_replay": "not_run"
+  },
+  "science": {
+    "scientific_evidence_increment": 0,
+    "current_absolute_l80_comparable": 0,
+    "current_corrected_model_ready": 0,
+    "current_external_or_blinded_holdout": 0
+  },
+  "authorization": {
+    "publication_authorized": false,
+    "repository_push_authorized": false,
+    "doi_registration_authorized": false
+  },
+  "note": "This transaction closes local S3 reproduction preparation only. It does not authorize publication, push, DOI registration, or any new scientific claim."
+}

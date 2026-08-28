@@ -1,0 +1,44 @@
+{
+  "schema_version": "lifetwin.a51.result_index.v1",
+  "current_entry": {
+    "run_id": "A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+    "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826.json",
+    "output_dir": "research/early_cycle_shift/q1_v2_outputs/a51r5_source_within_oof_uncertainty_a1",
+    "terminal_status": "completed_exploratory_diagnostic",
+    "scientific_evidence_increment": 0,
+    "current_state_pointer_effect": "none"
+  },
+  "semantic_audit": {
+    "path": "src/lifetwin/experiments/validate_a51r5_payload.py",
+    "sha256": "698a2ae4beb46a7f78243fb1c0f5ef15e65a756fe1afc21a38a32e89b48f81a6",
+    "validation_status": "passed",
+    "json_markdown_semantics": "passed",
+    "payload_hashes": "passed",
+    "audit_run_command": "python -m lifetwin.experiments.validate_a51r5_payload research/early_cycle_shift/q1_v2_outputs/a51r5_source_within_oof_uncertainty_a1"
+  },
+  "parent_input_sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2",
+  "terminal_marker_sha256": "e042523464fc395f7059e2a52ac8c800e5ed42d137a72961b85bf2d30380344f",
+  "superseded_attempts": [
+    {
+      "run_id": "A51_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+      "reason": "incorrect delta sign description and model-better fraction direction"
+    },
+    {
+      "run_id": "A51R1_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+      "reason": "human-readable report direction did not match aggregate JSON"
+    },
+    {
+      "run_id": "A51R2_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+      "reason": "automatic report source labels were malformed"
+    },
+    {
+      "run_id": "A51R3_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+      "reason": "report retained a stale revision label"
+    },
+    {
+      "run_id": "A51R4_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+      "reason": "pre-read run reservation was not present"
+    }
+  ],
+  "interpretation_boundary": "A51R5 is a post-result conditional fixed-OOF-row cell-bootstrap diagnostic within already exposed sources. It is not an algorithmic performance confidence interval, cross-source ranking, LODO, external validation, current comparable evidence, or model-ready evidence."
+}

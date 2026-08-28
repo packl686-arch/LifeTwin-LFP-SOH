@@ -1,0 +1,94 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a57_farasis_raw_coordinate_schedule.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A57_FARASIS_RAW_COORDINATE_SCHEDULE_AUDIT_20260827",
+  "status": "frozen_pre_raw_parquet_numeric_access",
+  "created_date": "2026-08-27",
+  "supersedes": "A56R6 grouped-RPT qualification for raw-coordinate questions only",
+  "standing_user_authorization": "continue_the_full_research_workflow_autonomously",
+  "execution_decision": "authorized_for_one_outcome_free_development_only_raw_coordinate_audit",
+  "scientific_question": "Can the Farasis raw Parquet representation establish an auditable physical-cycle or EFC coordinate and a planned-versus-realized RPT inspection process without using imported lifetime labels?",
+  "bound_inputs": {
+    "raw_archive": {
+      "path": "D:/LFPData/_lifetwin_custody/FARASIS_RAW_ACQUISITION_V2_1_A12_A1/raw_data.zip",
+      "size_bytes": 8988222015,
+      "md5": "f52a422126fd80c6722eb6e05508f4e1",
+      "member_contract": "123 parquet members, one physical-cell filename identity per member"
+    },
+    "rpt_archive": {
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "size_bytes": 1728551,
+      "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f"
+    },
+    "official_readme": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/readme.txt",
+    "official_supplement": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/Nature_2026_supplementary.pdf",
+    "imported_lifetime_workbook": {
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/number_relationship.xlsx",
+      "access": "hash_only_for_binding; never open or read"
+    }
+  },
+  "allowed_numeric_fields": [
+    "rpt",
+    "step_no",
+    "current (A)",
+    "voltage (V)",
+    "soc",
+    "temperature (C)",
+    "time (s)",
+    "timestamp"
+  ],
+  "forbidden_fields_and_actions": [
+    "number_relationship.xlsx lifetime labels",
+    "life/cycle-life/RUL/imported endpoint labels",
+    "raw curve or individual capacity export",
+    "using total file length, final RPT, or future endpoint to define prefix eligibility",
+    "renaming RPT ordinal, step number, throughput, or timestamp as physical cycle without one-to-one evidence"
+  ],
+  "per_cell_audit": {
+    "required": [
+      "anonymous physical-cell key",
+      "schema field names and logical types",
+      "raw row count",
+      "rpt nonnull/invalid/unique/min/max counts",
+      "step_no nonnull/invalid/unique/min/max counts",
+      "raw-order rpt and step reversals",
+      "rpt transition gap and duplicate diagnostics",
+      "candidate official cycle field presence and monotonicity",
+      "mapping digest without exporting raw values"
+    ],
+    "raw_order": "preserve Parquet scan order for reversal diagnostics; any sorted view is secondary only",
+    "coordinate_decision": "physical_cycle_accepted only with a documented official field, monotonicity, completeness and auditable one-to-one mapping; otherwise EFC_time_separate_route or excluded",
+    "schedule_decision": "planned_schedule_established only if a pre-existing protocol schedule is independently identified and realized visits can be matched without endpoint-derived selection"
+  },
+  "outputs": {
+    "allowed": [
+      "aggregate schema and coordinate counts",
+      "per-cell anonymous QC rows without capacity/lifetime values",
+      "protocol/cell-type stratified counts",
+      "field presence and mapping hashes"
+    ],
+    "forbidden": [
+      "capacity values",
+      "lifetime labels",
+      "individual raw cell identifiers",
+      "raw member paths",
+      "curve arrays"
+    ]
+  },
+  "qualification_effect": {
+    "support_family_increment": 0,
+    "analysis_eligible_comparable_family_increment": 0,
+    "model_ready_family_increment": 0,
+    "interval_holdout_increment": 0,
+    "training_authorized": false,
+    "Tongji_access_authorized": false,
+    "support_result_never_implies_physical_cycle_or_measurement_comparability": true
+  },
+  "run_contract": {
+    "run_id": "FARASIS_A57_RAW_COORDINATE_SCHEDULE_AUDIT_A1_20260827",
+    "run_basename": "farasis_a57_raw_coordinate_schedule_audit_a1",
+    "RUN_STARTED_before_first_raw_numeric_read": true,
+    "same_run_id_retry": false,
+    "payload_manifest_and_terminal_marker_required": true
+  },
+  "claim_boundary": "Outcome-free raw-coordinate and inspection-process audit only. A missing physical cycle field or unproven planned schedule keeps Farasis outside the common p100/model-ready route; it does not imply the entire source is scientifically useless."
+}

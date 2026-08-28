@@ -1,0 +1,30 @@
+{
+  "callsite_provenance_required": true,
+  "deserialization_or_numeric_semantic_access_authorized": false,
+  "freeze_time": "2026-08-24T10:36:20+08:00",
+  "implementation_sha256": {
+    "scripts/audit_stanford_hierarchical_callsite_a24.py": "11793eb4a48c44bb7b1c2ef146ddfd62478fd38ad1f36cb2063fccdea530f9b8",
+    "scripts/freeze_stanford_a24_implementation.py": "adcc7b7e30e2228414e9499292bccb852e3a85bc986ee51fe4983f8bbadf58cf",
+    "scripts/validate_stanford_a24_engineering.py": "78a8359dc0450f4b531d8770b81fb38a8b9f2c67d7f33cfd8bc145f6f310b000",
+    "src/lifetwin/data/stanford_hierarchical_callsite_a24.py": "b430ce0d6a743b0f4a45ce14598d65a5ffcdb812cac647fcf25d31d94a787aab",
+    "src/lifetwin/data/stanford_hierarchical_schema_a23.py": "df1b0a8d3cc50c2692028274e7c40804a0ceb755f5ab310e386dd0a2599f7fc1",
+    "src/lifetwin/experiments/q1_protocol_v2_a23.py": "ddb3898d7eb257a2cde37aa2b7123f2c95d444aee6fc7737d8f2b3a8f21c1be6",
+    "src/lifetwin/experiments/q1_protocol_v2_a24.py": "4a87e65f645cb1f3dc2dbc993053768aff9e0807171260a328a6624e9f4e1b83",
+    "tests/test_q1_protocol_v2_a23.py": "7caefc62f49536409fbc973330ca0288615e381a540ef265c79b404880f081cb",
+    "tests/test_q1_protocol_v2_a24.py": "8b303da765e90f070fa3127ab79e78004bbd2013a8c2d35ebc37251e35cb4dcd",
+    "tests/test_stanford_hierarchical_callsite_a24.py": "a88af86071d4f5119054470aed9f6adcafc97a39e72f2fc600c50cc66e4ab96b",
+    "tests/test_stanford_hierarchical_schema_a23.py": "39c73de1592679beee5eb596a53958e747d7043847e8e668fa35064b0544e7b3"
+  },
+  "protocol_effective_sha256": "526a7304b959cae1f38b2073440dfee56000a72c7a027a855766cbe17d976db6",
+  "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AND_CALLSITE_AUDIT_V2_1_A24_A1",
+  "source_count_increment": 0,
+  "targeted_test_suite": [
+    "tests/test_q1_protocol_v2_a23.py",
+    "tests/test_q1_protocol_v2_a24.py",
+    "tests/test_stanford_hierarchical_schema_a23.py",
+    "tests/test_stanford_hierarchical_callsite_a24.py"
+  ],
+  "tests_passed_does_not_mean_schema_or_science_pass": true,
+  "timing_class": "post_A24_receipt_pre_A23_final_aggregate_and_pre_A24_callsite_scan",
+  "training_authorized": false
+}

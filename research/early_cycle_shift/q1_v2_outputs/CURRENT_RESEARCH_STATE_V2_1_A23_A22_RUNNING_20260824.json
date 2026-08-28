@@ -1,0 +1,48 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a23.a22_running",
+  "status_time": "2026-08-24T10:03:24+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A23_20260824",
+    "effective_protocol_chain_sha256": "511524c036d4c5b2df30f78bc2c5fd51639e040c5e929afb8ade5eb1f944d05a",
+    "protocol_pointer_sha256": "4b95cfff2478b90180ec8e511f4998a1bf5d8afb89d4f43ba21211c9d14f0bb6",
+    "implementation_lock_sha256": "63042a3823219d334573df3c691f1e3d681149234935d557104e01fda41d090f",
+    "execution_status": "not_started_waiting_for_A22_atomic_close"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_STATIC_PICKLE_SCHEMA_V2_1_A21_A1",
+    "status_json": "CURRENT_EXECUTION_STATUS_V2_1_A21_COMPLETE_20260824.json",
+    "status_json_sha256": "17aebf34687cba889c356e7ef6c50bb25948498017e3d1b943cac7f5956fb3c1",
+    "evidence_role": "documented_string_token_and_opcode_inventory_only"
+  },
+  "A22_in_flight": {
+    "run_id": "STANFORD_MAPPING_KEY_AND_RECONSTRUCTION_AUDIT_V2_1_A22_A1",
+    "status": "running_to_natural_close",
+    "last_seen_member_ordinal": 90,
+    "result_role_regardless_of_internal_label": "pathless_mapping_key_and_reconstruction_inventory_only_not_hierarchical_schema_pass"
+  },
+  "A23_next_locked": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AUDIT_V2_1_A23_A1",
+    "status": "implementation_locked_not_started",
+    "root_and_cycle_record_paths_separate": true,
+    "numeric_semantic_access_authorized": false
+  },
+  "A19": "failed_immutable",
+  "scientific_source_gate": {
+    "snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "snapshot_sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "support_qualified_development_families": 4,
+    "analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0,
+    "gate_passed": false
+  },
+  "evidence_boundaries": {
+    "Stanford_pickle_deserialization_or_numeric_semantic_access": false,
+    "Stanford_endpoint_support_or_measurement_comparability_evaluated": false,
+    "Stanford_source_count_increment": 0,
+    "V2_interval_model_results_exist": false,
+    "new_strong_baseline_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "ISU_A35R1_A1_terminal_failure": {
+    "failed_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a1/FAILED.json",
+    "failed_sha256": "764a03e3b9ba1c5e6c6521becb4c915ca04b2d9bd07d6407e7df975a7a61b74e",
+    "payload_access_before_failure": true,
+    "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+    "scientific_gate_status": "not_evaluable_execution_failure",
+    "support_count_increment": 0
+  },
+  "ISU_A35R1_A2_pending": true,
+  "ISU_A35R1_execution": {
+    "analysis_eligible_comparable_increment": 0,
+    "computation_status": "running",
+    "holdout_increment": 0,
+    "model_ready_increment": 0,
+    "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+    "scientific_gate_status": "not_evaluated",
+    "support_count_increment": 0
+  },
+  "MATR_A35R1_A1_reference_inconsistency": {
+    "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a1/aggregate_recertification.json",
+    "aggregate_sha256": "bf87d8826290772ea055ce856f244c1f03c316e8ba7c8fabbb677fae608c5519",
+    "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+    "scientific_status": "endpoint_reference_rule_internally_inconsistent_not_usable_for_current_claims",
+    "support_count_increment_retracted": 1
+  },
+  "MATR_A35R1_A2_execution": {
+    "analysis_eligible_comparable_increment": 0,
+    "computation_status": "running",
+    "model_ready_increment": 0,
+    "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+    "scientific_gate_status": "not_evaluated",
+    "support_count_increment": 0
+  },
+  "MATR_A35R1_A2_pending": false,
+  "MATR_A35R1_source_gate_transition": {
+    "analysis_eligible_comparable_increment": 0,
+    "common_schedule_sensitivity_executed": false,
+    "corrected_model_ready_increment": 0,
+    "holdout_increment": 0,
+    "planned_schedule_provenance": "not_established_by_candidate_adapter",
+    "support_count_increment": 1,
+    "support_gate_status": "passed_support_gate"
+  },
+  "MATR_A35R1_terminal_evidence": {
+    "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a1/aggregate_recertification.json",
+    "aggregate_sha256": "bf87d8826290772ea055ce856f244c1f03c316e8ba7c8fabbb677fae608c5519",
+    "complete_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a1/COMPLETE.json",
+    "complete_sha256": "fe2f93c3b4e39ce7a90d050385e3bdbfc7b23286d2a6679ef8d1666d7d7edf1d",
+    "evidence_role": "post_result_mechanical_development_recertification_not_confirmation",
+    "model_performance_evidence": false,
+    "primary_at_risk": 134,
+    "primary_interval_events": 43,
+    "primary_right_censored": 91,
+    "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+    "scientific_support_gate_status": "passed_support_gate"
+  },
+  "counts": {
+    "analysis_eligible_comparable_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "required_development_families": 4,
+    "required_process_sealed_internal_holdout_families": 2,
+    "support_qualified_development_families": 4
+  },
+  "decision": "MATR_support_gate_passed_but_measurement_comparability_and_inspection_process_unestablished; comparable_0_model_ready_0_training_no_go",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "formal_holdout_numeric_access_authorized": false,
+  "formal_holdout_scoring_authorized": false,
+  "formal_prediction_commitment_authorized": false,
+  "formal_training_authorized": false,
+  "historical_previous_snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A35R1_MICHIGAN_COMPLETE_20260825.json",
+  "schema_version": "lifetwin.current_source_gate_status.v2.1.a35r1.matr_a2_running",
+  "scientific_evidence_increased_by_pointer_update": false,
+  "status_time": "2026-08-26T01:09:59.171699+08:00",
+  "support_pass_equal_measurement_comparability": false,
+  "support_pass_equal_model_ready": false,
+  "tongji_boundary": {
+    "canonical_role": "process-sealed internal holdout with aggregate qualification exposure; individual labels inaccessible to modeling path",
+    "individual_truth_opened": false,
+    "model_input_opened": false,
+    "scored": false
+  }
+}

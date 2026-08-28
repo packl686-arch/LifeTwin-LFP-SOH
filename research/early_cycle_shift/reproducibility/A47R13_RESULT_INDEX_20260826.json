@@ -1,0 +1,25 @@
+{
+  "schema_version": "lifetwin.a47r13.result_index.v0.1",
+  "run_id": "A47R13_SOURCE_WITHIN_CENSOR_AWARE_DIAGNOSTIC_A1_20260826",
+  "raw_output_path": "research/early_cycle_shift/q1_v2_outputs/a47r13_source_within_censor_aware_diagnostic_a1",
+  "raw_output_status": "completed_exploratory_source_within_diagnostic",
+  "raw_output_interpretation": "superseded_for_metric_interpretation",
+  "canonical_boundary_notice": "research/early_cycle_shift/reproducibility/A47R13_RESULT_BOUNDARY_ERRATUM_20260826.json",
+  "numeric_audit": "research/early_cycle_shift/reproducibility/A47R13_NUMERIC_RESULT_AUDIT_20260826.json",
+  "version_lineage": [
+    {"version": "A47R7", "status": "FAILED"},
+    {"version": "A47R8", "status": "FAILED"},
+    {"version": "A47R9", "status": "FAILED"},
+    {"version": "A47R10", "status": "FAILED"},
+    {"version": "A47R11", "status": "FAILED"},
+    {"version": "A47R12", "status": "FAILED"},
+    {"version": "A47R13", "status": "COMPLETED_RAW_BUT_METRIC_AUDIT_FAILED"}
+  ],
+  "current_state_unchanged": true,
+  "scientific_counts": {
+    "source_gate_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false
+  }
+}

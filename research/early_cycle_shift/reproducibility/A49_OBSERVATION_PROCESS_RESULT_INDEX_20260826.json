@@ -1,0 +1,18 @@
+{
+  "schema_version": "lifetwin.a49.result_index.v0.1",
+  "run_id": "A49_OBSERVATION_PROCESS_AUDIT_20260826",
+  "path": "research/early_cycle_shift/q1_v2_outputs/a49_observation_process_audit_20260826",
+  "status": "completed_descriptive_observation_process_audit",
+  "evidence_role": "source_specific_observation_diagnostic",
+  "current_protocol": "A44R2",
+  "current_state_unchanged": true,
+  "planned_schedule_provenance": "not_established",
+  "CAR_assumption_supported": false,
+  "common_schedule_sensitivity_executed": false,
+  "support_increment": 0,
+  "analysis_eligible_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_increment": 0,
+  "cross_source_nll_ranking_allowed": false,
+  "boundary_notice": "A49 report states that interval-width and measurement differences are observation-process diagnostics, not a common L80 estimand."
+}

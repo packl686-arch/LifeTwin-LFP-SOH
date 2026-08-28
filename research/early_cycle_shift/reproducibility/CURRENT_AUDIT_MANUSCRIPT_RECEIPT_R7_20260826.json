@@ -1,0 +1,46 @@
+{
+  "schema_version": "lifetwin.current_audit_manuscript.receipt.v0.8",
+  "receipt_id": "CURRENT_AUDIT_MANUSCRIPT_RECEIPT_R7_20260826",
+  "supersedes": "CURRENT_AUDIT_MANUSCRIPT_RECEIPT_R6_20260826",
+  "written_at": "2026-08-26T17:16:07.8603520+08:00",
+  "time_provenance": "observed by Get-Date immediately before append-only receipt creation; not a planned/future label",
+  "role": "current evidence synthesis and boundary draft; not a Q1 efficacy submission",
+  "files": {
+    "manuscript": {"path": "research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_AUDIT_MANUSCRIPT_V0_20260826.md", "sha256": "55d8ffb719b1bd419f9291c2b403f046cac4799b959c18339adc2504600d2662"},
+    "competitor_matrix": {"path": "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_MATRIX_V2_20260826.csv", "sha256": "2dea935eeee6ec7eb8023d61485458fb263742aa498ddf7f0615fb77f17c9824"},
+    "citation_map": {"path": "research/early_cycle_shift/manuscript/DIRECT_COMPETITOR_CITATION_MAP_V2_20260826.csv", "sha256": "00b2d08dcccdd5f9f593e0d23c00eca888e3a73e4e20f1fde1f1fd5a93a73d8e"},
+    "a47r14_boundary_notice": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_BOUNDARY_NOTICE_20260826.json", "sha256": "dcfb084e74da36b25a78c172bc94a9cb73798ba6966dcfe11cd30b6de6ed7997"},
+    "a47r14_numeric_audit": {"path": "research/early_cycle_shift/reproducibility/A47R14_NUMERIC_RESULT_AUDIT_20260826.json", "sha256": "79bdf6e814af9677b6d63ab12b21399928450defd9cc3d46b400fb12620eb273"},
+    "a47r14_result_index": {"path": "research/early_cycle_shift/reproducibility/A47R14_RESULT_INDEX_20260826.json", "sha256": "acda791d0a69f5d36429041a09f511c9916555365d0676db8b59aaf8bfff3763"},
+    "post_a44r2_addendum_r4_json": {"path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R4_20260826.json", "sha256": "15c495e615bc0a345b1b78b7f67a3b91ab3c40bec74a7c281d6777371bbbbccc"},
+    "post_a44r2_addendum_r4_markdown": {"path": "research/early_cycle_shift/reproducibility/POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R4_20260826.md", "sha256": "cb987ddce55df304ff9250b9dd30c684dc4c8eacbcf957d52d73549b24577321"},
+    "deliverables_index": {"path": "research/early_cycle_shift/FINAL_DELIVERABLES_INDEX_V9_20260826.md", "sha256": "0785a6a6c8f718949fb02a1006b8732b8e6640821d256c2790b620f27445a7f3"},
+    "release_candidate_manifest": {"path": "research/early_cycle_shift/reproducibility/CURRENT_RELEASE_CANDIDATE_MANIFEST_R2_20260826.json", "sha256": "bdff85d7ffc9e6b8fad6ad7735368968a5802ae79158c8c3ddf8dc2b72e6cb61"}
+  },
+  "scientific_counts": {
+    "current_comparable_development_families": 0,
+    "model_ready_development_families": 0,
+    "interval_holdout_families": 0,
+    "scientific_evidence_increment": 0
+  },
+  "validation": {
+    "a47r14_lock_tests": "7 passed",
+    "a47r14_result_validator_test": "1 passed",
+    "citation_tests": "4 passed",
+    "release_manifest_tests": "2 passed",
+    "release_manifest_path_hash_check": "passed",
+    "release_closure": "open_untracked_or_unarchived",
+    "ruff": "passed",
+    "runtime_bindings": "passed",
+    "current_state_unchanged": true,
+    "full_suite_note": "full historical suite 2509 passed, 109 failed, 7 skipped; failures are retained frozen hash/environment/state fixtures and are not relabeled as success"
+  },
+  "boundary_notes": [
+    "A47R14 is a separate read-only automated validator in the same repository, not an external or third-party independent audit.",
+    "The raw output writer retains a historical R9 schema label; canonical R14 boundary/index files govern interpretation.",
+    "D:/LFPData diagnostics do not increase current source, comparable, model-ready, or holdout counts.",
+    "Current A44R2 state remains unchanged; no LODO, external validation, or Q1 efficacy claim is made.",
+    "Liu 2026 metadata is recorded as Energy Engineering 123(8), 15; the DOI suffix is not used as an article number."
+  ],
+  "submission_boundary": "A clean-clone release archive, page-level document QA, and citable archive DOI remain outstanding; current science is not Q1-ready."
+}

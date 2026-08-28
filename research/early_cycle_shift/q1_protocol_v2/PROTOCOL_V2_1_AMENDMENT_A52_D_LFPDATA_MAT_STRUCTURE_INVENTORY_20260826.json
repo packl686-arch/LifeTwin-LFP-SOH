@@ -1,0 +1,56 @@
+{
+  "protocol_id": "LIFETWIN_Q1_V2_1_A52_D_LFPDATA_MAT_STRUCTURE_INVENTORY_20260826",
+  "run_id": "A52_D_LFPDATA_MAT_STRUCTURE_INVENTORY_A1_20260826",
+  "status": "preexecution_metadata_only",
+  "role": "candidate_screening_not_scientific_qualification",
+  "scope": "D:/LFPData MATLAB candidate container headers only",
+  "candidates": [
+    {
+      "path": "D:/LFPData/2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+      "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845"
+    },
+    {
+      "path": "D:/LFPData/2018-04-03_varcharge_batchdata_updated_struct_errorcorrect.mat",
+      "sha256": "348626d881c273847405f6cf87de4f3a998f181322d8aae2b62c3c38f0d76995"
+    },
+    {
+      "path": "D:/LFPData/initialdata_all.mat",
+      "sha256": "6749aee75bee6f6efc0218ecf7dfa58515350ded91e4dd7f6d2c447049c6680d"
+    },
+    {
+      "path": "D:/LFPData/finaldata_4.mat",
+      "sha256": "a84a4fc6203e9b9ad5ef626aef334fe66576e06aeac7a825b23b314c8373bf41"
+    },
+    {
+      "path": "D:/LFPData/finaldata_6and8.mat",
+      "sha256": "bf69dc8c4301b9380f0889db5e0773a196b3f3aa5cf4fb689aece1810c3b4574"
+    }
+  ],
+  "allowed_reads": [
+    "file byte identity for the frozen candidates",
+    "MATLAB container header metadata via scipy.io.whosmat",
+    "variable name, shape and MATLAB class metadata"
+  ],
+  "forbidden_reads": [
+    "MATLAB array values",
+    "cell IDs or identity tokens",
+    "capacity, lifetime, L80 or censoring outcomes",
+    "labels, imported life tables or model features"
+  ],
+  "outputs": {
+    "aggregate_structure_json_only": true,
+    "individual_rows_exported": false,
+    "payload_values_read": false,
+    "source_family_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false,
+    "scientific_evidence_increment": 0
+  },
+  "implementation_binding": {
+    "runner_path": "src/lifetwin/experiments/mat_structure_inventory_a52.py",
+    "runner_sha256": "8be3a655adee940c60787f78460cc4b3f1cad33f363481e97e69b257c603974e",
+    "test_path": "tests/test_mat_structure_inventory_a52.py",
+    "test_sha256": "e179938352744e8c9b2b380c0fe52329899ce50ec74b6f83c856adc9e1c7fe65"
+  }
+}

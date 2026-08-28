@@ -1,0 +1,60 @@
+{
+  "package_schema_version": "confirmation-prefix-v0.4",
+  "package_id": "tongji_2022_process_sealed_v1_20260823",
+  "role_lock_id": "EARLY_CYCLE_MULTI_CHEMISTRY_ROLE_LOCK_V1_20260823",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "snapshot_sha256_or_md5": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+  "minimum_sample_gate_id": "MAIN_LODO_MIN25_V0_20260822",
+  "qualification_summary_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+  "rights_record_id": "ZENODO_6405084_REVISION_2_CC_BY_4_0",
+  "crosswalk_sha256": "870fae0514fe7f36a8682d7ab44c4a8e801059e02a39d9b7034a53f944ba4b8a",
+  "prefix_definition": {
+    "p50": "cycles_1_through_50",
+    "p100": "cycles_1_through_100",
+    "p50_generation_mode": "direct_read_cap_50",
+    "p100_generation_mode": "direct_read_cap_100"
+  },
+  "feature_schema_id": "TONGJI_RAW_CSV_PREFIX_FEATURE_SCHEMA_V1_20260823",
+  "opaque_id_namespace": "tongji-process-sealed-v1-20260823",
+  "physical_cell_count": 100,
+  "prefix_p50_row_count": 5000,
+  "prefix_p100_row_count": 7800,
+  "prefix_p50_cell_count": 100,
+  "prefix_p100_cell_count": 78,
+  "common_opaque_cell_count": 78,
+  "created_at_utc": "2026-08-23T00:18:36.894Z",
+  "created_at_asia_shanghai": "2026-08-23T08:18:36.894+08:00",
+  "gate_executor_id": "lifetwin.tongji_prefix_package.v0.2",
+  "custody_mode": "process_sealed_same_path",
+  "generator_artifact_sha256": "2c60b30fe749bff6472ae759cafb3e925234b630c92e7329e1406a476e6ad9cc",
+  "environment_lock_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+  "opaque_id_map_sha256": "1c4d67e84903fbebe211368d630c8d8477e62d950c044e1b4d0958078940e8e0",
+  "access_log_sha256": "60d692a1221d444df443d5674ffe5a0569c64c47f8d7617999fb38026ce6da4d",
+  "all_file_sha256": {
+    "feature_schema.json": "b0bf507c397b2adff42fc329ada94cc1f816b3ea88aac994dc613692f7a0521c",
+    "prefix_p050.csv": "8a9ee2cd0bc6cc65a594f079ab2d4fcd01cdc44c63e0bfe323a9df160e92599a",
+    "prefix_p100.csv": "c1937b18a7596b95e63d69d75ab9e8b2e9ac5c2494511fa36d370f4c610624c2"
+  },
+  "access_exposure_record_ids": [
+    "ACCESS-20260823-052",
+    "ACCESS-20260823-053",
+    "ACCESS-20260823-054",
+    "ACCESS-20260823-055",
+    "ACCESS-20260823-056",
+    "ACCESS-20260823-057",
+    "ACCESS-20260823-058",
+    "ACCESS-20260823-059"
+  ],
+  "release_gate_assertions": {
+    "campaign_family_crosswalk_frozen": true,
+    "rights_record_verified": true,
+    "qualification_gate_passed": true,
+    "access_exposure_record_frozen": true,
+    "source_only_transforms": true,
+    "no_individual_outcomes_in_package": true,
+    "p50_generated_with_direct_read_cap": true,
+    "p100_generated_with_direct_read_cap": true
+  }
+}

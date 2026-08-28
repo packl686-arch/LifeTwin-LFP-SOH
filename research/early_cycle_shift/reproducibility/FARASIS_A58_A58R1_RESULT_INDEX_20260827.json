@@ -1,0 +1,75 @@
+{
+  "schema_version": "lifetwin.farasis.a58_a58r1.result_index.v1",
+  "index_id": "FARASIS_A58_A58R1_RESULT_INDEX_20260827",
+  "status": "canonical_append_only_exploratory_interpretation",
+  "generated_date": "2026-08-27",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "current_scientific_state_pointer_remains": "A44R2",
+  "attempts": [
+    {
+      "version": "A58",
+      "run_id": "FARASIS_A58_SOURCE_WITHIN_RPT_AFT_A1_20260827",
+      "terminal_status": "FAILED",
+      "interpretation": "numerical log-difference domain edge; no scientific result",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a58_source_within_rpt_aft_a1/FAILED.json"
+    },
+    {
+      "version": "A58R1",
+      "run_id": "FARASIS_A58R1_SOURCE_WITHIN_RPT_AFT_A1_20260827",
+      "terminal_status": "COMPLETE",
+      "interpretation": "post-result source-within grouped-RPT exploratory diagnostic",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a58r1_source_within_rpt_aft_a1/COMPLETE.json",
+      "terminal_sha256": "7d59ff451483d513906ed76a260759313d93cdc4928f7cb2c042927c5771f37d",
+      "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A58R1_FARASIS_SOURCE_WITHIN_RPT_AFT_20260827.json",
+      "protocol_sha256": "45bfc0c5bb94663867dc83eb26ed7a2d45a3eb85a4829110c678e4ae1fdada12",
+      "implementation_lock_path": "research/early_cycle_shift/q1_protocol_v2/FARASIS_A58R1_SOURCE_WITHIN_RPT_AFT_IMPLEMENTATION_LOCK_20260827.json",
+      "implementation_lock_sha256": "83ef2988b2e709421845cc71c2154f13c37b9600bc90359d4599a369f1395a9b",
+      "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a58r1_source_within_rpt_aft_a1/aggregate_source_within_rpt_aft.json",
+      "aggregate_sha256": "dda0b52ed02e581b88d12cc4dcfa430bf501c77168a3ca8640a3e68c44a0a61e",
+      "oof_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a58r1_source_within_rpt_aft_a1/paired_oof_rows.jsonl",
+      "oof_sha256": "81500de81f8e77dafae2aa422a06aea0306c55f314a2cc0b6d5f56e6f6105d55",
+      "report_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a58r1_source_within_rpt_aft_a1/source_within_rpt_aft_report.md",
+      "report_sha256": "dbd25acb5f6bc4ac78210b9777b7cf2d42dc8d113c68d7d391c6be796eff2616",
+      "payload_manifest_sha256": "6f0f33d44535527a8f733740da0eafcdfcb5c8d46524a7b7a9d5b1d25ffcea3e"
+    }
+  ],
+  "raw_input": {
+    "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+    "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+    "size_bytes": 1728551
+  },
+  "canonical_numeric_result": {
+    "version": "A58R1",
+    "estimand": "source-specific grouped RPT ordinal after fifth unique RPT; not p100, physical cycle 100, or EFC",
+    "total_workbooks": 123,
+    "at_risk_model_rows": 117,
+    "interval_events": 58,
+    "right_censored": 59,
+    "model": "interval log-normal AFT with nine first-five-RPT capacity features",
+    "baseline": "interval log-normal AFT intercept-only with the same likelihood",
+    "row_pooled_oof_model_nll": 2.1335209131697055,
+    "row_pooled_oof_baseline_nll": 1.8751323030186724,
+    "row_pooled_oof_delta_model_minus_baseline": 0.2583886101510331,
+    "paired_oof_model_better_fraction": 0.6581196581196581,
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "model_failures": 0,
+    "capacity_or_lifetime_values_exported": false,
+    "holdout_accessed": false
+  },
+  "provenance_warning": {
+    "raw_payload_protocol_id": "LIFETWIN_Q1_V2_1_A58_FARASIS_SOURCE_WITHIN_RPT_AFT_20260827",
+    "run_wrapper_protocol_id_expected": "LIFETWIN_Q1_V2_1_A58R1_FARASIS_SOURCE_WITHIN_RPT_AFT_20260827",
+    "action": "treat A58R1 as exploratory only; do not promote to pre-registered/current efficacy evidence",
+    "reason": "the inherited runner wrote the parent A58 protocol_id into the A58R1 aggregate; this index records the mismatch instead of rewriting the payload"
+  },
+  "current_scientific_increments": {
+    "support_family": 0,
+    "analysis_eligible_comparable_family": 0,
+    "model_ready_family": 0,
+    "interval_holdout_family": 0,
+    "training_authorized": false,
+    "tongji_accessed": false
+  },
+  "interpretation": "The feature model was worse than the intercept comparator on this Farasis source-within diagnostic (positive delta). This is a bounded, post-result hypothesis check, not a negative-results paper claim and not evidence that a pre-registered cross-source model cannot succeed after a common estimand and observation-process gate."
+}

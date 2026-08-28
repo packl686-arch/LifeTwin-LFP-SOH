@@ -1,0 +1,25 @@
+{
+  "SDU_A1_retried_or_overwritten": false,
+  "capacity_or_L80_output": false,
+  "computation_status": "completed",
+  "execution_status": "completed",
+  "files": {
+    "identity_audit_aggregate.json": {
+      "sha256": "7dbeeb66188465587718715fb5e16192aceeabb1d4514fd99cde987b57a54f56",
+      "size_bytes": 1164
+    },
+    "identity_audit_report.md": {
+      "sha256": "f169f4f7bcd4d5e53cc0e9e8258a8aac79073a1fc290e5af43a41534c23234e9",
+      "size_bytes": 459
+    },
+    "member_identity_crosswalk.csv": {
+      "sha256": "737bb69c1d71872f201cb70e73df7d02b96e26a1a18ab8a151de534ecfd9124a",
+      "size_bytes": 1970
+    }
+  },
+  "numeric_qualification_authorized": false,
+  "run_id": "SDU_IDENTITY_CROSSWALK_A5_A1",
+  "scientific_gate_status": "not_evaluated_identity_only",
+  "source_rule_bundle_sha256": "696359ef2e5c607aae1e40b7014d2a4ebf4b34f3b411516b12056cda56d1c0e9",
+  "training_authorized": false
+}

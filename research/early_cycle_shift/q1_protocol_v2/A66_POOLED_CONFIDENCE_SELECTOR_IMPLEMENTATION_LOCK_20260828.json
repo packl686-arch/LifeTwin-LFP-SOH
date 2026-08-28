@@ -1,0 +1,83 @@
+{
+  "bindings": {
+    "environment": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    "freezer": {
+      "path": "scripts/freeze_a66_pooled_confidence_selector.py",
+      "sha256": "d258086b66f1dd9c35f163b85bf35b8f040fe872e85c62bd479e48868329b78f",
+      "size_bytes": 4887
+    },
+    "metric_contract": {
+      "path": "src/lifetwin/experiments/a61_interval_pairwise_lodo.py",
+      "sha256": "2a578705aa25e799cd6d951f7dfd64679d5966dac2b5c89c834809a832c83665",
+      "size_bytes": 19278
+    },
+    "module": {
+      "path": "src/lifetwin/experiments/a66_pooled_confidence_selector.py",
+      "sha256": "cc384d56ec12df69476da3c1d17b74464a0092886d20a20480ecd2908d566e4b",
+      "size_bytes": 10578
+    },
+    "protocol": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A66_POOLED_CONFIDENCE_SELECTOR_20260828.json",
+      "sha256": "bef9d61793396e87be7fce24b4630646181e0ad85b4589601c9cfa3923496fd0",
+      "size_bytes": 5738
+    },
+    "run_reservation": {
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+      "size_bytes": 26111
+    },
+    "runner": {
+      "path": "scripts/run_a66_pooled_confidence_selector.py",
+      "sha256": "d876d18fd3e08e88e84d14565282129e62edaf263f480b9e2b45c1110dff49da",
+      "size_bytes": 10009
+    },
+    "tests": {
+      "path": "tests/test_a66_pooled_confidence_selector.py",
+      "sha256": "512672781f3d879e7a34c70beaa973d1019d1af7550865d556e2cd54c22b1973",
+      "size_bytes": 3869
+    }
+  },
+  "exact_parent_bindings": {
+    "complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/COMPLETE.json",
+      "sha256": "d528d617f6a496ed623f674269d8e1efe518575333269ad3a552c5a97d4204b0",
+      "size_bytes": 3840
+    },
+    "pair_predictions": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/pair_predictions.jsonl",
+      "sha256": "1920e8ee6879d32b4168fbbef97b456f70f6aab136706b4ecf57fa1231669153",
+      "size_bytes": 16680738
+    },
+    "payload_manifest": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/PAYLOAD_MANIFEST.json",
+      "sha256": "5a7a3dceef06896c677c406f3c2fc4fb7c145ac72979370eb26c3007238edd02",
+      "size_bytes": 1282
+    }
+  },
+  "execution_boundary": {
+    "current_pointer_unchanged": true,
+    "model_refit": false,
+    "post_A65_result_informed_development": true,
+    "rwth_any_access": false,
+    "scientific_evidence_increment": 0,
+    "strict_finite_pair_payload_only": true,
+    "tongji_any_access": false
+  },
+  "implementation_bundle_sha256": "b05b5b580a9b6d69fac2c17cf5b2423f2ec0545ecb53c47802e357fb06e243cf",
+  "lock_type": "A66_POOLED_CONFIDENCE_SELECTOR_IMPLEMENTATION_LOCK",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A66_POOLED_CONFIDENCE_SELECTOR_20260828",
+  "protocol_sha256": "bef9d61793396e87be7fce24b4630646181e0ad85b4589601c9cfa3923496fd0",
+  "runtime": {
+    "numpy": "2.5.2",
+    "python": "3.12.13",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "scikit_learn": "1.9.0"
+  },
+  "schema_version": 1,
+  "written_at_local": "2026-08-28T09:27:50.277384+08:00"
+}

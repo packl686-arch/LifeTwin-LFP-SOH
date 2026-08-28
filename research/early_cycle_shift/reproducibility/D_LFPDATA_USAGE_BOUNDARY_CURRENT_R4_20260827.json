@@ -1,0 +1,31 @@
+{
+  "schema_version": "lifetwin.d_lfpdata.usage_boundary.v4",
+  "boundary_id": "D_LFPDATA_USAGE_BOUNDARY_CURRENT_R4_20260827",
+  "status": "current_usage_index_after_farasis_A56R6",
+  "generated_date": "2026-08-27",
+  "supersedes": "D_LFPDATA_USAGE_BOUNDARY_CURRENT_R3_20260827",
+  "roadmap": "research/early_cycle_shift/reproducibility/D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V2_20260827.json",
+  "farasis_result_index": "research/early_cycle_shift/reproducibility/FARASIS_A56_A56R6_RESULT_INDEX_20260827.json",
+  "historical_V1_D_drive_training_families": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING"
+  ],
+  "current_V2_training_families": [],
+  "farasis_current_role": {
+    "source_family_id": "FARASIS_COMMERCIAL_NMC",
+    "A56R6_support_flow": "123 total / 117 at-risk / 58 interval events / 59 right-censored",
+    "support_count_gate": "passed",
+    "measurement_coordinate_gate": "blocked_pending_physical_cycle_or_EFC_and_RPT_schedule",
+    "current_model_use": false
+  },
+  "current_scientific_state": {
+    "pointer": "A44R2",
+    "current_analysis_eligible_comparable_families": 0,
+    "current_model_ready_families": 0,
+    "interval_holdout_families": 0,
+    "Tongji_training": false,
+    "Tongji_truth_accessed": false,
+    "jcr_q1_reached": false
+  },
+  "scientific_increment_by_boundary": 0
+}

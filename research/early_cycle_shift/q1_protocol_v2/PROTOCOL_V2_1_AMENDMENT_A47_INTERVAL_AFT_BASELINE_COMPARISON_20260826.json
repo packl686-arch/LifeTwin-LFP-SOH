@@ -1,0 +1,43 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a47.interval_aft_baseline_comparison",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47_20260826",
+  "status": "post_result_forward_baseline_comparison_lock_preexecution",
+  "amendment_timing": "post_result forward amendment after A46; diagnostic only; not a complete preregistration",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A46_20260826",
+  "current_pointer_effect": "non_current; A44R2 remains current; no source-gate/model-ready/holdout increment",
+  "scientific_scope": {
+    "sources": ["MATR_A123_FASTCHARGE", "UCONN_ISU_ILCC_AGING", "MICHIGAN_BATTERY_LAB_NMC"],
+    "models": ["five_feature_lognormal_aft", "five_feature_weibull_aft"],
+    "comparators": ["intercept_only_lognormal", "intercept_only_weibull"],
+    "pooled_or_lodo": false,
+    "holdout_accessed": false,
+    "tongji_accessed": false,
+    "scientific_evidence_increment": 0
+  },
+  "data_contract": {
+    "input_release": "A35R1 current development-only prefix and primary_80 interval endpoint outputs",
+    "features": "exact A46 five-column position-1..10 normalized prefix schema",
+    "endpoint": "primary_80; remaining coordinates; E<=L<R event and E<=C right-censor",
+    "source_measurement_note": "MATR, ISU, and Michigan remain non-interchangeable under A44R2; scores are source-specific"
+  },
+  "nested_cv": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "fold_algorithm": "A46 SHA-256 salt/purpose/key sort followed by sorted-index modulo fold count",
+    "penalties": [0.0, 0.01, 0.1, 1.0],
+    "selection": "minimum inner interval NLL, then smallest penalty only within 1e-12",
+    "outer_test_isolation": true
+  },
+  "likelihoods": {
+    "lognormal": "S(t)=1-Phi((log(t)-mu)/sigma); event=[S(L)-S(R)]/S(E); censor=S(C)/S(E)",
+    "weibull": "S(t)=exp(-exp(k*(log(t)-mu))); event=[S(L)-S(R)]/S(E); censor=S(C)/S(E)",
+    "invalid_probability": "fail closed; no midpoint or left-bound imputation"
+  },
+  "reporting": {
+    "primary": "per-source outer mean interval NLL",
+    "secondary": "per-source fold NLL and model-minus-intercept delta",
+    "all_results_reported": true,
+    "source_gate_increment": 0,
+    "model_ready_increment": 0
+  }
+}

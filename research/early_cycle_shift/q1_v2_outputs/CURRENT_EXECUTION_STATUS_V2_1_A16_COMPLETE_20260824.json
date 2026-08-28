@@ -1,0 +1,61 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a16.complete",
+  "status_time": "2026-08-24T08:23:11+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A16_20260824",
+  "effective_protocol_chain_sha256": "ff3568c8f69735bca25399b8889e270c54de26be58fe283430c89d73741d7e48",
+  "source_gate_snapshot": {
+    "path": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "counts": {
+      "support_qualified_development": 4,
+      "analysis_eligible_comparable_development": 3,
+      "interval_internal_holdout": 0
+    }
+  },
+  "A15": {
+    "protocol_status": "effective_but_superseded_pre_execution",
+    "implementation_lock_exists": false,
+    "execution_started": false,
+    "member_access_started": false,
+    "run_id_reusable": false
+  },
+  "A16": {
+    "run_id": "STANFORD_181_MEMBER_IDENTITY_V2_1_A16_A1",
+    "execution_status": "completed",
+    "implementation_lock_sha256": "143cade923ddbce446b1812fee5a56f8d26f07ed9b7ed876428db277b90963b8",
+    "result_sha256": "1f02962d0a2dfbb1f8e3416f880c657a4d17368bb4c1372e7d58cbb6d013f129",
+    "manifest_sha256": "b89e509329c194c7f05254760f02916df0abf9f56c1143105b4d9123df2d9c5a",
+    "completion_marker_sha256": "cd6478ccd699f8a527244a5d34b9d1013b261fd12aebed014d9c9f22b6b049e9",
+    "primary_181_wrapper": {
+      "file_count": 181,
+      "pkl_file_count": 181,
+      "unique_identity_token_count": 181,
+      "count_and_uniqueness_subgate": "satisfied"
+    },
+    "reference_41_wrapper": {
+      "file_count": 41,
+      "pkl_file_count": 41,
+      "unique_identity_token_count": 41
+    },
+    "anonymous_identity_overlap_count": 38,
+    "all_41_reference_tokens_present_in_181": false,
+    "subset_consistency_subgate": "failed",
+    "combined_representation_metadata_gate": "failed",
+    "first_party_activity_minus_processed_wrapper_count": 5,
+    "selection_and_censoring_boundary_status": "unresolved",
+    "member_names_decoded_in_restricted_process": true,
+    "individual_member_names_or_identity_tokens_exported": false,
+    "member_payloads_or_pickle_opcodes_read": false,
+    "numeric_or_outcome_values_seen": false,
+    "aggregate_L80_support_seen": false,
+    "scientific_support_status": "not_evaluated",
+    "measurement_comparability_status": "not_evaluated",
+    "development_family_count_increment": 0
+  },
+  "interpretation": "The 181-count and uniqueness subgate passed, but the frozen anonymous 41-subset consistency subgate failed at 38/41 overlap. This is a processed-representation identity mismatch, not an endpoint, degradation, support, or model result.",
+  "source_gate_passed": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

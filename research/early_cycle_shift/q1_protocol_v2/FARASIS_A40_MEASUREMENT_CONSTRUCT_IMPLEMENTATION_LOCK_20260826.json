@@ -1,0 +1,59 @@
+{
+  "A39_aggregate_sha256": "e22c3b3b113d595d85ef890e3de5aeae2dcf0b6c617a211c7be564cfef747534",
+  "classification": "post_result_construct_decision_not_science_evidence",
+  "endpoint_qualification_allowed": false,
+  "engineering_verification": {
+    "targeted_tests_passed": 8,
+    "tests_are_scientific_evidence": false,
+    "verification_time": "2026-08-26T02:40:45+08:00"
+  },
+  "implementation_bundle_sha256": "3d9fe92f0c64fae5846049ec3332c93ea4cf1b6978a58d0d8e7cb5fd2c788a44",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/experiments/q1_protocol_v2_a40_candidate.py",
+      "sha256": "98f72f55976c40a7a6ef2b2aa1aebb2a2aa6afd869793c56fb6fe311cacc9a2e",
+      "size_bytes": 2321
+    },
+    {
+      "path": "src/lifetwin/experiments/farasis_a40_construct_lock.py",
+      "sha256": "b261105dc421dc7c7feef5e5d6680e2e885eae649163e3b8217a4e1b03e85a49",
+      "size_bytes": 3915
+    },
+    {
+      "path": "src/lifetwin/experiments/farasis_a40_construct_runner.py",
+      "sha256": "0960a66e17da7215a9f53e76c5e6d656e3cd4162f4011d8a23a8c8ee6493d95d",
+      "size_bytes": 5057
+    },
+    {
+      "path": "scripts/freeze_farasis_a40_construct_implementation.py",
+      "sha256": "f99c81a7f238cd8ac622be4104d998bac1972afd808663664a9bf120b471abd6",
+      "size_bytes": 1250
+    },
+    {
+      "path": "scripts/run_farasis_a40_construct.py",
+      "sha256": "1d433a040246a9a2992cc8c9ec0d7368d0c7f954fd533feee1528c22ec72ad83",
+      "size_bytes": 766
+    },
+    {
+      "path": "tests/test_q1_protocol_v2_a40_candidate.py",
+      "sha256": "02e9728c16758fdd07f910869c73df6658bb63f796f4711e2059d6ae481f2898",
+      "size_bytes": 708
+    },
+    {
+      "path": "tests/test_farasis_a40_construct_runner.py",
+      "sha256": "303f7b26c53b6648df8c1b57e55e1c53829f3e1915e18e748746087b5c91cda5",
+      "size_bytes": 255
+    }
+  ],
+  "individual_rows_persisted": false,
+  "overlay_manifest_sha256": "2bf423ee8877d8ea1271fdce566d6052af72fcdcf030c6f36b105be37f25e8be",
+  "payload_access": false,
+  "protocol_sha256": "4bb334d1af2af3b79a65e9738451940f8085f8cebc68398f0aee1d404da8d6a3",
+  "run_basename": "farasis40a1",
+  "run_id": "FARASIS_A40_MEASUREMENT_CONSTRUCT_GATE_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a40.measurement_construct_lock.v0.1",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "status": "locked_for_single_metadata_construct_audit",
+  "support_or_model_count_increment": 0,
+  "training_authorized": false
+}

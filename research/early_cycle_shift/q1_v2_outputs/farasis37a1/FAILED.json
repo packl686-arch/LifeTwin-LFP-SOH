@@ -1,0 +1,61 @@
+{
+  "details": {
+    "computation_status": "failed",
+    "scientific_support_gate_status": "not_evaluable_execution_failure",
+    "support_or_model_count_increment": 0
+  },
+  "event": "FAILED",
+  "finalized_at_local": "2026-08-26T02:04:12.128583+08:00",
+  "finalized_at_utc": "2026-08-25T18:04:12.128583Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 1,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "05eb8cfbe8c0f2471d74b9cf3cbb63d388577b2f8bd22396b9332f17798dad97",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis37a1.reservation",
+    "reservation_id": "eb10f7cc1dfa46a89287c7c62da32e2b",
+    "run_started": {
+      "argv": [
+        "scripts/audit_farasis_a37_structure.py",
+        "--workspace-root",
+        ".",
+        "--output-root",
+        "research/early_cycle_shift/q1_v2_outputs",
+        "--stdout-path",
+        "research/early_cycle_shift/q1_v2_outputs/farasis37a1.stdout.log",
+        "--stderr-path",
+        "research/early_cycle_shift/q1_v2_outputs/farasis37a1.stderr.log"
+      ],
+      "command": "scripts/audit_farasis_a37_structure.py --workspace-root . --output-root research/early_cycle_shift/q1_v2_outputs --stdout-path research/early_cycle_shift/q1_v2_outputs/farasis37a1.stdout.log --stderr-path research/early_cycle_shift/q1_v2_outputs/farasis37a1.stderr.log",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis37a1",
+      "implementation_sha256": "68db96a98e94e3d8f4f42290313d43cc2e14bf7a3ef5f3a3fff4eb986895d60b",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis37a1.inprogress-eb10f7cc1dfa46a89287c7c62da32e2b",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 264176,
+      "protocol_sha256": "b2028adbcd3de6119630a6cece98fad8d6eab0dfa031be1d3658eb4ba059ed90",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis37a1.reservation",
+      "reservation_id": "eb10f7cc1dfa46a89287c7c62da32e2b",
+      "run_basename": "farasis37a1",
+      "run_id": "FARASIS_A37_STRUCTURE_AUDIT_V2_1_A1",
+      "schema_version": 1,
+      "started_at_local": "2026-08-26T02:04:12.096409+08:00",
+      "started_at_utc": "2026-08-25T18:04:12.096409Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis37a1.stderr.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis37a1.stdout.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis37a1.reservation\\RUN_STARTED.json",
+    "sha256": "f8f0af97d0ed87afa41f720439b9bc66a7adf7b5c3e2aebeb58cc431a6205687"
+  },
+  "reservation_id": "eb10f7cc1dfa46a89287c7c62da32e2b",
+  "reservation_integrity_verified": true,
+  "run_basename": "farasis37a1",
+  "run_id": "FARASIS_A37_STRUCTURE_AUDIT_V2_1_A1",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

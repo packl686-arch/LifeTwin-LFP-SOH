@@ -1,0 +1,21 @@
+{
+  "schema_version": "lifetwin.s3.preflight_failure.v1",
+  "run_id": "S3_RELEASE_PREFLIGHT_A2_20260828",
+  "status": "failed_engineering_preflight_preserved",
+  "observed_recorded_at_utc": "2026-08-28T08:32:59.809252+00:00",
+  "command": ".venv/Scripts/python.exe -m pytest -q tests/test_lifetwin_s3_release.py --basetemp C:/lts3_preflight_a2",
+  "exit_code": 1,
+  "test_summary": {
+    "passed": 5,
+    "failed": 1,
+    "failed_tests": ["test_payload_tampering_fails_closed"]
+  },
+  "failure_stage": "negative_test_expected_message_assertion",
+  "exception_type": "AssertionError",
+  "observed_validator_result": "The tampered payload was rejected at the earlier size check with 'payload size mismatch'; the test expected only 'hash mismatch'.",
+  "contract_interpretation": "Fail-closed tamper detection worked. The test assertion was narrower than the validator's valid size-before-hash failure order.",
+  "formal_clean_extract_replay_started": false,
+  "scientific_result_or_failure": false,
+  "scientific_evidence_increment": 0,
+  "preservation_rule": "This failed preflight is append-only. The assertion may be broadened to accept either deterministic tamper-detection branch before the first formal replay."
+}

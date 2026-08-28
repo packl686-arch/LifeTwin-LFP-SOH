@@ -1,0 +1,21 @@
+{
+  "amendment_a22_bundle_sha256": "6d1857814418543fbf489b5857af8a71b1c994ab7ce8c09b1524de859a556ca0",
+  "assertions": {
+    "A21_inventory_only": true,
+    "field_groups_disjoint": true,
+    "frozen_before_A21_final_aggregate": true,
+    "mapping_key_position_proof_required": true,
+    "numeric_semantic_access_authorized": false,
+    "ordinary_known_reconstruction_not_automatically_malicious": true,
+    "source_count_increment": 0,
+    "training_authorized": false
+  },
+  "decision": "after_A21_closes_corrected_mapping_key_and_reconstruction_audit_may_run_once",
+  "effective_protocol_chain_sha256": "622f47121e3cab3522feb42748c39c3614ae7e6b481264fa14852a363682e66e",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A22_STANFORD_MAPPING_KEY_AND_RECONSTRUCTION_CORRECTION_20260824.json": "024b6beb37d4559540122d9e9e7ee3215af89054a4900e4bbcb2ae594cb5213f",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A22_STANFORD_MAPPING_KEY_AND_RECONSTRUCTION_CORRECTION_20260824.md": "8d078e50320a5e9f2433d57559dcf59c046b2d971a5acb092e166879d1b25fe1"
+  },
+  "parent_effective_protocol_chain_sha256": "7ced10d4a2e8104600d7fb68f8e0629948fd99f14fd7ca58bf8d1cdeb46461d5",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A22_20260824"
+}

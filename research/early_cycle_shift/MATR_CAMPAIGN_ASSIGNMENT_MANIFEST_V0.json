@@ -1,0 +1,59 @@
+{
+  "schema_version": "lifetwin.matr_campaign_assignment.v0.1",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+  "snapshot_id": "MATR_FASTCHARGE_LOCAL_140_JSON_20260822",
+  "upstream_snapshot_manifest_sha256": "7f4c9bd6c65c344aa73b97cd305ac3e24893195adc75e061d84ba0f315f47416",
+  "official_project_uri": "https://data.matr.io/1/projects/5c48dd2bc625d700019f3204",
+  "official_project_page_evidence": {
+    "rendered_page_checked_date": "2026-08-22",
+    "paper_campaign_cell_count": 124,
+    "batch_dates": [
+      "2017-05-12",
+      "2017-06-30",
+      "2018-04-12"
+    ],
+    "license_id": "CC-BY-4.0",
+    "license_scope_text": "All data is released under CC BY 4"
+  },
+  "official_repository": "https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation",
+  "official_repository_commit": "1ef13d27c66dc3d73affdaa008fbeba5687b2ea4",
+  "official_repository_file_sha256": {
+    "README.md": "62439bb0836f88b63ed4305ce05893db35dcddaa5d907ad07c994f4f778a51fd",
+    "BuildPkl_Batch1.ipynb": "6c96d93620eb194cbb8cd975a375bdea5eb9fb3236cc4fcdea5f0fde855cab76",
+    "BuildPkl_Batch2.ipynb": "5feb36bd585f74a3a7fddf587f70f09a2934c779a1be1f076a5bd3298b13c8fa",
+    "BuildPkl_Batch3.ipynb": "a460a415996b9d097ab652de7d26e152460b9099ab74072bf894191315544ff8",
+    "Load Data.ipynb": "bcdeb855c2f45b4f9b3f4796e9332451528207832e11c5044ce3137caa634883"
+  },
+  "local_identity_population": {
+    "json_file_count": 140,
+    "physical_cell_count": 135,
+    "additional_segment_file_count": 5,
+    "physical_cells_by_transport_batch": {
+      "MATR_RAW_2017_05_12": 45,
+      "MATR_RAW_2017_06_30": 43,
+      "MATR_RAW_2018_04_12": 47
+    }
+  },
+  "assignment": {
+    "assigned_to_severson_campaign": 135,
+    "assigned_to_attia_clo_campaign": 0,
+    "paper_analysis_cohort_count": 124,
+    "paper_exclusion_count": 11,
+    "individual_124_membership_status": "pending_index_to_barcode_join_not_inferred",
+    "source_family_joint_holdout_required": true
+  },
+  "assignment_frame_sha256": "2a96229271c64039edd45b5d3172ea096b9fb6a69824495a9e4a7b8c55e24602",
+  "assertions": {
+    "identity_whitelist_only": true,
+    "summary_parser_called": false,
+    "capacity_or_curve_values_materialized": false,
+    "individual_cycle_life_materialized": false,
+    "attia_membership_in_local_snapshot": false,
+    "campaign_identity_resolved": true,
+    "paper_analysis_membership_resolved": false,
+    "training_authorized_by_assignment": false
+  },
+  "crosswalk_file_sha256": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+  "manifest_content_sha256": "b4d636c491e19625fc73177935aff1e0c646cbf9722884c5739ed86d4ec741c4"
+}

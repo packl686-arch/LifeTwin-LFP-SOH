@@ -1,0 +1,65 @@
+{
+  "Michigan_A35R1_source_gate_transition": {
+    "A35R1_support_gate_passed": true,
+    "analysis_eligible_comparable_increment": 0,
+    "corrected_model_ready_increment": 0,
+    "historical_support_count_after": 4,
+    "historical_support_count_before": 4,
+    "holdout_increment": 0,
+    "support_was_already_counted_historically": true
+  },
+  "Michigan_A35R1_terminal_evidence": {
+    "CAR_or_noninformative_inspection_established": false,
+    "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/aggregate_recertification.json",
+    "aggregate_sha256": "1419c582ffe783e0ed60b96488f149bd0931ad3530d9938eb4b4406e05df77e4",
+    "analysis_eligible_comparable_family_increment": 0,
+    "common_schedule_sensitivity_executed": false,
+    "complete_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/COMPLETE.json",
+    "complete_sha256": "5ba66d2ac10d347df26091ecf258133ed596153ac78f7aa9b603cb4e5a2fbbde",
+    "computation_status": "completed",
+    "corrected_model_ready_family_increment": 0,
+    "finalized_at_local": "2026-08-25T02:41:39.370859+08:00",
+    "holdout_family_increment": 0,
+    "individual_JSONL_opened_by_state_transition": false,
+    "model_performance_evidence": false,
+    "payload_manifest_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/PAYLOAD_MANIFEST.json",
+    "payload_manifest_sha256": "0f478d33318faa007c7da6ec2c9921cc09c7840782d84831765b8a614c47db70",
+    "planned_schedule_provenance": "not_established_by_candidate_adapter",
+    "primary_at_risk": 40,
+    "primary_interval_events": 40,
+    "primary_right_censored": 0,
+    "scientific_support_gate_status": "passed_support_gate"
+  },
+  "counts": {
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_analysis_eligible_comparable_development_families": 3,
+    "interval_recertified_process_sealed_internal_holdout_families": 0,
+    "interval_support_qualified_development_families": 4,
+    "required_development_families": 4,
+    "required_process_sealed_internal_holdout_families": 2
+  },
+  "decision": "Michigan_computation_complete_support_40_40_passed_but_comparable_0_model_ready_0_training_and_holdout_no_go",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "formal_holdout_numeric_access_authorized": false,
+  "formal_holdout_scoring_authorized": false,
+  "formal_prediction_commitment_authorized": false,
+  "formal_training_authorized": false,
+  "prior_source_gate_pointer": {
+    "current_status_json": "CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.json",
+    "current_status_markdown": "CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.md",
+    "historical_state_preserved": true,
+    "sha256": "4ca312b6123536d020cd6b9f0b35554e5931d447443310cb51bd6fc2ed2c2e8b"
+  },
+  "schema_version": "lifetwin.current_source_gate_status.v2.1.a35r1.michigan_complete",
+  "scientific_evidence_increased_by_state_pointer_update": false,
+  "status_time": "2026-08-26T00:18:00+08:00",
+  "support_pass_equal_measurement_comparability": false,
+  "support_pass_equal_model_ready": false,
+  "tongji_boundary": {
+    "canonical_role": "process-sealed internal holdout with aggregate qualification exposure; individual labels inaccessible to modeling path",
+    "individual_truth_opened": false,
+    "model_input_opened": false,
+    "scored": false
+  }
+}

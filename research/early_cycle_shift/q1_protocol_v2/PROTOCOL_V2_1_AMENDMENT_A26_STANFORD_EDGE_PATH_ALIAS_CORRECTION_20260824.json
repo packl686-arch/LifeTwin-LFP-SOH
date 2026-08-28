@@ -1,0 +1,61 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A26_STANFORD_EDGE_PATH_ALIAS_CORRECTION_20260824",
+  "freeze_time": "2026-08-24T11:33:30+08:00",
+  "timing_class": "during_A25_execution_after_member100_progress_pre_A25_final_aggregate_pre_A26_implementation_pre_numeric_access",
+  "classification": "forward_pre_A25_result_edge_path_role_and_no_global_callback_correction_not_numeric_endpoint_or_model_preregistration",
+  "parent_effective_protocol_chain_sha256": "b4191323b21fa6ff3520bd4a37835d7b7d52b2c74a3795ddca4c0aac4ff7d541",
+  "known_at_freeze": {
+    "A25_execution_started": true,
+    "A25_last_seen_completed_member_ordinal": 100,
+    "A25_expected_member_count": 181,
+    "A25_final_aggregate_seen": false,
+    "A25_completion_marker_seen": false,
+    "A25_existing_role_router_uses_protocol_container_ID_membership": true,
+    "A25_existing_parser_temporarily_monkey_patches_A24_module_callback": true,
+    "synthetic_cross_role_alias_counterexample_seen": true,
+    "counterexample_description": "one valid protocol list shared by charge_protocol discharge_protocol and description produces no A25 misplaced unknown or forbidden key",
+    "Stanford_numeric_semantics_endpoint_support_or_measurement_comparability_seen": false,
+    "V2_interval_model_prediction_seen": false
+  },
+  "edge_path_role_contract": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "inherits_A25_root_cycle_and_protocol_field_vocabularies": true,
+    "inherits_A24_per_callsite_allowlist_without_import_time_or_runtime_global_mutation": true,
+    "role_assignment_unit": "parent_container_ID_plus_current_mapping_key_plus_child_container_ID_edge",
+    "cycle_list_role_requires_current_parent_is_root_and_current_key_is_cycle_data_and_child_is_bound_cycle_data_value": true,
+    "protocol_list_role_requires_current_parent_is_root_and_current_key_is_charge_protocol_or_discharge_protocol_and_child_is_that_keys_bound_value": true,
+    "container_previously_seen_through_a_protocol_edge_does_not_change_role_of_an_auxiliary_edge": true,
+    "visited_identity_must_include_semantic_path_role": true,
+    "charge_and_discharge_may_share_the_same_protocol_list": true,
+    "protocol_list_or_entry_also_reachable_from_description_reference_or_other_auxiliary_edge_action": "fail_closed_cross_role_alias",
+    "protocol_entry_also_reachable_from_cycle_path_action": "fail_closed_cross_role_alias",
+    "cycle_list_or_cycle_record_also_reachable_from_protocol_or_auxiliary_path_action": "fail_closed_cross_role_alias",
+    "six_protocol_condition_fields_legal_only_at_direct_protocol_entry_mapping": true,
+    "current_in_A_and_voltage_in_V_at_protocol_entry_do_not_satisfy_cycle_record": true,
+    "forbidden_outcome_or_split_key_at_any_depth_action": "fail_closed",
+    "unknown_key_outside_exact_frozen_vocabularies_action": "fail_closed",
+    "cross_role_alias_counts_required_in_aggregate": true
+  },
+  "interpreter_side_effect_contract": {
+    "A26_may_mutate_a24_module_globals": false,
+    "hierarchy_callback_must_be_explicit_argument_or_A26_local_interpreter": true,
+    "a24_hierarchy_callback_object_identity_must_match_before_and_after_A26_calls": true,
+    "concurrent_A24_and_A26_fixture_results_must_remain_protocol_specific": true,
+    "pickle_reconstruction_or_deserialization_executed": false,
+    "numeric_opcode_arguments_interpreted_or_exported": false
+  },
+  "historical_interpretation": {
+    "A25_run_must_continue_to_natural_close": true,
+    "A25_files_and_final_result_remain_immutable": true,
+    "A25_if_completed_pass_may_only_mean_no_alias_was_detected_by_its_ID_based_router": true,
+    "A25_does_not_prove_absence_of_cross_role_alias": true,
+    "A26_must_complete_before_any_numeric_access": true,
+    "processed_selected_181_cell_cohort_wording_persists": true,
+    "third_party_BatteryLife_split_firewall_persists": true,
+    "Stanford_development_family_count_increment": 0
+  },
+  "numeric_semantic_access_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": "lifetwin.stanford_41_compatibility_audit.v2",
+  "audit_time": "2026-08-23T23:31:00+08:00",
+  "source_family_id": "STANFORD_FORMATION_NMC",
+  "campaign_id": "STANFORD_FORMATION_2024",
+  "role": "development_representation_compatibility_only",
+  "snapshot": {
+    "processed_record": "BatteryLife_Processed_v11_Zenodo_19688272",
+    "archive_name": "Stanford.zip",
+    "archive_size_bytes": 1353123197,
+    "archive_md5": "6d6892eb5bd1b836635e5786c2b90c6a",
+    "archive_sha256": "6e367548ea413cdc837d93b92b9d264e060ce39ba994f4aa8a0b422f810c24b5",
+    "pickle_member_count": 41,
+    "member_identity_sha256": "cf292cf51c8a6b3fd5fa87b2bb3edaa7fd8c967de236ba91eb39373b427fe7f1",
+    "uncompressed_member_bytes": 4244714362,
+    "member_id_span": "Nova_Regular_191_to_230_plus_Ref_100_to_102_with_gaps",
+    "processed_license": "CC-BY-4.0",
+    "upstream_license": "CC-BY-NC-4.0_controls_raw_activity"
+  },
+  "static_schema_probe": {
+    "selected_member": "Stanford/Stanford_Nova_Regular_191.pkl",
+    "selected_member_crc32": "5bafac30",
+    "pickle_protocol": 4,
+    "reconstruction_globals_seen": [],
+    "documented_key_count": 27,
+    "deserialization_executed": false,
+    "numeric_values_emitted": false,
+    "all_members_static_opcode_audited": false,
+    "reason_full_static_audit_not_required": "representation failed identity_completeness_and_selection_boundary before deserialization"
+  },
+  "provenance": {
+    "paper_physical_cells": 186,
+    "later_processed_wrapper_cells": 181,
+    "this_wrapper_cells": 41,
+    "authoritative_186_181_41_crosswalk_available": false,
+    "preprocessor_sha256": "e8969b29ffded9f9443b05e4e30e6add65af57c06657a9c95bd215e743e7c056",
+    "batterylife_git_commit": "3b17bb53202e10711deae0448c91f84144bb3dd9",
+    "preprocessor_uses_cycles_interpolated": true,
+    "preprocessor_resets_and_drops_cycle_indices": true,
+    "raw_cycle_equivalence_claim_allowed": false,
+    "published_41_cell_form_factor_readme_conflicts_with_paper": true,
+    "outcome_dependent_subset_risk_resolved": false
+  },
+  "access_boundary": {
+    "archive_central_directory_listed": true,
+    "one_pickle_static_instruction_stream_read": true,
+    "pickle_deserialized": false,
+    "cycle_number_read": false,
+    "capacity_value_read": false,
+    "individual_l80_or_lifetime_read": false,
+    "tongji_input_truth_or_score_read": false
+  },
+  "decision": {
+    "counts_toward_primary_source_gate": false,
+    "numeric_qualification_authorized_for_this_wrapper": false,
+    "reason": "41_of_186_subset_has_no_authoritative_identity_and_exclusion_crosswalk_and_may_be_outcome_selected",
+    "preferred_next_representation": "Stanford_2_181_processed_wrapper_or_current_first_party_release",
+    "can_count_separately_from_181_or_186": false,
+    "training_authorized": false
+  }
+}
+

@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-25T02:41:39.353042+08:00",
+  "finalized_at_utc": "2026-08-24T18:41:39.353042Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "ede59033d52c4404aada088574c49f07",
+  "reservation_sha256": "38ad0ba44b4ba7608ad8091bff5b86e20cabdd857e1f60efda2ead3a64f2a9c2",
+  "run_basename": "m35r1a1",
+  "run_id": "MICHIGAN_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

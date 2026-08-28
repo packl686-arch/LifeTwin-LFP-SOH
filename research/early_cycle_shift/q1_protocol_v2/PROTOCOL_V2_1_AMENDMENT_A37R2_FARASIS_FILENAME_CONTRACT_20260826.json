@@ -1,0 +1,32 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a37r2_farasis_filename_contract.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A37R2_FARASIS_FILENAME_CONTRACT_20260826",
+  "status": "candidate_only_post_a37r1_a1_execution_correction",
+  "parent_protocol": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A37R1_FARASIS_PATH_CONTRACT_20260826.json",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "failure_evidence": {
+    "run_id": "FARASIS_A37R1_STRUCTURE_AUDIT_V2_1_A1",
+    "failure_path": "research/early_cycle_shift/q1_v2_outputs/farasis37r1a1/FAILED.json",
+    "failure_reason": "updated_parquet_filename_suffix_not_allowed_by_A37R1_contract",
+    "row_values_read": false,
+    "support_or_model_count_increment": 0
+  },
+  "member_path_contract": {
+    "archive_root": "raw_data/",
+    "allowed_relative_pattern": "raw_data/{cell_type}/{optional_protocol_subdirectories}/{three_digit_cell_index}_single_parquet_with_soc_and_corrections[_updated].parquet",
+    "cell_type_is_first_path_component_after_root": true,
+    "optional_protocol_subdirectories_allowed": true,
+    "updated_suffix_allowed": true,
+    "cell_index_must_be_unique_across_all_members": true,
+    "unexpected_extensions_or_path_traversal": "fail_closed",
+    "individual_member_names_exported": false
+  },
+  "numeric_access_boundary": {
+    "parquet_footer_schema_reads_allowed": true,
+    "parquet_row_values_allowed": false,
+    "endpoint_qualification_allowed": false,
+    "training_authorized": false,
+    "support_or_model_count_increment": 0
+  },
+  "scientific_evidence_increased_by_amendment": false
+}

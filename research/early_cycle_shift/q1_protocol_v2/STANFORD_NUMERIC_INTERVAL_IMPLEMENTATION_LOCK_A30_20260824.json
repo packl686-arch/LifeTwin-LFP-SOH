@@ -1,0 +1,40 @@
+{
+  "already_spent_cycles_individual_output_allowed": false,
+  "already_spent_cycles_quantiles": "linear_interpolation_type_7",
+  "archive_path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+  "archive_sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+  "archive_size_bytes": 6534047028,
+  "both_flow_conservation_equations_locked": true,
+  "flow_terminal_reason_priority_locked": true,
+  "freeze_time": "2026-08-24T13:08:36+08:00",
+  "implementation_sha256": {
+    "scripts/audit_stanford_numeric_interval_a30.py": "ac8acef2c4f074ffebd9c989b94b0b39c38d1ed8a4df852ca97b4b6ea39805c4",
+    "scripts/freeze_stanford_a30_implementation.py": "601e59962ed562df1ced2c97c13e2e7cfecf33976dbca2cbb08269ad6c02d14e",
+    "scripts/validate_stanford_a30_engineering.py": "1598e815aea46c8615fdd4343cb9109156b582364080f521d6b8e176bf29427a",
+    "src/lifetwin/data/interval_endpoint_left_truncation_a30.py": "6648efbdda4efc488c77cd058eeaadf6cbec9dd4b06064f05ddf8d14f877e01d",
+    "src/lifetwin/data/stanford_numeric_interval_a30.py": "38186510778f1f2f5a41f688ac8bea98e7d3bb5759a9571d57465016b1c58b49",
+    "src/lifetwin/experiments/q1_protocol_v2_a29.py": "057f78fcf2e482a69e8f431e315d3ea4938b0c6045a26a54dd3ed8532e673e3e",
+    "src/lifetwin/experiments/q1_protocol_v2_a30.py": "37854b7d9415823b643d2d6ac5045776369fe147be9317704222699c19955c69",
+    "tests/test_interval_endpoint_left_truncation_a30.py": "554657f97e7c952875dec8f4d142cca071a581b3ebb5b6f65fa703bd910cf4d6",
+    "tests/test_q1_protocol_v2_a29.py": "df6920b3bcf7ff04a27301dd3dc9cae3083809c5715e3fc6b13b3c9fd618a101",
+    "tests/test_q1_protocol_v2_a30.py": "2ebf29ea3459fb4e6a99fc09ad7f0d65be7a5060e07087cb332c282884172e45",
+    "tests/test_stanford_numeric_interval_a30.py": "e9b1f472919f940cbf4678564dcc271dc8d2d1cdb745351641a766549d85410e"
+  },
+  "main_coordinate": "processed_sequence_position",
+  "measurement_comparability_increment_under_A30": 0,
+  "pickle_reconstruction_or_object_deserialization_allowed": false,
+  "prefix_and_endpoint_outputs_physically_separate": true,
+  "primary_reference_requires_10_of_10": true,
+  "protocol_effective_sha256": "3bee706436a5bc689faebd81a880bc44fa6026dd0dbf4163a1b64062bf35a543",
+  "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+  "support_increment_if_future_scientific_gate_passes": 1,
+  "targeted_test_suite": [
+    "tests/test_q1_protocol_v2_a29.py",
+    "tests/test_q1_protocol_v2_a30.py",
+    "tests/test_interval_endpoint_left_truncation_a30.py",
+    "tests/test_stanford_numeric_interval_a30.py"
+  ],
+  "tests_passed_does_not_mean_numeric_science_model_or_Q1_passed": true,
+  "timing_class": "post_A30_receipt_pre_A30_real_archive_numeric_execution",
+  "training_or_holdout_access_authorized": false
+}

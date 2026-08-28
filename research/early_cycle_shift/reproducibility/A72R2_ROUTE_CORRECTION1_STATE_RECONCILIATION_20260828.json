@@ -1,0 +1,33 @@
+{
+  "completed_at": "2026-08-28T12:19:59.159370+08:00",
+  "current_entrypoints": {
+    "d_lfpdata_roadmap_pointer": "research/early_cycle_shift/reproducibility/D_LFPDATA_NUMERIC_ACCESS_ROADMAP_CURRENT_POINTER.json",
+    "deliverables_index_pointer": "research/early_cycle_shift/FINAL_DELIVERABLES_INDEX_CURRENT_POINTER.json",
+    "evidence_map_pointer": "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_POINTER.json",
+    "status": "research/early_cycle_shift/CURRENT_STATUS.md"
+  },
+  "fact_correction_increment": 1,
+  "facts": {
+    "available_unseen_existing_holdouts": [],
+    "correction_three_started": false,
+    "current_absolute_l80_comparable_families": 0,
+    "current_absolute_l80_model_ready_families": 0,
+    "external_or_blinded_holdout_families": 0,
+    "rwth_role": "scored_process_sealed_internal_holdout",
+    "rwth_truth_scored": true,
+    "scored_process_sealed_internal_holdout_families": 1,
+    "source_specific_pairwise_development_model_families": 4,
+    "tongji_role": "consumed_failed_internal_holdout",
+    "tongji_truth_accessed": true
+  },
+  "in_flight_execution": null,
+  "instruction_path": "research/early_cycle_shift/USER_ROUTE_CORRECTION_20260828.md",
+  "instruction_sha256": "36dbced6ba701bebd5d0b054d64286ee10fb076a85504f1d6ca085d438884e82",
+  "latest_completed_execution": "A72R2_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_A1_20260828",
+  "prior_transaction_manifest": "A72R2_RWTH_HOLDOUT_SCORE_HASH_REVISION_R3_20260828T040425Z_CURRENT_STATE_TRANSACTION.json",
+  "prior_transaction_manifest_sha256": "92d89de95dff8d790cc265dd20d383c425057d573c7d269fcf80d6dfef9734cc",
+  "reconciliation_id": "A72R2_ROUTE_CORRECTION1_STATE_RECONCILIATION_20260828",
+  "schema_version": "lifetwin.a72r2.route_correction_one.reconciliation.v1",
+  "scientific_evidence_increment": 0,
+  "status": "completed"
+}

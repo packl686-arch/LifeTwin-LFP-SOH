@@ -1,0 +1,49 @@
+{
+  "schema_version": "lifetwin.a47r9.implementation_lock_receipt.v0.1",
+  "receipt_status": "preexecution_locked_development_only",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R9_20260826",
+  "protocol_sha256": "6a97985518cd2c0e9818384cd6b3aa1cde867723a9f48f5b3c39596f67a5b72e",
+  "runner_path": "src/lifetwin/experiments/a47r9_source_within_censor_aware_runner.py",
+  "runner_sha256": "a652275fcfabaea13d7131ec959570720bfdf3f595f2dfaae2a24a21daf1006a",
+  "test_path": "tests/test_a47r9_source_within_censor_aware_runner.py",
+  "test_sha256": "4510b4a3e347e141d3a77932ae72c8817c0b7cd7abf663e4f8af84f0c02d4750",
+  "environment_path": "uv.lock",
+  "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+  "dependency_sha256": {
+    "src/lifetwin/experiments/a47r9_source_within_censor_aware_runner.py": "a652275fcfabaea13d7131ec959570720bfdf3f595f2dfaae2a24a21daf1006a",
+    "src/lifetwin/experiments/a47r8_source_within_censor_aware_runner.py": "8a410b255e19451eefb17963a8efba9d93baf70e4c8430b48328aede093ddd53",
+    "src/lifetwin/experiments/a47r7_source_within_censor_aware_runner.py": "b763b2dfe30795ef0a07f6491d8c64feb22ab04d170871c611eff827714ac208",
+    "src/lifetwin/experiments/a47_interval_aft_baseline_comparison.py": "dfc4697f94a2b81c7ff9cfbb6884a795c36aef844d9141e99f1b7f76b7cab351",
+    "src/lifetwin/experiments/a45r4_grid_imputation.py": "27a943e848113bde16fda5b5d098d85bd2b8a10afa969eb8e7a7f77df0fc72b8",
+    "src/lifetwin/experiments/a46_source_within_family_interval_diagnostic.py": "82539f758f30e52f52c9ef1378e90722e1b611ed9985e3f4f139770de8fdce4c"
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "validation": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q tests/test_a47r9_source_within_censor_aware_runner.py",
+    "exit_code": 0,
+    "tests_passed": 2,
+    "ruff_command": ".venv\\Scripts\\ruff.exe check src/lifetwin/experiments/a47r9_source_within_censor_aware_runner.py tests/test_a47r9_source_within_censor_aware_runner.py",
+    "ruff_exit_code": 0,
+    "scientific_evidence": false,
+    "execution_started": false,
+    "current_pointer_unchanged": true
+  },
+  "lineage": {
+    "supersedes": "LIFETWIN_Q1_V2_1_A47R8_20260826",
+    "a47r7_failed_artifact_preserved": true,
+    "a47r8_failed_artifact_preserved": true
+  }
+}

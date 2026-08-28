@@ -1,0 +1,1310 @@
+{
+  "schema_version": "lifetwin.authorized_early_cycle_run.v0.1",
+  "stage": "truth_free_h1_h2_score_freeze",
+  "authorization_receipt": {
+    "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+    "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+    "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+    "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+    "analysis_code_supplement_lock_file_sha256": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e"
+  },
+  "execution_authorization_receipt": {
+    "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+    "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+    "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+    "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+    "analysis_code_supplement_lock_file_sha256": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e",
+    "execution_supplement_lock_file_sha256": "a3887d9b09aabda9d149dfb3ad9aaad663dca0e57c31fd6145024676f4b43e54"
+  },
+  "configurations_by_prefix": {
+    "50": {
+      "prefix_p": 50,
+      "selected_model_id": "hist_gradient_boosting_early_features",
+      "neighbor_k": 10,
+      "ambiguity_dispersion": "median_absolute_deviation",
+      "joint_weights": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "risk_score_without_ambiguity_formula": "beta_times_domain_percentile_plus_gamma_times_uncertainty_percentile_without_renormalization"
+    },
+    "100": {
+      "prefix_p": 100,
+      "selected_model_id": "random_forest_early_features",
+      "neighbor_k": 5,
+      "ambiguity_dispersion": "median_absolute_deviation",
+      "joint_weights": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "risk_score_without_ambiguity_formula": "beta_times_domain_percentile_plus_gamma_times_uncertainty_percentile_without_renormalization"
+    }
+  },
+  "configuration_sha256_by_prefix": {
+    "50": "91e638306bbfe8dd72423e2b3d29357c1f1269f62c611f4badb1aa45bc6ea5eb",
+    "100": "59da98da5546406a2ea10b7754c0b9bf9a0621eee40b40b71b6c55b3e4df60be"
+  },
+  "h1_score_receipts": {
+    "50": {
+      "score_configuration_sha256": "91e638306bbfe8dd72423e2b3d29357c1f1269f62c611f4badb1aa45bc6ea5eb",
+      "risk_score_table_content_sha256": "3bd761ebd1b48a719cb209354eb25355844433d388c68cc0c8b2735ce09dcb13",
+      "target_label_count_received": 0,
+      "score_frozen_before_label_join": true
+    },
+    "100": {
+      "score_configuration_sha256": "59da98da5546406a2ea10b7754c0b9bf9a0621eee40b40b71b6c55b3e4df60be",
+      "risk_score_table_content_sha256": "3041068be3392314e4a311674cf8c97256d81d3afc963656ccb2eacf20fbf18a",
+      "target_label_count_received": 0,
+      "score_frozen_before_label_join": true
+    }
+  },
+  "h2_export_receipt": {
+    "schema_version": "lifetwin.h2_truth_free_lodo_export.v0.1",
+    "execution_scope": "authorized_development",
+    "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+    "development_target_family_ids": [
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "prefixes": [
+      50,
+      100
+    ],
+    "model_seeds": [
+      2026082311,
+      2026082312,
+      2026082313,
+      2026082314,
+      2026082315
+    ],
+    "target_prediction_row_count": 3800,
+    "target_score_row_count": 3800,
+    "source_score_row_count": 3800,
+    "source_threshold_row_count": 80,
+    "target_outcome_rows_received": 0,
+    "target_label_rows_received": 0,
+    "risk_score_table_content_sha256_by_prefix": {
+      "50": "87261e6f08df90e8a3957222fbfb83d47fbf868623e1ba618baa45c0dd75af6b",
+      "100": "d79701c1af1ed424ed94c1c2e34d20f867c9ef4a9a86e6eabc5b9d6b1a874d55"
+    },
+    "source_threshold_table_content_sha256_by_prefix": {
+      "50": "9cdc6db6cfaa046e6a06693dc6f60f4efa12e634bd6bc8aaa4bb1d5ce62a1520",
+      "100": "09958fb6029ad08b54793aafa3faf6ab849f7e8934aa07addf5537ccfface6cf"
+    },
+    "assertions": {
+      "frozen_lodo_module_modified_by_export": false,
+      "target_outcomes_accepted_by_export_api": false,
+      "target_labels_used_to_build_scores": false,
+      "held_out_rows_used_to_build_source_thresholds": false,
+      "fold_prefix_seed_method_threshold_identity_preserved": true
+    },
+    "export_content_sha256": "e578b2e390518f08bb50cbb2ff3ff985eaced49058110e2c8d14cae471fb4271"
+  },
+  "h2_score_receipts": {
+    "50": {
+      "score_configuration_sha256": "91e638306bbfe8dd72423e2b3d29357c1f1269f62c611f4badb1aa45bc6ea5eb",
+      "risk_score_table_content_sha256": "87261e6f08df90e8a3957222fbfb83d47fbf868623e1ba618baa45c0dd75af6b",
+      "joint_weights": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "source_threshold_table_content_sha256": "9cdc6db6cfaa046e6a06693dc6f60f4efa12e634bd6bc8aaa4bb1d5ce62a1520",
+      "target_label_count_received": 0,
+      "score_frozen_before_label_join": true
+    },
+    "100": {
+      "score_configuration_sha256": "59da98da5546406a2ea10b7754c0b9bf9a0621eee40b40b71b6c55b3e4df60be",
+      "risk_score_table_content_sha256": "d79701c1af1ed424ed94c1c2e34d20f867c9ef4a9a86e6eabc5b9d6b1a874d55",
+      "joint_weights": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "source_threshold_table_content_sha256": "09958fb6029ad08b54793aafa3faf6ab849f7e8934aa07addf5537ccfface6cf",
+      "target_label_count_received": 0,
+      "score_frozen_before_label_join": true
+    }
+  },
+  "files_sha256": {
+    "h1_risk_scores.csv": "6e2bba0eab689ba4343419dba3b78df2607b40126edca74f91bfd848b3757352",
+    "h2_risk_scores.csv": "9e33687782fda49e1f809404e8fa52717af067b98fa41ba45e0dceaaab4269ab",
+    "h2_source_thresholds.csv": "2354dd3f435b666eb922c168e4fbf1afb1efa4baec51d2bbc57dbac434e69907",
+    "lodo_predictions.csv": "5be901bdfc92ad2d0e7b90bafe44c7e4d879d3c3ff06fcaa7336e88341c05610",
+    "source_cross_fitted_scores.csv": "f9628363539a3596950b03d666d9b5a508685646363fa7fc24e71b8350c8ddb1",
+    "target_selective_scores.csv": "b02d970ca3f5faa234b1a2c6d1e6bac0278ff92645f4be5778b71f7c5df4485d"
+  },
+  "target_score_receipts": [
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082311,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 249,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "6b1229305ef072082d067d5078d9ef76af134484ce3d14831600f809f97efcb5"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082312,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 249,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "6b1229305ef072082d067d5078d9ef76af134484ce3d14831600f809f97efcb5"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082313,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 249,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "6b1229305ef072082d067d5078d9ef76af134484ce3d14831600f809f97efcb5"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082314,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 249,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "6b1229305ef072082d067d5078d9ef76af134484ce3d14831600f809f97efcb5"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082315,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 249,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "6b1229305ef072082d067d5078d9ef76af134484ce3d14831600f809f97efcb5"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082311,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 243,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "dbe09a8bb53278f7f3dfafc566a938972cb953b4aa01cd95aa324519a06d8be9"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082312,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 243,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "a8976662e00965aecaf487680c064362684fc08fe50c43bc8d16c9dc63ef9383"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082313,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 243,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "597712c5e685028ec2cd52792e9c963f6afe9efad27051574d87f4f6515fae80"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082314,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 243,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "743562aeb2a915b8f188abf263513a1b22d1a9a95074a90bcbe37b41da70729d"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082315,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 243,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 203,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 134,
+        "score_content_sha256": "8bd8d9fcc92831694637bc30893f7b7b7745be119c207447f0946ea1dd5f819a"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082311,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 249,
+        "score_content_sha256": "8c01b4b1b11555a74e742211c3bfe8ed2044f43830ebcfcba76bd05b14fcf9f8"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082312,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 249,
+        "score_content_sha256": "8c01b4b1b11555a74e742211c3bfe8ed2044f43830ebcfcba76bd05b14fcf9f8"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082313,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 249,
+        "score_content_sha256": "8c01b4b1b11555a74e742211c3bfe8ed2044f43830ebcfcba76bd05b14fcf9f8"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082314,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 249,
+        "score_content_sha256": "8c01b4b1b11555a74e742211c3bfe8ed2044f43830ebcfcba76bd05b14fcf9f8"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082315,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 249,
+        "score_content_sha256": "8c01b4b1b11555a74e742211c3bfe8ed2044f43830ebcfcba76bd05b14fcf9f8"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082311,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 243,
+        "score_content_sha256": "776b721add1064907cff2007adcc7e35efe05df6081c24da4fbe476a45425c30"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082312,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 243,
+        "score_content_sha256": "12df181f82282ac36852afba5f29f1936d7092ea79f741b7d09965f4290cb210"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082313,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 243,
+        "score_content_sha256": "75079f2468668ebb1a0a12dff4b682512628acaf157756d40df8de904380302e"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082314,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 243,
+        "score_content_sha256": "362d0848217efdea79f5de4d73893d8a9eaf8c2889f758e2e855684937ec3f15"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082315,
+      "receipt": {
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_feature_scaler_fit_rows": 134,
+        "target_feature_scaler_fit_rows": 0,
+        "source_observed_label_count": 83,
+        "target_label_count_received": 0,
+        "target_ambiguity_identifiable_count": 0,
+        "target_ambiguity_not_identifiable_count": 243,
+        "score_content_sha256": "e39e2c20cf4e9d2245d100cd97123b109999181498cf4b39034c85dce57c3cb9"
+      }
+    }
+  ],
+  "source_score_receipts": [
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082311,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082311,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 249,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 46,
+        "source_feature_scaler_fit_rows": 249,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "afd4e07d30f4474b877efa103d7654558893eb96a95a5ee5b7fa3236b36c2c0a",
+        "source_score_content_sha256": "4a619c88af19a16453eddf4badf7e3ed198c51c0df96132c90d225bd421b7b89"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082312,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082312,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 249,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 46,
+        "source_feature_scaler_fit_rows": 249,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "afd4e07d30f4474b877efa103d7654558893eb96a95a5ee5b7fa3236b36c2c0a",
+        "source_score_content_sha256": "b80050d04eab45386911c159e07990be865761ccbbc7937a76edb019cbd8f753"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082313,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082313,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 249,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 46,
+        "source_feature_scaler_fit_rows": 249,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "afd4e07d30f4474b877efa103d7654558893eb96a95a5ee5b7fa3236b36c2c0a",
+        "source_score_content_sha256": "832097420dbb1d9e0dd15432aba40668fe55c441eff172cfc093429e30cad656"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082314,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082314,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 249,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 46,
+        "source_feature_scaler_fit_rows": 249,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "afd4e07d30f4474b877efa103d7654558893eb96a95a5ee5b7fa3236b36c2c0a",
+        "source_score_content_sha256": "e71aa86c08bb9bd6c8c49aeaf7b473a5cfa18aa226365e90691c3055a132f00e"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 50,
+      "model_seed": 2026082315,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082315,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.374060931258419,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 249,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 46,
+        "source_feature_scaler_fit_rows": 249,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "afd4e07d30f4474b877efa103d7654558893eb96a95a5ee5b7fa3236b36c2c0a",
+        "source_score_content_sha256": "690510a6654cd6d37b3d1afc32270155bf98240512f384f4a6b6c156b2936bdf"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082311,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082311,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 243,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 40,
+        "source_feature_scaler_fit_rows": 243,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "eb2f259876941163acec6a88258a34f6dae81291c8d0166a4f8279d7907a5114",
+        "source_score_content_sha256": "6cd957e40117f70c4d5c14f57911c3b04669d4116fd2399103e77bbba97f4168"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082312,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082312,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 243,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 40,
+        "source_feature_scaler_fit_rows": 243,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "4be8c226d1438cadeacdf1f9520576226691cfe3a2999c7a1154e9b50ba8eeac",
+        "source_score_content_sha256": "3232ef0fd2338b15942529a3c97ea61789348002b68b88e113b57943ddfc0144"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082313,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082313,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 243,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 40,
+        "source_feature_scaler_fit_rows": 243,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "2ca51118b65e6530304771fa8fa0b485e64d2f33afafa19b99415c65d144b653",
+        "source_score_content_sha256": "4f11d59ad6a7045bd9433356f4248798ae9bdc26855503a267361d25c54c9971"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082314,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082314,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 243,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 40,
+        "source_feature_scaler_fit_rows": 243,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "ab817526314df1ad987bb8810d2eb286ad6eb774ba93fa9c533e685172877cc9",
+        "source_score_content_sha256": "629a7676e083e4b0d4678b2617ad9c8692294fb18934cd959cc119140172b0f7"
+      }
+    },
+    {
+      "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+      "prefix_p": 100,
+      "model_seed": 2026082315,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+        "source_family_ids": [
+          "UCONN_ISU_ILCC_AGING"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082315,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 3.802570182810839,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 243,
+        "source_observed_label_count": 203,
+        "source_right_censored_count": 40,
+        "source_feature_scaler_fit_rows": 243,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "85387eda333195de06698c71dc4ead1112b51d57d5e2b81404af1779a458dde1",
+        "source_score_content_sha256": "c38ea90cc75a93a6a5e0e2587de602b651dd700d5c9faa28cdf6ac5cb55c68e3"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082311,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082311,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "c97faefd566324abf4eebeea663b1d9beaa1f41fee38856b2a9fb30550564f16",
+        "source_score_content_sha256": "031f09d31d0c370a0ee3f39345e959db338ce7e87b9dff8ed7ff7a48d15c2654"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082312,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082312,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "c97faefd566324abf4eebeea663b1d9beaa1f41fee38856b2a9fb30550564f16",
+        "source_score_content_sha256": "20af00c7b794e3d24e26fbe2899562f892cdd4bf6234605b4f46c4bd2aa61965"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082313,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082313,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "c97faefd566324abf4eebeea663b1d9beaa1f41fee38856b2a9fb30550564f16",
+        "source_score_content_sha256": "354d783bafede3cc2bde9a4163fc748ecd9dd5fbce85e573682ad1443a6b6e7e"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082314,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082314,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "c97faefd566324abf4eebeea663b1d9beaa1f41fee38856b2a9fb30550564f16",
+        "source_score_content_sha256": "4bd5092f46f34e8fcdadd316a230cfd3d61f1ea3d8b79275b8183ec36df7725e"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 50,
+      "model_seed": 2026082315,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 50,
+        "model_seed": 2026082315,
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 5.207419027949048,
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "c97faefd566324abf4eebeea663b1d9beaa1f41fee38856b2a9fb30550564f16",
+        "source_score_content_sha256": "a4ef58a5851fd0cf5bf2d69e46f99e624f0b8fefdb1879f18f818e0e5c2d1e55"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082311,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082311,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "63e7236720063e74b9c6824cc1f0c36b8fb7f7a214e1ff8c74f1ee1675b6253a",
+        "source_score_content_sha256": "b4d668ca46efc2d5836f495e8dfb4d96ade5ea3631ccc3c4c069d354dfaf5f78"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082312,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082312,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "1c0fa43b124291b283d30fa9522eed1d01a7ca85700f3c9b6c67cb12ba4463db",
+        "source_score_content_sha256": "1a1e6767ff47e2218b5c686522a55b64169f7f38a1b3f366d0042c6684047c3f"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082313,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082313,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "cca841d1224c7bcde79c2066953e54f071ef7c6e72a9d46a0426a27e6be08d60",
+        "source_score_content_sha256": "d9479bec267dc91024a68ad4282f5d2067990917cb87c743852d038c0bec09ba"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082314,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082314,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "c878bcca9ef016e87a37064cc32ed1c91be567a9d299d1514f07486d65439c4d",
+        "source_score_content_sha256": "dd9f0a95c07a7258f5b4311c2d934674e2c25e0c2fd31468fae5d05a7eca6b04"
+      }
+    },
+    {
+      "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+      "prefix_p": 100,
+      "model_seed": 2026082315,
+      "receipt": {
+        "schema_version": "lifetwin.h2_source_cross_fitted_scores.v0.1",
+        "execution_scope": "authorized_development",
+        "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+        "held_out_source_family_id": "UCONN_ISU_ILCC_AGING",
+        "source_family_ids": [
+          "MATR_A123_FASTCHARGE"
+        ],
+        "prefix_p": 100,
+        "model_seed": 2026082315,
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "support_quantile": 0.99,
+        "support_threshold": 4.9910096352469875,
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "source_score_count": 134,
+        "source_observed_label_count": 83,
+        "source_right_censored_count": 51,
+        "source_feature_scaler_fit_rows": 134,
+        "held_out_feature_rows_received": 0,
+        "held_out_label_rows_received": 0,
+        "source_cross_fitted_prediction_content_sha256": "8e358b2b06c8b0b2c0406eb77644bb584ab476674a8a0f7c7a06e72965b2c30c",
+        "source_score_content_sha256": "b04d239050a76eb420d5e55a82405318563bc1d779c8f62d18be3bd4d4cbc92c"
+      }
+    }
+  ],
+  "assertions": {
+    "outcomes_received_by_truth_free_export": false,
+    "target_labels_received_by_target_score_builder": false,
+    "held_out_rows_received_by_source_threshold_builder": false,
+    "score_files_written_before_outcome_join": true
+  },
+  "manifest_content_sha256": "a1469dbcd7a2d5e53c3397515bc0af447882a1b02436cdf52577cb1820ad4e78"
+}

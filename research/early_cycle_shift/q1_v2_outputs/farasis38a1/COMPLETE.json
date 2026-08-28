@@ -1,0 +1,63 @@
+{
+  "details": {
+    "computation_status": "completed",
+    "individual_rows_persisted": false,
+    "scientific_support_gate_status": "not_evaluated_semantics_pilot",
+    "support_or_model_count_increment": 0,
+    "training_authorized": false
+  },
+  "event": "COMPLETE",
+  "finalized_at_local": "2026-08-26T02:16:09.638162+08:00",
+  "finalized_at_utc": "2026-08-25T18:16:09.638162Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 2,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "1061cda8e78652f25cb0ee93af4b6c53eed856fc89602cfb28cd4055b7ca48c3",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis38a1.reservation",
+    "reservation_id": "fcc6b7d9aa2043f8bcdd509d250de151",
+    "run_started": {
+      "argv": [
+        "scripts/run_farasis_a38_pilot.py",
+        "--workspace-root",
+        ".",
+        "--output-root",
+        "research/early_cycle_shift/q1_v2_outputs",
+        "--stdout-path",
+        "research/early_cycle_shift/q1_v2_outputs/farasis38a1.stdout.log",
+        "--stderr-path",
+        "research/early_cycle_shift/q1_v2_outputs/farasis38a1.stderr.log"
+      ],
+      "command": "scripts/run_farasis_a38_pilot.py --workspace-root . --output-root research/early_cycle_shift/q1_v2_outputs --stdout-path research/early_cycle_shift/q1_v2_outputs/farasis38a1.stdout.log --stderr-path research/early_cycle_shift/q1_v2_outputs/farasis38a1.stderr.log",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis38a1",
+      "implementation_sha256": "840fde590721ec6a74df3b7c3246f78440cdf768913b18ecbf7cfa1d47ebdd64",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis38a1.inprogress-fcc6b7d9aa2043f8bcdd509d250de151",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 278808,
+      "protocol_sha256": "d874cd75f27ecb14382b6c3b581f275438fd9628f9eda718b02f8d9036fe9425",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis38a1.reservation",
+      "reservation_id": "fcc6b7d9aa2043f8bcdd509d250de151",
+      "run_basename": "farasis38a1",
+      "run_id": "FARASIS_A38_RAW_SEMANTICS_PILOT_V2_1_A1",
+      "schema_version": 1,
+      "started_at_local": "2026-08-26T02:16:01.631418+08:00",
+      "started_at_utc": "2026-08-25T18:16:01.631418Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis38a1.stderr.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis38a1.stdout.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\farasis38a1.reservation\\RUN_STARTED.json",
+    "sha256": "6acdfb37173d9e1a8fce9ad95660171bfdfbdb588063a0e347b1ce401116e457"
+  },
+  "reservation_id": "fcc6b7d9aa2043f8bcdd509d250de151",
+  "reservation_integrity_verified": true,
+  "run_basename": "farasis38a1",
+  "run_id": "FARASIS_A38_RAW_SEMANTICS_PILOT_V2_1_A1",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

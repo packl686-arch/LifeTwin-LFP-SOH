@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "40_cells_one_family": true,
+    "four_A5_endpoint_variants": true,
+    "post_result_recertification_disclosed": true,
+    "training_authorized": false
+  },
+  "decision": "Michigan_A5_interval_recertification_may_run_development_only",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_INTERVAL_RECERTIFICATION_RULE_A5_20260824.json": "39402633b638031fdba0d94cf02b495d102c8069e91ac00fecd7f43fba942d8f",
+    "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_INTERVAL_RECERTIFICATION_RULE_A5_20260824.md": "91e40fddf88856442f72adc2eeb3faca7b724ae8ffc935386217297fb07e055b",
+    "scripts/recertify_michigan_interval_a5.py": "fd2a4b69a8a47a6edfd1d0de40590310c5d334d62a19b887555be4699f1c148d",
+    "src/lifetwin/data/interval_endpoint_variants_a5.py": "25ebc09ed31aac60d8f0b854e126c412efe0fd53125111e2309a2b8ed39d0049",
+    "src/lifetwin/data/michigan_interval_recertification_a5.py": "78dbbaf516a5e19f08b63a5d3137d0670dc6f222c1998029828e3aea3e173de5",
+    "tests/test_interval_endpoint_variants_a5.py": "c5521e1d67733c1f717583b50f7d69eb75ee006f9c52686194f7e26fa5bbf63e",
+    "tests/test_michigan_interval_recertification_a5.py": "0dccd89e1d0af8a8e5039c4e99cf33e279dc061e04abbbf9360730919024cd6d"
+  },
+  "rule_bundle_sha256": "61fae1a8c7e9719a2337a3430fa559149c63a5f45cb4a04e72e96c15f29f85e2"
+}

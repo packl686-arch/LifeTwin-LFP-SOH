@@ -1,0 +1,13 @@
+{
+  "Tongji_accessed": false,
+  "computation_status": "failed_closed",
+  "exception_message_sha256": "2549943f40c6525229531dbdc5ff80bb96e9a96b9219b99299fb7d49706b12d0",
+  "exception_type": "FarasisA56ContractError",
+  "failure_stage": "restricted_xlsx_numeric_qualification",
+  "raw_exception_message_exported": false,
+  "run_id": "FARASIS_A56_RPT_OBSERVATION_QUALIFICATION_A1_20260827",
+  "schema_version": "lifetwin.farasis_a56.rpt_qualification.failure.v1",
+  "scientific_gate_status": "not_evaluable_execution_failure",
+  "scientific_increment": 0,
+  "training_performed": false
+}

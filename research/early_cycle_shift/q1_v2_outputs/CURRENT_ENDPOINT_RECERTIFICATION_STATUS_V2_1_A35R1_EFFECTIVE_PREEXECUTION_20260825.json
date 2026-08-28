@@ -1,0 +1,45 @@
+{
+  "A35_original_candidate_status": "permanently_superseded_before_effective",
+  "A36_Stanford_candidate_status": "candidate_only_outside_A35R1_not_effective",
+  "content_time_basis": "2026-08-25T01:51:00+08:00",
+  "corrected_endpoint_model_ready_development_families": 0,
+  "effective_manifest_sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "endpoint_status": "A35R1_effective_all_three_development_sources_pending",
+  "historical_interval_analysis_eligible_comparable_development_families": 3,
+  "holdout_numeric_access_authorized": false,
+  "holdout_scoring_authorized": false,
+  "implementation_lock_sha256": "3e0f9e6933bdb11e79e3ff500401c260c9ba04abf723cd3195cf1e01f5d80f0b",
+  "interval_internal_holdout_families": 0,
+  "likelihood": {
+    "interval_event": "(S(L)-S(R))/S(E)",
+    "right_censor": "S(C)/S(E)"
+  },
+  "measurement_comparability_equals_model_performance": false,
+  "prediction_commitment_authorized": false,
+  "receipt_sha256": "afc1e1affb0db3dbc08a02d99ec731d1af8fbab5017ba9047bc8dd31deafe4fe",
+  "required_entry_fields": [
+    "entry_mode",
+    "entry_absolute_coordinate",
+    "entry_remaining_coordinate",
+    "left_risk_confirmation_anchor_coordinate",
+    "right_risk_confirmation_anchor_coordinate"
+  ],
+  "schema_version": "lifetwin.endpoint_recertification_status.v2.1.a35r1.preexecution",
+  "source_endpoint_recertification_execution_authorized": true,
+  "source_status": {
+    "MATR_A123_FASTCHARGE": "pending_not_started",
+    "MICHIGAN_BATTERY_LAB_NMC": "pending_not_started",
+    "UCONN_ISU_ILCC_AGING": "pending_not_started"
+  },
+  "standard_variants": [
+    "primary_80",
+    "persistence_80",
+    "threshold_79",
+    "threshold_81"
+  ],
+  "support_pass_equals_measurement_comparability": false,
+  "support_qualified_development_families": 4,
+  "training_authorized": false
+}

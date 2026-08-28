@@ -1,0 +1,6 @@
+{
+  "completion_status": "completed_atomically_after_evidence",
+  "manifest_sha256": "5e31f2d0ae820a6fb1f9ab017be3054b55189f118e869374a4c1ffc203d00f0f",
+  "run_id": "MATR_INTERVAL_RECERTIFICATION_A6_A1",
+  "training_authorized": false
+}

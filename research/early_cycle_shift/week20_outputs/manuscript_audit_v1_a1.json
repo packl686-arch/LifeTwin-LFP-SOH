@@ -1,0 +1,364 @@
+{
+  "schema_version": "lifetwin.manuscript_evidence_audit.v1",
+  "audit_role": "deterministic_consistency_check_not_scientific_validation",
+  "manuscript": "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V2_20260823.md",
+  "bibliography": "research/early_cycle_shift/literature/references.bib",
+  "all_passed": true,
+  "passed_check_count": 14,
+  "total_check_count": 14,
+  "checks": [
+    {
+      "check_id": "development_release_counts",
+      "passed": true,
+      "expected": {
+        "matr_p50": [
+          134,
+          83,
+          51
+        ],
+        "matr_p100": [
+          134,
+          83,
+          51
+        ],
+        "isu_p50": [
+          249,
+          203,
+          46
+        ],
+        "isu_p100": [
+          243,
+          203,
+          40
+        ]
+      },
+      "observed": {
+        "matr_p50": [
+          134,
+          83,
+          51
+        ],
+        "matr_p100": [
+          134,
+          83,
+          51
+        ],
+        "isu_p50": [
+          249,
+          203,
+          46
+        ],
+        "isu_p100": [
+          243,
+          203,
+          40
+        ]
+      },
+      "evidence": [
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_matr_severson_fastcharge_2019_v0/package_manifest.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_isu_ilcc_2024_v0/package_manifest.json"
+      ]
+    },
+    {
+      "check_id": "selected_models",
+      "passed": true,
+      "expected": {
+        "50": "hist_gradient_boosting_early_features",
+        "100": "random_forest_early_features"
+      },
+      "observed": {
+        "50": "hist_gradient_boosting_early_features",
+        "100": "random_forest_early_features"
+      },
+      "evidence": [
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/selection_record.json"
+      ]
+    },
+    {
+      "check_id": "h1_constant_score_result",
+      "passed": true,
+      "expected": {
+        "unit_count": 20,
+        "unique_score_counts": [
+          1
+        ],
+        "status": "not_estimable_constant_joint_risk_in_all_primary_units",
+        "supported": false
+      },
+      "observed": {
+        "unit_count": 20,
+        "unique_score_counts": [
+          1
+        ],
+        "status": "not_estimable_constant_joint_risk_in_all_primary_units",
+        "supported": false
+      },
+      "evidence": [
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h1_report.json"
+      ]
+    },
+    {
+      "check_id": "h2_p100_negative_result",
+      "passed": true,
+      "expected": {
+        "aurc_delta": 0.028272647091809988,
+        "risk80_delta": 0.04580110771539414,
+        "risk80_ci_lower": 0.010680002317968706,
+        "risk80_ci_upper": 0.08502539830472623,
+        "confirmatory_support_evaluated": false,
+        "scientific_support_allowed": false
+      },
+      "observed": {
+        "aurc_delta": 0.028272647091809988,
+        "risk80_delta": 0.04580110771539414,
+        "risk80_ci_lower": 0.010680002317968706,
+        "risk80_ci_upper": 0.08502539830472623,
+        "confirmatory_support_evaluated": false,
+        "scientific_support_allowed": false
+      },
+      "evidence": [
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h2_development_report.json"
+      ]
+    },
+    {
+      "check_id": "p50_four_nonrandom_rankings_tied",
+      "passed": true,
+      "expected": "one shared median campaign-macro AURC across four methods",
+      "observed": {
+        "ambiguity_only": 0.557151432887669,
+        "domain_only": 0.557151432887669,
+        "uncertainty_only": 0.557151432887669,
+        "joint_ambiguity_domain_uncertainty": 0.557151432887669
+      },
+      "evidence": [
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h2_development_report.json"
+      ]
+    },
+    {
+      "check_id": "nominal_90_interval_summary",
+      "passed": true,
+      "expected": {
+        "50": {
+          "coverage": 0.627514986053,
+          "width": 1.47052893423,
+          "unit_count": 5
+        },
+        "100": {
+          "coverage": 0.5255029972104,
+          "width": 1.17592784213,
+          "unit_count": 5
+        }
+      },
+      "observed": {
+        "50": {
+          "coverage": 0.627514986053,
+          "width": 1.47052893423,
+          "unit_count": 5
+        },
+        "100": {
+          "coverage": 0.5255029972104,
+          "width": 1.17592784213,
+          "unit_count": 5
+        }
+      },
+      "evidence": [
+        "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/data/fig4_interval_coverage_width.csv",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_report.json"
+      ]
+    },
+    {
+      "check_id": "post_result_pseudo_stability",
+      "passed": true,
+      "expected": {
+        "comparison_units": 700,
+        "rank_estimable": 0,
+        "rank_not_estimable": 700,
+        "minimum_jaccard": 1.0,
+        "maximum_flip_rate": 0.0
+      },
+      "observed": {
+        "comparison_units": 700,
+        "rank_estimable": 0,
+        "rank_not_estimable": 700,
+        "minimum_jaccard": 1.0,
+        "maximum_flip_rate": 0.0
+      },
+      "evidence": [
+        "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_report.json"
+      ]
+    },
+    {
+      "check_id": "evidence_boundary_assertions",
+      "passed": true,
+      "expected": "all false",
+      "observed": {
+        "h1_right_censored_point_scored": false,
+        "robustness_right_censored_point_scored": false,
+        "figure_right_censored_point_scored": false,
+        "tongji_input_read": false,
+        "tongji_truth_read": false,
+        "tongji_scored": false
+      },
+      "evidence": [
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h1_report.json",
+        "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_report.json",
+        "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/figure_manifest.json"
+      ]
+    },
+    {
+      "check_id": "figure_output_hashes",
+      "passed": true,
+      "expected": "all 26 declared outputs present and hash-matched",
+      "observed": {
+        "declared": 26,
+        "mismatches": []
+      },
+      "evidence": [
+        "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/figure_manifest.json"
+      ]
+    },
+    {
+      "check_id": "citation_resolution",
+      "passed": true,
+      "expected": "every manuscript citation key exists in references.bib",
+      "observed": {
+        "citation_key_count": 25,
+        "missing": []
+      },
+      "evidence": [
+        "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V2_20260823.md",
+        "research/early_cycle_shift/literature/references.bib"
+      ]
+    },
+    {
+      "check_id": "abstract_word_limit",
+      "passed": true,
+      "expected": "1-250 words",
+      "observed": 236,
+      "evidence": [
+        "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V2_20260823.md"
+      ]
+    },
+    {
+      "check_id": "highlights_format",
+      "passed": true,
+      "expected": "3-5 highlights, each <=85 characters",
+      "observed": {
+        "count": 5,
+        "character_lengths": [
+          71,
+          64,
+          69,
+          70,
+          78
+        ]
+      },
+      "evidence": [
+        "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V2_20260823.md"
+      ]
+    },
+    {
+      "check_id": "required_sections_unique",
+      "passed": true,
+      "expected": "each required section appears once",
+      "observed": {
+        "## Highlights": 1,
+        "## Abstract": 1,
+        "## Keywords": 1,
+        "## 1. Introduction": 1,
+        "## 2. Methods": 1,
+        "## 3. Results": 1,
+        "## 4. Discussion": 1,
+        "## 5. Conclusions": 1,
+        "## Data and code availability statement (draft)": 1,
+        "## Reporting boundary": 1,
+        "## References": 1
+      },
+      "evidence": [
+        "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V2_20260823.md"
+      ]
+    },
+    {
+      "check_id": "claim_boundary_language",
+      "passed": true,
+      "expected": [
+        "two-family development",
+        "not as evidence of chemistry-invariant generalization",
+        "post-result amendment",
+        "mechanical pre-metric fixes",
+        "right-censored",
+        "not scored by an independent external custodian",
+        "does not validate a superior lifetime predictor"
+      ],
+      "observed": {
+        "missing": []
+      },
+      "evidence": [
+        "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V2_20260823.md"
+      ]
+    }
+  ],
+  "evidence_receipts": [
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_matr_severson_fastcharge_2019_v0/package_manifest.json",
+      "bytes": 3322,
+      "sha256": "7E6F211EBCCC89AB1A76B2AC6779CDDDE18AEA1557B9687A3D7EA95A0F0F2E2F"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_isu_ilcc_2024_v0/package_manifest.json",
+      "bytes": 3372,
+      "sha256": "25EB4E06E1FF061741C65C10320AF703FBF80943D7DB96393B3731CDE269D2AC"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/lodo_v1/selection_record.json",
+      "bytes": 25826,
+      "sha256": "C25BE457BCAA442F81047F8C9D711C0CB41DF7AC5BE66827016755DF907E7692"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h1_report.json",
+      "bytes": 8439,
+      "sha256": "54511352822B2D23CFFD45A34589302E3E84D2028E55D1B367D80A56278CDBE8"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v3/h2_development_report.json",
+      "bytes": 138010,
+      "sha256": "CC631173480CC38D496DD846BC029ABDD22A0AB586E017183A97E7E754E36E15"
+    },
+    {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/robustness_report.json",
+      "bytes": 1936024,
+      "sha256": "DC14D346F6867DD9B62BA0A238D3D628995C7A23878C517379FF557A15A697D7"
+    },
+    {
+      "path": "research/early_cycle_shift/week16_outputs/decision_stability_v1_a2/decision_stability_report.json",
+      "bytes": 5455,
+      "sha256": "05B5501E7DD2297D0D0702E5297CE8C83C6BD65527ABDB638390116DB8D32B55"
+    },
+    {
+      "path": "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/figure_manifest.json",
+      "bytes": 7948,
+      "sha256": "500FB49A59A7998B253E30C00772F6E8D390B2934F20747C29D3B3E7DDF6C165"
+    },
+    {
+      "path": "research/early_cycle_shift/week16_outputs/core_figures_v3_a2/data/fig4_interval_coverage_width.csv",
+      "bytes": 2731,
+      "sha256": "18741CFE61CC4D0B5DB89299CC25F57D1B194FF1E2CAE66428C8C56A020AC975"
+    },
+    {
+      "path": "research/early_cycle_shift/manuscript/LIFETWIN_FULL_MANUSCRIPT_V2_20260823.md",
+      "bytes": 59733,
+      "sha256": "AF921D0AC4B5EFD761781C1B0CEE2B8E5B12BF952E6330DC1782F6CD4C0F711B"
+    },
+    {
+      "path": "research/early_cycle_shift/literature/references.bib",
+      "bytes": 11916,
+      "sha256": "6921616F4571B2C2D92248755F281B766AF86053F26A0AEC4D28BE826D4A3308"
+    }
+  ],
+  "assertions": {
+    "scientific_evidence_grade_changed": false,
+    "holdout_opened_or_scored": false,
+    "model_retrained_or_reselected": false,
+    "files_modified_outside_audit_output": false
+  }
+}

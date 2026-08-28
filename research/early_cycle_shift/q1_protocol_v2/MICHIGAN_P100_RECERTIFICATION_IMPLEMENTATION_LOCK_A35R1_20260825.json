@@ -1,0 +1,120 @@
+{
+  "activation_transaction": {
+    "activation_commit_token": "5d00751b5028688b5ca49e691d43e5699a1fd8895a981bfc44e7a54f831f4b37",
+    "current_state_transaction_pointer_path": "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATE_TRANSACTION_POINTER.json",
+    "current_state_transaction_pointer_sha256": "91323a6b5c7aad58172a730010fb01b40b217a7b10c696f656eee67b0301e3ad",
+    "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+    "next_fixed_source": "MICHIGAN_BATTERY_LAB_NMC",
+    "protocol_current_pointer_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json",
+    "protocol_current_pointer_sha256": "912008e6a9495e83aa031a68381a90ff183464f80ef393f23ebebb5ea927eebc"
+  },
+  "capacity_reason_taxonomy": {
+    "common_schedule_sensitivity_executed": false,
+    "eligible_requires_reason_qualified": true,
+    "entry_shift_sensitivity_executed": false,
+    "noneligible_requires_one_frozen_failure_reason": true,
+    "planned_inspection_schedule_provenance": "not_established",
+    "producer_evidence_path": "src/lifetwin/data/michigan_formation_qualification_v2.py",
+    "producer_evidence_sha256": "8712a48f84162886b48c3e970218385cff08e252165a4e50007e87e1b417eef1",
+    "producer_reason_expected_eligibility": {
+      "array_conversion_failed": false,
+      "capacity_above_frozen_maximum": false,
+      "fewer_than_minimum_samples": false,
+      "negative_value": false,
+      "nonfinite_value": false,
+      "nonpositive_capacity": false,
+      "qualified": true
+    },
+    "reason_classes_are_mutually_exclusive": true,
+    "unknown_reason_silently_accepted": false
+  },
+  "effective_protocol": {
+    "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+    "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A35R1_EFFECTIVE_MANIFEST.json",
+    "manifest_sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1"
+  },
+  "engineering_verification": {
+    "failed_count": 0,
+    "passed_count": 55,
+    "real_Michigan_CSV_read": false,
+    "synthetic_only": true,
+    "test_command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "--basetemp=D:/LFPData/_lifetwin_pytest/michigan_a35r1_source_lock",
+      "tests/test_michigan_p100_recertification_a35r1_candidate.py",
+      "tests/test_michigan_p100_recertification_a35r1_candidate_run.py"
+    ],
+    "tests_are_scientific_evidence": false
+  },
+  "execution_boundary": {
+    "committed_activation_transaction_required_before_source_access": true,
+    "common_schedule_sensitivity_executed": false,
+    "entry_shift_sensitivity_executed": false,
+    "exactly_40_ITT_cells_required": true,
+    "exactly_four_standard_variants_required": true,
+    "fixed_order_next_source_must_be_Michigan": true,
+    "holdout_scoring_authorized": false,
+    "measurement_comparability_increment": 0,
+    "model_ready_family_increment": 0,
+    "persistent_activation_lock_must_be_absent": true,
+    "plain_cell_identity_may_be_exported": false,
+    "planned_inspection_schedule_established": false,
+    "prefix_may_depend_on_post_p100_data": false,
+    "pseudonym_key_is_deterministically_domain_derived": true,
+    "pseudonym_key_may_be_exported": false,
+    "pseudonymous_keys_claim_privacy_anonymity": false,
+    "same_run_id_retry_resume_or_overwrite_allowed": false,
+    "source_payload_access_before_run_reservation": false,
+    "terminal_marker_written_last": true,
+    "training_authorized": false,
+    "unknown_capacity_reason_silently_accepted": false
+  },
+  "execution_order": 1,
+  "implementation_bundle_sha256": "95b594b4cca4677286c136144e301bae21b197eb27839759e5ef7011cd559660",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/data/michigan_p100_recertification_a35r1_candidate.py",
+      "sha256": "85de65fe53fb9ad0a7ab3b05a0c237468d23773bf346074c68b1176c0c23e2ad"
+    },
+    {
+      "path": "src/lifetwin/experiments/michigan_p100_recertification_a35r1_candidate_run.py",
+      "sha256": "c82b936558d4c93a3d7af58c4a5a47532dff0237184ce4bdc016ce326bea4628"
+    },
+    {
+      "path": "scripts/recertify_michigan_p100_a35r1_candidate.py",
+      "sha256": "26c272b43b8d0d98fcca64dbe36afb8037da9f2eddbca123b3631414fdab0e9b"
+    }
+  ],
+  "input_files": {
+    "capacity": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/michigan_formation_qualification_v2_a1/capacity_observations_development_only.csv",
+      "sha256": "016c2f813f276dfbb2d11b121a24cf324d66d1b10ee63338feba9f89e946bebe"
+    },
+    "cells": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/michigan_formation_qualification_v2_a1/cell_qualification_development_only.csv",
+      "sha256": "e27bbc1886b7397f0f81fc17760cf84bcebf0dce057f4d7f5cc7d73a4f4b994c"
+    }
+  },
+  "protocol_wide_implementation_lock": {
+    "path": "research/early_cycle_shift/q1_protocol_v2/DEVELOPMENT_P100_DELAYED_ENTRY_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+    "sha256": "3e0f9e6933bdb11e79e3ff500401c260c9ba04abf723cd3195cf1e01f5d80f0b"
+  },
+  "run_basename": "m35r1a1",
+  "run_id": "MICHIGAN_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": "lifetwin.michigan_p100_recertification.a35r1.implementation_lock.v0.1",
+  "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+  "status": "locked_after_A35R1_effective_chain",
+  "test_files": [
+    {
+      "path": "tests/test_michigan_p100_recertification_a35r1_candidate.py",
+      "sha256": "e10cef125da0da01f201cc18f792a2e4759116fb7e5594e27be3c6f24f82cd72"
+    },
+    {
+      "path": "tests/test_michigan_p100_recertification_a35r1_candidate_run.py",
+      "sha256": "d48e032f6d2b9dc39fecf463791784478868b5436a19ee761079f0a2ee85e7c4"
+    }
+  ]
+}

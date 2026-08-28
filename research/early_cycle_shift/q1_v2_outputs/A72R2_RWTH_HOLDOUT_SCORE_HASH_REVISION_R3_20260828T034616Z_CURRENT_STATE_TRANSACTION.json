@@ -1,0 +1,49 @@
+{
+  "activation_commit_token": "5d00751b5028688b5ca49e691d43e5699a1fd8895a981bfc44e7a54f831f4b37",
+  "activation_lock_path": "research/early_cycle_shift/q1_v2_outputs/.A72R2_CURRENT_STATE_TRANSACTION.lock",
+  "commit_pointer_written_last": true,
+  "commit_status": "committed",
+  "current_files_sha256": {
+    "research/early_cycle_shift/CURRENT_STATUS.md": "57668cc9602721246b9914b91adaf7f506ef6ffda1980353c190c062cf25ef14",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json": "3069db6aa76a6ac4a12f78de097215d144b5e2f6b78b2912d37f678606e35ee1",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": "9934e1c36dd24b25215e4fed0cbcd0b6ad7793d60cc18b3f41fc30f25caf209e",
+    "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": "06f59794785d94a31b4d6fc01b2f42494d2248e3572aad1fc56b73800f433f3d",
+    "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": "e81a384db47eecb1dfdfa9152fadba7336022cad58a57af023c7a89169dadebd",
+    "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json": "c3545ebd4fa1d19bd1bdd7a22599c841288f363bfc289443de8f1bccb1a8c4f7",
+    "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_A72R2_RWTH_HOLDOUT_SCORE_20260828.json": "ab5fc915c3ce2113af842ca2a98465cb8d2a9ea96e2898a5f0bd8f8b0e729bd6",
+    "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_A72R2_RWTH_HOLDOUT_SCORE_20260828.md": "f62727b30e758dd60f8c8403c944c3ada5c4b54fdaca03c3000702e6df4f2dad",
+    "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_POINTER.json": "1bd3b8954942f211b7824bb424aab30a05b50bb349b29b9026bc8cac5383f5c8"
+  },
+  "current_pointer_candidate_sha256": {
+    "research/early_cycle_shift/CURRENT_STATUS.md": "57668cc9602721246b9914b91adaf7f506ef6ffda1980353c190c062cf25ef14",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json": "3069db6aa76a6ac4a12f78de097215d144b5e2f6b78b2912d37f678606e35ee1",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": "9934e1c36dd24b25215e4fed0cbcd0b6ad7793d60cc18b3f41fc30f25caf209e",
+    "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": "06f59794785d94a31b4d6fc01b2f42494d2248e3572aad1fc56b73800f433f3d",
+    "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": "e81a384db47eecb1dfdfa9152fadba7336022cad58a57af023c7a89169dadebd",
+    "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json": "c3545ebd4fa1d19bd1bdd7a22599c841288f363bfc289443de8f1bccb1a8c4f7",
+    "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_A72R2_RWTH_HOLDOUT_SCORE_20260828.json": "ab5fc915c3ce2113af842ca2a98465cb8d2a9ea96e2898a5f0bd8f8b0e729bd6",
+    "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_A72R2_RWTH_HOLDOUT_SCORE_20260828.md": "f62727b30e758dd60f8c8403c944c3ada5c4b54fdaca03c3000702e6df4f2dad",
+    "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_POINTER.json": "1bd3b8954942f211b7824bb424aab30a05b50bb349b29b9026bc8cac5383f5c8"
+  },
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "immutable_output_sha256": {
+    "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+    "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/COMPLETE.json": "45ed93538e442f199317a8dd283f51b72ba7f339276271bba977ddf6ee757396",
+    "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/PAYLOAD_MANIFEST.json": "51f905df863fff3f2de8dbdd88dd5c6185853a469914f3ecdf0cd892a0e86455",
+    "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_accepted_pair_truth_and_scores.jsonl": "a032ed4d3d1a5f6360d48cb4e472b8bb534f436a153dee44468f210145133831",
+    "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_ledger.jsonl": "54fd8efad77ab49efb57ae7caccf6fb5c2ffd38995b606c332ed212218d8d9dd",
+    "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+    "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_later_session_access_receipt.jsonl": "04601dbf0aeddbbd21a73504a4c0f69e8e98db844fdb28256d1c682f6a55a829",
+    "research/early_cycle_shift/reproducibility/A72R2_RWTH_HOLDOUT_SCORE_SEMANTIC_VALIDATION_20260828.json": "531d4ee79a3dede759491c40b894e8d06cde68f724e669364d9d206e0d3ede90"
+  },
+  "note": "hash revision after current-state schema completion; scientific payload unchanged",
+  "prior_transaction_manifest": "A72R2_RWTH_HOLDOUT_SCORE_POINTER_REVISION_R2_20260828T034500Z_CURRENT_STATE_TRANSACTION.json",
+  "prior_transaction_manifest_sha256": "7406969144698b60271c25f8466926311bfe0baf391402ab4b1db2151b1d4a39",
+  "prior_transaction_pointer_sha256": "3d0420cf29a70530f22ad395e110491f6498fbd2f9bd9d88ae53b0e6bad3eeae",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "schema_version": "lifetwin.current_state_transaction.v3.a72r2.revision3",
+  "scientific_evidence_increased_by_commit_pointer": true,
+  "source_gate_pointer_sha256": "c3545ebd4fa1d19bd1bdd7a22599c841288f363bfc289443de8f1bccb1a8c4f7",
+  "state_transition_commit_token": "7941d349fb991e8a80f0ffce4cb15af23847ff155aca877e",
+  "transition_id": "A72R2_RWTH_HOLDOUT_SCORE_HASH_REVISION_R3_20260828T034616Z"
+}

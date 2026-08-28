@@ -1,0 +1,76 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a28.preimplementation",
+  "status_time": "2026-08-24T12:13:00+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A28_20260824",
+    "effective_protocol_chain_sha256": "a918da40032ebd081172ec375c2afaa192efb25611e5135530a44e238926c5c3",
+    "protocol_pointer_sha256": "cdd3e275f60066607db44ef9ae5622d602451426a9872db7c1368be9d0c9eb06",
+    "implementation_lock_exists": false,
+    "execution_status": "preimplementation_waiting_for_A26_atomic_pass"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_PROTOCOL_ROLE_AND_CALLSITE_AUDIT_V2_1_A25_A1",
+    "status_json": "CURRENT_EXECUTION_STATUS_V2_1_A25_COMPLETE_20260824.json",
+    "evidence_role": "ID_based_static_role_result_cannot_prove_absence_of_cross_role_alias"
+  },
+  "A26_in_flight_prerequisite": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "last_seen_member_ordinal": 90,
+    "expected_members": 181,
+    "last_seen_member_ordinal_at_A28_freeze": 70,
+    "final_aggregate_seen": false,
+    "completion_marker_seen": false,
+    "must_atomically_pass_before_A28_implementation_lock": true,
+    "numeric_semantic_access_authorized_during_A26": false
+  },
+  "A27_status": {
+    "protocol_was_effective": true,
+    "implementation_or_execution_started": false,
+    "run_id_retired_without_execution": true,
+    "superseded_fields": [
+      "analysis_eligible_comparable_development_count_increment_if_pass",
+      "minimum_valid_reference_observations_5_for_primary"
+    ]
+  },
+  "A28_frozen_scope": {
+    "all_181_members_intention_to_qualify": true,
+    "support_increment_if_future_pass": 1,
+    "comparable_increment_under_A28": 0,
+    "primary_reference_positions_required": 10,
+    "numeric_QC_and_unit_scale_alarm_locked": true,
+    "endpoint_algorithm_and_prefix_firewall_tests_required": true,
+    "A28_numeric_access_started": false,
+    "training_authorized": false
+  },
+  "endpoint_recertification_status": {
+    "historical_A5_A6_A7_outputs_preserved": true,
+    "historical_endpoint_tables_current_model_ready": false,
+    "sources_pending_hashed_variant_recertification": [
+      "Michigan",
+      "MATR",
+      "ISU-ILCC",
+      "Stanford"
+    ],
+    "A28_corrected_endpoint_model_ready_family_count": 0
+  },
+  "scientific_source_gate": {
+    "historical_snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "historical_snapshot_sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "support_qualified_development_families": 4,
+    "measurement_comparable_provisional_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_gate_passed": false
+  },
+  "evidence_boundaries": {
+    "Stanford_pickle_object_deserialization": false,
+    "Stanford_numeric_semantic_access": false,
+    "Stanford_endpoint_support_or_measurement_comparability_evaluated": false,
+    "Stanford_source_count_increment": 0,
+    "V2_interval_model_results_exist": false,
+    "new_strong_baseline_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

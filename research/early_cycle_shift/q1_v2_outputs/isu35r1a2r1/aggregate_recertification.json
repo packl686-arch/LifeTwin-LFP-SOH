@@ -1,0 +1,238 @@
+{
+  "ITT_physical_cell_count": 251,
+  "analysis_eligible_comparable_family_increment": 0,
+  "coordinate_class": "RPT_timestamp_mapped_to_documented_raw_cycling_position",
+  "endpoint_row_count": 1004,
+  "estimand": "observation_defined_capacity_threshold_crossing_interval_with_sparse_delayed_entry",
+  "evidence_role": "post_result_mechanical_development_recertification_not_confirmation",
+  "execution_repair_erratum": "A1 failed before payload access; the superseded A2 candidate was never executed; A2R1 binds the post-MATR-A2 state and uses verify_archive_snapshot. Endpoint rules are unchanged.",
+  "holdout_family_increment": 0,
+  "holdout_scoring_authorized": false,
+  "inspection_process_diagnostics": {
+    "coarsening_at_random_assumption_empirically_proven": false,
+    "common_schedule_sensitivity_executed": false,
+    "duplicate_mapped_cycle_count": 0,
+    "interval_width_max": 741,
+    "interval_width_median": 118.0,
+    "interval_width_q90": null,
+    "mapped_RPT_gap_diagnostic": {
+      "max": 2006,
+      "median": 144.0
+    },
+    "planned_schedule_provenance": "not_established_by_candidate_adapter",
+    "post_p100_schedule_used_as_prediction_feature": false,
+    "precycling_rpt_count": 251
+  },
+  "measurement_class": "raw_sparse_RPT_C5_discharge_capacity_Ah",
+  "model_performance_evidence": false,
+  "model_ready_family_increment": 0,
+  "prediction_commitment_authorized": false,
+  "prefix_record_count": 251,
+  "primary_support_gate": {
+    "minimum_at_risk": 25,
+    "minimum_interval_events": 25,
+    "observed_at_risk": 189,
+    "observed_interval_events": 174,
+    "observed_right_censored": 15,
+    "scientific_support_gate_status": "passed_support_gate"
+  },
+  "reference_capacity_Ah": 0.25,
+  "reference_rule": "frozen_official_rated_0p25_Ah",
+  "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2R1",
+  "schema_version": "lifetwin.isu_a35r1_a2r1.aggregate.v0.1",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "standard_variant_ids": [
+    "primary_80",
+    "persistence_80",
+    "threshold_79",
+    "threshold_81"
+  ],
+  "support_pass_equals_measurement_comparability": false,
+  "training_authorized": false,
+  "variant_flows": {
+    "persistence_80": {
+      "at_risk_event_censor_equation_passed": true,
+      "endpoint_variant_id": "persistence_80",
+      "interval_event": 157,
+      "right_censored": 32,
+      "source_family_ids": [
+        "UCONN_ISU_ILCC_AGING"
+      ],
+      "stage_denominators": {
+        "after_crossing_at_p100_exclusion": 189,
+        "after_crossing_before_p100_exclusion": 189,
+        "after_landmark_available": 189,
+        "after_p100_above_requirement": 189,
+        "after_post_p100_followup_requirement": 189,
+        "after_prefix_complete": 247,
+        "after_reference_complete": 247,
+        "after_semantic_QC": 247,
+        "at_risk": 189,
+        "total_physical_cells": 251
+      },
+      "stage_denominators_nonincreasing": true,
+      "terminal_reason_counts": {
+        "at_risk": 189,
+        "crossing_at_p100": 0,
+        "crossing_before_p100": 0,
+        "landmark_unavailable_or_ambiguous": 58,
+        "no_post_p100_followup": 0,
+        "p100_not_above_without_confirmed_event": 0,
+        "prefix_incomplete": 0,
+        "reference_incomplete": 0,
+        "semantic_QC_fail": 4
+      },
+      "terminal_reason_priority": [
+        "semantic_QC_fail",
+        "prefix_incomplete",
+        "reference_incomplete",
+        "landmark_unavailable_or_ambiguous",
+        "crossing_before_p100",
+        "crossing_at_p100",
+        "p100_not_above_without_confirmed_event",
+        "no_post_p100_followup",
+        "at_risk"
+      ],
+      "total": 251,
+      "total_terminal_reason_equation_passed": true
+    },
+    "primary_80": {
+      "at_risk_event_censor_equation_passed": true,
+      "endpoint_variant_id": "primary_80",
+      "interval_event": 174,
+      "right_censored": 15,
+      "source_family_ids": [
+        "UCONN_ISU_ILCC_AGING"
+      ],
+      "stage_denominators": {
+        "after_crossing_at_p100_exclusion": 189,
+        "after_crossing_before_p100_exclusion": 189,
+        "after_landmark_available": 189,
+        "after_p100_above_requirement": 189,
+        "after_post_p100_followup_requirement": 189,
+        "after_prefix_complete": 247,
+        "after_reference_complete": 247,
+        "after_semantic_QC": 247,
+        "at_risk": 189,
+        "total_physical_cells": 251
+      },
+      "stage_denominators_nonincreasing": true,
+      "terminal_reason_counts": {
+        "at_risk": 189,
+        "crossing_at_p100": 0,
+        "crossing_before_p100": 0,
+        "landmark_unavailable_or_ambiguous": 58,
+        "no_post_p100_followup": 0,
+        "p100_not_above_without_confirmed_event": 0,
+        "prefix_incomplete": 0,
+        "reference_incomplete": 0,
+        "semantic_QC_fail": 4
+      },
+      "terminal_reason_priority": [
+        "semantic_QC_fail",
+        "prefix_incomplete",
+        "reference_incomplete",
+        "landmark_unavailable_or_ambiguous",
+        "crossing_before_p100",
+        "crossing_at_p100",
+        "p100_not_above_without_confirmed_event",
+        "no_post_p100_followup",
+        "at_risk"
+      ],
+      "total": 251,
+      "total_terminal_reason_equation_passed": true
+    },
+    "threshold_79": {
+      "at_risk_event_censor_equation_passed": true,
+      "endpoint_variant_id": "threshold_79",
+      "interval_event": 174,
+      "right_censored": 15,
+      "source_family_ids": [
+        "UCONN_ISU_ILCC_AGING"
+      ],
+      "stage_denominators": {
+        "after_crossing_at_p100_exclusion": 189,
+        "after_crossing_before_p100_exclusion": 189,
+        "after_landmark_available": 189,
+        "after_p100_above_requirement": 189,
+        "after_post_p100_followup_requirement": 189,
+        "after_prefix_complete": 247,
+        "after_reference_complete": 247,
+        "after_semantic_QC": 247,
+        "at_risk": 189,
+        "total_physical_cells": 251
+      },
+      "stage_denominators_nonincreasing": true,
+      "terminal_reason_counts": {
+        "at_risk": 189,
+        "crossing_at_p100": 0,
+        "crossing_before_p100": 0,
+        "landmark_unavailable_or_ambiguous": 58,
+        "no_post_p100_followup": 0,
+        "p100_not_above_without_confirmed_event": 0,
+        "prefix_incomplete": 0,
+        "reference_incomplete": 0,
+        "semantic_QC_fail": 4
+      },
+      "terminal_reason_priority": [
+        "semantic_QC_fail",
+        "prefix_incomplete",
+        "reference_incomplete",
+        "landmark_unavailable_or_ambiguous",
+        "crossing_before_p100",
+        "crossing_at_p100",
+        "p100_not_above_without_confirmed_event",
+        "no_post_p100_followup",
+        "at_risk"
+      ],
+      "total": 251,
+      "total_terminal_reason_equation_passed": true
+    },
+    "threshold_81": {
+      "at_risk_event_censor_equation_passed": true,
+      "endpoint_variant_id": "threshold_81",
+      "interval_event": 175,
+      "right_censored": 13,
+      "source_family_ids": [
+        "UCONN_ISU_ILCC_AGING"
+      ],
+      "stage_denominators": {
+        "after_crossing_at_p100_exclusion": 188,
+        "after_crossing_before_p100_exclusion": 188,
+        "after_landmark_available": 188,
+        "after_p100_above_requirement": 188,
+        "after_post_p100_followup_requirement": 188,
+        "after_prefix_complete": 247,
+        "after_reference_complete": 247,
+        "after_semantic_QC": 247,
+        "at_risk": 188,
+        "total_physical_cells": 251
+      },
+      "stage_denominators_nonincreasing": true,
+      "terminal_reason_counts": {
+        "at_risk": 188,
+        "crossing_at_p100": 0,
+        "crossing_before_p100": 0,
+        "landmark_unavailable_or_ambiguous": 59,
+        "no_post_p100_followup": 0,
+        "p100_not_above_without_confirmed_event": 0,
+        "prefix_incomplete": 0,
+        "reference_incomplete": 0,
+        "semantic_QC_fail": 4
+      },
+      "terminal_reason_priority": [
+        "semantic_QC_fail",
+        "prefix_incomplete",
+        "reference_incomplete",
+        "landmark_unavailable_or_ambiguous",
+        "crossing_before_p100",
+        "crossing_at_p100",
+        "p100_not_above_without_confirmed_event",
+        "no_post_p100_followup",
+        "at_risk"
+      ],
+      "total": 251,
+      "total_terminal_reason_equation_passed": true
+    }
+  }
+}

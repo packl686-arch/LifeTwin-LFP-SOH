@@ -1,0 +1,248 @@
+{
+  "aggregate": {
+    "discharge_observation_count": 2794,
+    "official_cycle_number_available_cell_count": 0,
+    "official_cycle_number_scalar_count": 0,
+    "raw_operation_count": 7565
+  },
+  "file_records": [
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/1. BatteryAgingARC-FY08Q4/B0005.mat",
+      "cell_id": "B0005",
+      "discharge_observation_count": 168,
+      "file_size_bytes": 15956874,
+      "raw_operation_count": 616
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/1. BatteryAgingARC-FY08Q4/B0006.mat",
+      "cell_id": "B0006",
+      "discharge_observation_count": 168,
+      "file_size_bytes": 16028159,
+      "raw_operation_count": 616
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/1. BatteryAgingARC-FY08Q4/B0007.mat",
+      "cell_id": "B0007",
+      "discharge_observation_count": 168,
+      "file_size_bytes": 16049460,
+      "raw_operation_count": 616
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/1. BatteryAgingARC-FY08Q4/B0018.mat",
+      "cell_id": "B0018",
+      "discharge_observation_count": 132,
+      "file_size_bytes": 8502218,
+      "raw_operation_count": 319
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/2. BatteryAgingARC_25_26_27_28_P1/B0025.mat",
+      "cell_id": "B0025",
+      "discharge_observation_count": 28,
+      "file_size_bytes": 2753821,
+      "raw_operation_count": 80
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/2. BatteryAgingARC_25_26_27_28_P1/B0026.mat",
+      "cell_id": "B0026",
+      "discharge_observation_count": 28,
+      "file_size_bytes": 2764789,
+      "raw_operation_count": 80
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/2. BatteryAgingARC_25_26_27_28_P1/B0027.mat",
+      "cell_id": "B0027",
+      "discharge_observation_count": 28,
+      "file_size_bytes": 2783781,
+      "raw_operation_count": 80
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/2. BatteryAgingARC_25_26_27_28_P1/B0028.mat",
+      "cell_id": "B0028",
+      "discharge_observation_count": 28,
+      "file_size_bytes": 2820196,
+      "raw_operation_count": 80
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0029.mat",
+      "cell_id": "B0029",
+      "discharge_observation_count": 40,
+      "file_size_bytes": 2879840,
+      "raw_operation_count": 97
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0030.mat",
+      "cell_id": "B0030",
+      "discharge_observation_count": 40,
+      "file_size_bytes": 2880995,
+      "raw_operation_count": 97
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0031.mat",
+      "cell_id": "B0031",
+      "discharge_observation_count": 40,
+      "file_size_bytes": 2882510,
+      "raw_operation_count": 97
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0032.mat",
+      "cell_id": "B0032",
+      "discharge_observation_count": 40,
+      "file_size_bytes": 2918592,
+      "raw_operation_count": 97
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0033.mat",
+      "cell_id": "B0033",
+      "discharge_observation_count": 197,
+      "file_size_bytes": 11057919,
+      "raw_operation_count": 486
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0034.mat",
+      "cell_id": "B0034",
+      "discharge_observation_count": 197,
+      "file_size_bytes": 11091182,
+      "raw_operation_count": 486
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0036.mat",
+      "cell_id": "B0036",
+      "discharge_observation_count": 197,
+      "file_size_bytes": 11404549,
+      "raw_operation_count": 486
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0038.mat",
+      "cell_id": "B0038",
+      "discharge_observation_count": 47,
+      "file_size_bytes": 3697900,
+      "raw_operation_count": 122
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0039.mat",
+      "cell_id": "B0039",
+      "discharge_observation_count": 47,
+      "file_size_bytes": 3727683,
+      "raw_operation_count": 122
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0040.mat",
+      "cell_id": "B0040",
+      "discharge_observation_count": 47,
+      "file_size_bytes": 3749942,
+      "raw_operation_count": 122
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0041.mat",
+      "cell_id": "B0041",
+      "discharge_observation_count": 67,
+      "file_size_bytes": 3733558,
+      "raw_operation_count": 163
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0042.mat",
+      "cell_id": "B0042",
+      "discharge_observation_count": 112,
+      "file_size_bytes": 7499364,
+      "raw_operation_count": 275
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0043.mat",
+      "cell_id": "B0043",
+      "discharge_observation_count": 112,
+      "file_size_bytes": 7483891,
+      "raw_operation_count": 275
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/3. BatteryAgingARC_25-44/B0044.mat",
+      "cell_id": "B0044",
+      "discharge_observation_count": 112,
+      "file_size_bytes": 7511915,
+      "raw_operation_count": 275
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/4. BatteryAgingARC_45_46_47_48/B0045.mat",
+      "cell_id": "B0045",
+      "discharge_observation_count": 72,
+      "file_size_bytes": 3599285,
+      "raw_operation_count": 184
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/4. BatteryAgingARC_45_46_47_48/B0046.mat",
+      "cell_id": "B0046",
+      "discharge_observation_count": 72,
+      "file_size_bytes": 3642687,
+      "raw_operation_count": 184
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/4. BatteryAgingARC_45_46_47_48/B0047.mat",
+      "cell_id": "B0047",
+      "discharge_observation_count": 72,
+      "file_size_bytes": 3715274,
+      "raw_operation_count": 184
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/4. BatteryAgingARC_45_46_47_48/B0048.mat",
+      "cell_id": "B0048",
+      "discharge_observation_count": 72,
+      "file_size_bytes": 3752042,
+      "raw_operation_count": 184
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/5. BatteryAgingARC_49_50_51_52/B0049.mat",
+      "cell_id": "B0049",
+      "discharge_observation_count": 25,
+      "file_size_bytes": 2183593,
+      "raw_operation_count": 62
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/5. BatteryAgingARC_49_50_51_52/B0050.mat",
+      "cell_id": "B0050",
+      "discharge_observation_count": 25,
+      "file_size_bytes": 2164473,
+      "raw_operation_count": 62
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/5. BatteryAgingARC_49_50_51_52/B0051.mat",
+      "cell_id": "B0051",
+      "discharge_observation_count": 25,
+      "file_size_bytes": 2213520,
+      "raw_operation_count": 62
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/5. BatteryAgingARC_49_50_51_52/B0052.mat",
+      "cell_id": "B0052",
+      "discharge_observation_count": 25,
+      "file_size_bytes": 2157035,
+      "raw_operation_count": 62
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/6. BatteryAgingARC_53_54_55_56/B0053.mat",
+      "cell_id": "B0053",
+      "discharge_observation_count": 56,
+      "file_size_bytes": 3347771,
+      "raw_operation_count": 137
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/6. BatteryAgingARC_53_54_55_56/B0054.mat",
+      "cell_id": "B0054",
+      "discharge_observation_count": 103,
+      "file_size_bytes": 7089384,
+      "raw_operation_count": 253
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/6. BatteryAgingARC_53_54_55_56/B0055.mat",
+      "cell_id": "B0055",
+      "discharge_observation_count": 102,
+      "file_size_bytes": 7199776,
+      "raw_operation_count": 252
+    },
+    {
+      "canonical_path": "D:/LFPData/5. Battery Data Set/6. BatteryAgingARC_53_54_55_56/B0056.mat",
+      "cell_id": "B0056",
+      "discharge_observation_count": 102,
+      "file_size_bytes": 7279819,
+      "raw_operation_count": 252
+    }
+  ]
+}

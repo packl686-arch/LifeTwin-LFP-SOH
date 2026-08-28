@@ -1,0 +1,43 @@
+{
+  "schema_version": "lifetwin.d_lfpdata.source_selection_decision.v0.1",
+  "status": "candidate_for_new_protocol_not_model_ready",
+  "created_at": "2026-08-26T01:50:00+08:00",
+  "candidate_name": "Farasis_Discovery_Learning_Zenodo_17654407_v1",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "selection_basis": {
+    "metadata_only": true,
+    "official_record": "Zenodo 17654407 / DOI 10.5281/zenodo.17654407",
+    "physical_cell_count_published": 123,
+    "measurement_concept": "periodic_C_over_3_constant_current_discharge_capacity",
+    "cell_type_dependent_rpt_period": true,
+    "raw_representation": "one_second_Parquet_current_voltage_temperature_and_other_cycling_fields",
+    "mission_profile_removed_cells": 7
+  },
+  "why_next_audit": [
+    "published RPT capacity is conceptually relevant to an interval endpoint",
+    "the candidate has a single declared source family and enough published cells for a support audit",
+    "the candidate is distinct from the three current support computations"
+  ],
+  "blocking_uncertainties_before_numeric_access": [
+    "noninterpolated cycle/EFC coordinate mapping",
+    "reference capacity construction and capacity-segment consistency",
+    "cell-type-specific RPT cadence and observation-process sensitivity",
+    "seven mission-profile RPT-only cells and identity crosswalk",
+    "license and raw-archive member access contract",
+    "prefix-only features must not use final lifetime, RPT count, or post-landmark values"
+  ],
+  "role_contract": {
+    "development_only": true,
+    "cannot_become_holdout": true,
+    "support_gate_does_not_equal_measurement_comparability": true,
+    "analysis_eligible_increment_before_harmonization": 0,
+    "model_ready_increment_before_harmonization": 0,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "bound_evidence": {
+    "compatibility_snapshot": "research/early_cycle_shift/q1_protocol_v2/FARASIS_METHOD_AND_ENDPOINT_COMPATIBILITY_SNAPSHOT_20260824.json",
+    "candidate_ledger": "research/early_cycle_shift/reproducibility/D_LFPDATA_SOURCE_CANDIDATE_LEDGER_V0_20260826.json"
+  },
+  "scientific_evidence_increased_by_selection": false
+}

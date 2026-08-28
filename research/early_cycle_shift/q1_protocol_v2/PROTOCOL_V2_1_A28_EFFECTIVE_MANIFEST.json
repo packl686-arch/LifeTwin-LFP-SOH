@@ -1,0 +1,13 @@
+{
+  "A26_atomic_pass_required_before_A28_implementation_or_execution": true,
+  "A27_run_id_retired_without_execution": true,
+  "amendment_a28_bundle_sha256": "43c98812451ac7b542fce6227743e0c4fe5f2ca0af879d9c41282dc8f02ba536",
+  "comparable_increment_under_A28": 0,
+  "effective_protocol_chain_sha256": "a918da40032ebd081172ec375c2afaa192efb25611e5135530a44e238926c5c3",
+  "holdout_numeric_access_or_scoring_authorized": false,
+  "parent_effective_protocol_chain_sha256": "f23d0c8b5e4b626aca1c9ee912e80288a5267397789a1f1e696d969e363fe74d",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A28_20260824",
+  "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A28_A1",
+  "support_increment_if_pass": 1,
+  "training_authorized": false
+}

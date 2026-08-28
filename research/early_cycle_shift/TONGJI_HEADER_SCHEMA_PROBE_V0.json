@@ -1,0 +1,75 @@
+{
+  "schema_version": "lifetwin.tongji_header_schema_probe.v0.1",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "archive_inventory_file_sha256": "ef3ea0212ee0fb3ac73aac6e859aec4b153765111b432741b7cdd480959ebe0d",
+  "probe_rule_id": "TONGJI_THREE_STRATUM_SMALLEST_MEMBER_HEADER_ONLY_V0_20260823",
+  "probe_rule_file_sha256": "b38d538de360333d401d9b62cb9b26c12e8899c6325b35be8f1909617a6c37bb",
+  "selection_rule": "minimum uncompressed CSV member bytes then Unicode-NFC-casefolded member path",
+  "archive_observations": [
+    {
+      "archive_name": "Dataset_1_NCA_battery.zip",
+      "selected_member_uncompressed_bytes": 2552620,
+      "selected_member_name_exported": false,
+      "member_bytes_returned_to_probe": 101,
+      "member_drained_to_eof": false,
+      "data_row_read": false,
+      "header_column_count": 9,
+      "header_sha256": "3f0c08f8738548401efb43adada68c0d5c4f1b0616a6bd484948aae19affe411",
+      "required_header_names_present": true
+    },
+    {
+      "archive_name": "Dataset_2_NCM_battery.zip",
+      "selected_member_uncompressed_bytes": 3828406,
+      "selected_member_name_exported": false,
+      "member_bytes_returned_to_probe": 101,
+      "member_drained_to_eof": false,
+      "data_row_read": false,
+      "header_column_count": 9,
+      "header_sha256": "3f0c08f8738548401efb43adada68c0d5c4f1b0616a6bd484948aae19affe411",
+      "required_header_names_present": true
+    },
+    {
+      "archive_name": "Dataset_3_NCM_NCA_battery.zip",
+      "selected_member_uncompressed_bytes": 131127465,
+      "selected_member_name_exported": false,
+      "member_bytes_returned_to_probe": 101,
+      "member_drained_to_eof": false,
+      "data_row_read": false,
+      "header_column_count": 9,
+      "header_sha256": "3f0c08f8738548401efb43adada68c0d5c4f1b0616a6bd484948aae19affe411",
+      "required_header_names_present": true
+    }
+  ],
+  "shared_header": [
+    "time/s",
+    "control/V/mA",
+    "Ecell/V",
+    "<I>/mA",
+    "Q discharge/mA.h",
+    "Q charge/mA.h",
+    "control/V",
+    "control/mA",
+    "cycle number"
+  ],
+  "exact_header_match_across_strata": true,
+  "schema_gate_passed": true,
+  "issues": [],
+  "assertions": {
+    "full_archive_snapshot_verified_before_probe": true,
+    "selected_member_count": 3,
+    "selected_member_name_or_identity_exported": false,
+    "only_first_logical_line_returned_to_probe": true,
+    "data_row_read": false,
+    "csv_numeric_value_parsed": false,
+    "member_drained_to_eof": false,
+    "member_extracted": false,
+    "individual_capacity_l80_lifetime_or_followup_accessed": false,
+    "qualification_claimed": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "status": "header_schema_probe_passed_not_qualification",
+  "probe_content_sha256": "2b445f3519ee0e987b91420fe8e5bee71f22e54fd2975fd586c2829445aa1f22"
+}

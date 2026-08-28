@@ -1,0 +1,36 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T19:26:27.988493+08:00",
+  "finalized_at_utc": "2026-08-27T11:26:27.988493Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_trajectory_efficacy.json",
+      "sha256": "eefb5da0cb8f387b3c4de0916b9abc5e5f45211c3540adde27d14abb5ee7b545",
+      "size_bytes": 521648
+    },
+    {
+      "relative_path": "feature_records.jsonl",
+      "sha256": "24991bb120c4e9b194a9c77ae2a840a9cd2e5f4c245c59c223a3e23c9987a74d",
+      "size_bytes": 337136
+    },
+    {
+      "relative_path": "source_specific_oof_rows.jsonl",
+      "sha256": "386abfe9c0f2ad339e7e3b4d15f4d455b2e49d88eec93e66ee679d87867b5c11",
+      "size_bytes": 238080
+    },
+    {
+      "relative_path": "trajectory_efficacy_report.md",
+      "sha256": "1fd2aa9ad6d2f6e927fd9b43c87fb9620e131133167318187415da6543f4bd46",
+      "size_bytes": 1198
+    }
+  ],
+  "payload_file_count": 4,
+  "payload_total_size_bytes": 1098062,
+  "relative_path_encoding": "posix",
+  "reservation_id": "4f14c3c7ec5d434abc3546d93c766dae",
+  "run_basename": "a59r3_trajectory_source_within_efficacy_a1",
+  "run_id": "A59R3_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827",
+  "schema_version": 1
+}

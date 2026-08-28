@@ -1,0 +1,9 @@
+{
+  "current_map_json": "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_A72R2_ROUTE_CORRECTION1_20260828.json",
+  "current_map_markdown": "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_A72R2_ROUTE_CORRECTION1_20260828.md",
+  "fact_correction_increment": 1,
+  "json_sha256": "82aaf11a87d75075f10a6fc53a8a2851ceab33ae39f5290d7666cc90dfabfb99",
+  "markdown_sha256": "7a13520a8fd83614dd8e3905f49c0bb900ca4ac815a49bb559aacb34d43f65ee",
+  "schema_version": "lifetwin.current_evidence_map_pointer.v1",
+  "scientific_evidence_increased_by_pointer_update": false
+}

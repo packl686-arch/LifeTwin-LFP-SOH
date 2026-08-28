@@ -1,0 +1,11 @@
+{
+  "A23_reconstruction_inventory_only": true,
+  "amendment_a24_bundle_sha256": "b216e02e4d92ad5c0525a906dacc0f14c6a91cab787e1bd458010cf4f5559416",
+  "effective_protocol_chain_sha256": "526a7304b959cae1f38b2073440dfee56000a72c7a027a855766cbe17d976db6",
+  "numeric_semantic_access_authorized": false,
+  "parent_effective_protocol_chain_sha256": "511524c036d4c5b2df30f78bc2c5fd51639e040c5e929afb8ade5eb1f944d05a",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A24_20260824",
+  "run_id": "STANFORD_HIERARCHICAL_SCHEMA_AND_CALLSITE_AUDIT_V2_1_A24_A1",
+  "source_count_increment": 0,
+  "training_authorized": false
+}

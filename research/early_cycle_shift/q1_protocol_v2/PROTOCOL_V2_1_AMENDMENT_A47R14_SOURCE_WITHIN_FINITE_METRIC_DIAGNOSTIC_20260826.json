@@ -1,0 +1,129 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a47r14.source_within_finite_metric_diagnostic",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R14_20260826",
+  "status": "post_result_forward_correction_preexecution",
+  "amendment_timing": "post_result correction after A47R13 finite-metric audit; not preregistration or confirmation",
+  "supersedes": "LIFETWIN_Q1_V2_1_A47R13_20260826",
+  "current_pointer_effect": "non_current; A44R2 remains current",
+  "execution": {
+    "development_only": true,
+    "execution_authorized": true,
+    "source_gate_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_access": false,
+    "tongji_access": false,
+    "pooled_or_lodo_claim": false,
+    "cross_source_nll_ranking": false
+  },
+  "source_scope": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING",
+    "MICHIGAN_BATTERY_LAB_NMC"
+  ],
+  "estimand": {
+    "role": "source-within-family diagnostic only",
+    "event": "L < T <= R",
+    "right_censor": "T > C",
+    "delayed_entry": "condition on T > E",
+    "inspection_process": "schedule-specific descriptive; CAR/noninformative inspection not proven"
+  },
+  "finite_metric_contract": {
+    "critical_paths": [
+      "selected_penalty",
+      "inner_nll_by_penalty.*",
+      "fit_diagnostics.initializations.*.objective",
+      "fit_diagnostics.initializations.*.gradient_norm",
+      "oof_rows.*.model_log_probability",
+      "oof_rows.*.baseline_log_probability",
+      "model_nll",
+      "baseline_nll",
+      "delta_nll_model_minus_baseline"
+    ],
+    "nonfinite_action": "source×model=NA",
+    "failure_fields": [
+      "failure_stage",
+      "metric_path",
+      "nonfinite_reason"
+    ],
+    "selection_rule": "nonfinite candidate cannot enter ranking; no silent null serialization",
+    "status_complete_invariant": "all critical paths finite"
+  },
+  "identity_contract": {
+    "prefix_source_family_id": "strict string equal to bound source",
+    "endpoint_source_family_id": "strict string equal to bound source",
+    "missing_or_mismatched_identity": "hard failure",
+    "prefix_primary_endpoint": "exact one-to-one anonymous key match; duplicate/orphan/missing is hard failure"
+  },
+  "input_contract": {
+    "prefix_positions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "forbidden": [
+      "positions >100",
+      "endpoint or suffix values",
+      "event/L80 labels",
+      "inspection gaps",
+      "follow-up length",
+      "BatteryLife split labels"
+    ]
+  },
+  "nested_evaluation": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "grouping": "cell-wise only; campaign/protocol/batch unavailable",
+    "outer_role": "score only",
+    "inner_role": "select penalty only",
+    "penalties": [0.0, 0.01, 0.1, 1.0],
+    "selection": "minimum finite row-pooled inner NLL; <=1e-12 tie selects smallest penalty",
+    "failure_policy": "source×model NA with structured failure; unknown programming errors fail the run"
+  },
+  "models": {
+    "primary": ["lognormal_aft_interval", "weibull_aft_interval"],
+    "baseline": "same-distribution intercept-only interval likelihood",
+    "interpretation": "post-result source-within diagnostic; no cross-source ranking"
+  },
+  "implementation_bindings": {
+    "runner_path": "src/lifetwin/experiments/a47r14_source_within_finite_metric_diagnostic.py",
+    "runner_sha256": "d637c4ff8f093fb52e3031c800065e7a70d45bde8404b29e3c0ae7a83e95b899",
+    "test_path": "tests/test_a47r14_source_within_finite_metric_diagnostic.py",
+    "test_sha256": "fa6114bfa5e5e1a15d33c53af3af1999b3edff02da8f89654046f6d154c234a6",
+    "environment_path": "uv.lock",
+    "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "dependency_sha256": {
+      "src/lifetwin/experiments/a47r9_source_within_censor_aware_runner.py": "a652275fcfabaea13d7131ec959570720bfdf3f595f2dfaae2a24a21daf1006a",
+      "src/lifetwin/experiments/a47r11_source_within_censor_aware_runner.py": "7e9d6cb22cac0b76b1cbd304e7beb3d5b00a24958c86cca158fbcff2ae8008a3",
+      "src/lifetwin/experiments/a47r7_source_within_censor_aware_runner.py": "b763b2dfe30795ef0a07f6491d8c64feb22ab04d170871c611eff827714ac208",
+      "src/lifetwin/experiments/a47r8_source_within_censor_aware_runner.py": "8a410b255e19451eefb17963a8efba9d93baf70e4c8430b48328aede093ddd53",
+      "src/lifetwin/experiments/a47_interval_aft_baseline_comparison.py": "dfc4697f94a2b81c7ff9cfbb6884a795c36aef844d9141e99f1b7f76b7cab351",
+      "src/lifetwin/experiments/a45r4_grid_imputation.py": "27a943e848113bde16fda5b5d098d85bd2b8a10afa969eb8e7a7f77df0fc72b8",
+      "src/lifetwin/experiments/a46_source_within_family_interval_diagnostic.py": "82539f758f30e52f52c9ef1378e90722e1b611ed9985e3f4f139770de8fdce4c"
+    },
+    "receipt_path": "research/early_cycle_shift/reproducibility/A47R14_IMPLEMENTATION_LOCK_RECEIPT_20260826.json"
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "result_boundary": {
+    "post_result": true,
+    "source_within_only": true,
+    "scientific_evidence_increment": 0,
+    "current_state_unchanged": true,
+    "jcr_q1_readiness": false
+  }
+}

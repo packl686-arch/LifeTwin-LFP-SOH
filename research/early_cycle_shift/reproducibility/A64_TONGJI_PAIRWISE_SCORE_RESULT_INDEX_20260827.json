@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "index_id": "A64_TONGJI_PAIRWISE_SCORE_RESULT_INDEX_20260827",
+  "status": "canonical_completed_process_sealed_internal_holdout_gate_failure",
+  "run_id": "A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A64_TONGJI_CUSTODY_PAIRWISE_SCORE_20260827",
+  "result_directory": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1",
+  "terminal_verification": "passed",
+  "canonical_files": {
+    "COMPLETE.json": "d2de3a0339ff610ded7ad8603e81b813ec5e09139a7cc459097c8af37c77f6c5",
+    "PAYLOAD_MANIFEST.json": "277909229a7001a07c29a3920be1aac8ea550c6f51736a00fc18e6d9cf3ea10e",
+    "aggregate_pairwise_score.json": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+    "truth_access_receipt.json": "b8a45278638e0f2a2db91cc1994c94a082d897174fa13dacbc6c3ac1a7d52c22",
+    "pairwise_score_report.md": "2361b66f1db86b884b205bd5aeeb87c0f7142b39a34829dfc3a1268898e673f7"
+  },
+  "truth_flow": {
+    "committed_cells": 78,
+    "observed_threshold_crossings": 63,
+    "right_censored": 15,
+    "truth_identifiable_pairs": 2156,
+    "accepted_truth_identifiable_pairs": 533,
+    "coverage": 0.24721706864564008
+  },
+  "frozen_score": {
+    "selective_accuracy": 0.11819887429643527,
+    "selective_auc": 0.1106018727436823,
+    "selective_log_loss": 8.406916711056784,
+    "unselective_accuracy": 0.2987012987012987,
+    "unselective_auc": 0.18733736059479553,
+    "unselective_log_loss": 4.589134846048023,
+    "selective_risk_improvement": -0.18050242440486342,
+    "advance_gate_passed": false
+  },
+  "interpretation": {
+    "result": "the immutable A63 selective pair rule failed on the one-time Tongji score and rejection worsened risk",
+    "label_orientation_code_audit": "A61 pair construction, A63 cell-score differencing, and A64 truth label all use first_cell_later consistently; no implementation sign flip was found",
+    "likely_scientific_failure_mode": "cross-source feature-lifetime direction reversal or measurement-domain shift; this is a hypothesis, not a corrected score",
+    "post_truth_model_or_threshold_change": false,
+    "Tongji_may_be_rescored_as_unseen_holdout": false,
+    "Tongji_may_be_reclassified_as_external_validation": false,
+    "individual_truth_exported_to_modeling_workspace": false
+  },
+  "scientific_state_effect": {
+    "truth_scored_process_sealed_internal_holdout_family_increment": 0,
+    "independent_external_holdout_family_increment": 0,
+    "current_comparable_development_family_increment": 0,
+    "current_model_ready_development_family_increment": 0,
+    "A44R2_remains_current": true
+  },
+  "forward_route": "Preserve Tongji as a consumed failed internal holdout; develop a source-invariant pairwise/OOD gate with a fourth development family such as Farasis, then use the still-unopened RWTH custody candidate only after a new model and prediction commitment are frozen."
+}

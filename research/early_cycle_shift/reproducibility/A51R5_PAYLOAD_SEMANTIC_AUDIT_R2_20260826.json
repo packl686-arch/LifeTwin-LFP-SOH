@@ -1,0 +1,37 @@
+{
+  "schema_version": "lifetwin.a51.payload_semantic_audit.v2",
+  "run_id": "A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "receipt_path": "research/early_cycle_shift/reproducibility/A51R5_EXECUTION_RECEIPT_R2_20260826.json",
+  "validator_path": "src/lifetwin/experiments/validate_a51r5_bundle_r2.py",
+  "validator_sha256": "18822f00a24ba0f6b1875dab741deb06985a5df6934b96d38e24014d655bb206",
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826.json",
+  "parent_input_path": "research/early_cycle_shift/q1_v2_outputs/a47r14_source_within_finite_metric_diagnostic_a1/aggregate_source_within_censor_aware.json",
+  "checked_at": "2026-08-26T22:44:00+08:00",
+  "time_provenance": "recorded immediately after the read-only bundle validation command completed",
+  "validation_status": "passed",
+  "checks": {
+    "protocol_id_and_run_id_match": "passed",
+    "protocol_hash_recomputed": "passed",
+    "runner_hash_recomputed": "passed",
+    "test_hash_recomputed": "passed",
+    "parent_input_hash_recomputed": "passed",
+    "run_started_input_hash_matches_parent": "passed",
+    "complete_input_hash_matches_parent": "passed",
+    "receipt_payload_hashes_recomputed": "passed",
+    "complete_binds_payload_manifest": "passed",
+    "all_manifest_file_hashes_recomputed": "passed",
+    "json_markdown_numeric_semantics": "passed",
+    "scientific_increment_is_zero": "passed",
+    "cross_source_ranking_false": "passed"
+  },
+  "negative_tests_required": [
+    "parent input byte mutation",
+    "RUN_STARTED input hash mutation",
+    "COMPLETE input hash mutation",
+    "protocol/run identifier mutation",
+    "receipt runner or payload binding mutation"
+  ],
+  "command": "python -m lifetwin.experiments.validate_a51r5_bundle_r2 --project-root . --output-dir research/early_cycle_shift/q1_v2_outputs/a51r5_source_within_oof_uncertainty_a1 --protocol research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826.json --receipt research/early_cycle_shift/reproducibility/A51R5_EXECUTION_RECEIPT_R2_20260826.json --audit research/early_cycle_shift/reproducibility/A51R5_PAYLOAD_SEMANTIC_AUDIT_R2_20260826.json --validator src/lifetwin/experiments/validate_a51r5_bundle_r2.py",
+  "exit_code": 0,
+  "scientific_boundary": "Read-only evidence-chain audit; not scientific validity, algorithmic performance, LODO, external validation or current-state upgrade."
+}

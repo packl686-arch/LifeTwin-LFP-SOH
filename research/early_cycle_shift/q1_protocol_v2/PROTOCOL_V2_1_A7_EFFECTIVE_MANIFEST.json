@@ -1,0 +1,18 @@
+{
+  "A6_history_preserved": true,
+  "ISU_A7_run_id": "ISU_INTERVAL_RECERTIFICATION_A7_A1",
+  "chain": [
+    {
+      "sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+      "stage": "A6_effective_parent"
+    },
+    {
+      "sha256": "81a85be585bd88ed75f5ebb3fa56916d384bf17421bf20cae2c30c1a40ac6cb1",
+      "stage": "A7_landmark_risk_and_estimand_forward_correction"
+    }
+  ],
+  "effective_protocol_chain_sha256": "dbe91ed6dcc683d387860abd90bf0c8b1b251f83828cf3ec303f3c8468276472",
+  "holdout_scoring_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A7_20260824",
+  "training_authorized": false
+}

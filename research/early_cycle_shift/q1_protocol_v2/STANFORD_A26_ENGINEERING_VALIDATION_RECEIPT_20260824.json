@@ -1,0 +1,68 @@
+{
+  "engineering_validation_passed": true,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "pytest_version": "9.1.1",
+    "python_executable": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+    "python_version": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+    "ruff_version": "0.12.12"
+  },
+  "implementation_lock_sha256": "b54048440146b8b9a46a30a54c280da492be68b859a4971c20be2217a39fd7a9",
+  "locked_file_sha256": {
+    "scripts/audit_stanford_edge_path_alias_a26.py": "e5e3e07de762ed3d4c6e4ea06e2ded0ec11d8fae32fd4a6f1d461a4ed372879d",
+    "scripts/freeze_stanford_a26_implementation.py": "1e92818da91ac86dcad23d9c9ee7ef6c107a26a25ade26ac43f0232399ccced2",
+    "scripts/validate_stanford_a26_engineering.py": "7b137c70472a9cea4257dbe6b67c558d450f35e197081a851140d2639339c6b4",
+    "src/lifetwin/data/stanford_edge_path_alias_a26.py": "d2f23ff879b7daf23e88c3e4b2807861bd26a32be1102934b928182aac7cea1f",
+    "src/lifetwin/data/stanford_hierarchical_callsite_a24.py": "b430ce0d6a743b0f4a45ce14598d65a5ffcdb812cac647fcf25d31d94a787aab",
+    "src/lifetwin/data/stanford_hierarchical_schema_a23.py": "df1b0a8d3cc50c2692028274e7c40804a0ceb755f5ab310e386dd0a2599f7fc1",
+    "src/lifetwin/data/stanford_protocol_role_callsite_a25.py": "c8b39c8a7c06602ae11e58e2f2d0dd27dd324398b479ce969b14f263dfc22b08",
+    "src/lifetwin/experiments/q1_protocol_v2_a25.py": "5839d178d49bc4e650bf7fc81bb17a2ceb160cd93aae0feae71d3191c8d439f7",
+    "src/lifetwin/experiments/q1_protocol_v2_a26.py": "d70aca23fdc61f5fcacd9b04cb6aabe4758d7316ebfaf8bbf743dd298d330631",
+    "tests/test_q1_protocol_v2_a26.py": "c5e47dc242e0ec2f459ea47b884230c6eb736e7fea5d3edc2cde720bdecf2481",
+    "tests/test_stanford_edge_path_alias_a26.py": "3f8569bd1f580b3fa290675f13e1ee5d24a3aa627e050e556713403437663aca",
+    "tests/test_stanford_hierarchical_callsite_a24.py": "a88af86071d4f5119054470aed9f6adcafc97a39e72f2fc600c50cc66e4ab96b",
+    "tests/test_stanford_protocol_role_callsite_a25.py": "31d4fd3127f138963722531874997231d59a5b55fd5319525545debb33e72055"
+  },
+  "numeric_semantic_access_or_training_performed": false,
+  "protocol_effective_sha256": "5968f4db8a09a3eb6899cad5c8bb29e523fad6b1981dddcb475178b6f860fd9f",
+  "pytest": {
+    "argv": [
+      "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "tests/test_q1_protocol_v2_a26.py",
+      "tests/test_stanford_hierarchical_callsite_a24.py",
+      "tests/test_stanford_protocol_role_callsite_a25.py",
+      "tests/test_stanford_edge_path_alias_a26.py",
+      "--basetemp",
+      "D:/LFPData/_lifetwin_pytest/a26_engineering_receipt",
+      "-q"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "..................................                                       [100%]\n34 passed in 0.39s\n"
+  },
+  "receipt_id": "STANFORD_A26_ENGINEERING_VALIDATION_20260824",
+  "ruff": {
+    "argv": [
+      "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "src/lifetwin/experiments/q1_protocol_v2_a26.py",
+      "src/lifetwin/data/stanford_edge_path_alias_a26.py",
+      "scripts/audit_stanford_edge_path_alias_a26.py",
+      "scripts/freeze_stanford_a26_implementation.py",
+      "scripts/validate_stanford_a26_engineering.py",
+      "tests/test_q1_protocol_v2_a26.py",
+      "tests/test_stanford_hierarchical_callsite_a24.py",
+      "tests/test_stanford_protocol_role_callsite_a25.py",
+      "tests/test_stanford_edge_path_alias_a26.py"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "All checks passed!\n"
+  },
+  "tests_passed_does_not_mean_schema_science_model_or_Q1_passed": true,
+  "validation_time": "2026-08-24T11:43:03+08:00"
+}

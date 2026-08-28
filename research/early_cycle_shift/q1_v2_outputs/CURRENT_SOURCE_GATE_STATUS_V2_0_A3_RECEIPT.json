@@ -1,0 +1,26 @@
+{
+  "assertions": {
+    "farasis_rpt_only_not_counted": true,
+    "michigan_pass_preserved": true,
+    "nasa_failure_preserved": true,
+    "source_counts_match_canonical_qualification_outputs": true,
+    "source_gate_closed": true,
+    "stanford_41_subset_not_counted_181_candidate_unopened": true,
+    "tongji_truth_and_score_closed": true,
+    "training_closed": true,
+    "xjtu_23_member_wrapper_not_counted_raw_55_candidate_unopened": true
+  },
+  "bundle_sha256": "291d719a4644d2afa059d1c3e31c0c982c85f766ba99972fbfd33f26df144cee",
+  "counts": {
+    "qualified_development_families": 3,
+    "qualified_holdout_families": 1,
+    "qualified_total_families": 4
+  },
+  "decision": "source_acquisition_may_continue_formal_training_and_holdout_scoring_no_go",
+  "files": {
+    "CURRENT_SOURCE_GATE_STATUS_V2_0_20260823.json": "1feb19b0851d2a3d774eb2ca32cf008a3f2ba8a91af688fe15c26637f782cfa8",
+    "CURRENT_SOURCE_GATE_STATUS_V2_0_20260823.md": "20340d8b022cde5ca2ec9f05c62dbced7dc6dafce662ca9c4c0e6068e3b28c0d",
+    "SOURCE_QUALIFICATION_LEDGER_V2_0_20260823.csv": "8d83179d961fd715005c69b8442591b41731f45250fa22f4500a7dcafa0a7ef1"
+  },
+  "status": "passed"
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": "lifetwin.isu_ilcc_qualification_rule.v0.1",
+  "generated_at_utc": "2026-08-22T18:42:45.313Z",
+  "rule_id": "ISU_ILCC_PREFIX_AND_L80_QUALIFICATION_V0_20260823",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "planned_source_snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+  "rule_frozen_before_raw_member_payload_access": true,
+  "upstream_evidence": {
+    "official_record_uri": "https://doi.org/10.25380/IASTATE.22582234.V2",
+    "official_api_snapshot_id": "ISU_ILCC_FIGSHARE_ARTICLE_22582234_V2_API_20260823",
+    "official_api_snapshot_file_sha256": "ed4738a051c51a26a2eafa3198af760d0b21fecb5fb7ecc195e184bd4f022a65",
+    "document_snapshot_id": "ISU_ILCC_FIGSHARE_V2_SMALL_DOCS_20260823",
+    "document_snapshot_file_sha256": "bb7379d73c58a0c5ee7eaaf57b48eb6a0b140503542192b147eb6ef266196002",
+    "docs_probe_file_sha256": "c7a19396755e99653914dce49a1f769c54b39435b76c7861b2a2969a4904ed32",
+    "schema_audit_file_sha256": "1494b6db40a02c28aa1e51a89e0d2277b027176c3e69be4acfaf871ba332d209",
+    "transport_plan_file_sha256": "3bb9b0ec9f10a3375bb92035678196e61119433d98b3f60504588ea9abbe7e6c",
+    "official_license": "CC-BY-4.0",
+    "published_chemistry": "NMC/graphite",
+    "published_form_factor": "502030 lithium-ion polymer cell",
+    "published_rated_capacity_ah": 0.25,
+    "published_voltage_window_v": [
+      3.0,
+      4.2
+    ],
+    "published_temperature_c": 30,
+    "published_condition_count": 63,
+    "guarded_identity_count": 251,
+    "official_capacity_fade_measurement": "C/5 full-cycle RPT discharge capacity"
+  },
+  "snapshot_and_identity_rules": {
+    "required_raw_archives": [
+      {
+        "name": "RPT_json.zip",
+        "expected_size_bytes": 929406930,
+        "expected_md5": "36331bf80f21d00e19a9a45095f542e8"
+      },
+      {
+        "name": "Cycling_json.zip",
+        "expected_size_bytes": 10208088439,
+        "expected_md5": "27ac156b31f7c35d4f27a78267c0dd56"
+      }
+    ],
+    "archive_sha256_required_before_member_access": true,
+    "central_directory_inventory_required_before_member_access": true,
+    "expected_physical_cell_count": 251,
+    "physical_cell_id_definition": "case-insensitive JSON member basename without extension",
+    "identity_allowlist_source": "guarded Valid_cells.csv single-field list",
+    "identity_conservation_rule": "Valid_cells.csv, RPT_json.zip and Cycling_json.zip must contain the same 251 unique normalized physical IDs",
+    "duplicate_member_basename_policy": "any duplicate normalized basename makes the snapshot ineligible",
+    "unsafe_member_path_policy": "absolute, parent-traversal, drive-qualified, backslash or NUL member paths make the snapshot ineligible",
+    "raw_json_encoding_rule": "each member must follow the official process_data.py representation: outer JSON string whose inner JSON value is one object",
+    "downloaded_code_execution_allowed": false
+  },
+  "cycle_prefix_rules": {
+    "landmark_cycles": [
+      50,
+      100
+    ],
+    "cycle_index_rule_id": "ISU_ILCC_DOCUMENTED_ONE_BASED_LIST_POSITION_V0",
+    "cycle_index_definition": "one-based list position in raw Cycling_json capacity_discharge, as documented by the official README Cycle 1, Cycle 2, ... layout; positions are not renumbered after missing values",
+    "required_top_level_fields": [
+      "capacity_discharge",
+      "capacity_charge",
+      "QV_discharge",
+      "QV_charge",
+      "start_stop_time",
+      "time_series_discharge",
+      "time_series_charge"
+    ],
+    "required_prefix_values": [
+      "capacity_discharge",
+      "capacity_charge",
+      "time_series_discharge.start",
+      "time_series_discharge.stop"
+    ],
+    "complete_prefix_definition": "for every documented raw cycle position 1 through p, discharge and charge capacity are finite and strictly positive and discharge start/stop timestamps are nonempty, parseable and chronologically valid",
+    "cycle_timestamp_order_rule": "discharge stop timestamps must be strictly increasing over every contiguous position used for landmark or RPT mapping; no sorting, interpolation, timestamp synthesis or cycle renumbering is allowed",
+    "capacity_prefix_payload_definition": "release only raw cycle index, discharge capacity, charge capacity and normalized discharge start/stop timestamp for positions 1 through p",
+    "qv_or_timeseries_numeric_payload_release": false,
+    "missing_value_policy": "an empty list, null, bool, nonnumeric, nonfinite, nonpositive capacity or invalid timestamp at a required prefix position makes that cell prefix-incomplete at that landmark",
+    "separate_prefix_rule": "p50 and p100 each independently verify and reread both frozen archives and write physically separate packages; p50 is never derived from a p100 package"
+  },
+  "l80_and_followup_rules": {
+    "q_ref_rule_id": "ISU_ILCC_PUBLISHED_RATED_0P25AH_V0",
+    "q_ref_ah": 0.25,
+    "q_ref_definition": "fixed official README rated capacity for every physical cell",
+    "capacity_rule_id": "ISU_ILCC_RAW_RPT_C5_DISCHARGE_CAPACITY_V0",
+    "capacity_source": "RPT_json.capacity_discharge_C_5",
+    "valid_rpt_observation_definition": "aligned capacity_discharge_C_5 is finite and strictly positive and aligned start_stop_time.start/stop are nonempty, parseable and chronologically valid",
+    "soh_definition": "raw capacity_discharge_C_5 / 0.25 Ah",
+    "l80_rule_id": "first_observed_raw_rpt_c5_soh_le_0p8_no_interpolation_v0",
+    "l80_definition": "first chronologically valid raw RPT observation with capacity_discharge_C_5 <= 0.20 Ah",
+    "threshold_capacity_ah": 0.2,
+    "threshold_inclusive": true,
+    "rpt_to_cycle_mapping": "map an RPT observation to the greatest documented raw cycle position whose valid discharge stop timestamp is less than or equal to the RPT start timestamp; all cycle discharge stop timestamps through that position must be present and strictly increasing",
+    "precycling_rpt_mapping": "a valid RPT preceding the first cycle maps to cycle coordinate zero",
+    "ambiguous_mapping_policy": "an RPT with invalid timestamps, a timestamp inside a malformed/noncontiguous cycle timestamp region, or no unambiguous preceding-cycle count is not an outcome observation",
+    "interpolation": false,
+    "extrapolation": false,
+    "monotonic_repair": false,
+    "missing_rpt_imputation": false,
+    "outlier_removal": false,
+    "recovery_policy": "an earlier valid RPT SOH <= 0.8 remains the L80 event even if a later valid RPT recovers",
+    "derived_capacity_fade_allowed": false,
+    "q_interpolated_allowed": false,
+    "author_or_wrapper_lifetime_label_allowed": false,
+    "at_risk_definition": "complete prefix at p, at least one valid RPT mapped at or before p, latest such SOH > 0.8, and no valid L80 mapped at or before p",
+    "right_censor_definition": "at risk at p, at least one valid RPT mapped after p, and no valid L80 through the final valid mapped RPT",
+    "outcome_missing_definition": "at risk at p but no valid RPT can be mapped after p",
+    "release_population_definition": "at risk at p with observed post-p L80 or right-censored post-p raw RPT follow-up"
+  },
+  "qualification_gates": {
+    "minimum_sample_gate_id": "MAIN_LODO_MIN25_V0_20260822",
+    "minimum_at_risk_per_prefix": 25,
+    "minimum_observed_l80_after_landmark_per_prefix": 25,
+    "minimum_common_p50_p100_observed_l80": 25,
+    "qualification_requires_both_landmarks": true,
+    "thresholds_may_not_be_lowered_after_result_access": true
+  },
+  "custody": {
+    "allowed_role_now": "multi_chemistry_development_candidate",
+    "same_family_joint_holdout_required": true,
+    "same_family_with": [
+      "UCONN_ISU_ILCC_LFP_2025",
+      "UCONN_MATHWORKS_LFP_SECOND_LIFE_2025"
+    ],
+    "counts_as_lfp_source_family": false,
+    "confirmation_eligible": false,
+    "individual_l80_exported": false,
+    "individual_total_followup_exported": false,
+    "training_authorized_by_rule": false
+  },
+  "pre_rule_outcome_access_assertions": {
+    "public_aggregate_cell_count_known": 251,
+    "public_readme_full_release_statement_seen": true,
+    "public_missingness_aggregate_counts_seen": true,
+    "individual_missingness_ids_seen_in_source_document_by_primary_path": true,
+    "individual_release_assignment_ids_seen_in_source_code_count": 13,
+    "individual_release_assignment_ids_exported_to_artifact": false,
+    "raw_rpt_member_payload_open_count": 0,
+    "raw_cycling_member_payload_open_count": 0,
+    "individual_capacity_or_l80_value_access_count": 0,
+    "capacity_fade_opened": false,
+    "q_interpolated_opened": false,
+    "official_process_data_imported": false,
+    "official_process_data_executed": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  }
+}

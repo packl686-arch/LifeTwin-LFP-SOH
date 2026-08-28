@@ -1,0 +1,103 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A8_20260824",
+  "freeze_time": "2026-08-24T02:42:00+08:00",
+  "timing_class": "post_SDU_A1_and_A6_execution_failures_post_A6_structure_audit_post_A7_ISU_correction_pre_SDU_A8_numeric_access_pre_any_A7_model_training",
+  "parent_effective_protocol_chain_sha256": "dbe91ed6dcc683d387860abd90bf0c8b1b251f83828cf3ec303f3c8468276472",
+  "classification": "post_failure_forward_SDU_coordinate_contract_correction_not_preregistration",
+  "known_at_freeze": {
+    "current_countable_interval_development_families": 3,
+    "current_countable_interval_internal_holdout_families": 0,
+    "SDU_A1_execution_failed_identity_contract": true,
+    "SDU_A6_execution_failed_global_Test_Time_contract": true,
+    "SDU_A1_or_A6_support_counts_exist": false,
+    "SDU_fullfile_identity_constant_member_count": 86,
+    "SDU_members_with_Test_Time_resets": 29,
+    "SDU_total_Test_Time_reset_boundaries": 59,
+    "SDU_members_with_Cycle_Index_resets": 0,
+    "SDU_unique_Battery_ID_count": 86,
+    "SDU_unique_Protocol_ID_count": 16,
+    "SDU_capacity_or_endpoint_seen_in_postclose_structure_audit": false,
+    "A7_model_predictions_seen": false,
+    "Tongji_model_input_truth_or_score_seen": false
+  },
+  "frozen_evidence": {
+    "identity_crosswalk_path": "research/early_cycle_shift/q1_v2_outputs/sdu_identity_crosswalk_a5_a1/member_identity_crosswalk.csv",
+    "identity_crosswalk_sha256": "737bb69c1d71872f201cb70e73df7d02b96e26a1a18ab8a151de534ecfd9124a",
+    "postclose_structure_aggregate_path": "research/early_cycle_shift/q1_v2_outputs/sdu_fullfile_identity_clock_a6_postclose_a1/identity_clock_aggregate.json",
+    "postclose_structure_aggregate_sha256": "98a822c1cab07d8485d511b955224d5a1124952e25622429b29dfbfa23a98bf1",
+    "historical_A6_failed_attempt_path": "research/early_cycle_shift/q1_v2_outputs/sdu_interval_qualification_v2_1_a6_a2/failed_attempt.json",
+    "historical_A6_failed_attempt_sha256": "393bbc080759dd7d43ef997eb75cac6316db786e74329179c9ddcee9c358354e"
+  },
+  "estimand_wording": {
+    "canonical": "capacity-threshold crossing interval under the frozen SDU observation rule",
+    "latent_physical_L80_equivalence_claim_allowed": false,
+    "Test_Time_is_lifetime_coordinate": false,
+    "Cycle_Index_is_cross_source_physical_equivalent_without_qualification": false
+  },
+  "SDU_identity_and_coordinate_contract": {
+    "physical_cell_key": "Battery_ID joined through the frozen 86-member outcome-free crosswalk",
+    "Battery_ID_and_Protocol_ID_constant_within_member_required": true,
+    "all_86_primary_use_members_required": true,
+    "canonical_record_sequence": "raw CSV row order as stored in each hash-locked archive member",
+    "canonical_endpoint_coordinate": "positive integral Cycle_Index",
+    "Cycle_Index_nondecreasing_in_raw_record_sequence_required": true,
+    "Test_Time_global_monotonicity_required": false,
+    "Test_Time_role": "stage-reset audit only",
+    "Test_Time_reset_handling": "count adjacent decreases without sorting shifting segmenting or repairing records",
+    "sorting_by_Test_Time_allowed": false,
+    "sorting_by_Cycle_Index_before_contract_check_allowed": false,
+    "same_Cycle_Index_multiple_rows_rule": {
+      "coordinate_emission": "one observation per unique Cycle_Index after raw-order monotonicity passes",
+      "capacity_aggregation": "maximum finite nonnegative Discharge_Capacity_Ah across rows in the same Cycle_Index",
+      "current_aggregation": "arithmetic mean of all finite negative Current_A rows in the same Cycle_Index",
+      "chunk_boundary_merge_required": true,
+      "diagnostic_band": "mean negative current within -0.48 A plus-or-minus 0.03 A is reference-performance-test capacity; all other eligible negative-current cycles are routine capacity"
+    },
+    "Protocol_ID_count": 16,
+    "source_family_count": 1,
+    "Protocol_ID_may_be_counted_as_independent_family": false
+  },
+  "endpoint_contract": {
+    "primary_landmark": 100,
+    "exact_routine_Cycle_Index_100_required": true,
+    "reference_capacity": "median of eligible routine capacities at exact Cycle_Index 1 through 10",
+    "minimum_reference_observations": 5,
+    "primary_threshold_fraction": 0.8,
+    "frozen_sensitivity_variants": [
+      "persistence_80",
+      "threshold_79",
+      "threshold_81"
+    ],
+    "interpolation_allowed": false,
+    "extrapolation_allowed": false,
+    "imported_lifetime_label_allowed": false,
+    "future_observations_allowed_for_features": false,
+    "future_observations_allowed_for_endpoint_adjudication": true,
+    "required_p100_interval_invariant": "every retained interval event has left_bound_coordinate greater_than_or_equal_to 100"
+  },
+  "new_numeric_attempt": {
+    "run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A8_A3",
+    "role": "development_only",
+    "same_run_id_retry_allowed": false,
+    "historical_A1_or_A6_retry_or_overwrite_allowed": false,
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "both_support_conditions_required": true,
+    "support_threshold_lowering_allowed": false,
+    "passed_source_family_increment": 1,
+    "failed_source_family_increment": 0,
+    "passed_source_may_be_called_independent_confirmation": false,
+    "result_may_change_identity_coordinate_endpoint_or_gate_rule": false
+  },
+  "reporting": {
+    "A1_and_A6_failures_must_remain_visible": true,
+    "Test_Time_reset_counts_must_be_reconciled_to_structure_audit": true,
+    "all_86_cell_flow_required": true,
+    "protocol_stratified_counts_required": true,
+    "support_pass_is_model_performance_evidence": false,
+    "support_pass_is_endpoint_robustness_evidence": false
+  },
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

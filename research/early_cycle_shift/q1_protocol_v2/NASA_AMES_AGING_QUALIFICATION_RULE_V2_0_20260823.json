@@ -1,0 +1,141 @@
+{
+  "rule_id": "LIFETWIN_Q1_V2_NASA_AMES_AGING_QUALIFICATION_20260823",
+  "issued_time": "2026-08-23T22:33:10+08:00",
+  "base_protocol_bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+  "amendment_a1_bundle_sha256": "01c2a689271290ef507e5b978448999257c88673881f8c1f4e9ed86425a56c02",
+  "source_family_id": "NASA_AMES_18650",
+  "campaign_scope": "NASA_AMES_AGING",
+  "role": "prior_exposed_development_only",
+  "can_be_holdout": false,
+  "snapshot": {
+    "expected_mat_file_count": 38,
+    "expected_unique_physical_cell_count": 34,
+    "expected_duplicate_physical_ids": [
+      "B0025",
+      "B0026",
+      "B0027",
+      "B0028"
+    ],
+    "duplicate_rule": "same_cell_id_representations_must_be_byte_identical_then_lexicographically_first_relative_path_is_canonical",
+    "top_level_variable_rule": "exactly_one_struct_named_as_cell_id"
+  },
+  "known_information_at_rule_freeze": {
+    "readme_and_official_catalog_metadata_read": true,
+    "file_sizes_sha256_headers_and_whosmat_read": true,
+    "ordinary_aging_mat_numeric_arrays_loaded": false,
+    "four_cell_third_party_csv_outcomes_seen_previously": true,
+    "random_walk_mat_arrays_deserialized_after_a1_for_step_comment_audit": true,
+    "random_walk_capacity_outcomes_calculated_or_reported": false,
+    "selection_based_on_ordinary_aging_outcomes": false
+  },
+  "rights_boundary": {
+    "official_access_level": "public",
+    "official_intended_use": "prognostic_algorithm_development",
+    "dataset_specific_license_identifier": null,
+    "analysis_and_derived_aggregate_reporting_candidate": true,
+    "raw_mat_redistribution_allowed": false,
+    "final_institutional_rights_check_required_before_public_release": true,
+    "official_catalog_url": "https://catalog.data.gov/dataset/li-ion-battery-aging-datasets"
+  },
+  "campaigns": [
+    {
+      "campaign_id": "NASA_FY08Q4_ROOM_TEMP_CC2A",
+      "cell_ids": ["B0005", "B0006", "B0007", "B0018"]
+    },
+    {
+      "campaign_id": "NASA_PULSE_ROOM_TEMP_B25_28",
+      "cell_ids": ["B0025", "B0026", "B0027", "B0028"]
+    },
+    {
+      "campaign_id": "NASA_43C_4A_B29_32",
+      "cell_ids": ["B0029", "B0030", "B0031", "B0032"]
+    },
+    {
+      "campaign_id": "NASA_ROOM_TEMP_B33_34_36",
+      "cell_ids": ["B0033", "B0034", "B0036"]
+    },
+    {
+      "campaign_id": "NASA_MULTI_TEMP_LOAD_B38_40",
+      "cell_ids": ["B0038", "B0039", "B0040"]
+    },
+    {
+      "campaign_id": "NASA_4C_MIXED_LOAD_B41_44",
+      "cell_ids": ["B0041", "B0042", "B0043", "B0044"]
+    },
+    {
+      "campaign_id": "NASA_4C_1A_B45_48",
+      "cell_ids": ["B0045", "B0046", "B0047", "B0048"]
+    },
+    {
+      "campaign_id": "NASA_4C_2A_CRASH_B49_52",
+      "cell_ids": ["B0049", "B0050", "B0051", "B0052"]
+    },
+    {
+      "campaign_id": "NASA_4C_2A_B53_56",
+      "cell_ids": ["B0053", "B0054", "B0055", "B0056"]
+    }
+  ],
+  "cycle_coordinate": {
+    "operation_type": "discharge",
+    "index": "one_based_order_among_raw_discharge_operations_in_matlab_cycle_array",
+    "outcome_dependent_renumbering": false,
+    "missing_or_rejected_operation_still_consumes_cycle_index": true
+  },
+  "capacity_observation": {
+    "measurement_class": "raw_trace_integrated_discharge_capacity_to_2p7V",
+    "time_field": "data.Time",
+    "current_field": "data.Current_measured",
+    "voltage_field": "data.Voltage_measured",
+    "cutoff_voltage_v": 2.7,
+    "crossing_rule": "first_raw_sample_voltage_le_cutoff",
+    "include_crossing_sample": true,
+    "interpolate_crossing": false,
+    "capacity_formula": "trapezoid(abs(current),time_from_first_sample_through_crossing_inclusive)/3600",
+    "source_capacity_field_used_as_primary": false,
+    "source_capacity_field_used_for_audit_only": true,
+    "fallback_if_trace_ineligible": false
+  },
+  "capacity_quality_gate": {
+    "same_length_time_current_voltage": true,
+    "minimum_sample_count_through_crossing": 2,
+    "finite_values_required": true,
+    "time_must_be_nondecreasing": true,
+    "positive_elapsed_time_required": true,
+    "first_voltage_must_exceed_cutoff": true,
+    "positive_capacity_required": true,
+    "maximum_capacity_ah": 3.5,
+    "capacity_monotonicity_imposed": false,
+    "anomalous_low_capacity_removed": false
+  },
+  "endpoint": {
+    "reference_capacity": "median_of_qualifying_capacity_cycles_1_to_10_minimum_one",
+    "threshold_fraction": 0.8,
+    "primary_landmark": 100,
+    "secondary_landmark": 50,
+    "at_risk_rule": "reference_defined_and_no_qualifying_capacity_le_threshold_in_cycles_11_through_landmark_and_exact_landmark_capacity_qualifies",
+    "event_rule": "first_qualifying_raw_capacity_after_landmark_le_threshold",
+    "censoring_rule": "last_qualifying_raw_capacity_after_landmark_when_no_event",
+    "interpolation": false,
+    "extrapolation": false,
+    "imported_life_label": false,
+    "baseline_sensitivity_minimum_qualifying_cycles": 5
+  },
+  "family_gate": {
+    "minimum_at_risk_cells_p100": 25,
+    "minimum_observed_post_p100_events": 25,
+    "aging_campaign_may_be_combined_with_other_qualified_nasa_campaigns_only_within_same_source_family": true,
+    "campaigns_count_as_independent_source_families": false
+  },
+  "output_boundary": {
+    "qualification_outputs_are_development_only": true,
+    "individual_capacity_trajectories_public_release": false,
+    "raw_mat_public_release": false,
+    "aggregate_gate_counts_publication_candidate": true,
+    "prefix_and_label_artifacts_must_remain_separate": true
+  },
+  "random_walk_disposition": {
+    "included_in_this_rule": false,
+    "reason": "reference_capacity_is_observed_at_cycle_zero_and_cycle_segmentation_requires_a_separate_pre_outcome_rule; cycle_zero_must_not_be_renumbered_to_cycle_one",
+    "future_use": "separate_compatibility_or_family_augmentation_rule_only"
+  }
+}

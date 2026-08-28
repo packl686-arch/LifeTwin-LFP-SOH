@@ -1,0 +1,13 @@
+{
+  "run_id": "STANFORD_NUMERIC_OPTIONAL_MISSINGNESS_V2_1_A50_A1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A50_STANFORD_OPTIONAL_MISSINGNESS_20260826",
+  "computation_status": "interrupted_by_operator_for_forward_performance_correction",
+  "reason": "The pure-Python static opcode interpreter was not computationally tractable for the 6.5 GB archive; no COMPLETE or scientific result was produced.",
+  "intermediate_directory": "research/early_cycle_shift/q1_v2_outputs/stanford_numeric_optional_missingness_v2_1_a50_a1.inprogress-294364",
+  "numeric_member_access_started": true,
+  "partial_result_is_not_scientific_evidence": true,
+  "A30_result_remains_immutable": true,
+  "source_increment": 0,
+  "model_or_holdout_access": false,
+  "superseded_by": "A50R1_fast_restricted_unpickle_forward_correction"
+}

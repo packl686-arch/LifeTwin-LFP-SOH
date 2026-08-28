@@ -1,0 +1,9 @@
+{
+  "schema_version": "lifetwin.a47r9.failed.v0.1",
+  "run_id": "A47R9_SOURCE_WITHIN_CENSOR_AWARE_DIAGNOSTIC_A1_20260826",
+  "terminal_status": "failed_engineering_or_diagnostic",
+  "exception_type": "A47R7ContractError",
+  "exception_message": "reference_capacity_Ah must be numeric",
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true
+}

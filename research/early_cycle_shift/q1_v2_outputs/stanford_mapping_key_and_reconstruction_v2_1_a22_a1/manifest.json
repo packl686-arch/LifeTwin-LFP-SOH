@@ -1,0 +1,10 @@
+{
+  "A21_inventory_only": true,
+  "completion_marker_written_last": true,
+  "deserialization_or_numeric_semantics": false,
+  "implementation_lock_sha256": "17a103231e6b5c36577d092afd993233975142d315497fcbe633abff9ed35c85",
+  "protocol_effective_sha256": "622f47121e3cab3522feb42748c39c3614ae7e6b481264fa14852a363682e66e",
+  "result_sha256": "0cd7c857fa975ad89d0036af63ac27bd8098574176933a1925e9046dd7af0f20",
+  "run_id": "STANFORD_MAPPING_KEY_AND_RECONSTRUCTION_AUDIT_V2_1_A22_A1",
+  "source_count_increment": 0
+}

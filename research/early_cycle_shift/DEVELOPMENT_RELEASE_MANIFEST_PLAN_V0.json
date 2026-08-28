@@ -1,0 +1,174 @@
+{
+  "schema_version": "lifetwin.development_release_plan.v0.1",
+  "plan_id": "MATR_ISU_DEVELOPMENT_RELEASE_V0_20260823",
+  "generated_at_utc": "2026-08-23T00:45:05.464Z",
+  "frozen_before_train_authorization": true,
+  "landmarks": [
+    50,
+    100
+  ],
+  "package_inventory": [
+    "feature_schema.json",
+    "label_schema.json",
+    "prefix_p050.csv",
+    "prefix_p100.csv",
+    "labels_p050.csv",
+    "labels_p100.csv",
+    "package_manifest.json",
+    "hashes.sha256"
+  ],
+  "campaigns": [
+    {
+      "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "snapshot_id": "MATR_FASTCHARGE_LOCAL_140_JSON_20260822",
+      "intended_role": "development",
+      "package_id": "matr_severson_fastcharge_2019_v0",
+      "source_snapshot_artifact": "MATR_FASTCHARGE_SNAPSHOT_MANIFEST_V0.json",
+      "source_snapshot_file_sha256": "0e5f3fef73129df75fbe8405d6220e311f983057f5789340c849d1e75d7b71ef",
+      "source_snapshot_content_sha256": "7f4c9bd6c65c344aa73b97cd305ac3e24893195adc75e061d84ba0f315f47416",
+      "qualification_summary_artifact": "MATR_QUALIFICATION_SUMMARY_V0.csv",
+      "qualification_summary_file_sha256": "0b308f59ad5fa00df84a20bc63251a9b251a5966bc948e5bb25abad61a95a259",
+      "qualification_counts_by_prefix": {
+        "50": {
+          "physical_cell_count": 134,
+          "prefix_row_count": 6700,
+          "label_row_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51
+        },
+        "100": {
+          "physical_cell_count": 134,
+          "prefix_row_count": 13400,
+          "label_row_count": 134,
+          "observed_event_count": 83,
+          "right_censored_count": 51
+        }
+      },
+      "feature_columns": [
+        "source_family_id",
+        "campaign_id",
+        "snapshot_id",
+        "physical_cell_id",
+        "cycle_index",
+        "prefix_p",
+        "discharge_capacity_ah",
+        "q_ref_ah",
+        "q_ref_rule_id",
+        "soh",
+        "capacity_rule_id",
+        "cycle_index_rule_id",
+        "upstream_snapshot_id"
+      ],
+      "generator_bundle_sha256": "a3314002b8522bca72cd74af14f92d9f3c236d705b7be39b4473a2cc7fb3caab",
+      "generator_files_sha256": {
+        "development_release_contract": "8916d96e8d6342aad0b73e137b6bbbfeff84097dfdb3405c342b7feb95dbf5d8",
+        "matr_development_release": "6bac660998e46fdbaea45e073032fca066140c35bbd95a1d9f45bc878878e99d",
+        "matr_qualification_logic": "e2d18b21dfac17858d8970a392c7f6fa3bf4bc092780f7a3644689c19c0acd22",
+        "matr_summary_reader": "555d47dd4c3bc3310667cbdb9ba01922e4b34b52720035b76fb3932bd3049c11",
+        "snapshot_manifest_verifier": "6379772f16bb505f0347ba2ea95a845b05198afa3ea230e4406777161ce57a35"
+      }
+    },
+    {
+      "campaign_id": "ISU_ILCC_2024",
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+      "intended_role": "development",
+      "package_id": "isu_ilcc_2024_v0",
+      "source_snapshot_artifact": "ISU_ILCC_RAW_ARCHIVE_SNAPSHOT_V0.json",
+      "source_snapshot_file_sha256": "387931be96ac4835d12990284a507c57c5a501dd7539453101c137ec11b4b265",
+      "source_snapshot_content_sha256": "f45f17ae76833347cd3fba4c88268048aaa693914b1ea54b6a980f0f524030b2",
+      "qualification_summary_artifact": "ISU_ILCC_QUALIFICATION_SUMMARY_V0.csv",
+      "qualification_summary_file_sha256": "4754305ebf79dbff9d89656a73ab1a08630bf9550fb4b3681c8b9ca25f55b513",
+      "qualification_counts_by_prefix": {
+        "50": {
+          "physical_cell_count": 249,
+          "prefix_row_count": 12450,
+          "label_row_count": 249,
+          "observed_event_count": 203,
+          "right_censored_count": 46
+        },
+        "100": {
+          "physical_cell_count": 243,
+          "prefix_row_count": 24300,
+          "label_row_count": 243,
+          "observed_event_count": 203,
+          "right_censored_count": 40
+        }
+      },
+      "feature_columns": [
+        "source_family_id",
+        "campaign_id",
+        "snapshot_id",
+        "physical_cell_id",
+        "cycle_index",
+        "prefix_p",
+        "discharge_capacity_ah",
+        "charge_capacity_ah",
+        "discharge_start",
+        "discharge_stop",
+        "q_ref_ah",
+        "q_ref_rule_id",
+        "soh_discharge",
+        "capacity_rule_id",
+        "cycle_index_rule_id",
+        "upstream_snapshot_id"
+      ],
+      "generator_bundle_sha256": "14791213639dc832727bd9d863e57a1ef6c3bcefb348c0a04c85066ec407d540",
+      "generator_files_sha256": {
+        "development_release_contract": "8916d96e8d6342aad0b73e137b6bbbfeff84097dfdb3405c342b7feb95dbf5d8",
+        "isu_ilcc_archive_verifier": "4d0bfd13b08ccbf96e47dc92645f25f92302fcb275c01a6819a48d74d060f7b1",
+        "isu_ilcc_development_release": "683ec1bc54d6397c509c0fca32cb6081cb7cc8a25bbbcb411fa8f381a4659794",
+        "isu_ilcc_member_projection": "ebcad74519610741645447bc283727c581cbb7459cd16beb49c988b4ce07a66d",
+        "isu_ilcc_qualification_logic": "182e0f338cf28abdf5c3ce6f8a8f7d87d4e570b7f30e82743258eaf45ef43890",
+        "isu_ilcc_qualification_run": "7fc11f4f8dbf50a9a06a7ebb58967dac27c3a2bfd7f47859319ee0e072e3b33a",
+        "isu_ilcc_streaming_reader": "aa313f0e7d2fde3afe671a3879de14df8ae2d1b84c19cc30e06fc07dfa779a78"
+      }
+    }
+  ],
+  "authorization_contract": {
+    "schema_version": "lifetwin.train_authorization.v0.1",
+    "artifact_name": "TRAIN_AUTHORIZATION.json",
+    "authorized_campaign_ids": [
+      "MATR_SEVERSON_FASTCHARGE_2019",
+      "ISU_ILCC_2024"
+    ],
+    "authorized_source_family_ids": [
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "required_boolean_values": {
+      "development_label_release_authorized": true,
+      "model_training_authorized": true,
+      "formal_lodo_authorized": true,
+      "holdout_input_open_authorized": false,
+      "holdout_truth_release_authorized": false,
+      "holdout_scoring_authorized": false
+    }
+  },
+  "policy": {
+    "protocol_freeze_record_required_before_train_authorization": true,
+    "train_authorization_exists_at_plan_freeze": false,
+    "development_release_executed_at_plan_freeze": false,
+    "development_labels_released_at_plan_freeze": false,
+    "model_training_performed_at_plan_freeze": false,
+    "holdout_input_opened_at_plan_freeze": false,
+    "holdout_truth_released_at_plan_freeze": false,
+    "holdout_scoring_authorized_at_plan_freeze": false,
+    "p50_and_p100_require_independent_source_passes": true,
+    "outcome_missing_cells_excluded_from_release": true,
+    "right_censored_cells_retained": true,
+    "prefix_and_label_tables_physically_separate": true,
+    "team_member_review_required": false,
+    "mutual_review_stage_removed_by_user": true,
+    "wrapper_scripts_sha256": {
+      "build_matr_development_release.py": "f7fcb55d204787f57d95664983030c59dd6e285440035f78643c1e99fcdae935",
+      "build_isu_ilcc_development_release.py": "0310c6e9c20241b455eea7eebd547e6d08462fcb2986c2552a64f24e66de4edb"
+    },
+    "test_files_sha256": {
+      "test_development_release.py": "a4fb676fc32dbcad19ff281977e74b190c1a90e480a69f816d1aa97f13c4d144",
+      "test_development_source_releases.py": "325e411ea8e338281e5945147d276f2567b9161bd8742b4795cc06d238efc38e"
+    }
+  },
+  "plan_content_sha256": "d09898f51159ca22cd6b88120d24bbab8be02d3f5e74bc79a8def463e3468720"
+}

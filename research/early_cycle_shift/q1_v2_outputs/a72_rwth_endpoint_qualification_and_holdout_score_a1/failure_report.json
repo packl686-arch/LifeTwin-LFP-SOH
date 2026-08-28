@@ -1,0 +1,10 @@
+{
+  "computation_status": "failed_closed",
+  "endpoint_or_truth_accessed": true,
+  "exception_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\76827\\\\Documents\\\\Codex\\\\2026-07-19\\\\ai\\\\LifeTwin-Competition-Workspace\\\\research\\\\early_cycle_shift\\\\q1_v2_outputs\\\\a72_rwth_endpoint_qualification_and_holdout_score_a1.inprogress-6b2a38a32a644170b1da004be97d1b8e\\\\rwth_endpoint_qualification_and_holdout_score.json'",
+  "exception_type": "FileNotFoundError",
+  "qualification_counts_computed": false,
+  "run_id": "A72_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_A1_20260828",
+  "schema_version": 1,
+  "scientific_evidence_increment": 0
+}

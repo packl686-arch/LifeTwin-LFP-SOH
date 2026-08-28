@@ -1,0 +1,39 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a56r3_farasis_rpt_layout_inventory.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A56R3_FARASIS_RPT_LAYOUT_INVENTORY_20260827",
+  "status": "frozen_post_A56R2_failure_pre_A56R3_layout_access",
+  "created_date": "2026-08-27",
+  "standing_user_authorization": "continue_the_full_research_workflow_autonomously",
+  "execution_decision": "authorized_for_one_outcome_free_string_layout_inventory",
+  "prior_attempts": {
+    "A56": "failed_row_orientation_contract_no_endpoint_aggregate",
+    "A56R1": "completed_string_token_inventory_no_numeric_values",
+    "A56R2": "failed_same_label_column_contract_no_endpoint_aggregate"
+  },
+  "bound_archive": {
+    "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+    "size_bytes": 1728551,
+    "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+    "expected_workbooks": 123
+  },
+  "allowed_access": {
+    "first_20_rows_string_cells_and_their_row_column_positions": true,
+    "exact_coordinate_labels": ["rpt number", "rpt"],
+    "exact_capacity_labels": ["discharge_ah", "discharge_cap"],
+    "RPT_ordinal_string_tokens": "case_insensitive_RPT_plus_nonnegative_integer",
+    "numeric_cell_values": false,
+    "capacity_endpoint_or_label_values": false,
+    "raw_identity_or_member_path_export": false,
+    "number_relationship_workbook_raw_Parquet_or_Tongji": false
+  },
+  "output": "aggregate_layout_pattern_frequency_only",
+  "run_contract": {
+    "run_id": "FARASIS_A56R3_RPT_LAYOUT_INVENTORY_A1_20260827",
+    "run_basename": "farasis_a56r3_rpt_layout_inventory_a1",
+    "RUN_STARTED_before_first_workbook_layout_access": true,
+    "same_run_id_retry": false,
+    "terminal_marker_last": true
+  },
+  "claim_boundary": "Outcome-free string-layout inventory only; no numeric capacity, endpoint, support, model, or validation inference.",
+  "scientific_evidence_increment": 0
+}

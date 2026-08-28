@@ -1,0 +1,26 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T18:02:36.436954+08:00",
+  "finalized_at_utc": "2026-08-27T10:02:36.436954Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_grouped_rpt_qualification.json",
+      "sha256": "1b60ab0de5e72ef8ecdc1ed42a4138f5602d388b1f2fa415d400224a6a24c87b",
+      "size_bytes": 4353
+    },
+    {
+      "relative_path": "anonymous_cell_endpoint_ledger.jsonl",
+      "sha256": "54b7f8f663cb3a8bbc6bfe3f14459386c11152883a8b8390a63cfa59fdb85978",
+      "size_bytes": 193760
+    }
+  ],
+  "payload_file_count": 2,
+  "payload_total_size_bytes": 198113,
+  "relative_path_encoding": "posix",
+  "reservation_id": "40fd5a31486644c68e0c469cc629449a",
+  "run_basename": "farasis_a56r6_grouped_rpt_qualification_a1",
+  "run_id": "FARASIS_A56R6_GROUPED_RPT_QUALIFICATION_A1_20260827",
+  "schema_version": 1
+}

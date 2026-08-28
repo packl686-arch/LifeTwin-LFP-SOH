@@ -1,0 +1,38 @@
+{
+  "schema_version": "lifetwin.post_a44r2.diagnostic_evidence_addendum.r2.v0.1",
+  "addendum_id": "POST_A44R2_DIAGNOSTIC_EVIDENCE_ADDENDUM_R2_20260826",
+  "observed_at": "2026-08-26T14:40:27.7410894+08:00",
+  "current_state": {
+    "authoritative_pointer": "A44R2",
+    "current_analysis_eligible_comparable_development_families": 0,
+    "model_ready_development_families": 0,
+    "interval_holdout_families": 0,
+    "pointer_changed": false
+  },
+  "d_lfpdata_use": {
+    "inventory_used": true,
+    "nasa_ordinary_ageing_coordinate_diagnostic": "completed, one prior-exposed NASA_AMES_18650 family, scientific increment 0",
+    "stanford_processed_capacity_only_sensitivity": "completed, 181 observation-defined events, physical-cycle/comparability unresolved, scientific increment 0",
+    "training_or_holdout_use": false
+  },
+  "a47r13": {
+    "raw_run_status": "completed_exploratory_source_within_diagnostic",
+    "independent_metric_audit_status": "failed_contract",
+    "audit_path": "research/early_cycle_shift/reproducibility/A47R13_NUMERIC_RESULT_AUDIT_20260826.json",
+    "canonical_erratum": "research/early_cycle_shift/reproducibility/A47R13_RESULT_BOUNDARY_ERRATUM_20260826.json",
+    "critical_issue": "MATR_A123_FASTCHARGE/lognormal has six inner-fold inner_nll_by_penalty JSON nulls while parent model is marked complete",
+    "interpretation": "raw source-within NLLs are not accepted as clean performance evidence",
+    "source_gate_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false
+  },
+  "claims_forbidden": [
+    "LODO",
+    "external_validation",
+    "model_ready",
+    "algorithm_superiority",
+    "clean finite performance evidence from A47R13"
+  ],
+  "supersession_policy": "raw A47R13 and prior addenda remain immutable; current manuscript and summaries must cite this addendum plus the numeric audit"
+}

@@ -1,0 +1,10 @@
+{
+  "implementation_lock_sha256": "6db8cffa2dbca06357175a8ed8f4123b131585f0cb7e4e0ab8f0f9bbf1efc14e",
+  "new_truth_or_raw_payload_access": false,
+  "pid": 72348,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A74_ATTRIBUTION_ABLATION_20260828",
+  "protocol_sha256": "6244d1ec1c0e06551e0d6b67811d2d61c13e453cbc434a4c2fab980bf3a5a9b6",
+  "run_id": "A74_ATTRIBUTION_ABLATION_A1_20260828",
+  "schema_version": "lifetwin.a74.run_started.v1",
+  "started_at_utc": "2026-08-28T04:42:28.489237+00:00"
+}

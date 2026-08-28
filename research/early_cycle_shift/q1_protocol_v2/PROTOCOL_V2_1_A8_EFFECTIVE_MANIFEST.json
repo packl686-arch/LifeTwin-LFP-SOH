@@ -1,0 +1,18 @@
+{
+  "SDU_A1_and_A6_failures_preserved": true,
+  "SDU_A8_run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A8_A3",
+  "chain": [
+    {
+      "sha256": "dbe91ed6dcc683d387860abd90bf0c8b1b251f83828cf3ec303f3c8468276472",
+      "stage": "A7_effective_parent"
+    },
+    {
+      "sha256": "776d5cc62892790f661e6d0d1e13886d79addac4f5abdef83bf964a4fabde793",
+      "stage": "A8_SDU_coordinate_contract_forward_correction"
+    }
+  ],
+  "effective_protocol_chain_sha256": "7efd3a15695ab18d817fc5f33e1b7c10965076a82ed6f472bf0f8fa06394498e",
+  "holdout_scoring_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A8_20260824",
+  "training_authorized": false
+}

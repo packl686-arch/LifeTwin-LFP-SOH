@@ -1,0 +1,169 @@
+{
+  "Tongji_accessed": false,
+  "capacity_schema_variant_workbooks": {
+    "discharge_ah": 81,
+    "discharge_cap": 42
+  },
+  "coordinate_QC": {
+    "maximum_rows_per_RPT": 88,
+    "workbooks_with_raw_order_reversal": 1,
+    "workbooks_with_repeated_RPT_rows": 81
+  },
+  "current_scientific_increments": {
+    "analysis_eligible_comparable_family": 0,
+    "interval_holdout_family": 0,
+    "model_ready_family": 0,
+    "support_family": 0
+  },
+  "estimand": "source_specific_grouped_RPT_ordinal_after_fifth_unique_RPT_not_p100_not_physical_cycle",
+  "event_interval_width_RPT_ordinal": {
+    "maximum": 2,
+    "median": 1.0,
+    "minimum": 1
+  },
+  "later_recovery_after_primary_crossing": 3,
+  "measurement_coordinate_gates": {
+    "comparable_to_current_p100_sources": false,
+    "periodic_C_over_3_RPT_capacity_supported_by_official_supplement": true,
+    "physical_cycle_or_EFC_mapping_established": false,
+    "planned_vs_realized_RPT_schedule_established": false,
+    "within_RPT_median_is_post_result_source_specific_reducer": true
+  },
+  "primary_flow": {
+    "already_failed_at_or_before_fifth_unique_RPT": 6,
+    "at_risk": 117,
+    "interval_event": 58,
+    "no_post_landmark_followup": 0,
+    "reference_incomplete": 0,
+    "right_censored": 59,
+    "total": 123
+  },
+  "primary_persistence_status": {
+    "confirmed_low": 47,
+    "confirmed_recovery": 3,
+    "no_next_valid_observation": 8
+  },
+  "schema_version": "lifetwin.farasis_a56r6.grouped_rpt_qualification.aggregate.v1",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "stratified_primary_flow": {
+    "PA-b1|direct": {
+      "at_risk": 6,
+      "event": 1,
+      "right_censored": 5,
+      "total": 6
+    },
+    "PA-b2|direct": {
+      "at_risk": 5,
+      "right_censored": 5,
+      "total": 5
+    },
+    "PA-b3|direct": {
+      "at_risk": 8,
+      "event": 3,
+      "right_censored": 5,
+      "total": 8
+    },
+    "PB-b1|1_CCCV": {
+      "at_risk": 9,
+      "right_censored": 9,
+      "total": 9
+    },
+    "PB-b1|2_MP": {
+      "at_risk": 1,
+      "right_censored": 1,
+      "total": 1
+    },
+    "PB-b2|1_MP": {
+      "at_risk": 2,
+      "right_censored": 2,
+      "total": 2
+    },
+    "PB-b2|2_CCCV": {
+      "at_risk": 2,
+      "right_censored": 2,
+      "total": 2
+    },
+    "PC-b1|1_CCCV": {
+      "already_failed_at_or_before_fifth_unique_RPT": 4,
+      "at_risk": 51,
+      "event": 27,
+      "right_censored": 24,
+      "total": 55
+    },
+    "PC-b1|2_MP": {
+      "at_risk": 2,
+      "event": 2,
+      "total": 2
+    },
+    "PC-b2|1_CCCV": {
+      "already_failed_at_or_before_fifth_unique_RPT": 2,
+      "at_risk": 18,
+      "event": 18,
+      "total": 20
+    },
+    "PC-b2|2_Driving": {
+      "at_risk": 2,
+      "event": 2,
+      "total": 2
+    },
+    "PD|direct": {
+      "at_risk": 11,
+      "event": 5,
+      "right_censored": 6,
+      "total": 11
+    }
+  },
+  "support_gate": {
+    "minimum_at_risk": 25,
+    "minimum_interval_events": 25,
+    "passed": true
+  },
+  "training_authorized": false,
+  "variant_flows": {
+    "mean_first_crossing_80": {
+      "already_failed_at_or_before_fifth_unique_RPT": 0,
+      "at_risk": 123,
+      "interval_event": 55,
+      "no_post_landmark_followup": 0,
+      "reference_incomplete": 0,
+      "right_censored": 68,
+      "total": 123
+    },
+    "median_first_crossing_79": {
+      "already_failed_at_or_before_fifth_unique_RPT": 6,
+      "at_risk": 117,
+      "interval_event": 55,
+      "no_post_landmark_followup": 0,
+      "reference_incomplete": 0,
+      "right_censored": 62,
+      "total": 123
+    },
+    "median_first_crossing_80": {
+      "already_failed_at_or_before_fifth_unique_RPT": 6,
+      "at_risk": 117,
+      "interval_event": 58,
+      "no_post_landmark_followup": 0,
+      "reference_incomplete": 0,
+      "right_censored": 59,
+      "total": 123
+    },
+    "median_first_crossing_81": {
+      "already_failed_at_or_before_fifth_unique_RPT": 6,
+      "at_risk": 117,
+      "interval_event": 63,
+      "no_post_landmark_followup": 0,
+      "reference_incomplete": 0,
+      "right_censored": 54,
+      "total": 123
+    },
+    "median_persistence_confirmed_80": {
+      "already_failed_at_or_before_fifth_unique_RPT": 6,
+      "at_risk": 117,
+      "interval_event": 48,
+      "no_post_landmark_followup": 0,
+      "reference_incomplete": 0,
+      "right_censored": 69,
+      "total": 123
+    }
+  }
+}

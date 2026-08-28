@@ -1,0 +1,66 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a13.complete",
+  "status_time": "2026-08-24T05:12:32+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A13_20260824",
+  "effective_protocol_chain_sha256": "eb973861b4894536f88bd0175af4c22ba232f0bc90e2aa314f0589199d4ebbb1",
+  "source_gate_snapshot": {
+    "path": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "counts": {
+      "support_qualified_development": 4,
+      "analysis_eligible_comparable_development": 3,
+      "interval_internal_holdout": 0
+    }
+  },
+  "Farasis": {
+    "canonical_role": "development candidate with exact raw-byte custody and outcome-free aggregate member-structure audit only",
+    "A12_raw_byte_custody": {
+      "run_id": "FARASIS_RAW_ACQUISITION_V2_1_A12_A1",
+      "execution_status": "completed",
+      "archive_size_bytes": 8988222015,
+      "archive_md5": "f52a422126fd80c6722eb6e05508f4e1",
+      "archive_sha256": "12f5dbbc4c00196c23c3b5d1a3df58c9681b1918e1b04253d24f5c6c8811b2e0",
+      "byte_identity_verified": true
+    },
+    "A13_member_structure": {
+      "run_id": "FARASIS_RAW_MEMBER_STRUCTURE_V2_1_A13_A1",
+      "execution_status": "completed",
+      "result_sha256": "2271cdd35a2c21e0ad4d4436aae16ade3fbc1cb703477ff0098e4a2532ff4091",
+      "manifest_sha256": "73d983f268124a37808711c7bcccb395375be938bef2bc46f5ab388d66dc9ea2",
+      "completion_marker_sha256": "26a3d49350efe134641297a6a7df4184ee7490342bc3faaf2784f40ed55145ce",
+      "implementation_lock_sha256": "a3fca9e4faca95b0e4817848501715f8f5c9b07acbdffba6b6af4e849fc55e3b",
+      "container_type": "zip64",
+      "member_count": 140,
+      "file_count": 123,
+      "directory_count": 17,
+      "Parquet_file_count": 123,
+      "top_level_component_count": 1,
+      "encrypted_member_count": 0,
+      "unsafe_path_count": 0,
+      "local_header_or_compressed_bound_issue_count": 0,
+      "member_names_decoded_in_restricted_process": true,
+      "individual_member_names_exported": false,
+      "member_payloads_decompressed_or_read": false,
+      "Parquet_footer_schema_or_rows_read": false,
+      "CRC_verified": false,
+      "numeric_or_outcome_values_seen": false,
+      "aggregate_qualification_seen": false
+    },
+    "scientific_support_status": "not_evaluated",
+    "measurement_comparability_status": "not_established; published L90 and variable-RPT/EFC50 interpolation differ from the current exact-p100 observation-defined L80 contract",
+    "development_family_count_increment": 0,
+    "next_action": "freeze a separate payload-schema and coordinate-feasibility rule before any Parquet footer or payload access; do not treat support as comparability"
+  },
+  "RWTH": {
+    "canonical_role": "process-sealed internal holdout candidate with validated byte custody; not qualified or scored",
+    "container_metadata_scope": "ZIP64 trailer and central-directory metadata structure internally consistent",
+    "member_payload_CRC_verified": false,
+    "local_header_consistency_verified": false,
+    "source_count_increment": 0
+  },
+  "source_gate_passed": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

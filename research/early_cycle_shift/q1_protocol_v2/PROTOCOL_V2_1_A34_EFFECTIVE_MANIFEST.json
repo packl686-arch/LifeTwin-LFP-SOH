@@ -1,0 +1,15 @@
+{
+  "A32_scientific_engine_unchanged": true,
+  "A33_interruption_preserved": true,
+  "A33_run_retried_or_resumed": false,
+  "amendment_a34_bundle_sha256": "d2c7a8c6627d133d2342e279a05908cb7abfb4f5934169a77fd50eb3e3320157",
+  "comparable_increment_under_A34": 0,
+  "effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+  "holdout_numeric_access_or_scoring_authorized": false,
+  "parent_effective_protocol_chain_sha256": "bc79e4744e8fcc100e6029dcfdf3c51dbf2dc3da576f82117683641d0523a6a8",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824",
+  "required_entrypoint": "python -m scripts.audit_stanford_positional_prefix_suffix_firewall_a34",
+  "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+  "support_increment_if_future_pass": 1,
+  "training_authorized": false
+}

@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T18:42:26.916655+08:00",
+  "finalized_at_utc": "2026-08-27T10:42:26.916655Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "2520625d10084e3aa04c6518beec189c",
+  "reservation_sha256": "7daec051bbead2df01996e4aacd53ab31822b3fc4b94eac6100d1db1955b5220",
+  "run_basename": "farasis_a58_source_within_rpt_aft_a1",
+  "run_id": "FARASIS_A58_SOURCE_WITHIN_RPT_AFT_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "FAILED"
+}

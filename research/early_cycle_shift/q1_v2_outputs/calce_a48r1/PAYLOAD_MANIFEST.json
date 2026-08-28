@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.a48r1.payload_manifest.v0.1",
+  "run_id": "A48R1_CALCE_IDENTITY_COVERAGE_AUDIT_20260826",
+  "payloads": {
+    "aggregate_identity_coverage.json": "555fbabe7ec29fa70b57d623ff84c40898d3c2197df60f44eb1e1149a3eea851",
+    "identity_coverage_report.md": "bc17bd823ba4a1c07db5260e876b812013a68c0e0e59e48bdfa31cfa5ff76061",
+    "protocol.json": "d60408c7a8f5839e1441e268849fa197523d857b50976abdda2c2d27a61ec4ea"
+  },
+  "payload_bytes_opened": false,
+  "scientific_evidence_increment": 0
+}

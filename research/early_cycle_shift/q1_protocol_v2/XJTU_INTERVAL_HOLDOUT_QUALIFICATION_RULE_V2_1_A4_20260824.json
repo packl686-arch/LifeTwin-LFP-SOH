@@ -1,0 +1,152 @@
+{
+  "rule_id": "XJTU_INTERVAL_HOLDOUT_QUALIFICATION_RULE_V2_1_A4_20260824",
+  "freeze_time": "2026-08-24T00:20:52.505+08:00",
+  "source_family_id": "XJTU_NMC",
+  "evidence_role": "process_sealed_internal_holdout_with_aggregate_qualification_exposure",
+  "external_or_blinded_claim_allowed": false,
+  "effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "interval_score_lock_bundle_sha256": "d55e490c90948c9e14abdde3ea27ff7857a3d82b208a0c06c77fa5c06c4faa55",
+  "timing": {
+    "archive_hash_verified": true,
+    "central_directory_seen": true,
+    "published_data_introduction_seen": true,
+    "author_reader_code_seen": true,
+    "numeric_capacity_array_seen": false,
+    "individual_L80_or_imported_cycle_life_seen": false,
+    "custody_incident_member_length_seen": true,
+    "custody_incident_recorded_before_rule": true,
+    "V2_model_prediction_seen": false
+  },
+  "archive_contract": {
+    "size_bytes": 2438769934,
+    "md5": "a635cef9678e0de21f9d5c1f78a4342c",
+    "sha256": "009deeda5ca935bf7b6230497aa492db12af120b6fc5211a9af05352affe55b1",
+    "member_count": 58,
+    "cell_mat_count": 55,
+    "member_identity_sha256": "3bd63892e37064c0748ed0cf91c815f2e46c48c8e71c083dbae4a0fa833b20de",
+    "batch_cell_counts": [8, 15, 8, 8, 8, 8],
+    "all_batches_one_source_family": true,
+    "all_55_cell_members_must_be_retained_in_custody_ledger": true,
+    "all_54_unexposed_members_must_parse_without_repair": true
+  },
+  "custody_incident": {
+    "excluded_member": "Battery Dataset/Batch-1/2C_battery-1.mat",
+    "exposure": "whosmat data struct dimension 1 by 390",
+    "capacity_or_L80_seen": false,
+    "numeric_array_may_be_opened_later": false,
+    "counts_toward_support_gate": false,
+    "future_scoring_allowed": false,
+    "remaining_unexposed_cells": 54
+  },
+  "mat_access_contract": {
+    "format": "MATLAB_5",
+    "required_top_level_variables": ["data", "summary"],
+    "data_struct_field_count": 8,
+    "data_field_positions_used": {
+      "voltage_V": 2,
+      "current_A": 3,
+      "description": 7
+    },
+    "summary_capacity_field_position_used": 1,
+    "summary_imported_cycle_life_field_position_forbidden": 8,
+    "scipy_full_struct_materialization_is_custody_only": true,
+    "imported_cycle_life_field_may_be_indexed_or_exported": false,
+    "individual_arrays_or_truth_may_be_printed": false
+  },
+  "coordinate": {
+    "name": "xjtu_source_outer_cycle_index",
+    "definition": "one_based_position_in_source_data_struct",
+    "sort_or_reorder": false,
+    "renumber": false,
+    "interpolate_missing_visits": false,
+    "equivalent_full_cycle_conversion": false
+  },
+  "capacity_observation": {
+    "measurement_class": "xjtu_observed_full_test_discharge_capacity",
+    "description_required_case_insensitive_substring": "test capacity",
+    "capacity_value": "source_summary_capacity_at_same_outer_cycle",
+    "trace_required": true,
+    "trace_minimum_samples": 10,
+    "negative_current_threshold_A": -0.05,
+    "minimum_negative_current_samples": 2,
+    "maximum_terminal_voltage_minimum_V": 2.55,
+    "minimum_charge_voltage_maximum_V": 4.15,
+    "capacity_allowed_open_closed_Ah": [0.0, 3.0],
+    "interpolation": false,
+    "extrapolation": false,
+    "smoothing": false,
+    "monotonic_repair": false,
+    "author_get_degradation_trajectory_allowed": false,
+    "imported_summary_cycle_life_allowed": false
+  },
+  "endpoint": {
+    "estimand": "latent_physical_L80_crossing_interval_on_source_outer_cycle_coordinate",
+    "primary_landmark": 100,
+    "reference_capacity": "median_of_qualifying_observed_test_capacities_at_exact_outer_cycles_1_to_10",
+    "minimum_reference_observations": 5,
+    "threshold_fraction": 0.8,
+    "at_risk": "exact_outer_cycle_100_qualifying_capacity_strictly_above_threshold_and_at_least_one_later_qualifying_visit",
+    "interval_left": "last_qualifying_visit_above_threshold_before_first_at_or_below_threshold",
+    "interval_right": "first_qualifying_visit_at_or_below_threshold",
+    "right_censor_left": "last_qualifying_visit_above_threshold_if_no_event_observed",
+    "right_censor_right": null,
+    "post_event_recovery": "flag_and_retain_first_interval",
+    "operational_first_recorded_L80_is_primary": false
+  },
+  "inspection_schedule_classes": {
+    "Batch-1": "full_discharge_every_outer_cycle",
+    "Batch-2": "full_discharge_every_outer_cycle",
+    "Batch-3": "full_discharge_every_outer_cycle",
+    "Batch-4": "capacity_test_after_each_outer_cycle",
+    "Batch-5": "capacity_test_after_cycle20_then_approximately_every11",
+    "Batch-6": "capacity_test_approximately_every5"
+  },
+  "scientific_gate": {
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "both_required": true,
+    "custody_excluded_member_counts": false,
+    "threshold_reduction_after_result_allowed": false,
+    "nearby_visit_relabelled_as_exact_p100_allowed": false,
+    "six_batches_count_as_six_independent_families": false
+  },
+  "four_stage_custody": {
+    "stage_1_aggregate_qualification": "authorized_once_by_this_rule",
+    "stage_2_outcome_free_prefix_release": "not_created_or_authorized_by_this_rule",
+    "stage_3_prediction_commitment": "not_authorized_by_this_rule",
+    "stage_4_one_time_truth_scoring": "not_authorized_by_this_rule",
+    "individual_truth_location": "restricted_D_drive_custody_package_only",
+    "repository_output": "aggregate_only",
+    "primary_analysis_path_may_open_truth_vault": false
+  },
+  "outputs": {
+    "separate_execution_and_scientific_status": true,
+    "aggregate_required": [
+      "execution_status",
+      "computation_status",
+      "scientific_gate_status",
+      "support_status",
+      "physical_cell_file_count",
+      "custody_excluded_cell_count",
+      "numerically_qualified_cell_count",
+      "p100_at_risk_count",
+      "p100_interval_event_count",
+      "p100_right_censor_count",
+      "interval_width_median",
+      "interval_width_q90",
+      "interval_width_max",
+      "post_event_recovery_cell_count"
+    ],
+    "individual_endpoint_rows_in_repository": false,
+    "truth_vault_random_opaque_ids": true,
+    "truth_vault_hash_only_in_repository_manifest": true
+  },
+  "implementation_sha256": {
+    "src/lifetwin/data/xjtu_interval_qualification_v2.py": "43a118491ebf9beaa6659698228c3ef0546e4c1ecde8f9112db5fc99d9df3ad1",
+    "tests/test_xjtu_interval_qualification_v2.py": "d76e0c7d2ed7aac0343f3bd18910a3c92ac1e29b6a513889a33301886620217a",
+    "scripts/qualify_xjtu_interval_holdout_v2.py": "83f9300c4577cdc9a843397f4d7ba3a6ac4558bf573ce9da1e2c3241c8e32bb7"
+  },
+  "failure_action": "retain_attempt_mark_noncounting_do_not_retry_or_relax_advance_to_next_frozen_source",
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "lifetwin.raw_transport_plan.v0.1",
+  "generated_at_utc": "2026-08-22T18:30:00.000Z",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "upstream_metadata_snapshot_id": "ISU_ILCC_FIGSHARE_ARTICLE_22582234_V2_API_20260823",
+  "target_root": "D:/LFPData/ISU_ILCC_Figshare_v2_raw",
+  "required_files": [
+    {
+      "figshare_file_id": 43756491,
+      "name": "RPT_json.zip",
+      "download_uri": "https://ndownloader.figshare.com/files/43756491",
+      "expected_size_bytes": 929406930,
+      "expected_md5": "36331bf80f21d00e19a9a45095f542e8",
+      "semantic_role": "raw_rpt_candidate"
+    },
+    {
+      "figshare_file_id": 43777470,
+      "name": "Cycling_json.zip",
+      "download_uri": "https://ndownloader.figshare.com/files/43777470",
+      "expected_size_bytes": 10208088439,
+      "expected_md5": "27ac156b31f7c35d4f27a78267c0dd56",
+      "semantic_role": "raw_cycling_candidate"
+    }
+  ],
+  "storage_gate": {
+    "observed_free_bytes_before_transport": 51615248384,
+    "observed_free_gib": 48.07,
+    "required_download_bytes": 11137495369,
+    "minimum_post_download_free_bytes": 25000000000,
+    "projected_post_download_free_bytes": 40477753015,
+    "passed": true
+  },
+  "transport_policy": {
+    "resumable_part_files": true,
+    "part_suffix": ".part",
+    "promote_to_final_name_only_after_exact_size_and_md5_match": true,
+    "compute_sha256_after_complete_transport": true,
+    "archive_content_open_before_complete_hash": false,
+    "archive_extraction_before_static_inventory": false,
+    "source_directory_writeback": false,
+    "capacity_fade_or_q_interpolated_download": false,
+    "individual_capacity_or_l80_access": false,
+    "downloaded_code_execution": false,
+    "model_training": false,
+    "training_authorized": false
+  },
+  "post_transport_gate": {
+    "zip_central_directory_inventory_only": true,
+    "physical_id_pair_conservation_required": true,
+    "source_specific_qref_l80_and_missingness_rule_must_be_frozen_before_json_values": true,
+    "project_training_authorization_on_transport_completion": false
+  }
+}

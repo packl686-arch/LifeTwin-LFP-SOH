@@ -1,0 +1,37 @@
+{
+  "schema_version": "lifetwin.a47r13.numeric_result_audit.v0.1",
+  "audit_id": "A47R13_NUMERIC_RESULT_AUDIT_20260826",
+  "observed_at": "2026-08-26T14:40:27.7410894+08:00",
+  "audit_status": "failed_contract",
+  "audit_scope": "read-only critical metric, OOF finiteness, paired-delta and source-identity audit",
+  "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/a47r13_source_within_censor_aware_diagnostic_a1/aggregate_source_within_censor_aware.json",
+  "aggregate_sha256": "6cb2b16f0c350f33b13ca29096a54ae9ddb4a72fec54e12b52824213112604af",
+  "validator_path": "scripts/validate_a47r13_result.py",
+  "validator_sha256": "5f999934041481fa4c06f6d19c8c2df60a0e04a57007ecbcec5aa98e49a53b7e9d",
+  "test_path": "tests/test_validate_a47r13_result.py",
+  "test_sha256": "061f217ffe3a551db8930623454cbc9c92e2ddf69bf35e5fff41d5cd5ba262e8",
+  "command": ".venv/Scripts/python.exe scripts/validate_a47r13_result.py",
+  "error_type": "A47R13ResultError",
+  "error_path": "sources[MATR_A123_FASTCHARGE].models['lognormal'].folds[1].model.inner_nll_by_penalty['1.0']",
+  "error": "expected finite number, got None",
+  "critical_null_paths": [
+    "sources.MATR_A123_FASTCHARGE.models.lognormal.folds[1].model.inner_nll_by_penalty['1.0']",
+    "sources.MATR_A123_FASTCHARGE.models.lognormal.folds[3].model.inner_nll_by_penalty['0.01']",
+    "sources.MATR_A123_FASTCHARGE.models.lognormal.folds[3].model.inner_nll_by_penalty['0.1']",
+    "sources.MATR_A123_FASTCHARGE.models.lognormal.folds[3].model.inner_nll_by_penalty['1.0']",
+    "sources.MATR_A123_FASTCHARGE.models.lognormal.folds[4].model.inner_nll_by_penalty['0.1']",
+    "sources.MATR_A123_FASTCHARGE.models.lognormal.folds[4].model.inner_nll_by_penalty['1.0']"
+  ],
+  "interpretation": "A47R13 raw output contains an unexplained null in a critical inner-selection NLL. Its source-within diagnostic NLLs are not accepted as clean finite evidence; the raw result remains immutable and is superseded for metric interpretation by this audit.",
+  "scientific_evidence_increment": 0,
+  "source_gate_increment": 0,
+  "comparable_family_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "current_pointer_unchanged": true,
+  "tests": {
+    "targeted_tests": "6 passed",
+    "ruff": "passed",
+    "git_diff_check": "passed"
+  }
+}

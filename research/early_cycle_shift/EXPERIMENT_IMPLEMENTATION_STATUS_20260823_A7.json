@@ -1,0 +1,97 @@
+{
+  "schema_version": "lifetwin.early_cycle_experiment_implementation_status.v0.3",
+  "generated_at_utc": "2026-08-23T05:26:55.980Z",
+  "status_id": "EXPERIMENT_IMPLEMENTATION_20260823_A7",
+  "status": "week9_h1_and_week10_12_h2_analysis_code_locked_formal_execution_no_go",
+  "supersedes_status_file": "EXPERIMENT_IMPLEMENTATION_STATUS_20260823_A6.json",
+  "supersedes_status_file_sha256": "501ea815f14dc270969fc46299516e68f0beb3ec63bbe35d709643992129b01f",
+  "base_protocol_freeze_record_file_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "protocol_amendment_v2": {
+    "file": "PROTOCOL_AMENDMENT_V2_20260823.json",
+    "file_sha256": "c8da892d712add1462542a2f09475f2dd898bfa875c40e8c817f7cec500a19bd",
+    "content_sha256": "be10b14044a3a93d6f54864bb836108452bee690053d1921a0ae2255501beec7",
+    "result_free": true
+  },
+  "analysis_code_supplement_lock": {
+    "file": "ANALYSIS_CODE_SUPPLEMENT_LOCK_V1_20260823.json",
+    "file_sha256": "163068b473760f541c87075555492fa043ca10d1ef6f5d6abad709e16b9113be",
+    "content_sha256": "f38e0ff9e07076424a24d9f8064a99a89fdd27a01dafe51b41a088546ba03caa",
+    "machine_valid": true,
+    "authorizes_training_or_real_analysis": false
+  },
+  "completed_components": {
+    "week9_h1_development_evaluator": {
+      "file_sha256": "86576b1abebc5d8e2d79fa2064226e4f7e3f3e6ae8f26e9c50d2be7cba06522b",
+      "test_file_sha256": "9789020d95f949aa0cd951b2f57c8bcb6253ef1786c6b66bcff941a331aaece2",
+      "score_outcome_separation": true,
+      "common_prefix_outcome_consistency": true,
+      "physical_cell_bootstrap_paired_across_seeds": true
+    },
+    "week10_12_h2_development_evaluator": {
+      "file_sha256": "d22ffc7e662dde86e45abcfeb244df9d8616f4673ff87ee77825ef16ca61f123",
+      "test_file_sha256": "6efca4d56873572bbb39a81f5e37d4ac69ade48ef4083e7ebf5a01e5d90c26f4",
+      "method_inventory_complete": true,
+      "source_threshold_and_target_batch_scenarios_separated": true,
+      "joint_formula_checked_against_frozen_weights": true,
+      "paired_physical_cell_bootstrap": true,
+      "development_confirmatory_claim_allowed": false
+    },
+    "week10_12_h2_process_sealed_aggregate_scorer": {
+      "file_sha256": "5454f4717002b0f54676b1b2fb4087c31ee19da355d75f96944cdd863b78b57d",
+      "test_file_sha256": "026bde5f9a8bcba036c7fd0c7ae357df7286bfbc408847975b831b6333ba75c6",
+      "one_time_authorization_checked_before_truth_open": true,
+      "aggregate_only_output": true,
+      "h2_all_three_single_baselines_required_per_prefix": true,
+      "h2_both_primary_landmarks_required": true,
+      "validation_authorizes_rerun": false
+    },
+    "analysis_supplement_lock_validator": {
+      "file_sha256": "1bc89c570a1d66fc92291546365ccb6ad643cb2d805b332d9132ab24dcfb7937",
+      "test_file_sha256": "156421ef32ae9e460e1fe273749f4305c32e7dcca04f000b473e7eef91dff25f",
+      "machine_valid": true,
+      "validation_authorizes_execution": false
+    }
+  },
+  "validation_evidence": {
+    "integrated_changed_research_test_files": 47,
+    "integrated_tests_passed": 295,
+    "integrated_tests_failed": 0,
+    "integrated_test_errors": 0,
+    "warnings": 1,
+    "warning_scope": "synthetic Gaussian-process optimizer lower-bound warning only",
+    "pytest_basetemp": ".tmp_pytest_week10_12_integrated_20260823_001",
+    "changed_python_files_ruff_checked": 129,
+    "ruff_status": "passed",
+    "real_model_training_in_validation": false
+  },
+  "known_non_result_gaps": {
+    "development_lodo_to_h2_percentile_score_export_integrated": false,
+    "v1_commitment_contains_all_method_source_threshold_actions": false,
+    "v1_commitment_source_threshold_all_method_result": "not_estimable",
+    "h3_role_locked_target_exists": false,
+    "h3_few_shot_sample_grid_frozen": false,
+    "week13_noise_missing_eol_sensitivity_contract_frozen": false
+  },
+  "execution_state": {
+    "formal_h1_performed": false,
+    "formal_h2_performed": false,
+    "real_development_package_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false,
+    "scientific_result_exists": false
+  },
+  "authorization": {
+    "train_authorization_artifact_exists": false,
+    "training_authorized": false,
+    "real_h1_h2_authorized": false,
+    "holdout_input_open_authorized": false,
+    "holdout_truth_release_authorized": false,
+    "holdout_scoring_authorized": false,
+    "future_real_authorization_must_bind_base_freeze_and_analysis_supplement_lock": true
+  },
+  "next_safe_action_without_training_authorization": "freeze_week13_robustness_contract_and_implement_synthetic_only_robustness_reporting_without_creating_an_H3_target_role",
+  "status_content_sha256": "66de7918975f5e11a047d90551d4c09fcda76e1d506800eff8616fe49e2e0faa"
+}

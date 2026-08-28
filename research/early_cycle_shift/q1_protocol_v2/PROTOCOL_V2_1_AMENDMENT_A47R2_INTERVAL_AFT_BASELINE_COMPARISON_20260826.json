@@ -1,0 +1,93 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a47r2.interval_aft_baseline_comparison",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R2_20260826",
+  "status": "post_result_forward_amendment_candidate_preexecution",
+  "amendment_timing": "forward correction after A47 result; not a complete preregistration",
+  "supersedes": "LIFETWIN_Q1_V2_1_A47_20260826",
+  "current_pointer_effect": "non_current; A44R2 remains current; no training authorization",
+  "run_identity": {
+    "run_id": "A47R2_INTERVAL_AFT_BASELINE_COMPARISON_20260826",
+    "output_dir": "research/early_cycle_shift/q1_v2_outputs/a47r2_interval_aft_baseline_comparison_20260826",
+    "overwrite_existing_output": false,
+    "same_run_id_retry": false
+  },
+  "exact_inputs": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "implementation_binding": {
+    "runner_path": "src/lifetwin/experiments/a47r2_interval_aft_lock.py",
+    "runner_sha256": "c509301d3bfe9a548b5328f9c88fb10bf4bd310f8ddc0f5494e5bd0618f776f6",
+    "execution_runner_path": "src/lifetwin/experiments/a47r2_interval_aft_baseline_runner.py",
+    "execution_runner_sha256": "227106d6c7284ea9a53c2ca12c176877832c1f2433194e65d70aa1d694954a68",
+    "execution_test_path": "tests/test_a47r2_interval_aft_baseline_runner.py",
+    "execution_test_sha256": "907595563ef373b2f52b43aa60c1d7b42e7b29f29ae6a754e33c8682a02f9b5e",
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "environment_anchor": ".venv/pyvenv.cfg",
+    "environment_anchor_sha256": "768ea33323f51d7a07adc601e14350307556e1a6b6637dd2197f387d9e81590c",
+    "a47_result_aggregate_sha256": "c457dad3f9f43b57d4bed06bfa43f76ccce75bf8ccdad05d63d5d23aef3fde50"
+  },
+  "scientific_scope": {
+    "sources": ["MATR_A123_FASTCHARGE", "UCONN_ISU_ILCC_AGING", "MICHIGAN_BATTERY_LAB_NMC"],
+    "models": ["five_feature_lognormal_aft", "five_feature_weibull_aft"],
+    "comparators": ["intercept_only_lognormal", "intercept_only_weibull"],
+    "pooled_or_lodo": false,
+    "holdout_accessed": false,
+    "tongji_accessed": false,
+    "source_gate_increment": 0,
+    "model_ready_increment": 0
+  },
+  "feature_and_missing_contract": {
+    "feature_schema_id": "A47R2_prefix_positions_1_10_exact_A46_features",
+    "derived_features": ["position_10_normalized", "delta_position_1_to_10", "ols_slope_positions_1_to_10", "mean_normalized_positions_1_to_10", "valid_position_count"],
+    "missing_rule": "fit median imputation and missing indicators on outer-training rows only; transform validation/test with those parameters; invalid required derived features fail closed",
+    "matrix_digest": "sha256(source_family_id|anonymous_cell_key|feature_schema_id|canonical_feature_values|missing_indicators)",
+    "suffix_fields_allowed": false
+  },
+  "grouping_and_cv": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "fold_algorithm": "SHA-256 salt/purpose/key sort followed by sorted-index modulo fold count",
+    "available_group_metadata": ["source_family_id", "anonymous_cell_key"],
+    "higher_level_group_metadata": [],
+    "generalisation_status": "cell-wise internal fitting diagnostic only; no campaign/protocol/batch generalisation claim",
+    "outer_test_isolation": true,
+    "seed_is_not_an_independent_unit": true
+  },
+  "tuning_and_optimization": {
+    "penalties": [0.0, 0.01, 0.1, 1.0],
+    "selection": "minimum finite inner NLL; among scores within 1e-12 of the minimum choose smallest penalty",
+    "tie_tolerance": 1e-12,
+    "initial_points": ["intercept_scale_median", "intercept_scale_lower_quartile", "intercept_scale_upper_quartile"],
+    "convergence_fields": ["success", "objective", "iterations", "gradient_norm", "scale_boundary_hit", "failure_reason"]
+  },
+  "oof_reporting": {
+    "required_payload": "one row per physical cell and model with source_family_id, cell_key, outer_fold, log_probability",
+    "primary_aggregation": "row-pooled OOF NLL within source; cluster-macro sensitivity if a higher-level cluster becomes available",
+    "cross_source_nll_ranking": false,
+    "confidence_interval_unit": "source-family cluster when identifiable; otherwise descriptive only"
+  },
+  "result_boundary": {
+    "A47_is_exploratory_intermediate": true,
+    "A47R2_execution_authorized": false,
+    "scientific_claim": "none until a separately authorized run completes; no Q1 or external-validation claim"
+  }
+}

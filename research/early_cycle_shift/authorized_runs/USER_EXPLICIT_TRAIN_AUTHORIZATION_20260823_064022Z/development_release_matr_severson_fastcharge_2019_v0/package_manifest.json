@@ -1,0 +1,83 @@
+{
+  "schema_version": "lifetwin-development-release-v0.1",
+  "package_id": "matr_severson_fastcharge_2019_v0",
+  "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "snapshot_id": "MATR_FASTCHARGE_LOCAL_140_JSON_20260822",
+  "source_snapshot_sha256": "7f4c9bd6c65c344aa73b97cd305ac3e24893195adc75e061d84ba0f315f47416",
+  "qualification_summary_sha256": "0b308f59ad5fa00df84a20bc63251a9b251a5966bc948e5bb25abad61a95a259",
+  "development_release_plan_sha256": "c9ef4f5e66c6a48285045ba23be77a05b41363116a423f8318b99f21232a8ed6",
+  "generator_sha256": "a3314002b8522bca72cd74af14f92d9f3c236d705b7be39b4473a2cc7fb3caab",
+  "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+  "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+  "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+  "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "created_at_utc": "2026-08-23T06:43:39.847Z",
+  "feature_columns": [
+    "source_family_id",
+    "campaign_id",
+    "snapshot_id",
+    "physical_cell_id",
+    "cycle_index",
+    "prefix_p",
+    "discharge_capacity_ah",
+    "q_ref_ah",
+    "q_ref_rule_id",
+    "soh",
+    "capacity_rule_id",
+    "cycle_index_rule_id",
+    "upstream_snapshot_id"
+  ],
+  "label_columns": [
+    "source_family_id",
+    "campaign_id",
+    "snapshot_id",
+    "physical_cell_id",
+    "prefix_p",
+    "event_observed",
+    "is_right_censored",
+    "l80_cycle",
+    "followup_cycle",
+    "time_to_event_or_censor",
+    "l80_threshold",
+    "q_ref_rule_id",
+    "l80_rule_id"
+  ],
+  "landmark_counts": {
+    "50": {
+      "prefix_p": 50,
+      "physical_cell_count": 134,
+      "prefix_row_count": 6700,
+      "label_row_count": 134,
+      "observed_event_count": 83,
+      "right_censored_count": 51
+    },
+    "100": {
+      "prefix_p": 100,
+      "physical_cell_count": 134,
+      "prefix_row_count": 13400,
+      "label_row_count": 134,
+      "observed_event_count": 83,
+      "right_censored_count": 51
+    }
+  },
+  "common_observed_event_count": 83,
+  "all_file_sha256": {
+    "feature_schema.json": "8512ed4d26bda0e2ee18ff7cfb868395bdb151d16b36c5fc6a6c300467786d38",
+    "label_schema.json": "700c7585ff40b047b7fc2865ad1fd798ce39d70783f394ffa9df47e8e9d51e0d",
+    "prefix_p050.csv": "70ba0ac14369a383571b6b90c2e367daa63dceff2f62a3cde14f445458ab419c",
+    "prefix_p100.csv": "b63561057e0a5dc087fef7ba570427f5444fa363eb3210e23bfacd60fedc59ec",
+    "labels_p050.csv": "cc5a763719cfca82961d121749c5f5503a835ac09a4494596421041a1696f23a",
+    "labels_p100.csv": "0b03ed6ef90c78408fa98745fe7887a686469efa2e66fc0bde4271b561c7c983"
+  },
+  "assertions": {
+    "authorization_verified_before_source_access": true,
+    "prefix_and_label_tables_physically_separate": true,
+    "prefix_tables_contain_no_outcome_fields": true,
+    "p50_and_p100_independent_source_passes": true,
+    "individual_development_labels_released": true,
+    "holdout_input_or_truth_in_package": false,
+    "package_itself_authorizes_training": false
+  },
+  "manifest_content_sha256": "7df0fc6bb80bca9471dfbff5628d012ba96041b9c177065dbb441e9d53e511ed"
+}

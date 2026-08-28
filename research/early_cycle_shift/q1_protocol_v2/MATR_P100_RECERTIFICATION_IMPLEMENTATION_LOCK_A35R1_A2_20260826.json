@@ -1,0 +1,69 @@
+{
+  "analysis_eligible_comparable_family_increment": 0,
+  "assignment_sha256": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+  "classification": "engineering_traceability_only_not_scientific_evidence",
+  "current_state_sha256": "46b968db75268df43858d9434291e29121104a2ed52a4cb7cfc1277f30db50e4",
+  "declared_source_root": "D:/LFPData/FastCharge",
+  "endpoint_rules_changed": false,
+  "engineering_verification": {
+    "pytest_passed_count": 12,
+    "real_MATR_bytes_read": false,
+    "synthetic_only": true,
+    "tests_are_scientific_evidence": false
+  },
+  "holdout_scoring_authorized": false,
+  "implementation_bundle_sha256": "e7b9cca1360d21fa86e9389be5a235eafefbbb419a61957ccb07be7e672d09a4",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/data/matr_p100_recertification_a35r1_candidate.py",
+      "sha256": "22b1efb0b5f8e3f0970086377d071726fb4d911e215cc255ab74b885880216d3",
+      "size_bytes": 11284
+    },
+    {
+      "path": "src/lifetwin/data/matr_p100_recertification_a35r1_nominal_a2_candidate.py",
+      "sha256": "9afbb08191387184f8a5b9aac0b0b5efc82ff1793a550682fba67fbb319d43ca",
+      "size_bytes": 6167
+    },
+    {
+      "path": "src/lifetwin/experiments/matr_p100_recertification_a35r1_nominal_a2_candidate_run.py",
+      "sha256": "368e963a4192d076da63f0927d2370dd7a7157e52c2a167f9b5d64479306bcdc",
+      "size_bytes": 9122
+    },
+    {
+      "path": "src/lifetwin/experiments/matr_a35r1_nominal_a2_source_lock.py",
+      "sha256": "02fe3a9c3da275ca223e47f096b9f2d825b21bdb5cd8aa29cf2f8558656951d9",
+      "size_bytes": 5687
+    },
+    {
+      "path": "scripts/freeze_matr_a35r1_nominal_a2_source_implementation.py",
+      "sha256": "1550980dba59d07ffb5b5527d0f3794a10f544276e66b26706e3d3f297a68e50",
+      "size_bytes": 1259
+    },
+    {
+      "path": "scripts/recertify_matr_p100_a35r1_nominal_a2_candidate.py",
+      "sha256": "9d11c3865b8236fc0b4b557cc06eff58279fab4dea0dff84eb138a8cdf5f7e07",
+      "size_bytes": 643
+    },
+    {
+      "path": "tests/test_matr_a35r1_source_lock.py",
+      "sha256": "cdfb8c638fc573baf813b0e18f645ed17f30745ba08f08d82e9a704196af8900",
+      "size_bytes": 3326
+    }
+  ],
+  "model_ready_family_increment": 0,
+  "old_A1_aggregate_sha256": "bf87d8826290772ea055ce856f244c1f03c316e8ba7c8fabbb677fae608c5519",
+  "parent_effective_manifest_sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1",
+  "parent_effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "reference_rule": "frozen_nominal_1p1_Ah",
+  "reference_rule_erratum_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A35R1_MATR_REFERENCE_ERRATUM_A2_20260826.json",
+  "reference_rule_erratum_sha256": "8af80825eef978087a0fd26922fb31e3928f4e77831505e1d56b58845d7420e0",
+  "run_basename": "matr35r1a2",
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+  "same_run_id_retry_resume_or_overwrite_allowed": false,
+  "schema_version": "lifetwin.matr_a35r1_nominal_a2.source_lock.v0.1",
+  "snapshot_sha256": "0e5f3fef73129df75fbe8405d6220e311f983057f5789340c849d1e75d7b71ef",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "source_payload_access_before_run_reservation": false,
+  "status": "locked_for_single_matr_nominal_reference_a2_execution",
+  "training_authorized": false
+}

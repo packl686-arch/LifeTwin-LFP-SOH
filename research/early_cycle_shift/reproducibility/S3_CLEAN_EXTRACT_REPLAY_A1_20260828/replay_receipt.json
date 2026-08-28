@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "a74_exact_recomputation": {
+      "RWTH_fixed_margin_same_pair_count": 603,
+      "machine_readable_conclusion": "no_clear_general_holdout_value_add_over_direct_pos5",
+      "status": "passed"
+    },
+    "archive_payload": {
+      "category_counts": {
+        "a74_canonical_output": 9,
+        "a74_frozen_input": 11,
+        "claim_evidence": 21,
+        "environment": 3,
+        "failure_successor_index": 4,
+        "immutable_failure_marker": 10,
+        "manuscript": 4,
+        "manuscript_asset": 15,
+        "protocol_and_lock": 3,
+        "release_boundary": 9,
+        "replay_code": 9
+      },
+      "payload_file_count": 85,
+      "payload_manifest_sha256": "9b5ec12a8f59f11e02578eb7a8d47a9584d39cbae68e3d0fc6b3fa89aed98dff"
+    },
+    "data_access_and_licence": {
+      "source_family_count": 6,
+      "status": "passed"
+    },
+    "failure_lineage": {
+      "frozen_failure_marker_count": 10,
+      "status": "passed"
+    },
+    "s2_claim_package": {
+      "claim_count": 23,
+      "evidence_file_checks": 46,
+      "status": "passed"
+    }
+  },
+  "doi_registration_authorized": false,
+  "interpretation_boundary": "Engineering/provenance replay only; no model superiority, new holdout, external validation, or scientific increment is created.",
+  "new_model_fit_or_statistical_test": false,
+  "publication_authorized": false,
+  "replay_status": "passed",
+  "replayed_at_utc": "2026-08-28T09:18:55.332112+00:00",
+  "repository_push_authorized": false,
+  "schema_version": "lifetwin.s3.clean_extract_replay.v1",
+  "scientific_evidence_increment": 0
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "lifetwin.a52.failure.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A52_D_LFPDATA_MAT_STRUCTURE_INVENTORY_20260826",
+  "run_id": "A52_D_LFPDATA_MAT_STRUCTURE_INVENTORY_A1_20260826",
+  "terminal_status": "failed_execution_before_aggregate_write",
+  "failure_stage": "scipy.io.whosmat_header_inventory",
+  "exception_type": "TypeError",
+  "exception_summary": "scipy.io.matlab._mio5_utils.VarReader5.shape_from_header received a None shape while listing variables",
+  "candidate_access_order": 1,
+  "candidate_path": "D:/LFPData/2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+  "payload_values_read": false,
+  "cell_identity_read": false,
+  "capacity_or_endpoint_read": false,
+  "scientific_qualification_attempted": false,
+  "scientific_evidence_increment": 0,
+  "source_family_increment": 0,
+  "interpretation": "engineering/header-reader execution failure only; not a scientific failure or zero-event conclusion",
+  "superseded_by": "PROTOCOL_V2_1_AMENDMENT_A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_20260826.json"
+}

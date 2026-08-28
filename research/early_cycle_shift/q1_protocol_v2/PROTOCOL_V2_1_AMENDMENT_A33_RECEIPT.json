@@ -1,0 +1,17 @@
+{
+  "amendment_a33_bundle_sha256": "c62e5769a7cee9cdfaba2134ca6dcea07e0cf5574362a08c5c1c3318bb025a3b",
+  "assertions": {
+    "A32_failed_run_preserved": true,
+    "A32_scientific_engine_unchanged": true,
+    "A33_module_entrypoint_required": true,
+    "training_or_holdout_access_authorized": false
+  },
+  "decision": "module_safe_entrypoint_new_run_same_locked_A32_scientific_engine",
+  "effective_protocol_chain_sha256": "bc79e4744e8fcc100e6029dcfdf3c51dbf2dc3da576f82117683641d0523a6a8",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A33_STANFORD_MODULE_ENTRYPOINT_REPAIR_20260824.json": "2a2bedf49990d786c4c680b92f774d3ceebb96946078126a92be6cca312034db",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A33_STANFORD_MODULE_ENTRYPOINT_REPAIR_20260824.md": "1f8ea945e663d68e0dd6e17ac6220598ed62f72c4a0ea47b46d51e2948837e5a"
+  },
+  "parent_effective_protocol_chain_sha256": "ca1c9ec6c74dae50a1f06ee6a9f2ad6d9c7c1671a7c1a235a55674347dd0ed92",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A33_20260824"
+}

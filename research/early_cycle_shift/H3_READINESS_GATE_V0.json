@@ -1,0 +1,68 @@
+{
+  "schema_version": "lifetwin.h3_readiness_gate.v0.1",
+  "gate_id": "EARLY_CYCLE_H3_READINESS_V0_20260823",
+  "generated_at_utc": "2026-08-23T05:36:00.000Z",
+  "status": "blocked_no_role_locked_few_shot_target",
+  "current_role_inventory": {
+    "MATR_A123_FASTCHARGE": "development_family",
+    "UCONN_ISU_ILCC_AGING": "development_family",
+    "TONGJI_COMMERCIAL_18650": "process_sealed_same_path_holdout",
+    "role_locked_few_shot_target_count": 0
+  },
+  "tongji_policy": {
+    "few_shot_use_allowed": false,
+    "adaptation_use_allowed": false,
+    "calibration_use_allowed": false,
+    "reason": "process_sealed_holdout_role_cannot_be_reused_for_H3"
+  },
+  "requirements_before_sample_grid_freeze": [
+    "a_qualified_target_campaign_and_source_family_with_rights_identity_prefix_and_L80_censoring_audits",
+    "a_result_free_role_lock_separate_from_development_and_process_sealed_holdout",
+    "p50_and_p100_at_risk_observed_and_censored_counts_without_individual_label_release",
+    "physical_cell_level_adaptation_calibration_final_test_isolation_plan",
+    "prior_exposure_record_for_the_target_and_all_derived_representations",
+    "fixed_predictor_and_explicit_decision_on_whether_target_adaptation_is_allowed",
+    "exchangeability_and_split_audit_for_any_formal_conformal_language"
+  ],
+  "sample_grid_state": {
+    "candidate_sample_sizes_frozen": false,
+    "reason": "no_eligible_role_locked_target_count_exists",
+    "allowed_to_choose_after_individual_target_labels_or_results": false,
+    "minimum_final_test_observed_event_gate": 25,
+    "calibration_and_final_test_physical_overlap_allowed": false,
+    "adaptation_and_final_test_physical_overlap_allowed": false
+  },
+  "frozen_metrics_if_future_gate_passes": [
+    "empirical_interval_coverage",
+    "absolute_interval_coverage_error",
+    "mean_log_interval_width",
+    "median_log_interval_width",
+    "risk_at_80_percent_selective_coverage",
+    "rejection_threshold_stability"
+  ],
+  "success_rule_state": {
+    "coverage_error_must_improve": true,
+    "width_cost_must_remain_within_a_prefrozen_tolerance": true,
+    "exact_width_tolerance_frozen": false,
+    "h3_success_decision_currently_identifiable": false,
+    "infinite_or_unbounded_interval_counts_as_improvement": false
+  },
+  "prohibited_actions": [
+    "reuse_Tongji_for_few_shot",
+    "move_MATR_or_ISU_cells_between_existing_LODO_roles_after_results",
+    "select_calibration_sample_sizes_after_target_results",
+    "share_physical_cells_across_adaptation_calibration_or_final_test",
+    "claim_zero_label_cross_domain_formal_coverage",
+    "lower_the_25_observed_final_test_gate",
+    "treat_H3_as_part_of_zero_label_LODO"
+  ],
+  "execution_state": {
+    "h3_ready": false,
+    "h3_authorized": false,
+    "target_labels_released": false,
+    "h3_analysis_performed": false,
+    "h3_scientific_result_exists": false
+  },
+  "gate_validation_authorizes_any_execution": false,
+  "gate_content_sha256": "c36758336ef3818d419e0d8bcda3d94be57ac9ba9b2b57377ec9c0780216e824"
+}

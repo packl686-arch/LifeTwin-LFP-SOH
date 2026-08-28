@@ -1,0 +1,43 @@
+{
+  "schema_version": "lifetwin.snl_lfp_local_qualification_attempt.v0.1",
+  "recorded_at_utc": "2026-08-22T18:02:57.934Z",
+  "attempt_id": "SNL_LFP_LOCAL_PREFIX_AND_L80_V0_ATTEMPT_1_20260823",
+  "rule_id": "SNL_LFP_LOCAL_PREFIX_AND_L80_V0_20260823",
+  "source_snapshot_id": "SNL_PREGER_LFP_LOCAL_30PAIRS_60CSV_20260823",
+  "rule_file_sha256": "24c5cbfdf4c296be70897319c72138cf77cb0e3ac50642a4a8f200d88e5c2039",
+  "status": "failed_closed_pre_aggregate",
+  "failure": {
+    "exception_type": "SNLPrefixReleaseError",
+    "message": "SNL Cycle_Index must be strictly increasing and consecutive",
+    "failure_stage": "p50_first_cycle_data_file_numeric_structure_validation",
+    "failure_reason_id": "source_cycle_index_not_consecutive_v0",
+    "p50_completed": false,
+    "p100_started": false
+  },
+  "access_accounting": {
+    "snapshot_full_byte_verification_passes": 1,
+    "cycle_data_files_with_selected_numeric_columns_materialized": 1,
+    "selected_columns": [
+      "Cycle_Index",
+      "Min_Voltage (V)",
+      "Max_Voltage (V)",
+      "Discharge_Capacity (Ah)"
+    ],
+    "capacity_threshold_or_l80_computation_reached": false,
+    "individual_capacity_value_exported": false,
+    "individual_l80_or_followup_exported": false,
+    "timeseries_numeric_file_parse_count": 0,
+    "qualification_aggregate_exported": false,
+    "prefix_release_file_exported": false,
+    "empty_system_temp_release_root_left_in_place": true,
+    "empty_system_temp_release_root_item_count": 0,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "followup_policy": {
+    "v0_result_is_permanent": true,
+    "silent_rule_relaxation_allowed": false,
+    "structural_diagnostic_may_parse_cycle_index_only": true,
+    "any_revised_rule_must_be_new_version_and_frozen_before_new_capacity_or_outcome_access": true
+  }
+}

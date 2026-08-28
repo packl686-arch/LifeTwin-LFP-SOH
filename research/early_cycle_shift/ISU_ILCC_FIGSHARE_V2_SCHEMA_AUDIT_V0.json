@@ -1,0 +1,127 @@
+{
+  "schema_version": "lifetwin.isu_ilcc_schema_audit.v0.1",
+  "generated_at_utc": "2026-08-22T18:25:00.000Z",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "metadata_snapshot_id": "ISU_ILCC_FIGSHARE_ARTICLE_22582234_V2_API_20260823",
+  "document_snapshot_id": "ISU_ILCC_FIGSHARE_V2_SMALL_DOCS_20260823",
+  "document_snapshot_file_sha256": "bb7379d73c58a0c5ee7eaaf57b48eb6a0b140503542192b147eb6ef266196002",
+  "docs_probe_file_sha256": "c7a19396755e99653914dce49a1f769c54b39435b76c7861b2a2969a4904ed32",
+  "readme": {
+    "file_sha256": "46fb983297a4590c9fa3274172fbfe60a23e19242ecae21f2fee9fa424c85a57",
+    "page_count": 11,
+    "pdf_creation_date": "2023-12-13T17:59:25-05:00",
+    "release_update": "the dataset of 251 cells is fully released",
+    "chemistry": "NMC/graphite",
+    "form_factor": "502030 lithium-ion polymer cell",
+    "rated_capacity_ah": 0.25,
+    "voltage_window_v": [
+      3.0,
+      4.2
+    ],
+    "temperature_c": 30,
+    "unique_condition_count": 63,
+    "physical_cell_id_definition": "group number plus within-group cell index",
+    "physical_cell_id_format": "G<group>C<index>",
+    "raw_files_per_cell": [
+      "RPT_json/<physical_cell_id>.json",
+      "Cycling_json/<physical_cell_id>.json"
+    ]
+  },
+  "identity": {
+    "valid_cells_representation": "single_field_opaque_identity_list",
+    "valid_cells_identity_count": 251,
+    "duplicate_identity_count": 0,
+    "individual_identifiers_exported": false,
+    "count_resolution": "README v2 release update and Valid_cells.csv independently support 251 fully released identities; the Figshare API description's 238-current plus 12-still-testing sentence is stale or internally inconsistent and is retained as a metadata discrepancy"
+  },
+  "rpt_protocol": {
+    "purpose": "full capacity measurement for cells under partial depth-of-discharge cycling",
+    "period_days": 7,
+    "additional_half_week_rpt_groups": "20-64",
+    "full_cycles": [
+      "C/5 CC-CV charge and CC discharge",
+      "C/2 CC-CV charge and CC discharge"
+    ],
+    "capacity_for_fade_curve": "capacity_discharge_C_5",
+    "capacity_rule_status": "candidate_not_frozen_no_values_opened"
+  },
+  "raw_rpt_schema": [
+    "capacity_discharge_C_5",
+    "capacity_charge_C_5",
+    "capacity_discharge_C_2",
+    "capacity_charge_C_2",
+    "QV_discharge_C_5",
+    "QV_charge_C_5",
+    "QV_discharge_C_2",
+    "QV_charge_C_2",
+    "start_stop_time"
+  ],
+  "raw_cycling_schema": [
+    "capacity_discharge",
+    "capacity_charge",
+    "QV_discharge",
+    "QV_charge",
+    "start_stop_time",
+    "time_series_discharge",
+    "time_series_charge"
+  ],
+  "recording_fields": [
+    "Q",
+    "V",
+    "I",
+    "E",
+    "t"
+  ],
+  "cycle_index_evidence": {
+    "documentation_depicts_raw_cycling_cycles_starting_at_one": true,
+    "p50_or_p100_exact_prefix_verified_from_raw_bytes": false,
+    "raw_archive_downloaded": false
+  },
+  "derived_data_boundaries": {
+    "capacity_fade_definition": "two-column derived CSV with time on test and remaining capacity",
+    "q_interpolated_definition": "Q-V values interpolated to 1000 voltage points from 3.0 V to 4.2 V",
+    "capacity_fade_opened": false,
+    "q_interpolated_opened": false,
+    "derived_files_allowed_for_observed_l80": false
+  },
+  "known_data_quality_notes": {
+    "groups_with_missing_week4_rpt_count": 10,
+    "cells_with_missing_week23_24_rpt_and_week24_cycling_count": 5,
+    "individual_affected_cell_ids_exported": false,
+    "repair_policy": "README says missing data were represented by empty Python lists; no imputation or replacement is authorized by this audit"
+  },
+  "official_processing_code": {
+    "syntax_valid": true,
+    "function_names": [
+      "QV_interpolation",
+      "capacity_time_calculation",
+      "convert_RPT_to_dict",
+      "convert_cycling_to_dict"
+    ],
+    "confirms_raw_to_derived_paths": true,
+    "imported": false,
+    "executed": false
+  },
+  "access_assertions": {
+    "api_metadata_opened": true,
+    "valid_cells_identity_only_opened": true,
+    "process_data_static_only_opened": true,
+    "readme_documentation_opened": true,
+    "public_aggregate_count_and_protocol_exposure": true,
+    "individual_missing_data_cell_ids_seen_in_source_document_by_primary_path": true,
+    "individual_capacity_l80_lifetime_or_followup_opened": false,
+    "capacity_fade_opened": false,
+    "q_interpolated_opened": false,
+    "rpt_json_opened": false,
+    "cycling_json_opened": false,
+    "downloaded_code_executed": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "gate_status": "metadata_identity_and_schema_passed_raw_snapshot_and_landmark_qualification_pending",
+  "role": "multi_chemistry_development_candidate_joint_uconn_family_holdout",
+  "confirmation_eligible_now": false,
+  "qualified_as_lodo_fold_now": false,
+  "training_authorized": false
+}

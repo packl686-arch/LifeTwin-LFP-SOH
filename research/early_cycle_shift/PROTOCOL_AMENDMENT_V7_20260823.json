@@ -1,0 +1,42 @@
+{
+  "schema_version": "lifetwin.protocol_amendment.v0.1",
+  "amendment_id": "EARLY_CYCLE_PROTOCOL_AMENDMENT_V7_20260823",
+  "status": "post_prediction_pre_metric_mechanical_validator_fix",
+  "trigger_attempt": "FORMAL_WEEK13_ROBUSTNESS_20260823_A2",
+  "problem": "Campaign cohort cardinality was indexed by physical_cell_id but queried by prefix_p, causing a deterministic KeyError before metric computation.",
+  "exact_fix": {
+    "file": "src/lifetwin/experiments/early_cycle_robustness_authorized.py",
+    "old_grouping": [
+      "source_family_id",
+      "campaign_id",
+      "physical_cell_id"
+    ],
+    "new_grouping": [
+      "source_family_id",
+      "campaign_id",
+      "prefix_p"
+    ],
+    "quantity": "nunique physical_cell_id",
+    "semantic_intent": "verify that every model_seed x robustness_seed x scenario unit retains the full prefrozen campaign-by-prefix physical-cell cohort"
+  },
+  "unchanged": [
+    "truth-free prediction bytes and hashes",
+    "formal LODO and selected models",
+    "features and target cohorts",
+    "robustness scenarios and seeds",
+    "ambiguity/domain/uncertainty scores and joint weights",
+    "accept/abstain decisions",
+    "metrics and aggregation",
+    "H1 and H2 results",
+    "Tongji access state"
+  ],
+  "result_exposure_at_amendment": {
+    "truth_free_robustness_predictions_frozen": true,
+    "development_outcomes_file_read_after_freeze": true,
+    "robustness_metrics_computed": false,
+    "robustness_report_persisted": false,
+    "tongji_opened": false
+  },
+  "retry_rule": "Validate code and a new execution supplement lock, then score the exact frozen prediction SHA-256 once; refuse overwrite.",
+  "amendment_content_sha256": "d0cdb44e5a92606a74a0458431983081768bc5e19abaa8375b2c91009b3890f0"
+}

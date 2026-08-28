@@ -1,0 +1,104 @@
+{
+  "A63_commitment_id": "A63_TONGJI_P100_PAIRWISE_COMMITMENT_20260827",
+  "A63_commitment_sha256": "6f652d15369a5bdfaf911d0a098c031a443d1714a58ecaf2104e9340fa709979",
+  "independent_external_validation": false,
+  "model_or_threshold_changed_after_truth": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A64_TONGJI_CUSTODY_PAIRWISE_SCORE_20260827",
+  "result_role": "one_time_process_sealed_internal_holdout_pairwise_score",
+  "run_id": "A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827",
+  "schema_version": 1,
+  "scientific_increment": {
+    "current_comparable_development_family": 0,
+    "current_model_ready_development_family": 0,
+    "independent_external_holdout_family": 0,
+    "truth_scored_process_sealed_internal_holdout_family": 0
+  },
+  "score": {
+    "accepted_truth_identifiable_pair_count": 533,
+    "advance_gate_conditions": {
+      "accepted_truth_identifiable_pairs_at_least_25": true,
+      "prefix_only_family_decision_was_issue": true,
+      "selective_accuracy_at_least_0p80": false,
+      "selective_auc_at_least_0p90": false,
+      "selective_risk_improvement_at_least_0p05": false,
+      "truth_and_numeric_contract_passed": true,
+      "truth_identifiable_pair_coverage_at_least_0p20": true
+    },
+    "advance_gate_passed": false,
+    "committed_pair_count": 3003,
+    "individual_cell_truth_exported_to_workspace": false,
+    "individual_pair_truth_exported_to_workspace": false,
+    "selective_metrics": {
+      "accuracy": 0.11819887429643527,
+      "auc": 0.1106018727436823,
+      "effective_weight": 533.0,
+      "log_loss": 8.406916711056784,
+      "pair_count": 533,
+      "positive_label_count": 277,
+      "risk": 0.8818011257035647
+    },
+    "selective_risk_improvement_vs_unselective": -0.18050242440486342,
+    "target_source_family_id": "TONGJI_COMMERCIAL_18650",
+    "truth_identifiable_pair_count": 2156,
+    "truth_identifiable_pair_coverage": 0.24721706864564008,
+    "uncertainty": {
+      "interpretation": "conditional physical-cell cluster bootstrap on the immutable A63 pair commitment; no refitting or model-selection uncertainty",
+      "intervals": {
+        "risk_improvement": {
+          "lower_0p025": -0.2616141742049274,
+          "upper_0p975": -0.10587471355418517,
+          "valid_replicates": 2000
+        },
+        "selective_accuracy": {
+          "lower_0p025": 0.028562271062271063,
+          "upper_0p975": 0.22452839995292825,
+          "valid_replicates": 2000
+        },
+        "selective_auc": {
+          "lower_0p025": 0.01924056498662994,
+          "upper_0p975": 0.2266938800077467,
+          "valid_replicates": 2000
+        },
+        "selective_log_loss": {
+          "lower_0p025": 6.524323383840562,
+          "upper_0p975": 10.525643721948395,
+          "valid_replicates": 2000
+        }
+      },
+      "replicates_requested": 2000,
+      "seed": 20260827
+    },
+    "unselective_metrics": {
+      "accuracy": 0.2987012987012987,
+      "auc": 0.18733736059479553,
+      "effective_weight": 2156.0,
+      "log_loss": 4.589134846048023,
+      "pair_count": 2156,
+      "positive_label_count": 1076,
+      "risk": 0.7012987012987013
+    }
+  },
+  "training_or_model_selection_performed": false,
+  "truth_custody_receipt": {
+    "individual_truth_exported_to_workspace": false,
+    "individual_truth_path_exported": false,
+    "truth_file_sha256": "333b5e2a587295ac4c9956ce97802e2da1fa5d24e4b1e32623e7a75c8752a520",
+    "truth_manifest_sha256": "7c4a011117d93115630adaa361a98ca4572c5afb7eaa1076789e1a2aed6d76c8",
+    "truth_row_count": 78
+  },
+  "truth_qc": {
+    "chemistry_cell_counts": {
+      "nca": 37,
+      "ncm": 32,
+      "ncm_nca_blend": 9
+    },
+    "committed_cell_count": 78,
+    "event_count": 63,
+    "individual_truth_exported_to_workspace": false,
+    "invalid_capacity_rows_ignored_under_frozen_rule": 28162600,
+    "observed_positive_cycle_gap_count": 0,
+    "raw_identity_exported_to_workspace": false,
+    "right_censored_count": 15,
+    "truth_row_count": 78
+  }
+}

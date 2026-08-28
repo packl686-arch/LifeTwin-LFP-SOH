@@ -1,0 +1,39 @@
+{
+  "schema_version": "lifetwin.source_level_precision_manifest.v1",
+  "analysis_role": "prospective_design_sensitivity_not_empirical_model_evidence",
+  "outputs": [
+    {
+      "path": "source_level_precision_heatmap.pdf",
+      "bytes": 35012,
+      "sha256": "5867F43F80E37DD044CF77160FD37AE57A2F53F45104D8B5DB4A4AA8E37F863E"
+    },
+    {
+      "path": "source_level_precision_heatmap.png",
+      "bytes": 171301,
+      "sha256": "0362313CA6D2A26E1713757C4950A08F4D095406F807063DF21BF47D0D822CA4"
+    },
+    {
+      "path": "source_level_precision_heatmap.svg",
+      "bytes": 98075,
+      "sha256": "E32854800E7B1A744E5A3B3B5E6D2AB66B61B6E49E27BB2A1295B6653CBEFD44"
+    },
+    {
+      "path": "source_level_precision_scenarios.csv",
+      "bytes": 9215,
+      "sha256": "D3409A64F80779427E3D168D9499F71570A170BD8206E1F740BE41F8491C577F"
+    },
+    {
+      "path": "source_level_precision_summary.json",
+      "bytes": 7000,
+      "sha256": "3786423EA6D743F31862C429422690EAC13B4B583363004171170FF4A489ED42"
+    }
+  ],
+  "assertions": {
+    "individual_battery_rows_read": false,
+    "new_source_family_opened": false,
+    "tongji_input_read": false,
+    "tongji_truth_read": false,
+    "tongji_scored": false,
+    "scientific_evidence_grade_changed": false
+  }
+}

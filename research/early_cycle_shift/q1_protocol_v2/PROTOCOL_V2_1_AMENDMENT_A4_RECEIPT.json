@@ -1,0 +1,40 @@
+{
+  "a4_interval_recertified_counts_at_freeze": {
+    "development": 0,
+    "process_sealed_internal_holdout": 0
+  },
+  "amendment_a4_bundle_sha256": "830f53bc8906273940d21f3a1de534a17d28546f0cda31eeea8ea66150b3dd0d",
+  "assertions": {
+    "holdout_scoring_authorized": false,
+    "interval_censoring_primary": true,
+    "ipcw_source_shift_sensitivities_frozen": true,
+    "operational_first_recorded_secondary_only": true,
+    "source_search_closed": true,
+    "tongji_aggregate_exposure_disclosed": true,
+    "training_authorized": false
+  },
+  "decision": "effective_interval_endpoint_locked_training_and_holdout_no_go",
+  "effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/CLAIM_LADDER_V2_1_A4_20260823.md": "65eb39d3aea24b2eec96c6a6f0c88b8b22fc8fb79ee8ff81c52af093bd43797d",
+    "research/early_cycle_shift/q1_protocol_v2/INTERVAL_L80_ENDPOINT_SCHEMA_V2_1_A4_20260823.json": "92ec5b018fd4dd4e59fb5d58ee1c9b07ae024aaa54d50c1f2b2f4a7d1a8ce86e",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A4_20260823.json": "e8ea21c498d478994ea4c390b9aaef72fab10ae607bc2871246163bdcde81046",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A4_INTERVAL_L80_20260823.md": "1a61f221433fdba9393408b1ed7513de275fbd2fcc39cf2655f51b6a51856e54",
+    "research/early_cycle_shift/q1_protocol_v2/SOURCE_SEARCH_CUTOFF_V2_1_A4_20260823.csv": "aae3974476a102f9098491aace85308e4c360bb3df3a2fa6ce0d4da270a25e2d"
+  },
+  "legacy_qualified_counts": {
+    "development": 3,
+    "internal_holdout": 1
+  },
+  "parent_chain": {
+    "amendment_a1_bundle_sha256": "01c2a689271290ef507e5b978448999257c88673881f8c1f4e9ed86425a56c02",
+    "amendment_a2_bundle_sha256": "ce861259d2840c32e364d84595135bf4b31a7320fa09276dde0ef95355ef705f",
+    "amendment_a3_bundle_sha256": "4d17af9370600cda7626146d7d18513565fe881c5fff93c0599bce4793122af9",
+    "base_protocol_bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+    "survival_v2_exact_event_lock_bundle_sha256": "5d0ca8bb088be2619dc33c5c152ffabaf35ebac24e17e3885ce574551436f27b",
+    "transport_spec_sha256": "5dad75da864560679cd9d1265bc71f2e3a33742be09bd3e87ec02b564c84e7a4"
+  },
+  "prospective_attempt_limit": 8,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A4_20260823",
+  "source_registry_family_count": 15
+}

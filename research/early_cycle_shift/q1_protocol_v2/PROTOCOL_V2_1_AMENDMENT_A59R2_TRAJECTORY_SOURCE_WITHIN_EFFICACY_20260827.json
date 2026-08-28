@@ -1,0 +1,95 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a59r2.trajectory_source_within_efficacy",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A59R2_TRAJECTORY_SOURCE_WITHIN_EFFICACY_20260827",
+  "status": "post_result_forward_development_lock_preexecution",
+  "amendment_timing": "A59R2 follows the A59R1 contract failure and is not preregistration or confirmation",
+  "supersedes": "LIFETWIN_Q1_V2_1_A59R1_TRAJECTORY_SOURCE_WITHIN_EFFICACY_20260827",
+  "current_pointer_effect": "non_current; A44R2 remains the current scientific state",
+  "scientific_scope": {
+    "development_only": true,
+    "execution_authorized": true,
+    "source_gate_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "tongji_accessed": false,
+    "pooled_or_lodo_claim": false
+  },
+  "source_scope": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING",
+    "MICHIGAN_BATTERY_LAB_NMC"
+  ],
+  "input_eligibility": {
+    "prefix_required_positions": "exact positions 1 through 100",
+    "incomplete_prefix_action": "retain anonymous outcome-free exclusion ledger with observed length; do not silently convert to endpoint failure",
+    "complete_prefix_only_for_fit": true,
+    "endpoint_variant": "primary_80",
+    "feature_inputs": "complete finite positive prefix positions 1..100 and endpoint release reference_capacity_Ah only",
+    "forbidden_inputs": [
+      "suffix values or follow-up fields",
+      "endpoint labels or interval/censor bounds for feature construction",
+      "inspection gaps",
+      "BatteryLife split labels",
+      "plain cell identities"
+    ]
+  },
+  "estimand": {
+    "endpoint": "A35R1 primary observation-defined 80-percent capacity-threshold crossing",
+    "event": "L < T <= R after delayed entry E",
+    "right_censor": "T > C after delayed entry E",
+    "conditional_event_probability": "[S(max(L,E))-S(R)]/S(E)",
+    "conditional_right_censor_probability": "S(C)/S(E)",
+    "inspection_process": "source-specific schedule; CAR/noninformative inspection remains unproven",
+    "interpretation": "source-within conditional diagnostic only; not physical L80 equivalence or cross-source efficacy"
+  },
+  "features": {
+    "trajectory": [
+      "trajectory_capacity_norm_pos_10",
+      "trajectory_capacity_norm_pos_50",
+      "trajectory_capacity_norm_pos_100",
+      "trajectory_capacity_norm_slope_01_to_100",
+      "trajectory_capacity_norm_curvature_early_late"
+    ],
+    "early10": [
+      "early10_capacity_norm_pos_10",
+      "early10_capacity_norm_delta_01_to_10",
+      "early10_capacity_norm_slope_01_to_10",
+      "early10_capacity_norm_mean_01_to_10",
+      "early10_valid_count_01_to_10"
+    ],
+    "reference_rule": "use the already released endpoint reference_capacity_Ah; no post-landmark reference observations"
+  },
+  "evaluation": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "grouping_unit": "anonymous physical cell within source family",
+    "fold_algorithm": "SHA-256 sort plus round-robin as frozen in A59R1",
+    "model": "interval log-normal AFT with delayed-entry full likelihood",
+    "comparators": ["same-likelihood early10 feature model", "same-likelihood intercept-only model"],
+    "penalty_grid": [0.0, 0.01, 0.1, 1.0],
+    "selection": "minimum finite row-pooled inner NLL; absolute difference <=1e-12 then smallest penalty",
+    "failure_policy": "contract errors and non-finite fits fail the source/model unit; no silent row deletion"
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "interpretation_boundary": "A59R2 is an exploratory forward correction whose complete-prefix exclusion is outcome-free but post-result. It cannot create current comparable/model-ready evidence or alter A44R2. Report all exclusion counts and all source results."
+}

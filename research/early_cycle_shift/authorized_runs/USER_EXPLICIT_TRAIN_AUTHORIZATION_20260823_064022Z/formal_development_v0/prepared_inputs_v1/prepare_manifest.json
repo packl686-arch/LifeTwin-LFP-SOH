@@ -1,0 +1,66 @@
+{
+  "schema_version": "lifetwin.authorized_early_cycle_run.v0.1",
+  "stage": "prepared_authorized_development_inputs",
+  "authorization_receipt": {
+    "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+    "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+    "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+    "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f"
+  },
+  "analysis_authorization_receipt": {
+    "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+    "authorization_file_sha256": "c51e37105bf5595b7f31e6160dbded83bddb6f448f77cd2ac32c35676c7981e9",
+    "authorization_content_sha256": "d7f6b0b27d459fb4558927eedf11031e0cd63ae8306ebf9cbba15f6e888c9f9e",
+    "protocol_freeze_record_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+    "analysis_code_supplement_lock_file_sha256": "450fa31b3f5baa881e25b632c64d128cdc5e5769ae33c1e905d3efe09e155c1e"
+  },
+  "release_record_file_sha256": "922e20283fb7beb2dc9319a678e672cd96253262946d3edf2a14514cf969cf8b",
+  "development_source_family_ids": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING"
+  ],
+  "family_files": {
+    "MATR_A123_FASTCHARGE": {
+      "package_id": "matr_severson_fastcharge_2019_v0",
+      "package_manifest_content_sha256": "7df0fc6bb80bca9471dfbff5628d012ba96041b9c177065dbb441e9d53e511ed",
+      "features_file": "features_matr.csv",
+      "features_file_sha256": "a27d36574e2d8bab062ac472d1b71245bf0a4a6a14bcb774d418f7ac0e9eb9ca",
+      "labels_file": "labels_matr.csv",
+      "labels_file_sha256": "e1311db38ca92408cffe7ffe1aac860d8f295b89514979919eafe4b14a53adf9",
+      "feature_content_sha256_by_prefix": {
+        "50": "48b72e710ab46ff0bd8d75bed6a7c6747bcf04d905ae59946d9a336e59a2eea1",
+        "100": "f88e12af8a4c3f6a518c2d9f318a41026b65a2d2106248af0e1959b903595055"
+      },
+      "feature_proxy_rule_id": "EARLY_CYCLE_DISCHARGE_CAPACITY_RELATIVE_TO_CYCLE1_V0_20260823",
+      "feature_row_count": 268,
+      "label_row_count": 268
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "package_id": "isu_ilcc_2024_v0",
+      "package_manifest_content_sha256": "ceda8319c833b15d4fe2953ebc08ba59df5dca2b334e8dbe1ec38bb18b122434",
+      "features_file": "features_isu_ilcc.csv",
+      "features_file_sha256": "96e8432ad4d796161f7a1599fa0f7b5831bc8e9836b749c946dc6dddb59bc4ac",
+      "labels_file": "labels_isu_ilcc.csv",
+      "labels_file_sha256": "bf4bb7d8cd07055bd6d692a5d80f2fed9e8bc4c3dfb56c06d2379f05ca57f149",
+      "feature_content_sha256_by_prefix": {
+        "50": "f347d7a65447799ce6f1ad79f97c3b906bcae226e695d6baf590bf2fd519c735",
+        "100": "530e8b8cc7b3e8d7664d1c979051a19ab1159cbd11e31f501dd3d7a48a91a30f"
+      },
+      "feature_proxy_rule_id": "EARLY_CYCLE_DISCHARGE_CAPACITY_RELATIVE_TO_CYCLE1_V0_20260823",
+      "feature_row_count": 492,
+      "label_row_count": 492
+    }
+  },
+  "outcomes_file": "outcomes.csv",
+  "outcomes_file_sha256": "4a40b663061e3541a95d1c8b9dbb81de5830bddd62959dfef9e528e1c012cb68",
+  "outcome_row_count": 760,
+  "assertions": {
+    "analysis_lock_validated_before_label_read": true,
+    "development_packages_validated_before_label_read": true,
+    "prefix_features_contain_no_outcome_columns": true,
+    "features_and_labels_physically_separate": true,
+    "tongji_rows_received": false,
+    "model_training_performed": false
+  },
+  "manifest_content_sha256": "bf2371e0efc1eb69754dca352ea8f46b09790cf6d0f1bf1c5c1f709f9f115e70"
+}

@@ -1,0 +1,22 @@
+{
+  "assertions": {
+    "A1_failure_preserved": true,
+    "Battery_ID_physical_key": true,
+    "full_member_identity_constancy_required": true,
+    "holdout_scoring_authorized": false,
+    "sixteen_protocols_one_source_family": true,
+    "training_authorized": false
+  },
+  "decision": "SDU_A6_identity_corrected_numeric_qualification_may_run_once_development_only",
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/SDU_INTERVAL_QUALIFICATION_RULE_A6_20260824.json": "734b1e8e0ff78f0ca9414347e270902ede182969400c2da6c40421094a722ab5",
+    "research/early_cycle_shift/q1_protocol_v2/SDU_INTERVAL_QUALIFICATION_RULE_A6_20260824.md": "1f77e93e018180d0237b8524f8cbef2df4b19d1686edfcd17ed4ba72aca94b32",
+    "scripts/qualify_sdu_interval_development_a6.py": "3859786b91f63134aa40f919dbd2875c9bdcabb5ef2d04946b1e239b9e6e4dcf",
+    "src/lifetwin/data/sdu_interval_qualification_a6.py": "e4bf0e5b07824a13f2118136ef3b67b0c8ef9918a9052888a673714d987ae633",
+    "tests/test_sdu_interval_qualification_a6.py": "373396aca62f9673b90ff5d9e2803cdcd8a6015a2403b5b7fe1363caacf372e6"
+  },
+  "rule_bundle_sha256": "4c097645b0bb2e6733419db59a7915cab9636545b3e5bd6764d4496bcdfb2427",
+  "rule_id": "SDU_INTERVAL_QUALIFICATION_RULE_A6_20260824",
+  "run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A6_A2"
+}

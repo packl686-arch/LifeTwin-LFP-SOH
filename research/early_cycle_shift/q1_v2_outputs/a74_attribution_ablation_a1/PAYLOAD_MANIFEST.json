@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "path": "RUN_STARTED.json",
+      "sha256": "1f50fe6cf1305f050722a6cdb45b48156af81339cec8a0b3400dbbffaa591636",
+      "size_bytes": 492
+    },
+    {
+      "path": "attribution_ablation.json",
+      "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+      "size_bytes": 281006
+    },
+    {
+      "path": "attribution_ablation_report.md",
+      "sha256": "800f42a3b068a34ddf5e5b20de8a718664efaed982f927f43de77e55bb5330c5",
+      "size_bytes": 4158
+    },
+    {
+      "path": "margin_sensitivity.jsonl",
+      "sha256": "0d52d4d85d264e15fcc1d8cc5f515c7c157d55e59a4a334b721dcd4c0dc48b49",
+      "size_bytes": 96472
+    },
+    {
+      "path": "pair_difficulty_metrics.jsonl",
+      "sha256": "0cc40cf7c6069baf02479654b7471c54e3d45e263e91e60fe30a62f3845309c0",
+      "size_bytes": 88677
+    },
+    {
+      "path": "same_pair_metrics.jsonl",
+      "sha256": "a0858c84a00e9a3799d4c6d3eccc49baf881d9943351cdfeb488f4d1726f46d8",
+      "size_bytes": 12183
+    },
+    {
+      "path": "tongji_failure_attribution.json",
+      "sha256": "834a9ecb2e78cb88ebbdb43afe7338b43a5710e71cafb6d62e787ea09c303cfe",
+      "size_bytes": 4632
+    }
+  ],
+  "run_id": "A74_ATTRIBUTION_ABLATION_A1_20260828",
+  "schema_version": "lifetwin.a74.payload_manifest.v1"
+}

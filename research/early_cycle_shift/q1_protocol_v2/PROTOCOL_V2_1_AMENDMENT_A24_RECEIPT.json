@@ -1,0 +1,20 @@
+{
+  "amendment_a24_bundle_sha256": "b216e02e4d92ad5c0525a906dacc0f14c6a91cab787e1bd458010cf4f5559416",
+  "assertions": {
+    "A23_reconstruction_inventory_only": true,
+    "each_reconstruction_callsite_requires_resolved_provenance": true,
+    "frozen_before_A23_final_aggregate": true,
+    "no_not_malicious_wording": true,
+    "numeric_semantic_access_authorized": false,
+    "source_count_increment": 0,
+    "training_authorized": false
+  },
+  "decision": "after_A23_closes_hierarchical_and_callsite_static_audit_may_run_once",
+  "effective_protocol_chain_sha256": "526a7304b959cae1f38b2073440dfee56000a72c7a027a855766cbe17d976db6",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A24_STANFORD_RECONSTRUCTION_CALLSITE_CORRECTION_20260824.json": "22714fa3eaed163b0e5e8ed4d178f5a80b4050ffa01cb7b5b947631a21d9ea3e",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A24_STANFORD_RECONSTRUCTION_CALLSITE_CORRECTION_20260824.md": "15e8cc1def690e30191b40026bbb5a11a1951c4246c67c47471a5ffb2ee63dea"
+  },
+  "parent_effective_protocol_chain_sha256": "511524c036d4c5b2df30f78bc2c5fd51639e040c5e929afb8ade5eb1f944d05a",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A24_20260824"
+}

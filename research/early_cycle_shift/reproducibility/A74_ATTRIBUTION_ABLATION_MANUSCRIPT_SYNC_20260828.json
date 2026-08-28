@@ -1,0 +1,13 @@
+{
+  "checked_margin_row_count": 8,
+  "machine_readable_conclusion": "no_clear_general_holdout_value_add_over_direct_pos5",
+  "manuscript_path": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/manuscript/LIFETWIN_CURRENT_EFFICACY_MANUSCRIPT_A72R2_20260828.md",
+  "manuscript_sha256": "8c331fa742ac8992ceadb9f6a9a34cda0d6b76385afffa78adaff0e0dd350e57",
+  "result_manuscript_disconnect": false,
+  "result_path": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+  "result_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+  "run_id": "A74_ATTRIBUTION_ABLATION_A1_20260828",
+  "schema_version": "lifetwin.a74.manuscript_sync_validation.v1",
+  "validated_at_utc": "2026-08-28T04:49:05.027197+00:00",
+  "validation_status": "passed"
+}

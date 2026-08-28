@@ -1,0 +1,16 @@
+{
+  "deserialization_or_reconstruction_authorized": false,
+  "expected_member_count": 181,
+  "freeze_time": "2026-08-24T09:08:46+08:00",
+  "implementation_sha256": {
+    "scripts/audit_stanford_static_pickle_schema_a21.py": "932aa115faa4b4562700aa840b83ba3704f09e13974219b47f0a21307e8e9cfa",
+    "src/lifetwin/data/stanford_static_pickle_schema_a21.py": "f1856c5d61d5932b384bfb45f10f5ff5ac58eb1e80c41d976e9f6be3181d3b22",
+    "tests/test_stanford_static_pickle_schema_a21.py": "a6395ed9e40f5f28b8a1b0c1f021c95432d677cf053715dcd8a3bc5c4a02816c"
+  },
+  "numeric_semantic_access_authorized": false,
+  "protocol_effective_sha256": "7ced10d4a2e8104600d7fb68f8e0629948fd99f14fd7ca58bf8d1cdeb46461d5",
+  "run_id": "STANFORD_STATIC_PICKLE_SCHEMA_V2_1_A21_A1",
+  "source_count_increment": 0,
+  "timing_class": "post_A21_receipt_pre_first_Stanford_181_payload_opcode_stream_access",
+  "training_authorized": false
+}

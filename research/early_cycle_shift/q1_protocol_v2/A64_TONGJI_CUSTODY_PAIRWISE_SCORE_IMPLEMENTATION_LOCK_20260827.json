@@ -1,0 +1,118 @@
+{
+  "bindings": {
+    "environment_lock": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+    },
+    "freeze_script": {
+      "path": "scripts/freeze_a64_tongji_custody_pairwise_score.py",
+      "sha256": "771880676d5a1f566c076d1a6dafe1912ec9616a12f6a550f3ac966eca6a2067"
+    },
+    "module": {
+      "path": "src/lifetwin/experiments/a64_tongji_custody_pairwise_score.py",
+      "sha256": "b07925d77b1c29570558e1ff80aab4f9f4ff877726367d214ab9b795928be604"
+    },
+    "protocol": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A64_TONGJI_CUSTODY_PAIRWISE_SCORE_20260827.json",
+      "sha256": "c5b81793fcdc499309ae5479547d65b0f99876ec06cd9434cbfa3abb3cfc0961"
+    },
+    "qualification_module": {
+      "path": "src/lifetwin/data/tongji_qualification.py",
+      "sha256": "f44d9e1d2b0b3918813cc0c8f61d9670c1c9909832033c24f6360daf5ee505b5"
+    },
+    "run_reservation": {
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609"
+    },
+    "runner": {
+      "path": "scripts/run_a64_tongji_custody_pairwise_score.py",
+      "sha256": "87291584a9971f5e762df9348e551f5dda65546105e13f792832592215273331"
+    },
+    "runner_base": {
+      "path": "scripts/run_a61_interval_pairwise_lodo.py",
+      "sha256": "59ee0023f5425e5fe89943a1e5c28507e5ba1616a7d712922206acdf60561e4a"
+    },
+    "snapshot_verifier_module": {
+      "path": "src/lifetwin/data/tongji_prefix_package.py",
+      "sha256": "2c60b30fe749bff6472ae759cafb3e925234b630c92e7329e1406a476e6ad9cc"
+    },
+    "test": {
+      "path": "tests/test_a64_tongji_custody_pairwise_score.py",
+      "sha256": "473e373b3d9dfd3877aa0b63d00ba0b06cacfb27851569fa9c7a699de9976dde"
+    }
+  },
+  "engineering_tests": {
+    "command": ".venv/Scripts/python.exe -m pytest -q --basetemp .pytest_a64_20260827_a1 tests/test_a64_tongji_custody_pairwise_score.py",
+    "result": "5 passed",
+    "ruff_command": ".venv/Scripts/python.exe -m ruff check src/lifetwin/experiments/a64_tongji_custody_pairwise_score.py tests/test_a64_tongji_custody_pairwise_score.py scripts/run_a64_tongji_custody_pairwise_score.py scripts/freeze_a64_tongji_custody_pairwise_score.py",
+    "tests_are_not_scientific_evidence": true
+  },
+  "evidence_bindings": {
+    "A63_commitment_summary": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1/prediction_commitment.json",
+      "sha256": "6f652d15369a5bdfaf911d0a098c031a443d1714a58ecaf2104e9340fa709979"
+    },
+    "A63_complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1/COMPLETE.json",
+      "sha256": "15970a8137b35c8bc8baedce965f4540aea4326ae64b6a86a9f84f1a060abfcd"
+    },
+    "A63_pair_commitment": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1/pairwise_prediction_commitment.jsonl",
+      "sha256": "c00bc713b9cee10eb4a17c96c828932b5a6c3c165235e68c43bb2957e5a8c5c4"
+    },
+    "A63_payload_manifest": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a63_tongji_pairwise_prediction_commitment_a1/PAYLOAD_MANIFEST.json",
+      "sha256": "76cfd47c9a60cf3e568662bba0db27d76921a68464f224a2f2b60c72da7a9902"
+    },
+    "custody_manifest": {
+      "path": "D:/LFPData/LifeTwin_process_custody/TONGJI_2022_PREFIX_V1_20260823/custody_manifest.json",
+      "sha256": "b830d7821fa306e52c2b25e993e14a9377164e8018d1950f8d98d614394b0711"
+    },
+    "prior_aggregate_qualification": {
+      "path": "research/early_cycle_shift/TONGJI_QUALIFICATION_SUMMARY_V0.csv",
+      "sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9"
+    },
+    "qualification_rule": {
+      "path": "research/early_cycle_shift/TONGJI_QUALIFICATION_RULE_V0.json",
+      "sha256": "6ad3ac6d7ffdc5cb7e57f51d3ac7c85547b1b64fda594e7cce1c21a291418636"
+    },
+    "snapshot_metadata": {
+      "path": "research/early_cycle_shift/TONGJI_RAW_ARCHIVE_SNAPSHOT_V0.json",
+      "sha256": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8"
+    }
+  },
+  "external_expected": {
+    "opaque_map_bytes_read_during_freeze": false,
+    "opaque_map_expected_sha256": "1c4d67e84903fbebe211368d630c8d8477e62d950c044e1b4d0958078940e8e0",
+    "opaque_map_path": "D:/LFPData/LifeTwin_process_custody/TONGJI_2022_PREFIX_V1_20260823/opaque_id_map.csv",
+    "raw_archive_bytes_read_during_freeze": false,
+    "raw_archive_expected_hashes_from_snapshot_only": true,
+    "raw_root": "D:/LFPData/TONGJI_Zenodo_6405084_raw",
+    "restricted_truth_output_directory": "D:/LFPData/LifeTwin_process_custody/TONGJI_A64_PAIRWISE_TRUTH_A1_20260827",
+    "restricted_truth_output_exists_during_freeze": false
+  },
+  "implementation_bundle_sha256": "c56a633c319744564dadd0fbed5a127426bb42d7640bd7c18d349b18f8e2802d",
+  "lock_type": "A64_TONGJI_CUSTODY_PAIRWISE_SCORE_IMPLEMENTATION_LOCK",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A64_TONGJI_CUSTODY_PAIRWISE_SCORE_20260827",
+  "protocol_sha256": "c5b81793fcdc499309ae5479547d65b0f99876ec06cd9434cbfa3abb3cfc0961",
+  "runtime": {
+    "numpy": "2.5.2",
+    "python": "3.12.13",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "scikit_learn": "1.9.0"
+  },
+  "schema_version": 1,
+  "sequence": [
+    "implementation lock",
+    "RUN_STARTED",
+    "A63 finalized-run verification",
+    "raw snapshot and custody hash verification",
+    "custody map and raw value access",
+    "restricted truth package write outside workspace",
+    "aggregate score",
+    "payload manifest",
+    "COMPLETE or FAILED"
+  ],
+  "written_at_local": "2026-08-27T20:50:27.915874+08:00"
+}

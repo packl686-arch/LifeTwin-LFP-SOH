@@ -1,0 +1,112 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A32_STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_20260824",
+  "freeze_time": "2026-08-24T13:57:44+08:00",
+  "timing_class": "post_A31_implementation_lock_pre_A31_execution_during_A30_diagnostic_member_ordinal_120_pre_A30_aggregate_pre_A30_COMPLETE",
+  "classification": "forward_pre_A31_execution_position_preserving_sequence_representation_erratum",
+  "parent_effective_protocol_chain_sha256": "101598b623e406e22f7cc72135f7fe7b674508796fdb8f26ab6b51aeb4a848dc",
+  "known_at_freeze": {
+    "A30_run_started_at": "2026-08-24T13:12:21+08:00",
+    "A30_member_ordinal_progress_seen": 120,
+    "A30_member_identity_seen_in_modeling_path": false,
+    "A30_numeric_value_seen_in_modeling_path": false,
+    "A30_endpoint_or_support_count_seen": false,
+    "A30_aggregate_or_COMPLETE_seen": false,
+    "A31_protocol_and_implementation_locked": true,
+    "A31_targeted_tests_passed": 62,
+    "A31_real_archive_execution_started": false,
+    "A31_defect_identified_by_code_review_and_synthetic_counterexample": true,
+    "defect": "A31_checks_pathless_full_cycle_data_nonmapping_counts_before_prefix_construction_so_a_post_position_100_None_scalar_or_list_can_still_abort_or_remove_an_otherwise_invariant_prefix",
+    "A26_real_archive_static_structure_result_known": "181_of_181_cycle_data_elements_were_mapping_in_the_fixed_archive",
+    "Stanford_numeric_endpoint_support_or_model_result_seen": false
+  },
+  "A31_forward_retirement": {
+    "A31_files_and_engineering_receipt_remain_immutable": true,
+    "A31_run_id_will_not_be_reused": true,
+    "A31_real_archive_execution_authorized_under_A32": false,
+    "A31_engineering_tests_remain_engineering_only": true,
+    "A31_invariance_claim_superseded": "limited_numeric_mapping_mutations_only_and_not_general_post_landmark_element_type_invariance"
+  },
+  "A32_position_preserving_sequence_contract": {
+    "identity_universe": "all_181_unique_regular_members_proven_by_A26",
+    "parser_must_preserve_each_cycle_data_sequence_position_and_element_kind": true,
+    "allowed_element_kind_labels": [
+      "mapping_reference",
+      "nonmapping_container_reference",
+      "numeric_scalar",
+      "boolean_scalar",
+      "none_scalar",
+      "string_or_other_builtin_scalar"
+    ],
+    "positions_1_to_100_each_must_be_mapping_reference": true,
+    "position_101_or_later_nonmapping_element_action": "record_suffix_structure_failure_without_deleting_or_mutating_prefix_ledger_or_prefix_row",
+    "endpoint_action_when_any_suffix_element_is_nonmapping": "semantic_QC_fail_with_unique_member_level_failure_code_and_conserved_endpoint_flow",
+    "prefix_feature_eligibility_may_depend_only_on": [
+      "frozen_member_identity_and_archive_membership",
+      "root_metadata_required_for_prefix_interpretation",
+      "cycle_data_positions_1_through_100_inclusive"
+    ],
+    "prefix_feature_eligibility_may_not_depend_on": [
+      "cycle_data_position_101_or_later_element_kind",
+      "post_landmark_followup_length",
+      "post_landmark_numeric_or_semantic_QC",
+      "event_or_censor_status",
+      "endpoint_variant_or_support_gate_result"
+    ],
+    "prefix_qualification_ledger_must_preserve_all_181_intended_members": true,
+    "prefix_and_endpoint_outputs_physically_separate": true,
+    "join_key": "anonymous_cell_hash",
+    "raw_identity_export_allowed": false
+  },
+  "fail_closed_scope_boundary": {
+    "guaranteed_suffix_invariance_scope": "valid_nonexecuting_builtin_pickle_container_stream_with_frozen_root_identity_and_positions_1_to_100_bytes",
+    "archive_or_pickle_corruption_may_fail_whole_member_or_run": true,
+    "forbidden_reconstruction_or_external_reference_opcode_may_fail_whole_member_or_run": true,
+    "trailing_bytes_after_pickle_STOP_may_fail_whole_member_or_run": true,
+    "A32_does_not_claim_invariance_to_arbitrary_byte_corruption_or_unsafe_pickle_programs": true,
+    "pickle_object_reconstruction_or_deserialization_executed": false
+  },
+  "mandatory_suffix_invariance_attacks": {
+    "mutations_after_position_100": [
+      "mapping_record_to_None",
+      "mapping_record_to_numeric_scalar",
+      "mapping_record_to_list_container",
+      "mapping_record_to_string_scalar",
+      "finite_value_to_NaN_inside_mapping",
+      "nonnegative_capacity_to_negative_inside_mapping",
+      "truncate_all_followup_after_position_100",
+      "change_first_crossing_timing",
+      "add_or_remove_post_crossing_recovery",
+      "change_post_landmark_cycle_number_duplicate_or_decrease"
+    ],
+    "must_remain_byte_identical": [
+      "prefix_feature_row_count",
+      "sorted_prefix_member_hashes",
+      "each_serialized_prefix_row",
+      "prefix_release_sha256"
+    ],
+    "must_change_or_record_for_structural_attacks": [
+      "suffix_structure_failure_count",
+      "endpoint_semantic_QC_or_flow_ledger"
+    ],
+    "negative_controls": [
+      "a_position_100_or_earlier_mapping_to_None_must_change_prefix_eligibility",
+      "a_position_100_or_earlier_numeric_QC_mutation_must_be_able_to_change_prefix_bytes_or_eligibility"
+    ]
+  },
+  "A30_and_A32_execution_boundary": {
+    "A30_must_close_naturally": true,
+    "A30_prefix_is_model_eligible": false,
+    "A32_run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A32_A1",
+    "A32_may_start_before_A30_atomic_close": false,
+    "A32_implementation_and_test_lock_required_before_execution": true,
+    "Stanford_support_increment_if_future_pass": 1,
+    "Stanford_comparable_increment_under_A32": 0,
+    "corrected_endpoint_model_ready_family_count_before_A32_execution": 0,
+    "training_authorized": false,
+    "RWTH_numeric_qualification_authorized": false,
+    "Tongji_individual_truth_or_scoring_authorized": false,
+    "holdout_prediction_commitment_authorized": false,
+    "holdout_scoring_authorized": false,
+    "tests_hashes_or_atomic_completion_equal_scientific_support": false
+  }
+}

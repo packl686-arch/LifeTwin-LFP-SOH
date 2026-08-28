@@ -1,0 +1,92 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_1_AMENDMENT_A11_RWTH_ZIP64_FORWARD_CORRECTION_20260824",
+  "freeze_time": "2026-08-24T03:45:20+08:00",
+  "timing_class": "post_A10_container_run_failure_post_fixed_field_diagnostic_pre_A11_parser_implementation_pre_second_container_run",
+  "classification": "post_failure_forward_mechanical_ZIP64_parser_correction_not_data_endpoint_or_model_amendment",
+  "parent_effective_protocol_chain_sha256": "317d8d55bf0b1be3383f0af69e4e3b84a11b9c89bc49df3166705c73aefb6f90",
+  "historical_failure": {
+    "run_id": "RWTH_RAW_BYTE_AND_CONTAINER_VALIDATION_V2_1_A10_A1",
+    "artifact": "research/early_cycle_shift/q1_v2_outputs/rwth_raw_byte_container_validation_v2_1_a10_a1/failed_attempt.json",
+    "artifact_sha256": "a79432684b88be242c0b5915ef9afc4ba63c7dcde28b2588da01a25e5d47e51f",
+    "computation_status": "failed",
+    "exception_type": "ZipContainerIntegrityError",
+    "exception_message": "multi-disk ZIP is unsupported",
+    "same_run_retry_or_overwrite_allowed": false,
+    "scientific_gate_count_increment": 0
+  },
+  "known_at_freeze": {
+    "postclose_diagnostic_artifact": "research/early_cycle_shift/q1_v2_outputs/rwth_a10_postclose_eocd_fixed_field_diagnostic_20260824/postclose_eocd_fixed_field_diagnostic.json",
+    "postclose_diagnostic_sha256": "ffa4e003c0184c1086092be111c6db7247f0a0bec1843db04466fb86a6ebdfed",
+    "eocd_disk_number": 65535,
+    "eocd_central_directory_disk": 65535,
+    "eocd_entries_on_disk_16": 2,
+    "eocd_total_entries_16": 2,
+    "eocd_central_directory_size_32": 4294967295,
+    "eocd_central_directory_offset_32": 4294967295,
+    "zip64_locator_disk": 0,
+    "zip64_locator_disk_count": 1,
+    "zip64_eocd_offset": 5444154764,
+    "RWTH_member_names_seen": false,
+    "RWTH_member_payloads_seen": false,
+    "RWTH_CSV_headers_or_rows_seen": false,
+    "RWTH_numeric_values_seen": false,
+    "RWTH_individual_outcomes_seen": false,
+    "RWTH_aggregate_qualification_seen": false
+  },
+  "root_cause": {
+    "A10_parser_behavior": "rejected nonzero traditional EOCD disk fields before detecting ZIP64 sentinel size and offset values",
+    "evidence_based_interpretation": "traditional EOCD uses ZIP64 sentinels and its locator declares one disk; authoritative ZIP64 EOCD fields remain to be validated",
+    "archive_corruption_or_multidisk_conclusion_supported_at_freeze": false
+  },
+  "forward_parser_rule": {
+    "ZIP64_detection_must_precede_traditional_disk_field_rejection": true,
+    "ZIP64_required_if_any_sentinel_present": [
+      "entries_on_disk_16_or_total_entries_16_equals_65535",
+      "central_directory_size_32_equals_4294967295",
+      "central_directory_offset_32_equals_4294967295",
+      "traditional_disk_number_or_central_directory_disk_equals_65535"
+    ],
+    "traditional_EOCD_disk_pair_allowed_in_ZIP64": [
+      [0, 0],
+      [65535, 65535]
+    ],
+    "traditional_EOCD_disk_pair_allowed_in_ZIP32": [
+      [0, 0]
+    ],
+    "ZIP64_locator_requirements": {
+      "locator_signature_required": true,
+      "zip64_disk": 0,
+      "disk_count": 1
+    },
+    "authoritative_ZIP64_EOCD_requirements": {
+      "signature_required": true,
+      "record_size_minimum": 44,
+      "disk_number": 0,
+      "central_directory_disk": 0,
+      "entries_on_disk_must_equal_total_entries": true,
+      "central_directory_bounds_must_precede_ZIP64_trailer": true
+    },
+    "central_directory_rule": "read fixed 46-byte records and skip name extra and comment fields by length without decoding or returning them",
+    "member_name_payload_header_row_or_numeric_access_allowed": false
+  },
+  "new_implementation_contract": {
+    "implementation_lock_must_be_frozen_after_code_and_tests_but_before_execution": true,
+    "required_paths": [
+      "src/lifetwin/data/zip64_container_integrity_a11.py",
+      "scripts/validate_rwth_zip64_container_a11.py",
+      "tests/test_zip64_container_integrity_a11.py"
+    ],
+    "new_run_id": "RWTH_RAW_BYTE_AND_CONTAINER_VALIDATION_V2_1_A11_A2",
+    "same_A10_run_id_may_be_reused": false,
+    "output_directory_must_be_new": true,
+    "A10_failed_output_must_remain_unchanged": true
+  },
+  "RWTH_role": "process_sealed_internal_holdout_candidate_with_byte_custody_not_yet_qualified",
+  "RWTH_role_change_to_development_allowed": false,
+  "member_listing_authorized": false,
+  "numeric_access_authorized": false,
+  "RWTH_qualification_authorized": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false
+}

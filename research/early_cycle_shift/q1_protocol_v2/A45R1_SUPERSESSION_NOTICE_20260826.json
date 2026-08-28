@@ -1,0 +1,13 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a45r1.supersession_notice",
+  "notice_id": "A45R1_SUPERSESSION_NOTICE_20260826",
+  "status": "forward_non_current_protocol_notice",
+  "superseded_protocol": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A45_SOURCE_SPECIFIC_OBSERVATION_MODEL_20260826.json",
+  "superseding_protocol": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A45R1_SOURCE_SPECIFIC_OBSERVATION_MODEL_20260826.json",
+  "superseded_reason": "The original A45 candidate left model menu, time grid, support thresholds, overlap branches, multiplicity, and aggregation rules open to post-result choice.",
+  "current_pointer_effect": "neither protocol is the current scientific execution pointer; A45R1 is a preexecution candidate lock only",
+  "scientific_evidence_increment": 0,
+  "training_authorized": false,
+  "holdout_access_authorized": false,
+  "non_overwrite_rule": "Both protocol files remain immutable; current claims must not parse the original A45 as the active statistical lock."
+}

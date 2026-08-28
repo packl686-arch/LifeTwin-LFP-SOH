@@ -1,0 +1,12 @@
+{
+  "conflicts": [
+    "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\nasa_a42a1"
+  ],
+  "event": "RESERVATION_REJECTED",
+  "finalized_at_local": "2026-08-26T03:04:25.019302+08:00",
+  "finalized_at_utc": "2026-08-25T19:04:25.019302Z",
+  "local_timezone": "中国标准时间",
+  "reason": "PRIOR_STATE_FOR_SAME_BASENAME",
+  "run_basename": "nasa_a42a1",
+  "schema_version": 1
+}

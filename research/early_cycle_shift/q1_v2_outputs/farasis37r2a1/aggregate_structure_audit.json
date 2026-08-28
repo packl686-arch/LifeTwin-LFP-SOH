@@ -1,0 +1,99 @@
+{
+  "analysis_eligible_comparable_family_increment": 0,
+  "cell_type_count": 8,
+  "cell_type_member_counts": {
+    "PA-b1": 6,
+    "PA-b2": 5,
+    "PA-b3": 8,
+    "PB-b1": 10,
+    "PB-b2": 4,
+    "PC-b1": 57,
+    "PC-b2": 22,
+    "PD": 11
+  },
+  "computation_status": "completed",
+  "imported_cycle_life_or_efc_labels_opened": false,
+  "member_file_count": 123,
+  "member_payloads_read": true,
+  "model_ready_family_increment": 0,
+  "nested_protocol_directory_seen": true,
+  "number_relationship_xlsx_opened": false,
+  "numeric_or_endpoint_values_read": false,
+  "parquet_footer_schema_read": true,
+  "parquet_row_values_read": false,
+  "run_id": "FARASIS_A37R2_STRUCTURE_AUDIT_V2_1_A1",
+  "sample_schema_union": [
+    [
+      "current (A)",
+      "DOUBLE"
+    ],
+    [
+      "cv_hold",
+      "INTEGER"
+    ],
+    [
+      "cv_hold",
+      "VARCHAR"
+    ],
+    [
+      "del_time",
+      "BIGINT"
+    ],
+    [
+      "net_thrgh_ah",
+      "DOUBLE"
+    ],
+    [
+      "rpt",
+      "DOUBLE"
+    ],
+    [
+      "soc",
+      "DOUBLE"
+    ],
+    [
+      "source",
+      "VARCHAR"
+    ],
+    [
+      "step_no",
+      "BIGINT"
+    ],
+    [
+      "step_no",
+      "DOUBLE"
+    ],
+    [
+      "temp",
+      "DOUBLE"
+    ],
+    [
+      "time_stamp",
+      "TIMESTAMP"
+    ],
+    [
+      "total_chg_thrgh_ah_rounded",
+      "INTEGER"
+    ],
+    [
+      "total_dischg_thrgh_ah_rounded",
+      "INTEGER"
+    ],
+    [
+      "total_energy_thrgh_kwh_rounded",
+      "INTEGER"
+    ],
+    [
+      "voltage (V)",
+      "DOUBLE"
+    ]
+  ],
+  "sampled_cell_type_count": 8,
+  "schema_version": "lifetwin.farasis_a37r2.structure_audit.aggregate.v0.1",
+  "scientific_support_gate_status": "not_evaluated_structure_only",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "support_or_model_count_increment": 0,
+  "training_authorized": false,
+  "unique_physical_cell_count": 123,
+  "updated_filename_member_count": 7
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "lifetwin.tongji_archive_inventory_rule.v0.1",
+  "generated_at_utc": "2026-08-22T22:20:08.249Z",
+  "rule_id": "TONGJI_DATASET_STRATUM_PLUS_CSV_BASENAME_IDENTITY_V0_20260823",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "source_snapshot_id": "TONGJI_ZENODO_6405084_REVISION_2_RAW_20260823",
+  "source_snapshot_file_sha256": "0cb2f49b522109fd1dd6d9be7c1f5d5054fab17142fb14b0ec0d0e62d2f581d8",
+  "rule_frozen_before_zip_central_directory_access": true,
+  "archive_strata": {
+    "Dataset_1_NCA_battery.zip": "dataset_1_nca_lg_inr18650_35e",
+    "Dataset_2_NCM_battery.zip": "dataset_2_ncm_samsung_inr18650_mj1",
+    "Dataset_3_NCM_NCA_battery.zip": "dataset_3_ncm_nca_samsung_inr18650_25r"
+  },
+  "identity_rules": {
+    "identity_member_extension": ".csv",
+    "physical_identity_key": "archive_stratum + ':' + unicode_nfc_casefolded_csv_basename_stem",
+    "directory_components_define_identity": false,
+    "duplicate_normalized_basename_within_archive_allowed": false,
+    "same_normalized_basename_across_different_archive_strata_allowed": true,
+    "expected_total_identity_count_across_archives": 130,
+    "expected_identity_count_per_archive": "not_precommitted_must_be_positive",
+    "all_non_directory_members_must_define_one_identity": true
+  },
+  "safety_rules": {
+    "absolute_parent_traversal_backslash_drive_qualified_or_null_paths_allowed": false,
+    "encrypted_members_allowed": false,
+    "symbolic_link_members_allowed": false,
+    "duplicate_normalized_paths_within_archive_allowed": false,
+    "supplemental_non_csv_members_allowed": false,
+    "member_payload_open_during_inventory": false,
+    "member_extraction_during_inventory": false,
+    "individual_member_names_exported": false
+  },
+  "lineage_rules": {
+    "archive_count": 3,
+    "campaign_count": 1,
+    "source_family_count": 1,
+    "chemistry_archives_define_independent_lodo_folds": false,
+    "impedance_archive_in_scope": false
+  },
+  "post_inventory_policy": {
+    "identity_gate_pass_does_not_authorize_csv_payload_access": true,
+    "qref_prefix_l80_missingness_and_censoring_rule_required_before_csv_payload_access": true,
+    "training_authorized": false,
+    "formal_lodo_authorized": false,
+    "confirmation_scoring_authorized": false
+  },
+  "rule_content_sha256": "b742ec5fb63176713a506d597efadacb62d43e3562e8165468810a4f376434b1"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "lifetwin.snl_local_role_amendment.v0.1",
+  "generated_at_utc": "2026-08-22T17:42:34.727Z",
+  "campaign_id": "SNL_PREGER_MULTI_CHEM_2020",
+  "source_family_id": "SNL_COMMERCIAL_18650",
+  "decision": "reclassify_local_30_lfp_csv_pairs_as_development_qualification_candidate",
+  "separate_failed_snapshot": {
+    "snapshot_id": "ZENODO_19688272_SNL_MD5_900A5BB283FFB0B3255DA618118510B7",
+    "role": "failed_confirmation_candidate_historical",
+    "minimum_identity_evidence_count": 18,
+    "minimum_required_count": 25,
+    "status": "blocked_and_not_reopened"
+  },
+  "local_candidate": {
+    "source_root_reference": "user_declared_D_drive_SNL_LFP_directory_outside_workspace",
+    "filename_pair_count_known_before_amendment": 30,
+    "file_count_known_before_amendment": 60,
+    "role": "development_qualification_candidate",
+    "confirmation_eligible": false,
+    "same_campaign_as_processed_snapshot": true,
+    "counts_as_additional_source_family": false
+  },
+  "rights": {
+    "official_policy_uri": "https://www.batteryarchive.org/study_summaries.html",
+    "official_study_uri": "https://www.batteryarchive.org/snl_study.html",
+    "primary_paper_doi": "10.1149/1945-7111/abae37",
+    "policy_evidence": "Battery Archive states that hosted data were uploaded with generating-institution permission and instructs publication users to cite the experiment article and Battery Archive",
+    "standard_license_identifier": null,
+    "research_use_and_derived_publication_with_attribution": "documented_by_official_policy",
+    "raw_redistribution": "not_assumed",
+    "commercial_reuse": "not_established"
+  },
+  "pre_semantic_access_assertions": {
+    "local_relative_filenames_and_sizes_observed": true,
+    "individual_csv_header_open_count": 0,
+    "individual_capacity_value_open_count": 0,
+    "individual_l80_or_followup_open_count": 0,
+    "q_ref_rule_frozen": false,
+    "l80_rule_frozen": false,
+    "model_training_performed": false
+  },
+  "allowed_next_actions": [
+    "freeze all 60 local CSV byte hashes without semantic parsing",
+    "verify 30 exact cycle_data/timeseries filename pairs",
+    "perform header-only schema inventory after byte freeze",
+    "freeze cycle index capacity Q_ref L80 censoring and minimum-count rules before numeric capacity access"
+  ],
+  "forbidden_actions": [
+    "treat the local and processed representations as independent source families",
+    "restore a confirmation claim for the local raw copy",
+    "redistribute raw CSV files",
+    "inspect capacity or outcome values before the qualification rule is frozen",
+    "train tune score or authorize formal LODO"
+  ],
+  "training_authorized": false,
+  "formal_lodo_authorized": false,
+  "confirmation_scoring_authorized": false
+}

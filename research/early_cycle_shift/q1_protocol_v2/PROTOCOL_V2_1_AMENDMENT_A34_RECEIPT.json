@@ -1,0 +1,17 @@
+{
+  "amendment_a34_bundle_sha256": "d2c7a8c6627d133d2342e279a05908cb7abfb4f5934169a77fd50eb3e3320157",
+  "assertions": {
+    "A32_scientific_engine_unchanged": true,
+    "A33_interruption_preserved": true,
+    "A33_run_not_retried_or_resumed": true,
+    "training_or_holdout_access_authorized": false
+  },
+  "decision": "new_run_after_interruption_same_locked_A32_scientific_engine",
+  "effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A34_STANFORD_INTERRUPTION_RECOVERY_20260824.json": "38fb30fde4837ad785aeb8571abfa01ffd0cc4462b6fa09d4d2bdbd39b76a023",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A34_STANFORD_INTERRUPTION_RECOVERY_20260824.md": "bc8767ff8f06ff0ba39f274bb1aa0b79dbff2552d2fdb86993166f4990029efb"
+  },
+  "parent_effective_protocol_chain_sha256": "bc79e4744e8fcc100e6029dcfdf3c51dbf2dc3da576f82117683641d0523a6a8",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A34_20260824"
+}

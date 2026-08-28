@@ -1,0 +1,9 @@
+{
+  "schema_version": "lifetwin.engineering_receipt_pointer.v1",
+  "updated_at": "2026-08-24T22:34:34.5940001+08:00",
+  "current_receipt_status": "no_current_authenticated_receipt_code_integration_in_progress",
+  "supersession_record": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_SUPERSESSION_20260824.json",
+  "superseded_receipt": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_20260824.json",
+  "replacement_receipt": null,
+  "mandatory_interpretation": "Do not use the superseded 130-test receipt to authenticate the current implementation. A replacement may be designated only after the final test matrix, formatting checks, and post-test hashes complete."
+}

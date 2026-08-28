@@ -1,0 +1,23 @@
+{
+  "archive": {
+    "format": "deterministic_zip_deflated",
+    "member_count": 86,
+    "path": "research/early_cycle_shift/reproducibility/LIFETWIN_S3_PUBLIC_RELEASE_CANDIDATE_A74R2_20260828.zip",
+    "sha256": "e6a21ce4cb61f5337d2f3034f12d9ad3d0fc96ab120f3bc31f070d2ebc3ccef2",
+    "size_bytes": 3609587
+  },
+  "clean_extract_replay": "pending_first_and_only_formal_attempt",
+  "doi_registration_authorized": false,
+  "internal_payload_manifest": {
+    "path": "release_metadata/PAYLOAD_MANIFEST.json",
+    "payload_file_count": 85,
+    "sha256": "9b5ec12a8f59f11e02578eb7a8d47a9584d39cbae68e3d0fc6b3fa89aed98dff"
+  },
+  "manifest_id": "S3_PUBLIC_RELEASE_CANDIDATE_MANIFEST_A74R2_20260828",
+  "publication_authorized": false,
+  "raw_or_custody_archives_included": false,
+  "repository_push_authorized": false,
+  "schema_version": "lifetwin.s3.public_release_candidate_manifest.v1",
+  "scientific_evidence_increment": 0,
+  "status": "archive_built_local_replay_pending_not_published"
+}

@@ -1,0 +1,862 @@
+{
+  "assertions": {
+    "all_expected_files_present": true,
+    "file_bytes_streamed_for_hash_only": true,
+    "individual_outcomes_materialized": false,
+    "no_unexpected_files": true,
+    "semantic_content_parse_performed": false,
+    "symbolic_links_absent": true,
+    "training_authorized_by_manifest": false
+  },
+  "campaign_id": "MATR_FASTCHARGE_UNRESOLVED_CAMPAIGN_MIXTURE",
+  "entries": [
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000000_CH19_structure.json",
+      "sha256": "583bc3889a987d9432509a5147eff7508a32af34d11e19cf81ce7f6c7c0c3916",
+      "size_bytes": 117697364
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000001_CH16_structure.json",
+      "sha256": "4fb7fa1044d6d8504c8289af0828aa00e78673859e7a7764dfd77c7becc4690c",
+      "size_bytes": 156711591
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000001_CH30_structure.json",
+      "sha256": "b2861499a14d2f6f8e63b0693d57b5f904deaad62c0d7dd05b1eb646a9644c27",
+      "size_bytes": 181471140
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000001_CH38_structure.json",
+      "sha256": "6cb1a422d729bef85bbbe4eb927c495e45160da081dd9dc1469464fc0491d551",
+      "size_bytes": 127085546
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000002_CH10_structure.json",
+      "sha256": "0696d4c9f0b113d017695e1f95702cf5b901e22a8a9c59138a003b0b4f3a2ee7",
+      "size_bytes": 238904529
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000002_CH18_structure.json",
+      "sha256": "61c6dfefd1fe19874b52387167c6974cb6dffdcb8c0cfb94a26eaa90d2a3cde9",
+      "size_bytes": 196135413
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000002_CH26_structure.json",
+      "sha256": "4a65cc4bb11efe45fabfc414a856c4c479cb87608eec36480134b17e42e4bbd4",
+      "size_bytes": 363358
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000002_CH2_structure.json",
+      "sha256": "e4b11ee7f62e4c9e39e90a36d781d40960b341345601c390fcff634bd9107a58",
+      "size_bytes": 192706387
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000002_CH34_structure.json",
+      "sha256": "e45b3a4b409ed61f50d1bbcc88d98b749cfe697e1c123262814ae35697584c6a",
+      "size_bytes": 194702909
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000002_CH42_structure.json",
+      "sha256": "c100626f6221eca3225f572b096f0f8758de364391c27b535625465b7692b1ac",
+      "size_bytes": 303531135
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000002_CH47_structure.json",
+      "sha256": "f681d7ee16b1e7a84404f6e6146662c5183fb5419b1c2788f9c177c709533c84",
+      "size_bytes": 458658659
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000002_CH7_structure.json",
+      "sha256": "2fdca80b50fbc9fba5112f5f57f1357433a5b861e500a72ef1f6ba8960a1629b",
+      "size_bytes": 248185965
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000003_CH39_structure.json",
+      "sha256": "d4dc58aaac9ec7bc446427e03f56e7f885ac4c76f4113829bdd4cb3d2284c55b",
+      "size_bytes": 192275614
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000003_CH40_structure.json",
+      "sha256": "0c66a12f00cdd940046f9d3b354f65517a5e044b84e1ac3de5d0614ddcac7289",
+      "size_bytes": 183048592
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000004_CH1_structure.json",
+      "sha256": "9d90f3da6225a69ed74a4df02fda480a1129b7b1aebf70ad844ebd978b92b924",
+      "size_bytes": 163075537
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000004_CH2_structure.json",
+      "sha256": "10cc25b72007ac6923381f7654c63c823735ce95e95881fc2f096da976909a0e",
+      "size_bytes": 249943729
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000004_CH3_structure.json",
+      "sha256": "5b8ccb9fc313494af02cdb1deb4f694ee45490471d84305cb711d26704d86294",
+      "size_bytes": 268715447
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000005_CH18_structure.json",
+      "sha256": "dfee863907028ef6f550f57eb7b21c2f05f4c72dcf50efcb23ba15f709b26304",
+      "size_bytes": 124192723
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000006_CH11_structure.json",
+      "sha256": "6743d3b5b07369b91c9a6f24f2fa62fd3aac3043225094592cfe479291f5b8f9",
+      "size_bytes": 251620008
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000006_CH19_structure.json",
+      "sha256": "6ca594fce6b2436a776cd7bf22b112e4bad1dde552a4e41b9b13a6d1ea3025a5",
+      "size_bytes": 246066942
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000006_CH27_structure.json",
+      "sha256": "f9157fc009cd6274c8e489e45fea684f0abb0cafab8ed346393647b542cc9b31",
+      "size_bytes": 310827279
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000006_CH35_structure.json",
+      "sha256": "6f46fcea1929c6563942a9c9b2415b47db798bc6693ddcef3ff06834d08aea81",
+      "size_bytes": 233671183
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000006_CH3_structure.json",
+      "sha256": "6b7bc4b2d79fcee33e9bc4174468452be190af88c7950611c371d5bc716b4963",
+      "size_bytes": 221885197
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000006_CH43_structure.json",
+      "sha256": "5ba9a4ac2d081617adc1d892f25403753e0fa40bf75eefe7f4ad595f805f6b06",
+      "size_bytes": 273259003
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000006_CH48_structure.json",
+      "sha256": "f673c9c5a5248296f933bc6d4813af18d2e5a39ac94c2a77d75116ed5b5e8316",
+      "size_bytes": 272254593
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000006_CH8_structure.json",
+      "sha256": "5e0bc3ae10bfef08f780398e20ff45bcd6b9f96d18c9c12b8744c47404599f09",
+      "size_bytes": 223000190
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000007_CH24_structure.json",
+      "sha256": "8abc17f3445bf29349293fde1052c67f7edf01f0992ceaea59639bb8fdf8ce69",
+      "size_bytes": 207456798
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000007_CH39_structure.json",
+      "sha256": "8c51a8a99cb51d428f6af1779da5c77fc1f9f18981500bdd83cfb0473e872e85",
+      "size_bytes": 203757073
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000008_CH47_structure.json",
+      "sha256": "c44ca8710ce068f321187e4bd11e1ab2069e929fc8005867633793e52a77487d",
+      "size_bytes": 160364095
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000008_CH48_structure.json",
+      "sha256": "f7ea38752ce228b54859e18312e74037d3757c9789e91d9530eadc1e427d46f3",
+      "size_bytes": 155562177
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000009_CH4_structure.json",
+      "sha256": "b2239c2fe953ba5baf31343f31d25933cda93469f4dc0e26ee49a3aa18cfc8a6",
+      "size_bytes": 124441345
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000009_CH7_structure.json",
+      "sha256": "eda3b0fb2b937ad4fc56d510bd7ff78898d030e13af63531bd4e14b63cc85ed5",
+      "size_bytes": 116563947
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000009_CH8_structure.json",
+      "sha256": "95c46b4b3a96f92f3f24432cd0994f03076b8fec1cae96332fa59f0b7670f3b5",
+      "size_bytes": 118943133
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000010_CH44_structure.json",
+      "sha256": "8a582e1293fac730823f535e63b36fc75139d08555c4bdf2d0b5f16aea3cdb32",
+      "size_bytes": 117579912
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000011_CH26_structure.json",
+      "sha256": "e8909bdd071729f188068a36d1cbf3a54fd68cc2131bda1b23e265f79361f7f5",
+      "size_bytes": 127953884
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000012_CH13_structure.json",
+      "sha256": "52c2eb29ba6a2e7bcfd1dd6d0f9c8c1a212bec2a1dd1ce20984f8e5ade354fc6",
+      "size_bytes": 263719155
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000012_CH15_structure.json",
+      "sha256": "b7d1a95b2883687df4ed290bd006755e35777b3ee5390c5bb83e2082af7fba33",
+      "size_bytes": 195349292
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000012_CH21_structure.json",
+      "sha256": "c65e1bdf0bcf068b4c79b7656cce536bc782c05b63949a13444762ab21831215",
+      "size_bytes": 220898949
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000012_CH23_structure.json",
+      "sha256": "485dcd87993043d85b5553f62b4bab60e006b35a28a25d90246564074922bd76",
+      "size_bytes": 203473733
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000012_CH29_structure.json",
+      "sha256": "b147c82e2880324670c18a1e52fc07db7153b13a65a3884a776b2ffc47aaf18c",
+      "size_bytes": 272992441
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000012_CH37_structure.json",
+      "sha256": "3dbdeb7386e1e5604b2dba0ab881cb9bd0d366662074517a4431d1d684eb44c9",
+      "size_bytes": 201256577
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000012_CH45_structure.json",
+      "sha256": "fd7154b5d17305910bd77d3b571c501a67bca80dff88d2efee3bb13c79caf4bd",
+      "size_bytes": 217908816
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000012_CH5_structure.json",
+      "sha256": "5c189b3a176883e7d30c27b15a1d722f4164d900a4dd2cebef4002967d3aa3d2",
+      "size_bytes": 185450071
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000013_CH13_structure.json",
+      "sha256": "a8eb8d343bd05abdc183bf3d4bf706e0af825a675dd8a7a4b53136833fded085",
+      "size_bytes": 226047755
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000013_CH14_structure.json",
+      "sha256": "ca37caaa1123f7c175886f3873f2398721c0256f03f8f2784c5e0e0cab7eaf24",
+      "size_bytes": 204181328
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000014_CH23_structure.json",
+      "sha256": "2f133d16b69bdf7652c7ae149e135f5c12c784b2220d2b14c8974806e956fbf3",
+      "size_bytes": 213574564
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000014_CH24_structure.json",
+      "sha256": "1d057c287e10ffb14e84302dbfe4ddaaf2b0178275f62be0147e5ed448448b20",
+      "size_bytes": 213899246
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000015_CH12_structure.json",
+      "sha256": "0bbec957aeccd2c8d6ce6eb81dd72031b1a625f3a366745a293b73907c6e0366",
+      "size_bytes": 299653552
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000015_CH14_structure.json",
+      "sha256": "185b501b631e9f449e8dac435af84dac656846782be16499aefbbcbebf7ccf5c",
+      "size_bytes": 248369343
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000015_CH20_structure.json",
+      "sha256": "fb12ed57639fb5fb76c2f8168fc158435b46392389a0aeed88716beb17ebc06a",
+      "size_bytes": 193235996
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000015_CH22_structure.json",
+      "sha256": "fcd75460af583d48b0690d1be169070f51f706423541f321c475e1ce88475213",
+      "size_bytes": 193080050
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000015_CH28_structure.json",
+      "sha256": "f4f0eab8ea2bb785b3f83bf01ef2f5488e89b358e086bb882d6b93411e5fc3aa",
+      "size_bytes": 271122404
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000015_CH36_structure.json",
+      "sha256": "0c4d6873f1848f29c3c482840f019a4756e50093f40025531db8893f986f31c7",
+      "size_bytes": 243683115
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000015_CH44_structure.json",
+      "sha256": "4f672e90552934c2cf3e885803d95f6cf69f8cbf71ebcdd7955cdb47862d6aa6",
+      "size_bytes": 258257751
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000015_CH4_structure.json",
+      "sha256": "d75e24225e9992596e2e08bea0cde6300f506c399bc0d4a760783332f8104baa",
+      "size_bytes": 187919999
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000016_CH17_structure.json",
+      "sha256": "643be13918abafed88dfdbfd723ad8b23273214271fce0560b5508ef0d492d84",
+      "size_bytes": 125011786
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000017_CH17_structure.json",
+      "sha256": "055b001cf7b35f1c101b43e600d5cb5893932911cc1dfec98fb88cf751b16ad4",
+      "size_bytes": 432082823
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000017_CH1_structure.json",
+      "sha256": "1042c9290b7e84726c329d0652a6f52d3c381c52e9f06f5494475c39e3e97947",
+      "size_bytes": 250139626
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000017_CH25_structure.json",
+      "sha256": "8dbb0a14229f72442855f5e2684947fc7c9c8764383c423db3407c3ecbfc6ff5",
+      "size_bytes": 383720956
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000017_CH33_structure.json",
+      "sha256": "5c64d1e7289779dff7e0a1c820011e3df4c525bdc24564a047ccff97159cc64c",
+      "size_bytes": 575462080
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000017_CH41_structure.json",
+      "sha256": "5dc3c082d614c6295d004afbcec64c896d90cf2e2f6df2c3f476589452d92c62",
+      "size_bytes": 575786458
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000017_CH46_structure.json",
+      "sha256": "919972b123dd8459f3664263e9927605ade0d073c379250756f8c98e4364da2b",
+      "size_bytes": 328042079
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000017_CH6_structure.json",
+      "sha256": "8a96875ab1aaf31baa8ad91a5dc44447e5255143e8a9bbc6da74fec86a0aa11d",
+      "size_bytes": 388938256
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000017_CH9_structure.json",
+      "sha256": "4e61505a423bd11374678e50a8d32a81e2db9d091f5862240e9c1e69a9378654",
+      "size_bytes": 419884322
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000018_CH18_structure.json",
+      "sha256": "c9bfc6d168469447ed12a3ea875edb295cc891d833741752236c36a0177f48c4",
+      "size_bytes": 204276693
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000019_CH29_structure.json",
+      "sha256": "c833fbc4897c815e56c142fc3770410bf07b2995feba8047cd5b7b722af7f579",
+      "size_bytes": 189993205
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000019_CH30_structure.json",
+      "sha256": "4771afec958f79a2bf6295024282ddf08482e2d4000746c04fe45cd0bd9f27fc",
+      "size_bytes": 193521075
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000020_CH23_structure.json",
+      "sha256": "66f2ceeef3ee70ccd9d55d14fd0377ffadf12e8bfb071d68b59e229a11aeabbf",
+      "size_bytes": 133065448
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000021_CH28_structure.json",
+      "sha256": "cd9fbd358f9513123abedbbeef3fa880e82b7dc791cf6226fedfc80eb24ae370",
+      "size_bytes": 118264527
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000022_CH24_structure.json",
+      "sha256": "7ff8f893d31b35ef81e8f3c59d8ae92e7a88016f14ab6c8ec716b600c20d4cd1",
+      "size_bytes": 118308064
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000023_CH37_structure.json",
+      "sha256": "58b7e5c902566ddf981355a2da4b39f2a705d086cbbb4a8267f97a8a9c84fc99",
+      "size_bytes": 183255516
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000023_CH38_structure.json",
+      "sha256": "3736ef1767a39be79aad203833bfd89b01a996be04b66b5bdda628aad94f7a26",
+      "size_bytes": 165987249
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000024_CH45_structure.json",
+      "sha256": "68f322d90ee889dc0af37137ac816bb0726aa41e054fc35fdfdd93dc67d700a0",
+      "size_bytes": 115150180
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000025_CH7_structure.json",
+      "sha256": "6059b75ed3731b7a60b685c4e42a62bcf9f8dc15a50e057fa09c343c30bafaca",
+      "size_bytes": 268758234
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000026_CH5_structure.json",
+      "sha256": "ba09f78f2cfa7acdf0e1ab61e22e3c5b400009cb0904b0399d84ec0b7a804ba1",
+      "size_bytes": 52407016
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000026_CH6_structure.json",
+      "sha256": "52961ec35abf236ba2a240222e19fe872b85c366b887c4009e7dea88228a1ef9",
+      "size_bytes": 124781461
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000027_CH31_structure.json",
+      "sha256": "087aff3970954f32156f2a74479ec08d99010741a732e692f9623dcb62f2eaa3",
+      "size_bytes": 122513480
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000028_CH19_structure.json",
+      "sha256": "aa3b0c90a2f71d19184621f72cf5c9202b9c671a83e176093dc948b79fc037f2",
+      "size_bytes": 225923714
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000028_CH20_structure.json",
+      "sha256": "19ebe2ca5e374165558476301bba2d0e69eb28eaade33825f260225695ab3676",
+      "size_bytes": 271464821
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000029_CH10_structure.json",
+      "sha256": "9cdd9f91b92b693b0dfe27ee543d0da5b4af60821eaa0c20ad69c4b26132d2a8",
+      "size_bytes": 164233633
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000029_CH9_structure.json",
+      "sha256": "c4591fe640b24d9fbc97907e489d2d54455f928a2d918ff11d2d33ba59d6eca1",
+      "size_bytes": 219378876
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000030_CH30_structure.json",
+      "sha256": "05fdf84e0a17eea1d31e2686fb6a97008ef5af30bba1c7e91d54565bbba21639",
+      "size_bytes": 123465334
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000031_CH9_structure.json",
+      "sha256": "a4111b71394b44ee116c0d2c1f3c31f98584b6ae6110d47fd018f3b975104f23",
+      "size_bytes": 77772806
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000032_CH22_structure.json",
+      "sha256": "3820677ab7fa55f20bb2748e5035f2b23b3a21a71d2f1519acc22b7426c81269",
+      "size_bytes": 132663956
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000033_CH14_structure.json",
+      "sha256": "584bdc0636e6add9ff12b56622d764ccf840353da8fd67f0e1e9c278e6d0d534",
+      "size_bytes": 120715051
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000034_CH27_structure.json",
+      "sha256": "cfbb1ff9bfdeef6660b6cc8e78ebb5c211c3c15b0d734798720c1d1a08143821",
+      "size_bytes": 123623703
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000035_CH12_structure.json",
+      "sha256": "6896a5b940e4c2c50be7409dd1900816080ee22cc6544786eea16cddd6489317",
+      "size_bytes": 87018675
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000036_CH48_structure.json",
+      "sha256": "409a5c7dfe700fa02bdfe53c77cb5a44e3be65c42ea2938a7dbc2e33aa45ba78",
+      "size_bytes": 180103975
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000037_CH21_structure.json",
+      "sha256": "98f2f426ee12d021eb2c1bc14e57dee3d35682456bdb40a0326d11867102f83d",
+      "size_bytes": 233514186
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000037_CH22_structure.json",
+      "sha256": "fdf13b5b16676fd8d36fab426a567d1e533c63d76b8bcfd53fda08c2fd152fd7",
+      "size_bytes": 232354066
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000038_CH13_structure.json",
+      "sha256": "f2fea02af0829993d9e6885e5c971bb88fc19e7512f40fb334ce149e93a1065a",
+      "size_bytes": 111357829
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000039_CH27_structure.json",
+      "sha256": "017b175025e98b105eccf44a3aad85aa4bdb17774de3b3014dd249f332541aae",
+      "size_bytes": 217473162
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000039_CH28_structure.json",
+      "sha256": "0360c81736a39f57ad9547d4808b4f36d43185ce3e64bde59def792fd46cc0ad",
+      "size_bytes": 237996456
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000040_CH32_structure.json",
+      "sha256": "58459804bdcc93048b5b7e91e34a7f526dd40fce7e14dcf306baae64498d1e4c",
+      "size_bytes": 124103885
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000041_CH10_structure.json",
+      "sha256": "fd410afc8d857364ebfa92a179946c13bd620b44aa8c979c52f8c95f4b6cc2d1",
+      "size_bytes": 41038612
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000042_CH36_structure.json",
+      "sha256": "926f05af1cef0e7a5cddd50ee401b8055e2a4443d4a4a08a36f6cd1a456df9bf",
+      "size_bytes": 116791409
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000043_CH16_structure.json",
+      "sha256": "53e087ecc1ce32520f8fe23ffe3308f88b249da02fc0ee336c43b757ae6af500",
+      "size_bytes": 146123551
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000044_CH11_structure.json",
+      "sha256": "c9bdbf14959295c5008cf5d4b64a1ea6b0c702ed8aad2e106c86d39bfe6ae40d",
+      "size_bytes": 135565974
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000044_CH12_structure.json",
+      "sha256": "28f943b0a498368bb6d1dac3862916398df74daf9e4d86a2ac4db997f9b39098",
+      "size_bytes": 144151758
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000045_CH1_structure.json",
+      "sha256": "7ebe889014b8a330e89400a99f21202679cb0151428a23fecbe996d3052e0114",
+      "size_bytes": 279164997
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000045_CH2_structure.json",
+      "sha256": "94d38ad0516ed09e41fc7a2ca6e4b8b218760e4983841b097e4856e82e2d87c9",
+      "size_bytes": 296823882
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000045_CH3_structure.json",
+      "sha256": "70feb7f2f2b1a5ce320188cee97e9b50f17ca574b57843c8aba21b05bdfc5c96",
+      "size_bytes": 294957878
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000046_CH31_structure.json",
+      "sha256": "443aefc6ebde73060241c7d9a84075dda68ebbe2e1413524af3551d91950b39d",
+      "size_bytes": 229930430
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000046_CH32_structure.json",
+      "sha256": "a5ab2cd87dde41023c14471fd34945031f16559a1671d121b1f5cc1666a218d0",
+      "size_bytes": 263379844
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000047_CH21_structure.json",
+      "sha256": "3fc9c4987de67dc14360558b2b47fe11b4b0a0de1e4036af4912351802a021b8",
+      "size_bytes": 127760121
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000048_CH43_structure.json",
+      "sha256": "c536453c4b4792b9eccffd200c920e3c9a2163a79443583cb9d36e05c2582732",
+      "size_bytes": 251138118
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000048_CH44_structure.json",
+      "sha256": "87b462b5c14be5ff31d2fa405a435445f04ca7e5a6ec0cee63608b20e7a4e906",
+      "size_bytes": 267984284
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000049_CH37_structure.json",
+      "sha256": "51f8250ed2dc48062fe85e458426b67218691e9971d87a3a631736154e84d343",
+      "size_bytes": 137964462
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000050_CH32_structure.json",
+      "sha256": "f666bd6d7d4f002865be0a4e202445feb88538c05a9967a181498a15c7aa2225",
+      "size_bytes": 236261509
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000050_CH40_structure.json",
+      "sha256": "54c7dcefb634e6114b790e570601ec92ab8cdd5dae69b73d7d6d05c5b85c4f7c",
+      "size_bytes": 172866865
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000051_CH15_structure.json",
+      "sha256": "36a990d012a696e3cea87c194e27746e7ca58791053c595f32463a2ccef195cd",
+      "size_bytes": 220237466
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000051_CH16_structure.json",
+      "sha256": "59a0f1ee941b978692644e3c812e8f41271f229a1b2485e38ab542714d787773",
+      "size_bytes": 186471799
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000052_CH41_structure.json",
+      "sha256": "93d61f40d2b7c11ff9b3ada0ae7336a4e3c27cf0bbd3d51dc32d14027c5fc830",
+      "size_bytes": 126897654
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000053_CH42_structure.json",
+      "sha256": "0f7f7ee6808855a86ce5e6dea98150ffc05ebb277c3ca4fc4f21c014b82698d2",
+      "size_bytes": 109179080
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000054_CH15_structure.json",
+      "sha256": "3b89bae524373da9be4aaa24019ec640903d3c9554d28cd0e300b15082374e90",
+      "size_bytes": 129025704
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000055_CH20_structure.json",
+      "sha256": "b4902583fca6ab4ed7ff0ee345c618c5158d587619df5b95b8c3c626cc7097cf",
+      "size_bytes": 130517654
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000056_CH11_structure.json",
+      "sha256": "e089a759f7f69e1ebd1ac0be64f53d654a0ebefd4bd0a60369473edce8830c56",
+      "size_bytes": 112837252
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000057_CH35_structure.json",
+      "sha256": "67128ada20fcfdd7352a8be9156716bcbbfcf7d5d865eb3a4f47ceb9d8179846",
+      "size_bytes": 184351056
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000057_CH36_structure.json",
+      "sha256": "4b3065d5c1adda46f94ca0d28008304004cb9bcb50a4233f47285de48354ae37",
+      "size_bytes": 225455441
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000058_CH45_structure.json",
+      "sha256": "f28e7430f11e11c63b514233b1a5c30d839a22466b023015a4ac512c93658d7d",
+      "size_bytes": 178559123
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000058_CH46_structure.json",
+      "sha256": "59a01e0a472708338f68df4797aec0ac22549568dab404170b7c619f202d9a9c",
+      "size_bytes": 164214370
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000059_CH33_structure.json",
+      "sha256": "4b51967fcb4ad3ece098e3b69eff430105c46547548182fd177dc6779967d13b",
+      "size_bytes": 128918625
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000060_CH29_structure.json",
+      "sha256": "912e0c647bfa763c97f0f903b0d26f84eb6841e94e0f42dfff27998d300bd68e",
+      "size_bytes": 125854802
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000061_CH43_structure.json",
+      "sha256": "66583e54560d0379eecfe404fbc69ec766d9e2242787009bb1a55631cd6b44e2",
+      "size_bytes": 121345816
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000062_CH47_structure.json",
+      "sha256": "66526e98a1f8798129c3f0c036e8a13bef5ac7b9d9f44140d685456b37837efa",
+      "size_bytes": 110790167
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000063_CH5_structure.json",
+      "sha256": "87ef67b2187ebface2948bc6b8971a8654f4c11bfb0292b4e77727b51ec4c527",
+      "size_bytes": 309419087
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000063_CH6_structure.json",
+      "sha256": "03b0421eb9850ffe7f2df2c1ba7b1bce38f7acb63ba6d717babdfd02b506816a",
+      "size_bytes": 311667782
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000064_CH39_structure.json",
+      "sha256": "4575c0e3869b671bb8efa9aa85c8b71318c52c947dddaa09ae753e90e27da8e3",
+      "size_bytes": 116321434
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000065_CH33_structure.json",
+      "sha256": "040b940bea63662b14920dcb0b9222d8df2c191c7cc0d7f0a6dd718eea3e8a24",
+      "size_bytes": 219739540
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000065_CH34_structure.json",
+      "sha256": "d13d406b39781e559fbbe5a494111da4e2b6a8a99bc93269a17a2be844f8961f",
+      "size_bytes": 218014315
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000066_CH25_structure.json",
+      "sha256": "761f8513749f0b51bf804f5b7ce60d444bd4890e1576f00f3bec7d1ce62da408",
+      "size_bytes": 257936403
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000066_CH26_structure.json",
+      "sha256": "b7b0c43443331d9bcebcc2c5e437175db145ebf7beb637bbc7c4f7acf64d64d1",
+      "size_bytes": 219403951
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000067_CH41_structure.json",
+      "sha256": "f000c5dba3ee225c6001cda309e8cbfeca4a8feee528837ab53ad193782d706b",
+      "size_bytes": 154393582
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000067_CH42_structure.json",
+      "sha256": "56e2a2ee773bdf3aa04aeb53f1f43156e2e7310389c6f474e57e48bf49bb544a",
+      "size_bytes": 159280304
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000068_CH38_structure.json",
+      "sha256": "fcaf4b73664461ea686298c6f1cb79dbd04a0e362640608a974ef8e9ba15bdbc",
+      "size_bytes": 122434163
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000069_CH25_structure.json",
+      "sha256": "1dee64f88e67ad449ea93276441961152d7d9710ac7e5fc632544d0dd5db9205",
+      "size_bytes": 130335504
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000070_CH46_structure.json",
+      "sha256": "4d1a3a6d7dd518535f1b2b07c2e2de0dd63d67f948408681e6e00ab299866bc1",
+      "size_bytes": 123929748
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000071_CH40_structure.json",
+      "sha256": "5b1c08ced0b08cffd0e63f44a55bd6833eeae5ab2a45a2c24b99d30bfc1b990d",
+      "size_bytes": 118539944
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000072_CH34_structure.json",
+      "sha256": "5ebe88b2c2cdbc849a24b410a77e1f1bfcce65d02724edc451e85eb988bda9cf",
+      "size_bytes": 129753714
+    },
+    {
+      "file_role": "processed_beep_full_trajectory_hash_only_campaign_crosswalk_pending",
+      "relative_path": "FastCharge_000073_CH35_structure.json",
+      "sha256": "48b0f1253239704d17f174f28fec489287c57fd5ea73b782553da9ecda850cb6",
+      "size_bytes": 129182038
+    }
+  ],
+  "file_count": 140,
+  "license_id": "raw_terms_unverified_no_redistribution_or_training_authorization",
+  "manifest_content_sha256": "7f4c9bd6c65c344aa73b97cd305ac3e24893195adc75e061d84ba0f315f47416",
+  "schema_version": "lifetwin.snapshot_manifest.v0.1",
+  "snapshot_id": "MATR_FASTCHARGE_LOCAL_140_JSON_20260822",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "source_uri": "https://data.matr.io/1/projects/5c48dd2bc625d700019f3204",
+  "total_bytes": 27946112408
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a69.rwth_nested_schema_inventory",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A69_RWTH_NESTED_SCHEMA_INVENTORY_20260828",
+  "status": "post_A68_nested_ZIP_discovery_outcome_free_preexecution",
+  "frozen_at": "2026-08-28T09:44:16.1182443+08:00",
+  "source_role": {
+    "source_family_id": "RWTH_NMC",
+    "declared_physical_cells": 48,
+    "role": "irreversible_process_sealed_internal_holdout_candidate",
+    "role_change_to_development_allowed": false,
+    "external_blinded_or_independent_external_validation": false
+  },
+  "sealed_development_model": {
+    "directory": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1",
+    "model_digest": "c996e42f11c15f1e69d98c0ed5f297ed4680e31c6c2bcbc56353704dc5f6ddeb",
+    "COMPLETE_sha256": "7eb2d04a9fd055934fbf423f5c3a37fda903438badac5671e438c5777c8aac54",
+    "model_sealed_before_all_RWTH_member_access": true
+  },
+  "A68_parent": {
+    "directory": "research/early_cycle_shift/q1_v2_outputs/a68_rwth_member_schema_inventory_a1",
+    "COMPLETE_sha256": "fc675ff9395dd8a815195678bb4c523e02452d47515eae5eb90c98d9ca65e83d",
+    "PAYLOAD_MANIFEST_sha256": "f1e6ada94ab99bab41eb62c77b695116205c89018dd428675040d23e3525ee09",
+    "result_sha256": "15c6f644580b7705e747911fec18696d0d6a3378ad1eef01788c97241e796930",
+    "finding": "outer ZIP contains one directory and one ZIP_STORED nested member",
+    "nested_member_name": "RWTH-2021-04545_818642/Rawdata.zip",
+    "nested_member_size_bytes": 5444154346,
+    "nested_member_magic_hex": "504b030414000000000058942b510000",
+    "numeric_rows_read": false,
+    "qualification_counts_computed": false
+  },
+  "archive_binding": {
+    "path": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "size_bytes": 5444154862,
+    "sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f"
+  },
+  "execution_scope": {
+    "standing_user_authorization": true,
+    "execution_authorized": true,
+    "RUN_STARTED_required_before_archive_open": true,
+    "nested_central_directory_listing_authorized": true,
+    "nested_member_name_decode_and_export_authorized": true,
+    "one_text_header_line_per_nested_text_member_authorized": true,
+    "first_16_magic_bytes_per_nested_nontext_member_authorized": true,
+    "numeric_row_or_array_access_authorized": false,
+    "capacity_or_current_value_access_authorized": false,
+    "endpoint_or_lifetime_access_authorized": false,
+    "qualification_counts_authorized": false,
+    "prediction_generation_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "reader_contract": {
+    "nested_access": "seekable bounded view over the exact ZIP_STORED outer member; no extraction copy",
+    "safe_paths": "reject absolute, empty, traversal, and duplicate nested member names",
+    "text_read": "exactly one bounded first line, maximum 65536 bytes",
+    "nontext_read": "exactly first 16 uncompressed bytes",
+    "success": "all inner central-directory members have safe unique names and each permitted header or magic probe succeeds",
+    "failure": "immutable engineering FAILED; no scientific ineligibility inference"
+  },
+  "forbidden_interpretations": [
+    "inner file count is physical cell count",
+    "structure completion is endpoint qualification",
+    "field-name presence is numeric validity",
+    "this is a prediction commitment or holdout score"
+  ],
+  "next_step_if_complete": "freeze an exact identity and first-five standardized 2-A RPT capacity prefix extractor before any endpoint qualification; generate all technically extractable declared-cell predictions before truth access",
+  "scientific_evidence_increment": 0,
+  "current_pointer_effect": "none_A44R2_remains_current"
+}

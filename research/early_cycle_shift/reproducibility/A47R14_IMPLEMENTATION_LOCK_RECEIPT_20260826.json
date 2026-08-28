@@ -1,0 +1,37 @@
+{
+  "schema_version": "lifetwin.a47r14.implementation_lock_receipt.v0.1",
+  "receipt_status": "engineering_lock_complete_post_result_exploratory_only",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R14_20260826",
+  "protocol_sha256": "a019f54de88a38a5925eb6b4e2a43cd3c6711c9fc562ece8f5490f740252db36",
+  "runner_path": "src/lifetwin/experiments/a47r14_source_within_finite_metric_diagnostic.py",
+  "runner_sha256": "d637c4ff8f093fb52e3031c800065e7a70d45bde8404b29e3c0ae7a83e95b899",
+  "test_path": "tests/test_a47r14_source_within_finite_metric_diagnostic.py",
+  "test_sha256": "fa6114bfa5e5e1a15d33c53af3af1999b3edff02da8f89654046f6d154c234a6",
+  "environment_path": "uv.lock",
+  "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+  "dependency_sha256": {
+    "src/lifetwin/experiments/a47r9_source_within_censor_aware_runner.py": "a652275fcfabaea13d7131ec959570720bfdf3f595f2dfaae2a24a21daf1006a",
+    "src/lifetwin/experiments/a47r11_source_within_censor_aware_runner.py": "7e9d6cb22cac0b76b1cbd304e7beb3d5b00a24958c86cca158fbcff2ae8008a3",
+    "src/lifetwin/experiments/a47r7_source_within_censor_aware_runner.py": "b763b2dfe30795ef0a07f6491d8c64feb22ab04d170871c611eff827714ac208",
+    "src/lifetwin/experiments/a47r8_source_within_censor_aware_runner.py": "8a410b255e19451eefb17963a8efba9d93baf70e4c8430b48328aede093ddd53",
+    "src/lifetwin/experiments/a47_interval_aft_baseline_comparison.py": "dfc4697f94a2b81c7ff9cfbb6884a795c36aef844d9141e99f1b7f76b7cab351",
+    "src/lifetwin/experiments/a45r4_grid_imputation.py": "27a943e848113bde16fda5b5d098d85bd2b8a10afa969eb8e7a7f77df0fc72b8",
+    "src/lifetwin/experiments/a46_source_within_family_interval_diagnostic.py": "82539f758f30e52f52c9ef1378e90722e1b611ed9985e3f4f139770de8fdce4c"
+  },
+  "validation": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -q --basetemp .tmp_pytest_a47r14b tests/test_a47r14_source_within_finite_metric_diagnostic.py",
+    "exit_code": 0,
+    "pytest_passed": 7,
+    "ruff_command": ".\\.venv\\Scripts\\python.exe -m ruff check src/lifetwin/experiments/a47r14_source_within_finite_metric_diagnostic.py tests/test_a47r14_source_within_finite_metric_diagnostic.py",
+    "ruff_exit_code": 0,
+    "interpretation": "engineering contract evidence only; not endpoint, model, LODO, holdout, or Q1 evidence"
+  },
+  "execution": {
+    "run_id": "A47R14_SOURCE_WITHIN_FINITE_METRIC_DIAGNOSTIC_A1_20260826",
+    "execution_started": false,
+    "scientific_evidence_increment": 0,
+    "current_state_unchanged": true,
+    "source_within_only": true,
+    "post_result_correction": true
+  }
+}

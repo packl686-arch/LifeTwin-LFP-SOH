@@ -1,0 +1,18 @@
+{
+  "schema_version": "lifetwin.a52r1.complete.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_20260826",
+  "run_id": "A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_A1_20260826",
+  "terminal_status": "completed_outcome_free_container_metadata_inventory",
+  "aggregate_path": "aggregate_structure_inventory.json",
+  "aggregate_sha256": "deda58b97e25e3a721863e687ea17067cdbe092b024e0f01f7b688910e54ecb8",
+  "report_path": "structure_inventory_report.md",
+  "report_sha256": "ca0480b32d8d55d76493e054edcdb45b3e7354c9628282fd1b07dbcd91bcfc6c",
+  "payload_manifest_sha256": "33364e10cc29f167a296add97c10b773e3d558b5f9663eefb1df0e1d6c7e5c3b",
+  "scientific_evidence_increment": 0,
+  "source_family_increment": 0,
+  "comparable_family_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "payload_values_read": false,
+  "individual_rows_exported": false
+}

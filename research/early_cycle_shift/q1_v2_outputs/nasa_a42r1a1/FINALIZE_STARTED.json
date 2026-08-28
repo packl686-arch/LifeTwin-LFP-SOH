@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-26T03:05:52.796413+08:00",
+  "finalized_at_utc": "2026-08-25T19:05:52.796413Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "31e1a142979b4921972ba5569a081e3b",
+  "reservation_sha256": "131cfb65bc014ae6f7162993b97fd3400287bc57de398c180d70801eebec6f0a",
+  "run_basename": "nasa_a42r1a1",
+  "run_id": "NASA_AMES_RANDOM_WALK_COORDINATE_ENDPOINT_A42R1_V2_1_A1",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

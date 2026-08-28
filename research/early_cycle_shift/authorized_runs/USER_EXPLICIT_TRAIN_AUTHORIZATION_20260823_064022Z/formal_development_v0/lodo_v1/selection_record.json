@@ -1,0 +1,619 @@
+{
+  "schema_version": "lifetwin.development_family_lodo.v0.1",
+  "execution_scope": "authorized_development",
+  "development_source_family_ids": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING"
+  ],
+  "primary_landmarks": [
+    50,
+    100
+  ],
+  "model_seeds": [
+    2026082311,
+    2026082312,
+    2026082313,
+    2026082314,
+    2026082315
+  ],
+  "inner_split_seeds": [
+    2026082321,
+    2026082322,
+    2026082323,
+    2026082324,
+    2026082325
+  ],
+  "tie_break_seed": 2026082391,
+  "model_selection_by_prefix": {
+    "50": {
+      "candidate_reports": [
+        {
+          "model_id": "source_observed_median",
+          "predeclared_order_index": 0,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+          "worst_seed_campaign_mean_absolute_log_error": 1.0384444253996796
+        },
+        {
+          "model_id": "ridge_early_features",
+          "predeclared_order_index": 1,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 15.128368997330123,
+              "worst_campaign_mean_absolute_log_error": 28.8559764816258
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 15.128368997330123,
+              "worst_campaign_mean_absolute_log_error": 28.8559764816258
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 15.128368997330123,
+              "worst_campaign_mean_absolute_log_error": 28.8559764816258
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 15.128368997330123,
+              "worst_campaign_mean_absolute_log_error": 28.8559764816258
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 15.128368997330123,
+              "worst_campaign_mean_absolute_log_error": 28.8559764816258
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 15.128368997330123,
+          "worst_seed_campaign_mean_absolute_log_error": 28.8559764816258
+        },
+        {
+          "model_id": "elastic_net_early_features",
+          "predeclared_order_index": 2,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 14.129987817573918,
+              "worst_campaign_mean_absolute_log_error": 26.912294354449475
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 14.129987817573918,
+              "worst_campaign_mean_absolute_log_error": 26.912294354449475
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 14.129987817573918,
+              "worst_campaign_mean_absolute_log_error": 26.912294354449475
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 14.129987817573918,
+              "worst_campaign_mean_absolute_log_error": 26.912294354449475
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 14.129987817573918,
+              "worst_campaign_mean_absolute_log_error": 26.912294354449475
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 14.129987817573916,
+          "worst_seed_campaign_mean_absolute_log_error": 26.912294354449475
+        },
+        {
+          "model_id": "random_forest_early_features",
+          "predeclared_order_index": 3,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.7668938072174174,
+              "worst_campaign_mean_absolute_log_error": 0.7747815580905978
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.7755312417579627,
+              "worst_campaign_mean_absolute_log_error": 0.7950718120488747
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.7611515614784031,
+              "worst_campaign_mean_absolute_log_error": 0.7634306979691706
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.7772253249184563,
+              "worst_campaign_mean_absolute_log_error": 0.7960922137351998
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.7927345353366367,
+              "worst_campaign_mean_absolute_log_error": 0.8223806818837539
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 0.7747072941417752,
+          "worst_seed_campaign_mean_absolute_log_error": 0.8223806818837539
+        },
+        {
+          "model_id": "hist_gradient_boosting_early_features",
+          "predeclared_order_index": 4,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.5600901833628034,
+              "worst_campaign_mean_absolute_log_error": 0.8129454788428804
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.5600901833628034,
+              "worst_campaign_mean_absolute_log_error": 0.8129454788428804
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.5600901833628034,
+              "worst_campaign_mean_absolute_log_error": 0.8129454788428804
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.5600901833628034,
+              "worst_campaign_mean_absolute_log_error": 0.8129454788428804
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.5600901833628034,
+              "worst_campaign_mean_absolute_log_error": 0.8129454788428804
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 0.5600901833628034,
+          "worst_seed_campaign_mean_absolute_log_error": 0.8129454788428804
+        },
+        {
+          "model_id": "gaussian_process_early_features",
+          "predeclared_order_index": 5,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8566449156995231,
+              "worst_campaign_mean_absolute_log_error": 0.9069398861877997
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8566449156995231,
+              "worst_campaign_mean_absolute_log_error": 0.9069398861877997
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8566449156995231,
+              "worst_campaign_mean_absolute_log_error": 0.9069398861877997
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8566449156995231,
+              "worst_campaign_mean_absolute_log_error": 0.9069398861877997
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8566449156995231,
+              "worst_campaign_mean_absolute_log_error": 0.9069398861877997
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 0.856644915699523,
+          "worst_seed_campaign_mean_absolute_log_error": 0.9069398861877997
+        },
+        {
+          "model_id": "lognormal_aft_early_features",
+          "predeclared_order_index": 6,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.62069933835356,
+              "worst_campaign_mean_absolute_log_error": 18.78751001098511
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.62069933835356,
+              "worst_campaign_mean_absolute_log_error": 18.78751001098511
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.62069933835356,
+              "worst_campaign_mean_absolute_log_error": 18.78751001098511
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.62069933835356,
+              "worst_campaign_mean_absolute_log_error": 18.78751001098511
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.62069933835356,
+              "worst_campaign_mean_absolute_log_error": 18.78751001098511
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 10.62069933835356,
+          "worst_seed_campaign_mean_absolute_log_error": 18.78751001098511
+        }
+      ],
+      "selected_model_id": "hist_gradient_boosting_early_features",
+      "selection_objective": "mean_across_frozen_seeds_of_campaign_macro_absolute_log_error_then_worst_seed_campaign_error_then_predeclared_model_order"
+    },
+    "100": {
+      "candidate_reports": [
+        {
+          "model_id": "source_observed_median",
+          "predeclared_order_index": 0,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+              "worst_campaign_mean_absolute_log_error": 1.0384444253996796
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 0.9290299125183443,
+          "worst_seed_campaign_mean_absolute_log_error": 1.0384444253996796
+        },
+        {
+          "model_id": "ridge_early_features",
+          "predeclared_order_index": 1,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 11.044680581643616,
+              "worst_campaign_mean_absolute_log_error": 20.79336623839095
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 11.044680581643616,
+              "worst_campaign_mean_absolute_log_error": 20.79336623839095
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 11.044680581643616,
+              "worst_campaign_mean_absolute_log_error": 20.79336623839095
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 11.044680581643616,
+              "worst_campaign_mean_absolute_log_error": 20.79336623839095
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 11.044680581643616,
+              "worst_campaign_mean_absolute_log_error": 20.79336623839095
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 11.044680581643616,
+          "worst_seed_campaign_mean_absolute_log_error": 20.79336623839095
+        },
+        {
+          "model_id": "elastic_net_early_features",
+          "predeclared_order_index": 2,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.918943791505873,
+              "worst_campaign_mean_absolute_log_error": 20.451370857019242
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.918943791505873,
+              "worst_campaign_mean_absolute_log_error": 20.451370857019242
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.918943791505873,
+              "worst_campaign_mean_absolute_log_error": 20.451370857019242
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.918943791505873,
+              "worst_campaign_mean_absolute_log_error": 20.451370857019242
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 10.918943791505873,
+              "worst_campaign_mean_absolute_log_error": 20.451370857019242
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 10.918943791505873,
+          "worst_seed_campaign_mean_absolute_log_error": 20.451370857019242
+        },
+        {
+          "model_id": "random_forest_early_features",
+          "predeclared_order_index": 3,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.7008092445738365,
+              "worst_campaign_mean_absolute_log_error": 0.7719350587315604
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.6727516428427405,
+              "worst_campaign_mean_absolute_log_error": 0.7760385806151012
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.6415753600574046,
+              "worst_campaign_mean_absolute_log_error": 0.7609235658395556
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.6300136374347686,
+              "worst_campaign_mean_absolute_log_error": 0.773381375640834
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.6880489641884309,
+              "worst_campaign_mean_absolute_log_error": 0.7718105045720903
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 0.6666397698194363,
+          "worst_seed_campaign_mean_absolute_log_error": 0.7760385806151012
+        },
+        {
+          "model_id": "hist_gradient_boosting_early_features",
+          "predeclared_order_index": 4,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.6698481639610061,
+              "worst_campaign_mean_absolute_log_error": 0.8403370105166017
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.6698481639610061,
+              "worst_campaign_mean_absolute_log_error": 0.8403370105166017
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.6698481639610061,
+              "worst_campaign_mean_absolute_log_error": 0.8403370105166017
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.6698481639610061,
+              "worst_campaign_mean_absolute_log_error": 0.8403370105166017
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.6698481639610061,
+              "worst_campaign_mean_absolute_log_error": 0.8403370105166017
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 0.6698481639610061,
+          "worst_seed_campaign_mean_absolute_log_error": 0.8403370105166017
+        },
+        {
+          "model_id": "gaussian_process_early_features",
+          "predeclared_order_index": 5,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8300255883277357,
+              "worst_campaign_mean_absolute_log_error": 0.8537012314442248
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8300256164097126,
+              "worst_campaign_mean_absolute_log_error": 0.853701287608179
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8300256164097126,
+              "worst_campaign_mean_absolute_log_error": 0.853701287608179
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8300256164097126,
+              "worst_campaign_mean_absolute_log_error": 0.853701287608179
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 0.8300256164097126,
+              "worst_campaign_mean_absolute_log_error": 0.853701287608179
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 0.8300256107933173,
+          "worst_seed_campaign_mean_absolute_log_error": 0.853701287608179
+        },
+        {
+          "model_id": "lognormal_aft_early_features",
+          "predeclared_order_index": 6,
+          "seed_reports": [
+            {
+              "model_seed": 2026082311,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 17.689424007695454,
+              "worst_campaign_mean_absolute_log_error": 32.3828508677211
+            },
+            {
+              "model_seed": 2026082312,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 17.689424007695454,
+              "worst_campaign_mean_absolute_log_error": 32.3828508677211
+            },
+            {
+              "model_seed": 2026082313,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 17.689424007695454,
+              "worst_campaign_mean_absolute_log_error": 32.3828508677211
+            },
+            {
+              "model_seed": 2026082314,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 17.689424007695454,
+              "worst_campaign_mean_absolute_log_error": 32.3828508677211
+            },
+            {
+              "model_seed": 2026082315,
+              "campaign_unit_count": 2,
+              "campaign_macro_mean_absolute_log_error": 17.689424007695454,
+              "worst_campaign_mean_absolute_log_error": 32.3828508677211
+            }
+          ],
+          "mean_seed_campaign_macro_mean_absolute_log_error": 17.689424007695454,
+          "worst_seed_campaign_mean_absolute_log_error": 32.3828508677211
+        }
+      ],
+      "selected_model_id": "random_forest_early_features",
+      "selection_objective": "mean_across_frozen_seeds_of_campaign_macro_absolute_log_error_then_worst_seed_campaign_error_then_predeclared_model_order"
+    }
+  },
+  "selective_score_selection_by_prefix": {
+    "50": {
+      "configuration_count": 90,
+      "selected_configuration": {
+        "neighbor_k": 10,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "joint_weights": [
+          0.25,
+          0.25,
+          0.5
+        ]
+      },
+      "selected_development_campaign_macro_aurc": 0.5208391152026298,
+      "selected_worst_campaign_80_percent_risk": 0.8230436190528584,
+      "selection_role": "development_only_not_confirmatory"
+    },
+    "100": {
+      "configuration_count": 90,
+      "selected_configuration": {
+        "neighbor_k": 5,
+        "ambiguity_dispersion": "median_absolute_deviation",
+        "joint_weights": [
+          0.5,
+          0.5,
+          0.0
+        ]
+      },
+      "selected_development_campaign_macro_aurc": 0.6349178864428545,
+      "selected_worst_campaign_80_percent_risk": 0.7784639576451524,
+      "selection_role": "development_only_not_confirmatory"
+    }
+  },
+  "fold_output_count": 20,
+  "assertions": {
+    "held_out_family_used_in_fit": false,
+    "target_labels_passed_to_model_fit_api": false,
+    "target_labels_passed_to_score_builder_api": false,
+    "target_statistics_used_for_feature_scaling": false,
+    "sealed_holdout_input_received": false,
+    "sealed_holdout_truth_received": false,
+    "right_censored_l80_extrapolated": false,
+    "development_labels_used_for_development_selection": true
+  },
+  "formal_lodo_completed": true,
+  "synthetic_execution_only": false,
+  "selection_record_content_sha256": "0421ffed1fcb517fdda6f40cce14424aaf4bb61839163d1ec8c19bd68bc0ce44"
+}

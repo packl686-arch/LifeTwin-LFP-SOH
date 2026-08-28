@@ -1,0 +1,51 @@
+{
+  "classification": "post_result_mechanical_filename_correction_not_scientific_support",
+  "endpoint_qualification_allowed": false,
+  "engineering_verification": {
+    "targeted_tests_passed": 4,
+    "tests_are_scientific_evidence": false,
+    "verification_time": "2026-08-26T04:00:00+08:00"
+  },
+  "implementation_bundle_sha256": "aeb40b399794243e312a401b531e795196af35fb188f587c08b1b7a297409f2e",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/experiments/farasis_a37r2_source_lock.py",
+      "sha256": "b1d6c0669850d1f10cd6ac57b27a0fdd3e1ab15e69c3282d8e042c75ceadc0e4",
+      "size_bytes": 4496
+    },
+    {
+      "path": "src/lifetwin/experiments/farasis_a37r2_structure_runner.py",
+      "sha256": "3ddac3b9325e5affc69d29638eb8b5cb6550630cbe3a0ea11d96c97e5762d595",
+      "size_bytes": 7125
+    },
+    {
+      "path": "scripts/freeze_farasis_a37r2_structure_implementation.py",
+      "sha256": "d08d48a2161301d6949d84d0e96dd9b68c0aabeeecbfcf9bdd89b45e6933d681",
+      "size_bytes": 1249
+    },
+    {
+      "path": "scripts/audit_farasis_a37r2_structure.py",
+      "sha256": "8cdc9e9bdedbeb1366a30f319f24a61b4fbc150e83fbfe7dea61930d3b56447a",
+      "size_bytes": 772
+    },
+    {
+      "path": "tests/test_farasis_a37r2_structure_runner.py",
+      "sha256": "690a708382839c76897831360a006e8743a7a96e82c791a33990211401b0f283",
+      "size_bytes": 554
+    }
+  ],
+  "overlay_manifest_sha256": "96f4a9b3a7a9a56a3dc8c0de877b2989343e2831e549b11b4bed3b9329f6b4b9",
+  "parent_A37R1_failure_path": "research/early_cycle_shift/q1_v2_outputs/farasis37r1a1/FAILED.json",
+  "parent_A37R1_failure_sha256": "040fac72055e5551c563da54b7dae2e6eaa9b62f9f543319845d173e5aed9030",
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A37R2_FARASIS_FILENAME_CONTRACT_20260826.json",
+  "protocol_sha256": "f27f0a369c833bb05099cb63c6e8869544d392056597a10507bf5b0a227bae88",
+  "row_values_allowed": false,
+  "run_basename": "farasis37r2a1",
+  "run_id": "FARASIS_A37R2_STRUCTURE_AUDIT_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a37r2.structure_audit_lock.v0.1",
+  "source_archive_path": "D:/LFPData/_lifetwin_custody/FARASIS_RAW_ACQUISITION_V2_1_A12_A1/raw_data.zip",
+  "source_archive_sha256": "12f5dbbc4c00196c23c3b5d1a3df58c9681b1918e1b04253d24f5c6c8811b2e0",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "status": "locked_for_single_forward_structure_audit",
+  "support_or_model_count_increment": 0
+}

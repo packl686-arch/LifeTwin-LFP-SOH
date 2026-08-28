@@ -1,0 +1,52 @@
+{
+  "schema_version": "lifetwin.stanford.pinned_processor_semantic_evidence.v1",
+  "recorded_at": "2026-08-24T15:00:44.0560206+08:00",
+  "classification": "post_A30_result_outcome_free_code_semantic_audit_while_A33_running",
+  "repository": {
+    "local_path": "D:/LFPData/BatteryLife_code_3b17bb5",
+    "origin": "https://github.com/Ruifeng-Tan/BatteryLife.git",
+    "pinned_commit": "3b17bb53202e10711deae0448c91f84144bb3dd9"
+  },
+  "audited_files": [
+    {
+      "path": "process_scripts/preprocess_Stanford.py",
+      "size_bytes": 5671,
+      "sha256": "e8969b29ffded9f9443b05e4e30e6add65af57c06657a9c95bd215e743e7c056"
+    },
+    {
+      "path": "data_provider/data_loader.py",
+      "size_bytes": 38482,
+      "sha256": "260b1f52214316935a91fe1b9b89dddb6ffb376b4a1bb984ceb9fc5bbb3bdf0e"
+    },
+    {
+      "path": "process_scripts/Extract_life_labels.py",
+      "size_bytes": 11461,
+      "sha256": "70491f065757a15ffe364792ade2b300ad0f6ab2f42e05b57e89f053b589c92c"
+    }
+  ],
+  "code_semantics": {
+    "Stanford_temperature_is_copied_without_imputation": true,
+    "BatteryLife_model_need_keys_exclude_temperature_in_C": true,
+    "Stanford_preprocessor_sets_discharge_capacity_to_zero_on_nonnegative_current_rows": true,
+    "Stanford_preprocessor_sets_charge_capacity_to_zero_on_negative_current_rows": true,
+    "BatteryLife_label_extractor_uses_per_cycle_maximum_discharge_capacity": true,
+    "BatteryLife_loader_applies_negative_capacity_to_NaN_and_backward_fill": true,
+    "LifeTwin_may_silently_import_third_party_backward_fill_for_A34": false,
+    "LifeTwin_may_import_BatteryLife_lifetime_labels": false
+  },
+  "interpretation": {
+    "temperature_nonfinite_means_physical_cell_invalid": false,
+    "zero_values_inside_discharge_capacity_array_mean_cycle_invalid": false,
+    "nonpositive_per_cycle_maximum_requires_separate_position_level_action": true,
+    "A30_scientific_gate_result_changed": false,
+    "A33_frozen_engine_changed": false,
+    "support_or_comparable_family_increment": 0
+  },
+  "access_boundary": {
+    "Stanford_archive_or_member_payload_read_by_this_audit": false,
+    "new_Stanford_scalar_value_or_endpoint_seen": false,
+    "individual_identity_or_outcome_exported": false,
+    "training_model_selection_or_holdout_scoring_performed": false
+  },
+  "required_next_use": "Only a new, dated, post-result amendment may use this evidence after A33 closes; it must keep temperature missingness separate from endpoint validity, define a frozen action for cycles whose maximum discharge capacity is nonpositive, and add position-domain and suffix-invariance tests before any rerun."
+}

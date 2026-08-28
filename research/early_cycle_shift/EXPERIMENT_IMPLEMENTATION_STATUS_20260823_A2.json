@@ -1,0 +1,74 @@
+{
+  "schema_version": "lifetwin.early_cycle_experiment_implementation_status.v0.1",
+  "generated_at_utc": "2026-08-23T01:12:04.341Z",
+  "status_id": "EXPERIMENT_IMPLEMENTATION_20260823_A2",
+  "supersedes_status_file": "EXPERIMENT_IMPLEMENTATION_STATUS_20260823_A1.json",
+  "supersedes_status_file_sha256": "58751d513772e23bfdf5b25dc62759b2a68ba2445eaa8f1e8fdadd619ba67d61",
+  "design_lock_file_sha256": "cea2ed0411c072885e1d795b5159862449c81e71c7d0e5ae75149653be337583",
+  "design_lock_content_sha256": "30d8a967c01bdf68c39ea4163bee4d92d45bdd02242471c096909d06fc139752",
+  "completed_component_ids": [
+    "selective_evaluation_metrics",
+    "shared_early_feature_extractor",
+    "authorized_or_synthetic_classical_candidate_fit",
+    "ambiguity_domain_uncertainty_score_components",
+    "source_log_residual_interval_calibrator"
+  ],
+  "new_component_evidence": [
+    {
+      "component_id": "authorized_or_synthetic_classical_candidate_fit",
+      "implementation_file": "src/lifetwin/experiments/early_cycle_model_grid.py",
+      "implementation_file_sha256": "43d641933009725b090bf4d92e13b377995d0f73436e3bba6487d4d94d6a76b8",
+      "test_file": "tests/test_early_cycle_model_grid.py",
+      "test_file_sha256": "b5b6c317387beed89a303515e8279981ce1ea4f206ab991133df5cc179870051",
+      "tests_passed": 11,
+      "real_fit_performed": false
+    },
+    {
+      "component_id": "ambiguity_domain_uncertainty_score_components",
+      "implementation_file": "src/lifetwin/experiments/early_cycle_scores.py",
+      "implementation_file_sha256": "51d568206e8c5a8729ac053c3540db7bd9e729a6aaad0c6c7d6fe00faee0a5bf",
+      "test_file": "tests/test_early_cycle_scores.py",
+      "test_file_sha256": "224b4d74bba4dafe8d82c45798121edcd69111a20eb2d10219d49c6fd34981b7",
+      "tests_passed": 6,
+      "target_labels_received": false
+    },
+    {
+      "component_id": "source_log_residual_interval_calibrator",
+      "implementation_file": "src/lifetwin/experiments/early_cycle_intervals.py",
+      "implementation_file_sha256": "407c10de5f63fbe11e73a0da432172cd957eca9ef97a31849ef0101f73aef33a",
+      "test_file": "tests/test_early_cycle_intervals.py",
+      "test_file_sha256": "bc08aaf75ecfc33c58de67980561b759593ccd0f022316e50dd920b1ea602b33",
+      "tests_passed": 5,
+      "target_labels_received": false,
+      "formal_cross_domain_coverage_claim_allowed": false
+    }
+  ],
+  "pending_required_components": [
+    "source_only_inner_cross_validation_and_grid_selection",
+    "family_lodo_experiment_runner",
+    "source_cross_fitted_uncertainty_runner",
+    "LSTM_and_TCN_with_pinned_torch",
+    "BatteryLife_CyclePatch_exact_replication_adapter",
+    "final_training_environment_lock",
+    "protocol_freeze_record"
+  ],
+  "execution_state": {
+    "synthetic_model_fit_tests_performed": true,
+    "real_development_package_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "authorization": {
+    "protocol_freeze_record_ready": false,
+    "train_authorization_ready": false,
+    "model_training_authorized": false,
+    "holdout_input_open_authorized": false,
+    "holdout_truth_release_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "status_content_sha256": "b54a9f0ff081e407059bc28509fff277626c1dd952ca05549cac3eea38612b6d"
+}

@@ -1,0 +1,11 @@
+{
+  "A24_retired_without_execution": true,
+  "amendment_a25_bundle_sha256": "e0a280209bbaf3146d92540247aeae6d325919e71cc335fdd3c905d2e78c5096",
+  "effective_protocol_chain_sha256": "b4191323b21fa6ff3520bd4a37835d7b7d52b2c74a3795ddca4c0aac4ff7d541",
+  "numeric_semantic_access_authorized": false,
+  "parent_effective_protocol_chain_sha256": "526a7304b959cae1f38b2073440dfee56000a72c7a027a855766cbe17d976db6",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A25_20260824",
+  "run_id": "STANFORD_HIERARCHICAL_SCHEMA_PROTOCOL_ROLE_AND_CALLSITE_AUDIT_V2_1_A25_A1",
+  "source_count_increment": 0,
+  "training_authorized": false
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "lifetwin.a47r2.result_index.v0.1",
+  "current_state_unchanged": true,
+  "current_protocol": "A44R2",
+  "results": [
+    {
+      "run_id": "A47R2_INTERVAL_AFT_BASELINE_COMPARISON_20260826",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a47r2_interval_aft_baseline_comparison_20260826",
+      "status": "completed_post_result_exploratory_source_within_family_oof_diagnostic",
+      "evidence_role": "paired_source_within_family_diagnostic_only",
+      "protocol_authorized_at_run": false,
+      "source_gate_increment": 0,
+      "analysis_eligible_increment": 0,
+      "model_ready_increment": 0,
+      "holdout_accessed": false,
+      "tongji_accessed": false,
+      "cross_source_nll_ranking_allowed": false,
+      "aggregate_sha256": "15e27188e793f4711f307321ba645f770f1aafe9edeb9ab0815a5a6f3c0b6627",
+      "complete_sha256": "92c2acdfb8bc66a173e994a0fd45d86203d82bc58e7c2fce4931e0dc4c6a7db9"
+    }
+  ],
+  "superseded_receipt": "A47R2_IMPLEMENTATION_LOCK_RECEIPT_20260826.json",
+  "boundary_notice": "A47R2_RESULT_BOUNDARY_NOTICE_20260826.md"
+}

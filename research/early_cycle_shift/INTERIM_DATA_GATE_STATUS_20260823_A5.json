@@ -1,0 +1,105 @@
+{
+  "schema_version": "lifetwin.interim_data_gate_status.v0.5",
+  "generated_at_utc": "2026-08-23T01:18:38.506Z",
+  "decision_id": "EARLY_CYCLE_DATA_GATE_INTERIM_20260823_A5",
+  "supersedes_decision_id": "EARLY_CYCLE_DATA_GATE_INTERIM_20260823_A4",
+  "supersedes_file_sha256": "e02057692444a98ccf7cb117e390874a39b9a46cc1283e175fe1e86e5ebabae5",
+  "status": "development_and_experiment_design_frozen_core_implementation_partial_training_no_go",
+  "fully_qualified_original_campaigns": 3,
+  "qualified_development_source_families": 3,
+  "qualified_lfp_source_families": 1,
+  "source_count_gate_passed": true,
+  "multi_chemistry_protocol_revision_frozen": true,
+  "family_lodo_split_frozen": true,
+  "process_sealed_holdout_role_locked": true,
+  "process_sealed_holdout_ready": true,
+  "process_sealed_prediction_input_open_authorized": false,
+  "development_label_release_plan_frozen": true,
+  "development_release_generators_frozen": true,
+  "development_release_generator_ready": true,
+  "development_label_release_ready": false,
+  "metrics_seeds_model_grid_frozen": true,
+  "experiment_design_machine_valid": true,
+  "week5_6_pre_authorization_engineering_complete": true,
+  "week7_8_synthetic_baseline_implementation_in_progress": true,
+  "core_experiment_components": {
+    "selective_metrics_ready": true,
+    "shared_landmark_feature_extractor_ready": true,
+    "classical_candidate_fit_ready": true,
+    "source_only_inner_cv_ready": true,
+    "source_cross_fitted_prediction_uncertainty_ready": true,
+    "ambiguity_domain_uncertainty_scores_ready": true,
+    "source_log_residual_interval_ready": true,
+    "family_lodo_orchestrator_ready": false,
+    "sealed_scoring_runner_ready": false,
+    "lstm_tcn_environment_and_code_ready": false,
+    "cyclepatch_replication_ready": false,
+    "final_training_environment_locked": false
+  },
+  "protocol_freeze_record_issued": false,
+  "train_authorization_artifact_issued": false,
+  "training_authorized": false,
+  "formal_lodo_authorized": false,
+  "holdout_truth_release_authorized": false,
+  "holdout_scoring_authorized": false,
+  "locked_external_confirmation_ready": 0,
+  "new_frozen_artifacts": {
+    "development_release_plan_file_sha256": "c9ef4f5e66c6a48285045ba23be77a05b41363116a423f8318b99f21232a8ed6",
+    "development_release_plan_content_sha256": "d09898f51159ca22cd6b88120d24bbab8be02d3f5e74bc79a8def463e3468720",
+    "experiment_design_lock_file_sha256": "cea2ed0411c072885e1d795b5159862449c81e71c7d0e5ae75149653be337583",
+    "experiment_design_lock_content_sha256": "30d8a967c01bdf68c39ea4163bee4d92d45bdd02242471c096909d06fc139752",
+    "experiment_implementation_status_a3_file_sha256": "14cb0743778faa51629b034ba4827d70570612ef2a00d31535e88f765c2ae31e",
+    "experiment_implementation_status_a3_content_sha256": "0fd445c2331c655f047771c555a30469e26b37d3542bbbc320b72e4873ab075f",
+    "blocked_train_authorization_template_file_sha256": "4dcda9a0596f18daa0c352a7a733b777a596d5876f93778aec23af4d42100ba0"
+  },
+  "development_release_expected_counts": {
+    "MATR_SEVERSON_FASTCHARGE_2019": {
+      "p50_cells": 134,
+      "p50_observed_events": 83,
+      "p50_right_censored": 51,
+      "p100_cells": 134,
+      "p100_observed_events": 83,
+      "p100_right_censored": 51
+    },
+    "ISU_ILCC_2024": {
+      "p50_cells": 249,
+      "p50_observed_events": 203,
+      "p50_right_censored": 46,
+      "p100_cells": 243,
+      "p100_observed_events": 203,
+      "p100_right_censored": 40
+    }
+  },
+  "test_evidence": {
+    "integrated_tests_passed": 108,
+    "integrated_tests_failed": 0,
+    "ruff_status": "all_checks_passed",
+    "real_model_training_in_test_suite": false,
+    "synthetic_model_fit_tests_only": true
+  },
+  "remaining_training_prerequisites": [
+    "implement and freeze family LODO orchestration and prediction commitment without opening Tongji",
+    "implement a scoring runner physically separated from development execution",
+    "pin and implement LSTM and TCN or issue a result-free protocol amendment retaining the V0 history",
+    "pin the exact BatteryLife CyclePatch executable configuration and adapter or issue a result-free protocol amendment retaining the required strong-model slot",
+    "freeze the final code and dependency environment",
+    "pass the complete synthetic leakage lineage count and future-label firewall suite",
+    "issue machine-readable PROTOCOL_FREEZE_RECORD before any TRAIN_AUTHORIZATION"
+  ],
+  "allowed_next_actions": [
+    "continue synthetic-only implementation and tests for family LODO orchestration",
+    "implement prediction commitment and sealed scoring interfaces without using the Tongji package",
+    "resolve and pin deep and strong-baseline dependencies without real-data training",
+    "freeze final environment manifests and protocol hashes"
+  ],
+  "prohibited_actions": [
+    "create or rename the blocked template as TRAIN_AUTHORIZATION.json",
+    "release individual MATR or ISU labels before an exact TRAIN_AUTHORIZATION",
+    "fit any model on real development data before an exact TRAIN_AUTHORIZATION",
+    "open Tongji prefix inputs in a model path before separate input-open authorization",
+    "open Tongji truth before prediction commitment and scoring authorization",
+    "run formal LODO H1 H2 H3 or sealed scoring",
+    "lower the minimum-25 gate change frozen metrics seeds weights or model grid after results"
+  ],
+  "status_content_sha256": "4c7760a0755c0c11a11a3ca351573232a2b7cfa3c2381858dc168cce77b22b98"
+}

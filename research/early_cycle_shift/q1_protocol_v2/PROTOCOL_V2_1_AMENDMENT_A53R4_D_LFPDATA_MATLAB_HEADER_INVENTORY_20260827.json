@@ -1,0 +1,42 @@
+{
+  "protocol_id": "LIFETWIN_Q1_V2_1_A53R4_D_LFPDATA_MATLAB_HEADER_INVENTORY_20260827",
+  "run_id": "A53R4_D_LFPDATA_MATLAB_HEADER_INVENTORY_A1_20260827",
+  "parent_run_id": "A53R3_D_LFPDATA_MATLAB_HEADER_INVENTORY_A1_20260826",
+  "supersedes": "A53R3_D_LFPDATA_MATLAB_HEADER_INVENTORY_A1_20260826",
+  "status": "candidate_preexecution_metadata_only",
+  "role": "future_protocol_successor_not_current_result",
+  "scope": "D:/LFPData MATLAB candidates; MATLAB whos-file headers only",
+  "correction": "A53R3 remains immutable and non-executed. A53R4 propagates per-file timeout/nonzero/empty-header failures to a failed_closed or partial_failed run status; a top-level completed status is permitted only when every candidate is completed_header_only.",
+  "matlab_executable": "D:/LeStoreDownload/bin/matlab.exe",
+  "matlab_executable_sha256": "dd43c89ee7f2cb8515d4265624cccaadb9663b0c94e6e9dc432fd86f2ad05996",
+  "per_file_timeout_seconds": 120,
+  "candidates": [
+    {"path": "D:/LFPData/2018-02-20_batchdata_updated_struct_errorcorrect.mat", "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845"},
+    {"path": "D:/LFPData/2018-04-03_varcharge_batchdata_updated_struct_errorcorrect.mat", "sha256": "348626d881c273847405f6cf87de4f3a998f181322d8aae2b62c3c38f0d76995"},
+    {"path": "D:/LFPData/initialdata_all.mat", "sha256": "6749aee75bee6f6efc0218ecf7dfa58515350ded91e4dd7f6d2c447049c6680d"},
+    {"path": "D:/LFPData/finaldata_4.mat", "sha256": "a84a4fc6203e9b9ad5ef626aef334fe66576e06aeac7a825b23b314c8373bf41"},
+    {"path": "D:/LFPData/finaldata_6and8.mat", "sha256": "bf69dc8c4301b9380f0889db5e0773a196b3f3aa5cf4fb689aece1810c3b4574"}
+  ],
+  "allowed_reads": ["candidate byte identity", "MATLAB whos-file header metadata", "variable name, shape/class text and byte metadata"],
+  "forbidden_reads": ["MATLAB array values", "table cell values", "cell identities", "capacity/lifetime/L80/censoring outcomes", "labels or model features"],
+  "error_policy": "MATLAB nonzero exit, timeout or OS failure is failed_header_read; malformed or empty metadata syntax fails closed; any file failure prevents a top-level completed status; no values are read",
+  "outputs": {
+    "aggregate_structure_json_only": true,
+    "individual_rows_exported": false,
+    "payload_values_read": false,
+    "source_family_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false,
+    "scientific_evidence_increment": 0
+  },
+  "implementation_binding": {
+    "runner_path": "src/lifetwin/experiments/matlab_mat_header_inventory_a53.py",
+    "runner_sha256": "76b3f6469f242db70d5dd3914c8fee10bd501ca1169669d10064861d6cf67b07",
+    "test_path": "tests/test_matlab_mat_header_inventory_a53.py",
+    "test_sha256": "537e2a139aef9f988f82120655a7b872165b4e07af95132c130862762d998bff"
+  },
+  "execution_authorized": false,
+  "execution_status": "not_started",
+  "current_scientific_pointer_remains": "A44R2"
+}

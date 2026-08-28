@@ -1,0 +1,46 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a56r1_farasis_rpt_header_inventory.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A56R1_FARASIS_RPT_HEADER_INVENTORY_20260827",
+  "status": "frozen_post_A56_failure_pre_A56R1_header_access",
+  "created_date": "2026-08-27",
+  "supersedes_for_next_execution_only": "LIFETWIN_Q1_V2_1_A56_FARASIS_RPT_OBSERVATION_QUALIFICATION_20260827",
+  "A56_terminal_status": "failed_closed_missing_frozen_capacity_alias_not_scientific_result",
+  "standing_user_authorization": "continue_the_full_research_workflow_autonomously",
+  "execution_decision": "authorized_for_one_outcome_free_header_inventory_run",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "bound_archive": {
+    "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+    "size_bytes": 1728551,
+    "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+    "expected_xlsx_members": 123
+  },
+  "allowed_access": {
+    "ZIP_member_names_for_identity_count": true,
+    "workbook_and_worksheet_relationship_metadata": true,
+    "shared_string_resolution_only_for_cells_in_first_20_rows": true,
+    "inline_or_explicit_string_cells_in_first_20_rows": true,
+    "numeric_cell_values": false,
+    "formula_values": false,
+    "rows_after_first_20": false,
+    "number_relationship_workbook": false,
+    "raw_Parquet": false,
+    "Tongji": false
+  },
+  "token_contract": {
+    "normalize": "Unicode_string_strip_casefold_and_collapse_whitespace",
+    "exclude_blank": true,
+    "exclude_numeric_parseable_strings": true,
+    "maximum_token_length": 128,
+    "output": "aggregate_workbook_presence_count_by_normalized_token_only",
+    "raw_cell_id_or_member_path_export": false
+  },
+  "run_contract": {
+    "run_id": "FARASIS_A56R1_RPT_HEADER_INVENTORY_A1_20260827",
+    "run_basename": "farasis_a56r1_rpt_header_inventory_a1",
+    "RUN_STARTED_before_first_workbook_header_access": true,
+    "same_run_id_retry": false,
+    "terminal_marker_last": true
+  },
+  "claim_boundary": "Outcome-free header-token inventory only. No capacity value, endpoint, event, censoring, support, model, or holdout claim can be made.",
+  "scientific_evidence_increment": 0
+}

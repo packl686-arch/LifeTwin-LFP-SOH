@@ -1,0 +1,85 @@
+{
+  "schema_version": "lifetwin.interim_data_gate_status.v0.2",
+  "generated_at_utc": "2026-08-22T23:10:42.135Z",
+  "decision_id": "EARLY_CYCLE_DATA_GATE_INTERIM_20260823_A2",
+  "supersedes_decision_id": "EARLY_CYCLE_DATA_GATE_INTERIM_20260823_A1",
+  "status": "three_development_families_qualified_process_sealed_holdout_pending",
+  "required_qualified_independent_source_families": 3,
+  "fully_qualified_original_campaigns": 3,
+  "qualified_development_source_families": 3,
+  "qualified_lfp_source_families": 1,
+  "additional_qualified_independent_families_required": 0,
+  "source_count_gate_passed": true,
+  "multi_chemistry_route_required": true,
+  "multi_chemistry_protocol_revision_frozen": false,
+  "family_lodo_split_frozen": false,
+  "process_sealed_holdout_ready": false,
+  "development_label_release_ready": false,
+  "locked_confirmation_ready": 0,
+  "training_authorized": false,
+  "formal_lodo_authorized": false,
+  "confirmation_scoring_authorized": false,
+  "qualified_campaigns": [
+    {
+      "campaign_id": "MATR_SEVERSON_FASTCHARGE_2019",
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "chemistry": "LFP/graphite",
+      "common_p50_p100_observed_l80_count": 83,
+      "qualification_summary_sha256": "0b308f59ad5fa00df84a20bc63251a9b251a5966bc948e5bb25abad61a95a259"
+    },
+    {
+      "campaign_id": "ISU_ILCC_2024",
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "chemistry": "NMC/graphite",
+      "common_p50_p100_observed_l80_count": 203,
+      "qualification_summary_sha256": "4754305ebf79dbff9d89656a73ab1a08630bf9550fb4b3681c8b9ca25f55b513"
+    },
+    {
+      "campaign_id": "TONGJI_MULTI_CHEM_2022",
+      "source_family_id": "TONGJI_COMMERCIAL_18650",
+      "chemistry": "NCA;NCM;NCM+NCA commercial 18650",
+      "common_p50_p100_observed_l80_count": 63,
+      "qualification_summary_sha256": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9"
+    }
+  ],
+  "current_failed_paths": [
+    {
+      "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS",
+      "reason": "official original and processed representations each have zero observed L80 under the frozen gate"
+    },
+    {
+      "source_family_id": "SNL_COMMERCIAL_18650",
+      "reason": "raw representation has seven common observed L80 and processed confirmation snapshot cannot prove at least 25 LFP cases"
+    }
+  ],
+  "current_conditional_lfp_path": {
+    "source_family_id": "UCONN_ISU_ILCC_AGING",
+    "campaign_ids": [
+      "UCONN_ISU_ILCC_LFP_2025",
+      "UCONN_MATHWORKS_LFP_SECOND_LIFE_2025"
+    ],
+    "status": "official_file_endpoints_blocked_and_not_qualified",
+    "must_remain_joint_with_qualified_isu_campaign": true
+  },
+  "remaining_training_prerequisites": [
+    "freeze the result-independent multi-chemistry protocol revision with chemistry as an explicit domain and leave-one-chemistry-out as a stress test",
+    "freeze source-family LODO membership and prevent the three Tongji chemistry archives or wrappers from becoming separate folds",
+    "freeze a process-sealed retrospective holdout path and its prediction-first truth-later scoring chain",
+    "freeze development-label release and exact training-input package manifests",
+    "pass automated leakage lineage count and environment checks and issue a separate TRAIN_AUTHORIZATION artifact"
+  ],
+  "allowed_next_actions": [
+    "close the Tongji registry documentation and aggregate-only governance tests",
+    "freeze the multi-chemistry protocol route and source-family LODO split",
+    "build and validate prefix-only adapters without fitting a real model",
+    "freeze process-sealed holdout and development-label release contracts"
+  ],
+  "prohibited_actions": [
+    "train or tune any lifetime or abstention model before a separate TRAIN_AUTHORIZATION exists",
+    "run formal LODO H1 H2 or H3",
+    "lower the frozen minimum-25 event gate",
+    "count Tongji chemistry strata or BatteryLife wrappers as independent source families",
+    "describe the three-family multi-chemistry route as three qualified LFP datasets"
+  ],
+  "status_content_sha256": "7a79ef575676ee5bb0d0e0633768ec2bad3c3e0400264fc554cfd5955c98533e"
+}

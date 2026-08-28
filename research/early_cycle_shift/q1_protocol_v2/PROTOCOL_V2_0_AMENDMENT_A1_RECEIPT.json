@@ -1,0 +1,18 @@
+{
+  "amendment_bundle_sha256": "01c2a689271290ef507e5b978448999257c88673881f8c1f4e9ed86425a56c02",
+  "amendment_id": "LIFETWIN_Q1_V2_0_A1_20260823",
+  "assertions": {
+    "base_bundle_unchanged": true,
+    "nasa_prior_exposure_corrected": true,
+    "nasa_still_development_only": true,
+    "source_gate_unchanged": true,
+    "tongji_boundary_unchanged": true
+  },
+  "base_bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+  "decision": "forward_correction_valid_nasa_qualification_may_continue_as_prior_exposed_development",
+  "files": {
+    "PROTOCOL_V2_0_AMENDMENT_A1_20260823.json": "7e6645a24e1f40900b002f00015b9efa276bec77607b02c0cede2b709d51084c",
+    "PROTOCOL_V2_0_AMENDMENT_A1_PRIOR_EXPOSURE_20260823.md": "b632daf21a2c1375d175742bd1e4e95b8d76dc7e37a019fbce30fee26b9333fe",
+    "SOURCE_ROLE_LOCK_V2_0A1_OVERLAY_20260823.csv": "d0d2e39b390462cd08b3b68aa87f215ad519c1ff0e938199d032d09643eab91f"
+  }
+}

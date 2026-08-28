@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "scripts/run_a69_rwth_nested_schema_inventory.py"
+  ],
+  "command": "scripts/run_a69_rwth_nested_schema_inventory.py",
+  "command_format": "windows_list2cmdline",
+  "event": "RUN_STARTED",
+  "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a69_rwth_nested_schema_inventory_a1",
+  "implementation_sha256": "89b7dd7c90040967999a3f183a6b6a747495c7916e3b7fa8e68b5f21213b7a74",
+  "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a69_rwth_nested_schema_inventory_a1.inprogress-c04789d0dc1e4d0bbb4f97550c795e14",
+  "local_timezone": "中国标准时间",
+  "log_capture_performed_by_reservation_tool": false,
+  "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+  "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+  "pid": 38464,
+  "protocol_sha256": "020d26cc33340db7703058e83eb3c2c001f316de0766b8d3f64292bd6c67d635",
+  "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a69_rwth_nested_schema_inventory_a1.reservation",
+  "reservation_id": "c04789d0dc1e4d0bbb4f97550c795e14",
+  "run_basename": "a69_rwth_nested_schema_inventory_a1",
+  "run_id": "A69_RWTH_NESTED_SCHEMA_INVENTORY_A1_20260828",
+  "schema_version": 1,
+  "started_at_local": "2026-08-28T09:48:49.222598+08:00",
+  "started_at_utc": "2026-08-28T01:48:49.222598Z",
+  "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a69_stderr.log",
+  "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a69_stdout.log",
+  "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+}

@@ -1,0 +1,51 @@
+{
+  "accepted_pair_count": 1018,
+  "all_unordered_pair_count": 3003,
+  "cell_risk_scores": {
+    "path": "cell_risk_scores.jsonl",
+    "sha256": "e4b5fd19f322d54538fa9a7c34d90ae3c5d01f40bf31c0a4b8ffec52d030e78c"
+  },
+  "commitment_id": "A63_TONGJI_P100_PAIRWISE_COMMITMENT_20260827",
+  "feature_matrix_sha256": "588e7ac55b792b3fe850bf21e36c8327220d2e288c9505321cef9fcfa23235f5",
+  "locked_final_model": {
+    "path": "locked_final_model.json",
+    "sha256": "a3d3bcb1dada4e43220ab368950ee4a14a7af0d7aa054ab95f59b8d106c60401"
+  },
+  "minimum_family_coverage_to_issue": 0.2,
+  "minimum_pair_margin": 0.1,
+  "model_reselection_after_prefix_open": false,
+  "pairwise_predictions": {
+    "path": "pairwise_prediction_commitment.jsonl",
+    "sha256": "c00bc713b9cee10eb4a17c96c828932b5a6c3c165235e68c43bb2957e5a8c5c4"
+  },
+  "prediction_commitment_created": true,
+  "prefix_only_pair_coverage": 0.338994338994339,
+  "prefix_qc": {
+    "chemistry_cell_counts": {
+      "nca": 37,
+      "ncm": 32,
+      "ncm_nca_blend": 9
+    },
+    "cycles_per_cell": 100,
+    "outcome_columns_read": false,
+    "prefix_cell_count": 78,
+    "prefix_row_count": 7800
+  },
+  "probability_clipped_count": 508,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A63_TONGJI_PAIRWISE_PREDICTION_COMMITMENT_20260827",
+  "run_id": "A63_TONGJI_PAIRWISE_PREDICTION_COMMITMENT_A1_20260827",
+  "schema_version": 1,
+  "scientific_evidence_increment_before_score": 0,
+  "scoring_performed": false,
+  "source_family_decision": "issue_selected_pairs",
+  "target_cell_count": 78,
+  "target_source_family_id": "TONGJI_COMMERCIAL_18650",
+  "tongji_prefix_binding": {
+    "feature_schema_sha256": "b0bf507c397b2adff42fc329ada94cc1f816b3ea88aac994dc613692f7a0521c",
+    "package_manifest_sha256": "0db51c07887a51497a914dfbfdcf553c216a8ecae089ee62f390adf04d7bb0bf",
+    "path": "research/early_cycle_shift/confirmation_prefix_tongji_2022_process_sealed_v1_20260823/prefix_p100.csv",
+    "sha256": "c1937b18a7596b95e63d69d75ab9e8b2e9ac5c2494511fa36d370f4c610624c2"
+  },
+  "tongji_truth_accessed": false,
+  "truth_or_followup_accessed": false
+}

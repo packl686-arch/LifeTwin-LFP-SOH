@@ -1,0 +1,41 @@
+{
+  "snapshot_id": "SDU_OFFICIAL_MEASUREMENT_EVIDENCE_SNAPSHOT_20260824",
+  "accessed_at": "2026-08-24T03:02:00+08:00",
+  "dataset_record": {
+    "url": "https://zenodo.org/records/14859405",
+    "doi": "10.5281/zenodo.14859405",
+    "publisher": "Zenodo",
+    "version": "v1",
+    "primary_use_scope": {
+      "physical_cells": 86,
+      "chemistry": "NMC532_graphite",
+      "nominal_capacity_Ah": 2.4,
+      "protocol_count": 16,
+      "diagnostic_schedule_paraphrase": "one diagnostic cycle after every four operational cycles",
+      "regular_and_diagnostic_measurements_recorded": true
+    },
+    "exact_primary_cycle_residue_documented": false,
+    "exact_primary_capacity_step_documented": false
+  },
+  "official_repository": {
+    "url": "https://github.com/wshuquan/Deep_sorting_of_reused_batteries",
+    "head_commit_observed": "b34b0efb8daa53183bb1e18131a6dd93c002a42e",
+    "capacity_script_url": "https://raw.githubusercontent.com/wshuquan/Deep_sorting_of_reused_batteries/b34b0efb8daa53183bb1e18131a6dd93c002a42e/Feature_engineering/3_capa_trajectory_extraction.py",
+    "capacity_script_observation": {
+      "data_folder_scope": "Second_life_phase",
+      "cycle_filter": "Cycle_Index modulo 5 equals 1",
+      "capacity_step": 15,
+      "capacity_value": "last Discharge_Capacity_Ah value in Step_Index 15"
+    },
+    "scope_guard": "The official script is second-life code. Its residue and Step_Index mapping are supporting structure evidence only and are not assumed to define the primary-use endpoint."
+  },
+  "frozen_interpretation": {
+    "primary_diagnostic_periodicity_supported": true,
+    "primary_exact_residue_supported_before_local_audit": false,
+    "primary_exact_capacity_step_supported_before_local_audit": false,
+    "local_audit_required_before_A9_endpoint_rule": true,
+    "A8_endpoint_changed": false,
+    "source_family_count_increment": 0,
+    "model_training_authorized": false
+  }
+}

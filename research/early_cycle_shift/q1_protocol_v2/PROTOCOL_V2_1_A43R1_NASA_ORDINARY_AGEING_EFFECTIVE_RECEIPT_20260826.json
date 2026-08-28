@@ -1,0 +1,9 @@
+{
+  "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A43R1_NASA_ORDINARY_AGEING_EFFECTIVE_MANIFEST_20260826.json",
+  "manifest_sha256": "aa7dfd726bfd9bc7b9f3ec1f65e5451f5751b2bd80ce23d987c2ca59e2785ebb",
+  "numeric_access_started": false,
+  "overlay_id": "LIFETWIN_Q1_V2_1_A43R1_NASA_ORDINARY_AGEING_NUMERIC_QUALIFICATION_20260826",
+  "receipt_time": "2026-08-26T03:20:27.184767+08:00",
+  "schema_version": "lifetwin.source_overlay_receipt.v1.a43r1",
+  "scientific_evidence_increased": false
+}

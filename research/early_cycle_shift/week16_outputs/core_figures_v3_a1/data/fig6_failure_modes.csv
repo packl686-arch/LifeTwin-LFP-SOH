@@ -1,0 +1,7 @@
+stage,diagnostic,evidence,implication
+1,Complete family shift,2 development families; each fold trains on one source family,Support is weak and chemistry is confounded
+2,Point prediction remains difficult,Campaign-macro MALE: p50 0.560; p100 0.667,Low perturbation sensitivity cannot imply accuracy
+3,Risk score saturates,H1: 20/20 constant-score units; rank correlation N/E,Selective ordering is not identifiable
+4,Threshold transfer degenerates,Source-threshold coverage frequently 0% or 100%,Abstention action is unusable across families
+5,Intervals under-cover,"Nominal 90% → empirical 62.8% (p50), 52.6% (p100)",No cross-domain 90% guarantee
+6,Fail-closed governance,Risk rank N/E in 700/700 perturbation units,Preserve Tongji; redesign before confirmation

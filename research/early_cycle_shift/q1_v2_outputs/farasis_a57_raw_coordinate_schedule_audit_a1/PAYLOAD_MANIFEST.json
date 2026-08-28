@@ -1,0 +1,26 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-27T18:28:01.725336+08:00",
+  "finalized_at_utc": "2026-08-27T10:28:01.725336Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "aggregate_raw_coordinate_schedule.json",
+      "sha256": "2b232cdac3bd3db40a0ad12e619403fa72e74e80639d430b4c95080d307f2240",
+      "size_bytes": 1064
+    },
+    {
+      "relative_path": "anonymous_raw_coordinate_qc.jsonl",
+      "sha256": "4893644df5bfec66641f10589643209e93c82b4c763fafb2ed6d5bb06787d8e7",
+      "size_bytes": 201118
+    }
+  ],
+  "payload_file_count": 2,
+  "payload_total_size_bytes": 202182,
+  "relative_path_encoding": "posix",
+  "reservation_id": "d892237b881c4566b67b6938073d2b77",
+  "run_basename": "farasis_a57_raw_coordinate_schedule_audit_a1",
+  "run_id": "FARASIS_A57_RAW_COORDINATE_SCHEDULE_AUDIT_A1_20260827",
+  "schema_version": 1
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "STANFORD_NUMERIC_OPTIONAL_MISSINGNESS_V2_1_A50_A1",
+  "pid": 294364,
+  "argv": [
+    "scripts\\audit_stanford_numeric_interval_a50.py",
+    "--workspace-root",
+    ".",
+    "--output",
+    "research\\early_cycle_shift\\q1_v2_outputs\\stanford_numeric_optional_missingness_v2_1_a50_a1"
+  ],
+  "started_before_archive_access": true
+}

@@ -1,0 +1,21 @@
+{
+  "RWTH_container_validation_run_id": "RWTH_RAW_BYTE_AND_CONTAINER_VALIDATION_V2_1_A10_A1",
+  "RWTH_qualification_authorized": false,
+  "chain": [
+    {
+      "sha256": "133f71a053c2c7537c08dd1f358ba38b6aa91bd39c2e85eac2402ed6cfa28a6a",
+      "stage": "A9_effective_parent"
+    },
+    {
+      "sha256": "3cb65f0a6e0626a49cfc2bf0f763db4673b7a939c36ae95b02dc72d023d732fc",
+      "stage": "A10_RWTH_sequence_erratum_and_container_integrity_lock"
+    }
+  ],
+  "effective_protocol_chain_sha256": "317d8d55bf0b1be3383f0af69e4e3b84a11b9c89bc49df3166705c73aefb6f90",
+  "holdout_scoring_authorized": false,
+  "member_listing_authorized": false,
+  "numeric_access_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A10_20260824",
+  "source_gate_snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+  "training_authorized": false
+}

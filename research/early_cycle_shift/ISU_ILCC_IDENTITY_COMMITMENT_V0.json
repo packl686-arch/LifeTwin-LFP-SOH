@@ -1,0 +1,16 @@
+{
+  "schema_version": "lifetwin.isu_ilcc_identity_commitment.v0.1",
+  "generated_at_utc": "2026-08-22T19:11:56.436Z",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "upstream_document_snapshot_id": "ISU_ILCC_FIGSHARE_V2_SMALL_DOCS_20260823",
+  "normalization_rule": "strip field whitespace, Unicode casefold, sort unique identities, then SHA-256 compact UTF-8 JSON array",
+  "identity_count": 251,
+  "normalized_identity_set_sha256": "dc7281cb27d25cd4f2268687a1a6faa685e5b9fcdbd607f4fbd798a8673336fe",
+  "individual_identifiers_exported": false,
+  "raw_archive_member_open_count_at_freeze": 0,
+  "individual_capacity_or_l80_accessed": false,
+  "model_training_performed": false,
+  "training_authorized": false,
+  "commitment_content_sha256": "c4e64f6d1ad5b4a46053658c630caa15102534353b692329f386f8d0fb4db17d"
+}

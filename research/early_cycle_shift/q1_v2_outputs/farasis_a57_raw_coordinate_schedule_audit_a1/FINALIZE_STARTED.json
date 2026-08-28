@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-27T18:28:01.719330+08:00",
+  "finalized_at_utc": "2026-08-27T10:28:01.719330Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "d892237b881c4566b67b6938073d2b77",
+  "reservation_sha256": "0c8a82bce342f802599d2efc275526f118d38327dd2c66cd98cfd6d9d7813802",
+  "run_basename": "farasis_a57_raw_coordinate_schedule_audit_a1",
+  "run_id": "FARASIS_A57_RAW_COORDINATE_SCHEDULE_AUDIT_A1_20260827",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

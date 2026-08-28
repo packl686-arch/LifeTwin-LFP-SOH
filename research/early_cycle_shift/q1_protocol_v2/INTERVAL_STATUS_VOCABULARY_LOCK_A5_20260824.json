@@ -1,0 +1,23 @@
+{
+  "lock_id": "INTERVAL_STATUS_VOCABULARY_LOCK_A5_20260824",
+  "effective_A5_protocol_chain_sha256": "32292c94d4a78e62cb08ec2acfa8ae456f46b170cd948b2673f6193532d89f6c",
+  "historical_A4_interval_likelihood_bundle_sha256": "d55e490c90948c9e14abdde3ea27ff7857a3d82b208a0c06c77fa5c06c4faa55",
+  "numerical_likelihood_changed": false,
+  "active_output": {
+    "computation_status": "completed",
+    "ambiguous_top_level_status_present": false,
+    "scientific_gate_status_added_by_metric_function": false,
+    "support_status_added_by_metric_function": false
+  },
+  "historical_output": {
+    "module": "src/lifetwin/evaluation/interval_survival.py",
+    "status_passed_retained_for_A4_reproduction": true,
+    "active_for_A5_or_later": false
+  },
+  "implementation_sha256": {
+    "src/lifetwin/evaluation/interval_survival_a5.py": "142a387049cde8e15ce28d2a81932c3d1b5f7af7128c1292c82f4888affe401a",
+    "tests/test_interval_survival_a5.py": "ccbe2c5724bfb773db20a0a60f3391f5c1e81ccd539f55bbdf2098a212e34827"
+  },
+  "training_authorized": false,
+  "holdout_scoring_authorized": false
+}

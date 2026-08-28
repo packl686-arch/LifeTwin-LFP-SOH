@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-26T02:34:48.290357+08:00",
+  "finalized_at_utc": "2026-08-25T18:34:48.290357Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "f19731e089294bf29f3466bdebc61739",
+  "reservation_sha256": "77b594b159cc9a59fb849163d37292a553d6e3db64da4b3706aef65c8c6724c3",
+  "run_basename": "farasis39a1",
+  "run_id": "FARASIS_A39_COORDINATE_AUDIT_V2_1_A1",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

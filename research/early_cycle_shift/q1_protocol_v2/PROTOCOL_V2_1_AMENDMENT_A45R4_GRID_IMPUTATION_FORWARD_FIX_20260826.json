@@ -1,0 +1,31 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a45r4.grid_imputation",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A45R4_20260826",
+  "status": "post_result_forward_engineering_correction_candidate_preexecution",
+  "amendment_timing": "forward correction after A45R3 review; no endpoint/model execution",
+  "supersedes": "LIFETWIN_Q1_V2_1_A45R3_20260826",
+  "current_pointer_effect": "non_current; A44R2 remains current",
+  "grid_contract": {
+    "finite_edges_are_inclusive_left_exclusive_right": true,
+    "finite_rate_count_equals_edge_count_minus_one": true,
+    "overflow_rate_is_separate_scalar": true,
+    "overflow_starts_at_final_edge": true,
+    "source_examples": {"MATR_A123_FASTCHARGE": {"final_edge": 1200}, "MICHIGAN_BATTERY_LAB_NMC": {"final_edge": 1200}, "UCONN_ISU_ILCC_AGING": {"final_edge": 2400}},
+    "boundary_tests": ["just_before_final_edge", "exactly_final_edge", "just_after_final_edge"]
+  },
+  "imputation_contract": {
+    "fit_scope": "outer_training rows only",
+    "statistic": "column median over finite training values",
+    "missing_indicator": true,
+    "outer_test_values_cannot_change_parameters": true,
+    "parameter_digest": "sha256(canonical column names and medians)"
+  },
+  "implementation_binding": {
+    "module_path": "src/lifetwin/experiments/a45r4_grid_imputation.py",
+    "module_sha256": "27a943e848113bde16fda5b5d098d85bd2b8a10afa969eb8e7a7f77df0fc72b8",
+    "test_path": "tests/test_a45r4_grid_imputation.py",
+    "test_sha256": "aeecb3272919dcecebb762cdce9bfdec69ad9c765c3dde8617fb394bc7c14385"
+    "execution_authorized": false
+  },
+  "scientific_scope": {"execution_authorized": false, "source_gate_increment": 0, "model_ready_increment": 0, "holdout_increment": 0, "scientific_evidence_increment": 0}
+}

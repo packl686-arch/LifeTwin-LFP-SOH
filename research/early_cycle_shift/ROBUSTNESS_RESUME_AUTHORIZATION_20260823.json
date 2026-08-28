@@ -1,0 +1,36 @@
+{
+  "schema_version": "lifetwin.robustness_resume_authorization.v0.1",
+  "resume_id": "WEEK13_ROBUSTNESS_SCORING_RESUME_20260823_A1",
+  "status": "authorized_scoring_only_from_frozen_predictions",
+  "created_at_local": "2026-08-23T20:00:00+08:00",
+  "reason": "The original authorized process durably froze truth-free predictions but ended before persisting the descriptive report and final manifest; the unified terminal session is unavailable.",
+  "attempt_record": "research/early_cycle_shift/FORMAL_ROBUSTNESS_ATTEMPT_20260823_A1.json",
+  "output_directory": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1",
+  "truth_free_manifest_file_sha256": "20a49416169335a8015ae490a3eda0c6d401cce29b5d2e8a7fa8844c705344dd",
+  "truth_free_manifest_content_sha256": "99e40f99a2a4e5a4703f8936195efe3c74df78bc96dcd9cd4fd93d81f22f1524",
+  "frozen_prediction_file_sha256": "d403dd1b9ee0fdcc99068e2dd5ffc98ef8486819103a6cd48bdffeedf2183c01",
+  "frozen_prediction_row_count": 152000,
+  "outcomes_file_sha256": "4a40b663061e3541a95d1c8b9dbb81de5830bddd62959dfef9e528e1c012cb68",
+  "execution_lock_file_sha256": "e095c109f4184b911043a88ce256d414d079d530185c758491c795d4745ab6a2",
+  "authorized_run_code_file_sha256": "32befe668b917ba3783d7ee3122ee8f6a2dd369e44c1d8d25a54c7e1b8720c18",
+  "authorized_robustness_code_file_sha256": "baa4a36a5d0fcce2f807758284e22cc7ffe18bcb76ae40e917302ca183e00eff",
+  "resume_script_file_sha256": "fa9d3522bfa7d36731cd84bc1f53244d4625bfbe7080a2c96fed6b8fca92c512",
+  "allowed_action": "validate the exact frozen prediction artifacts, join the already-authorized development outcomes once, run the existing locked descriptive evaluator, and persist the intended report and manifest",
+  "forbidden_actions": [
+    "regenerate perturbations or predictions",
+    "refit or reselect any model",
+    "change features, cohorts, scores, weights, thresholds, seeds, scenarios, or metrics",
+    "rerun formal LODO",
+    "open Tongji input or truth",
+    "overwrite any existing robustness report or manifest"
+  ],
+  "assertions": {
+    "report_absent_before_resume_record": true,
+    "final_manifest_absent_before_resume_record": true,
+    "resume_is_scoring_only": true,
+    "truth_free_prediction_hash_is_immutable": true,
+    "can_rescue_h1_or_h2": false,
+    "binary_robustness_success_claim_defined": false
+  },
+  "record_content_sha256": "fb7d0175ed04656d10ccc8fadfdd09479287672a5490b47a81408cd163992e91"
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "lifetwin.protocol_freeze_record.v0.1",
+  "freeze_id": "EARLY_CYCLE_PROTOCOL_V1_FREEZE_20260823",
+  "frozen_at_utc": "2026-08-23T02:45:00.000Z",
+  "status": "frozen_ready_for_separate_human_authorization",
+  "protocol_title": "早期循环跨数据集选择性预测协议 V1",
+  "protocol_role": "pre_result_machine_verifiable_design_freeze",
+  "environment_lock_file": "research/early_cycle_shift/ENVIRONMENT_LOCK_V1_20260823.json",
+  "frozen_artifact_file_sha256": {
+    "research/early_cycle_shift/STUDY_PROTOCOL_V1_DRAFT.md": "b1d9252d98876ac4fe131d68d93cda9be43f58111fca887f32b6b6a243c63cb3",
+    "research/early_cycle_shift/EXPERIMENT_DESIGN_LOCK_V0.json": "cea2ed0411c072885e1d795b5159862449c81e71c7d0e5ae75149653be337583",
+    "research/early_cycle_shift/PROTOCOL_AMENDMENT_V1_20260823.json": "6ad0a16dfd40fbf857741560988b0ac14cddd6151cca7f39e1928c02d45c09a4",
+    "research/early_cycle_shift/MULTI_CHEMISTRY_ROUTE_AMENDMENT_V0.json": "f2e1885f2a341a2f6a950182da7688baf2a77927f2bdd19ab1fd6e58d7f0a9e5",
+    "research/early_cycle_shift/SOURCE_FAMILY_ROLE_LOCK_V1.csv": "abfbbc2dab9c166f7ce3d7b99cbaee1a4f32a5ccbe7de96a25d15a1aebae2310",
+    "research/early_cycle_shift/DEVELOPMENT_RELEASE_MANIFEST_PLAN_V0.json": "c9ef4f5e66c6a48285045ba23be77a05b41363116a423f8318b99f21232a8ed6",
+    "research/early_cycle_shift/ENVIRONMENT_LOCK_V1_20260823.json": "f280f50ce409371a6714a477ff43bbd67958144bb286019dc4b536570b920616",
+    "research/early_cycle_shift/EXPERIMENT_IMPLEMENTATION_STATUS_20260823_A4.json": "865fd356dd56edefd65f6fc8e51201140b2a5c81462cf5a0b98ba0590a96d5b0",
+    "research/early_cycle_shift/INTERIM_DATA_GATE_STATUS_20260823_A4.json": "e02057692444a98ccf7cb117e390874a39b9a46cc1283e175fe1e86e5ebabae5",
+    "research/early_cycle_shift/INTERIM_DATA_GATE_STATUS_20260823_A5.json": "b24da6b37206f9c240af9f1a85e78066c5a5e1770f5257cb010a989cd2e837ed",
+    "research/early_cycle_shift/DATA_ACCESS_LOG_20260822.csv": "12c7724e7306d78469bb2015c7549adf83b76237bfe907f7b4cce7c71ff841e7",
+    "research/early_cycle_shift/MATR_QUALIFICATION_RULE_V0.json": "0172307c1825676e3ac679b06d85033352005a3eb54a67aa231a4ba7b56ddda9",
+    "research/early_cycle_shift/MATR_QUALIFICATION_SUMMARY_V0.csv": "0b308f59ad5fa00df84a20bc63251a9b251a5966bc948e5bb25abad61a95a259",
+    "research/early_cycle_shift/MATR_QUALIFICATION_VALIDATION_V0.json": "4886d83562403aca810d824390b02e7b633357e96afabcef65772ff8dd3c4151",
+    "research/early_cycle_shift/ISU_ILCC_QUALIFICATION_RULE_V0.json": "7810cb6377f5f3970bc69ab74d3d4c89d0dac237502d978a9a8984d6e0b127a8",
+    "research/early_cycle_shift/ISU_ILCC_QUALIFICATION_SUMMARY_V0.csv": "4754305ebf79dbff9d89656a73ab1a08630bf9550fb4b3681c8b9ca25f55b513",
+    "research/early_cycle_shift/ISU_ILCC_QUALIFICATION_VALIDATION_V0.json": "2c954dd2e2b7af946a972a808ec0b81d49f28f9d4134bcbc4064c27425527cfa",
+    "research/early_cycle_shift/TONGJI_QUALIFICATION_RULE_V0.json": "6ad3ac6d7ffdc5cb7e57f51d3ac7c85547b1b64fda594e7cce1c21a291418636",
+    "research/early_cycle_shift/TONGJI_QUALIFICATION_SUMMARY_V0.csv": "3b3db1d0d1f2bb92d98a76dee3b1810121d244e51c97e05000571213eee573d9",
+    "research/early_cycle_shift/TONGJI_QUALIFICATION_VALIDATION_V0.json": "5f6e0e43d33f4d857c872cd56aa97aecd9b4eb5197954997525b6507ec76406d",
+    "research/early_cycle_shift/TONGJI_PREFIX_PACKAGE_AUDIT_V1.json": "b342d0d1e852c2847dbad8e4b328b0fa9cc29dee913899236b83f182b0bbd8c5",
+    "research/early_cycle_shift/TONGJI_PREFIX_PACKAGE_VALIDATION_V1.json": "3dc86a9aa94f8f8c429c40f8899737b46e8df27c290f1532614955692292d261"
+  },
+  "frozen_primary_executable_model_grid": [
+    "source_observed_median",
+    "ridge_early_features",
+    "elastic_net_early_features",
+    "random_forest_early_features",
+    "hist_gradient_boosting_early_features",
+    "gaussian_process_early_features",
+    "lognormal_aft_early_features"
+  ],
+  "deferred_nonprimary_replication_slots": [
+    "lstm_soh_sequence",
+    "tcn_soh_sequence",
+    "batterylife_cyclepatch_replication"
+  ],
+  "development_and_holdout_roles": {
+    "development_source_family_ids": [
+      "MATR_A123_FASTCHARGE",
+      "UCONN_ISU_ILCC_AGING"
+    ],
+    "process_sealed_source_family_id": "TONGJI_MULTI_CHEM_AGING",
+    "process_sealed_setting": "process-sealed-retrospective-holdout",
+    "external_confirmation_claim_allowed": false
+  },
+  "integrated_regression": {
+    "tests_passed": 147,
+    "tests_failed": 0,
+    "warnings": 1,
+    "warning_scope": "synthetic Gaussian-process optimizer lower-bound warning only",
+    "ruff_status": "all_checks_passed"
+  },
+  "separate_future_authorization_contract": {
+    "required_artifact_name": "TRAIN_AUTHORIZATION.json",
+    "required_schema_version": "lifetwin.train_authorization.v0.1",
+    "must_bind_this_freeze_record_file_sha256": true,
+    "must_keep_holdout_input_open_authorized_false": true,
+    "must_keep_holdout_truth_release_authorized_false": true,
+    "must_keep_holdout_scoring_authorized_false": true,
+    "authorization_present_at_freeze": false,
+    "blocked_template_is_executable": false
+  },
+  "assertions": {
+    "real_development_release_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_performed": false,
+    "sealed_holdout_input_opened": false,
+    "sealed_holdout_truth_opened": false,
+    "sealed_holdout_scoring_performed": false,
+    "scientific_results_used_to_change_design": false,
+    "thresholds_or_success_rules_relaxed": false,
+    "independent_human_review_required": false,
+    "team_member_mutual_review_required": false,
+    "protocol_freeze_itself_authorizes_training": false,
+    "protocol_freeze_itself_authorizes_holdout_open": false
+  },
+  "protocol_freeze_content_sha256": "623f62a817c96e6abc71124df4d6273f81a6519b314736021518fbe1f8ee2ecd"
+}

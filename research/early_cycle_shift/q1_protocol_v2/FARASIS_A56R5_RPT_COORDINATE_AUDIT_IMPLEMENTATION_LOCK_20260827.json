@@ -1,0 +1,69 @@
+{
+  "bound_files": [
+    {
+      "key": "protocol",
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A56R5_FARASIS_RPT_COORDINATE_SEQUENCE_AUDIT_20260827.json",
+      "sha256": "d40858a60cdf7e41591835bc87af20875722c2860f9076ba1537ae3de0ed1078",
+      "size_bytes": 1603
+    },
+    {
+      "key": "A56R1_dependency",
+      "path": "src/lifetwin/data/farasis_rpt_header_a56r1.py",
+      "sha256": "892b7b2a491302373f12afe5462ea279664597dca08b457175d9978e129d6609",
+      "size_bytes": 4579
+    },
+    {
+      "key": "A56_dependency",
+      "path": "src/lifetwin/data/farasis_rpt_observation_a56.py",
+      "sha256": "b26c3055d6f88fc54b413b1bb612dc11959c70319631441f714e37af487894f2",
+      "size_bytes": 21957
+    },
+    {
+      "key": "data_module",
+      "path": "src/lifetwin/data/farasis_rpt_coordinate_a56r5.py",
+      "sha256": "faf403f39142c332e2f034e15d1af280fa4b865c339e6c6970857c03bc53452d",
+      "size_bytes": 7108
+    },
+    {
+      "key": "runner",
+      "path": "scripts/audit_farasis_rpt_coordinate_a56r5.py",
+      "sha256": "3b851bf14bde4145fc8c4439833f97cb307a56a1bb2a15d341c6fe152432b2e7",
+      "size_bytes": 3351
+    },
+    {
+      "key": "freezer",
+      "path": "scripts/freeze_farasis_a56r5_coordinate_implementation.py",
+      "sha256": "11cf1aca2a25709140afce80514be3bef5e2e5bd415d15c080aefa9cbbfc7064",
+      "size_bytes": 3343
+    },
+    {
+      "key": "test",
+      "path": "tests/test_farasis_rpt_coordinate_a56r5.py",
+      "sha256": "7b56c7c929d1bec7c2ca90e17fd43e1554c2c083687453fec5db2362555261e3",
+      "size_bytes": 1462
+    },
+    {
+      "key": "environment",
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    {
+      "key": "archive",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "size_bytes": 1728551
+    }
+  ],
+  "engineering_verification": {
+    "targeted_tests_passed": 1,
+    "tests_are_scientific_evidence": false,
+    "verification_time": "2026-08-27T17:51:43.0254686+08:00"
+  },
+  "implementation_bundle_sha256": "e584298c3eba76ae54cf7f83556b9061a1e31be0a447bd8c3f471acde7e0a702",
+  "protocol_sha256": "d40858a60cdf7e41591835bc87af20875722c2860f9076ba1537ae3de0ed1078",
+  "run_basename": "farasis_a56r5_rpt_coordinate_sequence_audit_a1",
+  "run_id": "FARASIS_A56R5_RPT_COORDINATE_SEQUENCE_AUDIT_A1_20260827",
+  "schema_version": "lifetwin.farasis.a56r5.coordinate_audit.lock.v1",
+  "status": "locked_pre_coordinate_access"
+}

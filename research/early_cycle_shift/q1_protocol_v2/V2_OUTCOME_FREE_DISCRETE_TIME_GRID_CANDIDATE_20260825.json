@@ -1,0 +1,70 @@
+{
+  "schema_version": "lifetwin.v2.outcome_free_discrete_time_grid_candidate.v0.1",
+  "grid_candidate_id": "LIFETWIN_V2_OUTCOME_FREE_DISCRETE_TIME_GRID_CANDIDATE_20260825",
+  "created_at": "2026-08-25T02:10:44+08:00",
+  "status": "candidate_locked_before_any_V2_model_fit_not_yet_effective",
+  "classification": "outcome_free_model_engineering_contract_not_endpoint_model_or_performance_evidence",
+  "timing_and_access_boundary": {
+    "created_before_any_V2_model_fit_or_hyperparameter_selection": true,
+    "created_before_any_corrected_outer_family_endpoint_is_model_ready": true,
+    "outer_family_endpoint_rows_or_max_followup_read_to_choose_grid": false,
+    "holdout_input_truth_or_score_accessed": false,
+    "Tongji_or_RWTH_accessed": false,
+    "grid_candidate_authorizes_training_or_scoring": false
+  },
+  "estimand_and_coordinate_contract": {
+    "landmark": 100,
+    "time_origin": "remaining_observation_coordinate_after_p100",
+    "coordinate_unit": "one_harmonized_integer_observation_coordinate_unit",
+    "physical_cycle_equivalence_claimed": false,
+    "measurement_construct_harmonization_gate_required_before_use": true,
+    "entry_event_and_censor_coordinates": [
+      "entry_remaining_E",
+      "event_left_remaining_L",
+      "event_right_remaining_R",
+      "right_censor_remaining_C"
+    ],
+    "valid_event_order": "0<=E<=L<R",
+    "valid_right_censor_order": "0<=E<=C",
+    "delayed_entry_conditioning_retained": true
+  },
+  "fixed_grid_contract": {
+    "construction_inputs": "protocol_constants_only",
+    "first_bin_end": 1,
+    "last_bin_end": 10000,
+    "step": 1,
+    "bin_count": 10000,
+    "zero_is_entry_boundary_not_a_bin_end": true,
+    "canonical_grid_payload_sha256": "85f1f90be046454e18b31f61b1041c0d8c538de4d6994b7a2188827727d5ba14",
+    "canonical_hash_payload": "canonical_JSON_of_object_with_bin_end_grid_equal_integer_list_1_through_10000",
+    "data_adaptive_extension_forbidden": true,
+    "outer_or_holdout_endpoint_dependent_grid_forbidden": true,
+    "per_family_grid_forbidden_for_primary_comparison": true
+  },
+  "off_grid_and_tail_contract": {
+    "boolean_nonfinite_negative_or_noninteger_coordinate_action": "fail_closed_before_fit_or_score",
+    "coordinate_above_10000_action": "fail_closed_for_that_outer_family_primary_model_comparison",
+    "silent_rounding_floor_ceiling_clipping_or_tail_collapse_forbidden": true,
+    "data_dependent_right_tail_overflow_bin_forbidden": true,
+    "post_result_grid_extension_under_same_protocol_forbidden": true,
+    "continuous_time_AFT_may_use_exact_coordinates_but_primary_paired_comparison_requires_the_same_grid_eligible_outer_family": true,
+    "off_grid_failure_is_not_model_underperformance_or_battery_science_result": true
+  },
+  "nested_selection_firewall": {
+    "grid_hash_fixed_before_outer_endpoint_access": true,
+    "perturbing_outer_E_L_R_C_or_max_followup_must_not_change_grid_hash": true,
+    "outer_or_holdout_endpoint_values_may_select_grid_step_horizon_or_tail_rule": false,
+    "inner_training_may_select_grid": false,
+    "all_discrete_time_candidates_and_comparators_use_exact_same_grid_hash": true,
+    "all_primary_candidate_comparator_pairs_use_same_outer_family_rows": true
+  },
+  "claim_boundary": {
+    "candidate_is_effective_protocol": false,
+    "candidate_is_implementation_lock": false,
+    "candidate_is_model_result": false,
+    "candidate_changes_current_model_ready_or_holdout_counts": false,
+    "current_corrected_model_ready_development_family_count": 0,
+    "current_interval_holdout_family_count": 0,
+    "JCR_Q1_readiness_reached": false
+  }
+}

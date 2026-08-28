@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+  "completion_marker_written_last": true,
+  "historical_A10_failed_run_preserved": true,
+  "implementation_lock_sha256": "50a8cd36ca52cbf1faffc3fa9842f8145664792a2da35759ac1d20e49883767e",
+  "member_names_exported": false,
+  "member_payloads_read": false,
+  "protocol_effective_sha256": "af8cbe0de26200651fd2a448ae586572fe7f739acae76be172594e5f37b91c20",
+  "result_sha256": "8ecf7cf822c239d479d9835c3d73e4d056431e3fbe0a92130935574155c25598",
+  "result_size_bytes": 2618,
+  "run_id": "RWTH_RAW_BYTE_AND_CONTAINER_VALIDATION_V2_1_A11_A2"
+}

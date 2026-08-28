@@ -1,0 +1,38 @@
+{
+  "schema_version": "lifetwin.v2_method_foundation_engineering_receipt.v1",
+  "receipt_time": "2026-08-24T22:19:06.2418122+08:00",
+  "classification": "engineering_validation_only_not_protocol_not_data_not_model_performance_not_scientific_support",
+  "scope": {
+    "interval_survival_row_scoring_and_family_equal_paired_aggregation": true,
+    "multi_source_p100_left_truncation_pure_algorithm": true,
+    "future_nonreusable_atomic_run_reservation": true,
+    "interval_AFT_source_balanced_training_weights": true,
+    "source_data_read": false,
+    "protocol_or_current_pointer_updated": false,
+    "model_fit_on_battery_data": false,
+    "holdout_opened_or_scored": false,
+    "development_family_count_increment": 0,
+    "holdout_family_count_increment": 0
+  },
+  "implementation_sha256": {
+    "src/lifetwin/evaluation/interval_survival_scoring.py": "bf0723e2c764df92b9565ba6ff352bd9e08c25c75bb7f628b5cb47934e4b2d4c",
+    "src/lifetwin/data/multi_source_left_truncation.py": "4df144bd9da30a0391a78c6e8c39534c92a5e49ca11b49032e6d767525505a46",
+    "src/lifetwin/experiments/run_reservation.py": "6def03ee88d0730872975b241070c7c5499f9a6a18b0d688375347a31797797e",
+    "src/lifetwin/models/survival_baselines_v2.py": "f4f57dc3194ea0c505802abde2811e22fc5a1575027ad08e43865522724abaff"
+  },
+  "test_sha256": {
+    "tests/test_interval_survival_scoring.py": "6d55de6880bcba0910a2d11476dca2ea9fd61778403cd22ce595f8e5b84af1fa",
+    "tests/test_multi_source_left_truncation.py": "8f2d15d75f3fcf4c1ba4ef75b02ce2156cf8469e34d4b4fb84e15fee417e6a15",
+    "tests/test_run_reservation.py": "9340d216c8c305c1ad9ff15f81947da017727eb3b9e89e168b3d1dbfda4b3fdd",
+    "tests/test_survival_baselines_v2_a4.py": "8e6ea6b993b5818011e18969d5df2c15a337759fcae7c9302bce3a1f4ba08e7a"
+  },
+  "verification": {
+    "pytest_command": ".venv/Scripts/python.exe -m pytest -q tests/test_interval_survival_scoring.py tests/test_multi_source_left_truncation.py tests/test_run_reservation.py tests/test_survival_baselines_v2_a4.py tests/test_interval_survival_evaluation_v2_a4.py tests/test_interval_survival_a5.py tests/test_interval_endpoint_left_truncation_a30.py",
+    "pytest_exit_code": 0,
+    "pytest_result": "130 passed in 10.04s",
+    "ruff_check_exit_code": 0,
+    "ruff_format_check_exit_code": 0,
+    "git_diff_check_exit_code": 0
+  },
+  "mandatory_interpretation_boundary": "Passing synthetic and regression tests establishes implementation consistency only. It does not establish endpoint validity, model accuracy, source transportability, holdout confirmation, or JCR-Q1 readiness."
+}

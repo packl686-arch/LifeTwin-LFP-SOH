@@ -1,0 +1,12 @@
+{
+  "amendment_a18_bundle_sha256": "1d1be453322788d2024946c8739cc00592443f23be7126b9de0a983b98875be0",
+  "effective_protocol_chain_sha256": "66ffc0df45f8934306bf9ac4926bac16cd78779b62544830bacf85754d4570d8",
+  "link_follow_authorized": false,
+  "parent_effective_protocol_chain_sha256": "d9663c1eda7c139d63b59b6a2f0e9a9c19c126e6a7a7bb66e428cc2942488d97",
+  "payload_or_numeric_access_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A18_20260824",
+  "run_id": "STANFORD_FIRST_PARTY_LANDING_DISCOVERY_V2_1_A18_A1",
+  "source_count_increment": 0,
+  "third_party_split_role": "processed_wrapper_provenance_only",
+  "training_authorized": false
+}

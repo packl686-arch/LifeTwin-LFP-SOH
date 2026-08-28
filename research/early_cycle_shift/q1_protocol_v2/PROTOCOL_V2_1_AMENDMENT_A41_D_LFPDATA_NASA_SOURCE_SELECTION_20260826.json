@@ -1,0 +1,69 @@
+{
+  "schema_version": "lifetwin.protocol.v2.1.a41.d_lfpdata_source_selection.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A41_D_LFPDATA_NASA_SOURCE_SELECTION_20260826",
+  "status": "frozen_for_single_metadata_only_source_selection",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "run_id": "D_LFPDATA_SOURCE_SELECTION_V2_1_A1",
+  "source_family_id": "NASA_AMES_18650",
+  "candidate_paths": [
+    "D:/LFPData/11. Randomized Battery Usage Data Set",
+    "D:/LFPData/5. Battery Data Set"
+  ],
+  "candidate_role": "prior_exposed_development_only_candidate",
+  "source_family_deduplication_rule": {
+    "random_walk_mat_and_rda_mirrors_are_one_representation": true,
+    "ordinary_ageing_duplicate_b0025_b0028_paths_are_one_physical_record": true,
+    "all_nasa_ames_campaigns_remain_one_source_family": true,
+    "new_family_count_increment": 0
+  },
+  "allowed_access": {
+    "directory_names_and_relative_paths": true,
+    "file_extensions_sizes_and_timestamps": true,
+    "filename_level_identity_tokens": true,
+    "workspace_prior_audit_documents": true,
+    "raw_file_payload_bytes": false,
+    "matlab_or_r_object_deserialization": false,
+    "spreadsheet_cells": false,
+    "capacity_values_endpoints_or_life_labels": false,
+    "individual_rows": false
+  },
+  "required_metadata_assertions": {
+    "random_walk_mat_count": 28,
+    "random_walk_rda_mirror_count": 28,
+    "random_walk_readme_group_count": 7,
+    "ordinary_ageing_mat_path_count": 38,
+    "ordinary_ageing_unique_battery_id_count": 34,
+    "duplicate_b0025_b0028_paths_are_deduplicated": true
+  },
+  "qualification_boundary": {
+    "support_gate_evaluated": false,
+    "measurement_comparability_evaluated": false,
+    "endpoint_events_created": false,
+    "analysis_eligible_comparable_family_increment": 0,
+    "model_ready_family_increment": 0,
+    "holdout_family_increment": 0,
+    "training_authorized": false,
+    "prediction_commitment_authorized": false,
+    "holdout_scoring_authorized": false
+  },
+  "known_information_and_role": {
+    "prior_numeric_exposure_disclosed": true,
+    "family_can_ever_be_holdout": false,
+    "prior_project_crosswalk": "research/early_cycle_shift/q1_protocol_v2/LOCAL_DATA_SOURCE_AUDIT_V0_20260823.md",
+    "next_protocol_must_freeze_coordinate_and_endpoint_before_numeric_read": true
+  },
+  "selection_decision_rule": {
+    "selected_candidate": "NASA_AMES_18650",
+    "selection_basis": "metadata-only family crosswalk and adequate candidate file identity count; no payload-derived endpoint claim",
+    "calce_a123_disposition": "existing_CALCE_A123_SOC_task_incompatible_not_selected",
+    "oxford_disposition": "existing_OXFORD_KOKAM_POUCH_small_cohort_diagnostic_not_selected",
+    "farasis_disposition": "physical_cycle_p100_route_excluded_by_A40",
+    "result_driven_rescue": false
+  },
+  "outputs_allowed": {
+    "aggregate_metadata_and_crosswalk": true,
+    "individual_rows_or_payload_values": false,
+    "endpoint_events_or_l80": false,
+    "source_or_model_count_increment": 0
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "archive_identity": {
+    "nested_member_name": "RWTH-2021-04545_818642/Rawdata.zip",
+    "path": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "payload_hash_reverified_only_after_RUN_STARTED": true,
+    "sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+    "size_bytes": 5444154862
+  },
+  "bindings": {
+    "a65_feature_module": {
+      "path": "src/lifetwin/experiments/a65_four_source_pairwise_ood_lodo.py",
+      "sha256": "a0a304bb7e24e2ebd4ad41f94e77d3b2034756a48c85f1d117c4f19431becda6",
+      "size_bytes": 33788
+    },
+    "a67_complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/COMPLETE.json",
+      "sha256": "7eb2d04a9fd055934fbf423f5c3a37fda903438badac5671e438c5777c8aac54",
+      "size_bytes": 3787
+    },
+    "a67_manifest": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/PAYLOAD_MANIFEST.json",
+      "sha256": "a02539eef58f82b95f13cd2a3dcfb6edaf78d5a8b286ac58fc36ec9824158191",
+      "size_bytes": 1097
+    },
+    "a67_model_commitment": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json",
+      "sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+      "size_bytes": 9773
+    },
+    "a67_model_module": {
+      "path": "src/lifetwin/experiments/a67_final_four_source_model.py",
+      "sha256": "8dffc05a8950217ee4518ffbf29b03161ed9eb1a5e959dc14e86ef602a841057",
+      "size_bytes": 5812
+    },
+    "a67_random_forest": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_random_forest_bundle.joblib",
+      "sha256": "e143bf9dc62e64b5dcc741f746aa054c6442a75bda9109ea76fc489b50a269c6",
+      "size_bytes": 505508
+    },
+    "a70_complete": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a70_rwth_session_leaf_schema_a1/COMPLETE.json",
+      "sha256": "87b1d552353c5018f73f732e80b2a7cf2cfc85030b754277ce897312f1aa54c1",
+      "size_bytes": 3830
+    },
+    "a70_manifest": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a70_rwth_session_leaf_schema_a1/PAYLOAD_MANIFEST.json",
+      "sha256": "61b1d96494fef26469f3bc4a56fff35c78d6e5f6221330e22ea5a0d8a734f7db",
+      "size_bytes": 945
+    },
+    "a70_module": {
+      "path": "src/lifetwin/data/rwth_leaf_schema_a70.py",
+      "sha256": "3a7a96c5234702878c1547e2367235fb2535f80452949cbbad2590aab6f567ac",
+      "size_bytes": 11450
+    },
+    "a70_result": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a70_rwth_session_leaf_schema_a1/rwth_session_leaf_schema_inventory.json",
+      "sha256": "c58623475c2a5dcbe9a0a33cdce3d59aefb16b39c1298fa8cbcf8f3a284ada7d",
+      "size_bytes": 3847782
+    },
+    "a70_tests": {
+      "path": "tests/test_rwth_leaf_schema_a70.py",
+      "sha256": "b8313aa672adf4276d53491800b243239f8920e5b16c7a84044732ca37c505a0",
+      "size_bytes": 3257
+    },
+    "a71_module": {
+      "path": "src/lifetwin/experiments/a71_rwth_prefix_prediction_commitment.py",
+      "sha256": "fc91794696034e96b10a3f5153aba641c045e4a0f51d88c68325c0d7c465a04f",
+      "size_bytes": 18846
+    },
+    "environment": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    "freezer": {
+      "path": "scripts/freeze_a71r3_rwth_prefix_prediction_commitment.py",
+      "sha256": "2511f6a48bb7dbe4ee25b72b423b82a03d7343e40ef134602319bd2ecb3155be",
+      "size_bytes": 6841
+    },
+    "parent_failed": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71r2_rwth_prefix_prediction_commitment_a1/FAILED.json",
+      "sha256": "c80ccf0a1c8574a57880c1170a6c12f4b881db19353152e69ec8c8544e8f63dd",
+      "size_bytes": 3857
+    },
+    "protocol_parent": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A71R2_RWTH_PREFIX_PREDICTION_COMMITMENT_20260828.json",
+      "sha256": "aa4e191d467242373518acc759646b8f8a404a6e993dfda4a4119c14fdc75486",
+      "size_bytes": 5804
+    },
+    "r1_module": {
+      "path": "src/lifetwin/experiments/a71r1_rwth_prefix_prediction_commitment.py",
+      "sha256": "6b1b2c1a4cdcca3a1bd7bc139949f7d93a80f3240720e55f3095437454e622f3",
+      "size_bytes": 2816
+    },
+    "r2_module": {
+      "path": "src/lifetwin/experiments/a71r2_rwth_prefix_prediction_commitment.py",
+      "sha256": "8e8273b8d4f133047419712ecc953c55e593558d3626c9dd1a1ef6d814d839d3",
+      "size_bytes": 8925
+    },
+    "r2_runner": {
+      "path": "scripts/run_a71r2_rwth_prefix_prediction_commitment.py",
+      "sha256": "3a4442b55dabc805a24d3cdf924a8a00c7d408d843809e1822053764041b2024",
+      "size_bytes": 10899
+    },
+    "r3_module": {
+      "path": "src/lifetwin/experiments/a71r3_rwth_prefix_prediction_commitment.py",
+      "sha256": "a1feffd1d320421029f6ae47f60ecbc9c60550e7c863e6d9eb83a32de17228c6",
+      "size_bytes": 9589
+    },
+    "run_reservation": {
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+      "size_bytes": 26111
+    },
+    "runner": {
+      "path": "scripts/run_a71r3_rwth_prefix_prediction_commitment.py",
+      "sha256": "a86bbbee6c87508ab18d966a1d82951ac4da0ee0466e5f4291fba6821d9443cc",
+      "size_bytes": 665
+    },
+    "rwth_metadata_evidence": {
+      "path": "research/early_cycle_shift/RWTH_818642_METADATA_AUDIT_V0.json",
+      "sha256": "a7bba68306bb040d83bd381c7f020a1a479f6b921104e0a8bb4ef46971d3130a",
+      "size_bytes": 3804
+    },
+    "tests_r1": {
+      "path": "tests/test_a71r1_rwth_prefix_prediction_commitment.py",
+      "sha256": "9e777acaba8aaa66284812694f69e527581bf7271fa8b27faafe61a244e1a033",
+      "size_bytes": 1926
+    },
+    "tests_r2": {
+      "path": "tests/test_a71r2_rwth_prefix_prediction_commitment.py",
+      "sha256": "85de713af9305a7d27c6914d112d1f7bceadd43893858353e826b775f9afe2b5",
+      "size_bytes": 1392
+    },
+    "tests_r3": {
+      "path": "tests/test_a71r3_rwth_prefix_prediction_commitment.py",
+      "sha256": "7acde21d0bb84a9ce0f4a3d2d54dc4028ca18b743dfebf948c23f3d3892de49a",
+      "size_bytes": 1626
+    }
+  },
+  "execution_boundary": {
+    "A67_model_sealed_before_RWTH_numeric_access": true,
+    "RWTH_numeric_rows_read_during_freeze": false,
+    "current_pointer_unchanged": true,
+    "endpoint_or_truth_accessed": false,
+    "prediction_commitment_created": false,
+    "qualification_counts_computed": false,
+    "scientific_evidence_increment": 0
+  },
+  "implementation_bundle_sha256": "7fae1d9f9ce60271e55ee08a50250fbb1e4d9a06aa99342724721bf0d854ddc6",
+  "lock_type": "A71R3_RWTH_PREFIX_PREDICTION_COMMITMENT_IMPLEMENTATION_LOCK",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A71R3_RWTH_PREFIX_PREDICTION_COMMITMENT_20260828",
+  "protocol_sha256": "633e376853137ffb4e6b3669c848f3299e968589178a68630be189a0634232aa",
+  "runtime": {
+    "joblib": "1.5.3",
+    "numpy": "2.5.2",
+    "python": "3.12.13",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "scikit_learn": "1.9.0",
+    "zipfile_module": "stdlib"
+  },
+  "schema_version": 1,
+  "written_at_local": "2026-08-28T10:37:30.763682+08:00"
+}

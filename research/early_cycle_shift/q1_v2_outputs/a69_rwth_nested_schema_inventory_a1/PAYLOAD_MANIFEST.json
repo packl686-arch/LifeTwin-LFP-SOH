@@ -1,0 +1,26 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-28T09:49:22.486792+08:00",
+  "finalized_at_utc": "2026-08-28T01:49:22.486792Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "rwth_nested_schema_inventory.json",
+      "sha256": "e51cdf63fcfa5e7e73c50f9a490403f292de397e1d9134dc3b16c0ae9bcc29b5",
+      "size_bytes": 1879578
+    },
+    {
+      "relative_path": "rwth_nested_schema_inventory.md",
+      "sha256": "45bf96d9d0fef39bbb47a0cbda322b45eeb41d52568d55104b571d179efca602",
+      "size_bytes": 689
+    }
+  ],
+  "payload_file_count": 2,
+  "payload_total_size_bytes": 1880267,
+  "relative_path_encoding": "posix",
+  "reservation_id": "c04789d0dc1e4d0bbb4f97550c795e14",
+  "run_basename": "a69_rwth_nested_schema_inventory_a1",
+  "run_id": "A69_RWTH_NESTED_SCHEMA_INVENTORY_A1_20260828",
+  "schema_version": 1
+}

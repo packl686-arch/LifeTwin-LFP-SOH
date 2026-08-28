@@ -1,0 +1,565 @@
+{
+  "schema_version": "lifetwin.s4.g1_g3_final_audit.v1",
+  "audit_id": "S4_G1_G3_FINAL_AUDIT_A74R2_20260828",
+  "validation_status": "passed",
+  "scope": "G1 claim/evidence closure and G3 wording/role/stratification audit; no new science",
+  "scientific_evidence_increment": 0,
+  "new_model_fit_or_statistical_test": false,
+  "files": {
+    "manuscript": {
+      "path": "research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_FULL_MANUSCRIPT_A74R2_20260828.md",
+      "sha256": "8cac436562fff0de55704fec71fbc3ee89d7c0ded4f5202b222a59190930fcc8"
+    },
+    "supplement": {
+      "path": "research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_SUPPLEMENT_A74R2_20260828.md",
+      "sha256": "95d976ae0b4f8332660a9f190712db640b0b7760595b38fecbc97eaf698f667d"
+    },
+    "claim_map": {
+      "path": "research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_CLAIM_EVIDENCE_MAP_A74R2_20260828.json",
+      "sha256": "f62eb190f9b5fb3b67667e060767b9af007b8f82df6998f5e4d221d9419c67f9"
+    },
+    "current_status": {
+      "path": "research\\early_cycle_shift\\CURRENT_STATUS.md",
+      "sha256": "8646d87a394a1bbb252354db1886473ac4a5f3d3eeb1142277a9f62a7fbdb9d4"
+    },
+    "a74_result_index": {
+      "path": "research/early_cycle_shift/reproducibility/A74_ATTRIBUTION_ABLATION_RESULT_INDEX_20260828.json",
+      "sha256": "5d45c939e56f61e17cf3a8485e4131b7424796475502b202f562f09e303e8e9d"
+    }
+  },
+  "checks": {
+    "claim_marker_check": {
+      "passed": true,
+      "marker_counts": {
+        "C01": 1,
+        "C02": 1,
+        "C03": 1,
+        "C04": 1,
+        "C05": 1,
+        "C06": 1,
+        "C07": 1,
+        "C08": 1,
+        "C09": 1,
+        "C10": 1,
+        "C11": 1,
+        "C12": 1,
+        "C13": 1,
+        "C14": 1,
+        "C15": 1,
+        "C16": 1,
+        "C17": 1,
+        "C18": 1,
+        "C19": 1,
+        "C20": 1,
+        "C21": 1,
+        "C22": 1,
+        "C23": 1
+      },
+      "total_marker_tokens": 23
+    },
+    "claim_map_structure": {
+      "passed": true,
+      "claim_count": 23,
+      "evidence_count": 46
+    },
+    "claim_evidence_hashes": {
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C01",
+          "path": "research/early_cycle_shift/q1_protocol_v2/LIFETWIN_CORRECTION4_MANUSCRIPT_CLAIM_LOCK_A74R1_20260828.json",
+          "exists": true,
+          "expected_sha256": "b8bae0a33d617318ad40ca651c6ec18b46940d04aa4fc53d8458cbdde8fc1d81",
+          "actual_sha256": "b8bae0a33d617318ad40ca651c6ec18b46940d04aa4fc53d8458cbdde8fc1d81",
+          "passed": true
+        },
+        {
+          "claim_id": "C02",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/aggregate_four_source_lodo.json",
+          "exists": true,
+          "expected_sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091",
+          "actual_sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091",
+          "passed": true
+        },
+        {
+          "claim_id": "C02",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1/aggregate_pairwise_score.json",
+          "exists": true,
+          "expected_sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+          "actual_sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+          "passed": true
+        },
+        {
+          "claim_id": "C02",
+          "path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json",
+          "exists": true,
+          "expected_sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+          "actual_sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+          "passed": true
+        },
+        {
+          "claim_id": "C03",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+          "exists": true,
+          "expected_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "actual_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "passed": true
+        },
+        {
+          "claim_id": "C03",
+          "path": "research/early_cycle_shift/reproducibility/A74_ATTRIBUTION_ABLATION_SEMANTIC_VALIDATION_20260828.json",
+          "exists": true,
+          "expected_sha256": "7dcb861b42428da5c007ad223dca10165db2b19128f14e1aaf695032a391a8be",
+          "actual_sha256": "7dcb861b42428da5c007ad223dca10165db2b19128f14e1aaf695032a391a8be",
+          "passed": true
+        },
+        {
+          "claim_id": "C04",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1/aggregate_pairwise_score.json",
+          "exists": true,
+          "expected_sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+          "actual_sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+          "passed": true
+        },
+        {
+          "claim_id": "C04",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json",
+          "exists": true,
+          "expected_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "actual_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "passed": true
+        },
+        {
+          "claim_id": "C04",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/rwth_prediction_commitment.json",
+          "exists": true,
+          "expected_sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba",
+          "actual_sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba",
+          "passed": true
+        },
+        {
+          "claim_id": "C05",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a49_observation_process_audit_20260826/aggregate_observation_process_audit.json",
+          "exists": true,
+          "expected_sha256": "efaa72e19ee2cf48e3971e38ada955bb8c21f90f8f9cb4aaef07e28447b44655",
+          "actual_sha256": "efaa72e19ee2cf48e3971e38ada955bb8c21f90f8f9cb4aaef07e28447b44655",
+          "passed": true
+        },
+        {
+          "claim_id": "C05",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+          "exists": true,
+          "expected_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "actual_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "passed": true
+        },
+        {
+          "claim_id": "C06",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/aggregate_four_source_lodo.json",
+          "exists": true,
+          "expected_sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091",
+          "actual_sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091",
+          "passed": true
+        },
+        {
+          "claim_id": "C06",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json",
+          "exists": true,
+          "expected_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "actual_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "passed": true
+        },
+        {
+          "claim_id": "C07",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/aggregate_four_source_lodo.json",
+          "exists": true,
+          "expected_sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091",
+          "actual_sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091",
+          "passed": true
+        },
+        {
+          "claim_id": "C07",
+          "path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_accepted_pair_truth_and_scores.jsonl",
+          "exists": true,
+          "expected_sha256": "a032ed4d3d1a5f6360d48cb4e472b8bb534f436a153dee44468f210145133831",
+          "actual_sha256": "a032ed4d3d1a5f6360d48cb4e472b8bb534f436a153dee44468f210145133831",
+          "passed": true
+        },
+        {
+          "claim_id": "C08",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/feature_records.jsonl",
+          "exists": true,
+          "expected_sha256": "24b75ff3e100448da715af8e907fa579a9d17aa267bd0853b1c7e2d15f4c2d11",
+          "actual_sha256": "24b75ff3e100448da715af8e907fa579a9d17aa267bd0853b1c7e2d15f4c2d11",
+          "passed": true
+        },
+        {
+          "claim_id": "C08",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json",
+          "exists": true,
+          "expected_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "actual_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "passed": true
+        },
+        {
+          "claim_id": "C09",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/same_pair_metrics.jsonl",
+          "exists": true,
+          "expected_sha256": "a0858c84a00e9a3799d4c6d3eccc49baf881d9943351cdfeb488f4d1726f46d8",
+          "actual_sha256": "a0858c84a00e9a3799d4c6d3eccc49baf881d9943351cdfeb488f4d1726f46d8",
+          "passed": true
+        },
+        {
+          "claim_id": "C09",
+          "path": "research/early_cycle_shift/q1_protocol_v2/LIFETWIN_CORRECTION4_MANUSCRIPT_CLAIM_LOCK_A74R1_20260828.json",
+          "exists": true,
+          "expected_sha256": "b8bae0a33d617318ad40ca651c6ec18b46940d04aa4fc53d8458cbdde8fc1d81",
+          "actual_sha256": "b8bae0a33d617318ad40ca651c6ec18b46940d04aa4fc53d8458cbdde8fc1d81",
+          "passed": true
+        },
+        {
+          "claim_id": "C10",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a66_pooled_confidence_selector_a1/aggregate_confidence_selector.json",
+          "exists": true,
+          "expected_sha256": "9081eee465640a17eb1b0058bfda8711bf761b0a9b83a7a77aa07ceff4bde954",
+          "actual_sha256": "9081eee465640a17eb1b0058bfda8711bf761b0a9b83a7a77aa07ceff4bde954",
+          "passed": true
+        },
+        {
+          "claim_id": "C10",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/margin_sensitivity.jsonl",
+          "exists": true,
+          "expected_sha256": "0d52d4d85d264e15fcc1d8cc5f515c7c157d55e59a4a334b721dcd4c0dc48b49",
+          "actual_sha256": "0d52d4d85d264e15fcc1d8cc5f515c7c157d55e59a4a334b721dcd4c0dc48b49",
+          "passed": true
+        },
+        {
+          "claim_id": "C11",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json",
+          "exists": true,
+          "expected_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "actual_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "passed": true
+        },
+        {
+          "claim_id": "C11",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/rwth_prediction_commitment.json",
+          "exists": true,
+          "expected_sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba",
+          "actual_sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba",
+          "passed": true
+        },
+        {
+          "claim_id": "C11",
+          "path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json",
+          "exists": true,
+          "expected_sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+          "actual_sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+          "passed": true
+        },
+        {
+          "claim_id": "C11",
+          "path": "research/early_cycle_shift/reproducibility/A72R2_RWTH_HOLDOUT_SCORE_SEMANTIC_VALIDATION_20260828.json",
+          "exists": true,
+          "expected_sha256": "531d4ee79a3dede759491c40b894e8d06cde68f724e669364d9d206e0d3ede90",
+          "actual_sha256": "531d4ee79a3dede759491c40b894e8d06cde68f724e669364d9d206e0d3ede90",
+          "passed": true
+        },
+        {
+          "claim_id": "C12",
+          "path": "research/early_cycle_shift/reproducibility/A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828.json",
+          "exists": true,
+          "expected_sha256": "3e42468bad1e68309beaad202670176422d3f39174758a4d80cf2754a60b9c1b",
+          "actual_sha256": "3e42468bad1e68309beaad202670176422d3f39174758a4d80cf2754a60b9c1b",
+          "passed": true
+        },
+        {
+          "claim_id": "C13",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/rwth_prediction_commitment.json",
+          "exists": true,
+          "expected_sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba",
+          "actual_sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba",
+          "passed": true
+        },
+        {
+          "claim_id": "C13",
+          "path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json",
+          "exists": true,
+          "expected_sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+          "actual_sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+          "passed": true
+        },
+        {
+          "claim_id": "C14",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/same_pair_metrics.jsonl",
+          "exists": true,
+          "expected_sha256": "a0858c84a00e9a3799d4c6d3eccc49baf881d9943351cdfeb488f4d1726f46d8",
+          "actual_sha256": "a0858c84a00e9a3799d4c6d3eccc49baf881d9943351cdfeb488f4d1726f46d8",
+          "passed": true
+        },
+        {
+          "claim_id": "C14",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+          "exists": true,
+          "expected_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "actual_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "passed": true
+        },
+        {
+          "claim_id": "C15",
+          "path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json",
+          "exists": true,
+          "expected_sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+          "actual_sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+          "passed": true
+        },
+        {
+          "claim_id": "C15",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+          "exists": true,
+          "expected_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "actual_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "passed": true
+        },
+        {
+          "claim_id": "C16",
+          "path": "research/early_cycle_shift/reproducibility/A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828.json",
+          "exists": true,
+          "expected_sha256": "3e42468bad1e68309beaad202670176422d3f39174758a4d80cf2754a60b9c1b",
+          "actual_sha256": "3e42468bad1e68309beaad202670176422d3f39174758a4d80cf2754a60b9c1b",
+          "passed": true
+        },
+        {
+          "claim_id": "C17",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/margin_sensitivity.jsonl",
+          "exists": true,
+          "expected_sha256": "0d52d4d85d264e15fcc1d8cc5f515c7c157d55e59a4a334b721dcd4c0dc48b49",
+          "actual_sha256": "0d52d4d85d264e15fcc1d8cc5f515c7c157d55e59a4a334b721dcd4c0dc48b49",
+          "passed": true
+        },
+        {
+          "claim_id": "C18",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/pair_difficulty_metrics.jsonl",
+          "exists": true,
+          "expected_sha256": "0cc40cf7c6069baf02479654b7471c54e3d45e263e91e60fe30a62f3845309c0",
+          "actual_sha256": "0cc40cf7c6069baf02479654b7471c54e3d45e263e91e60fe30a62f3845309c0",
+          "passed": true
+        },
+        {
+          "claim_id": "C19",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/pair_difficulty_metrics.jsonl",
+          "exists": true,
+          "expected_sha256": "0cc40cf7c6069baf02479654b7471c54e3d45e263e91e60fe30a62f3845309c0",
+          "actual_sha256": "0cc40cf7c6069baf02479654b7471c54e3d45e263e91e60fe30a62f3845309c0",
+          "passed": true
+        },
+        {
+          "claim_id": "C19",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+          "exists": true,
+          "expected_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "actual_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "passed": true
+        },
+        {
+          "claim_id": "C20",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1/aggregate_pairwise_score.json",
+          "exists": true,
+          "expected_sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+          "actual_sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+          "passed": true
+        },
+        {
+          "claim_id": "C20",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/tongji_failure_attribution.json",
+          "exists": true,
+          "expected_sha256": "834a9ecb2e78cb88ebbdb43afe7338b43a5710e71cafb6d62e787ea09c303cfe",
+          "actual_sha256": "834a9ecb2e78cb88ebbdb43afe7338b43a5710e71cafb6d62e787ea09c303cfe",
+          "passed": true
+        },
+        {
+          "claim_id": "C21",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1/aggregate_pairwise_score.json",
+          "exists": true,
+          "expected_sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+          "actual_sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe",
+          "passed": true
+        },
+        {
+          "claim_id": "C21",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json",
+          "exists": true,
+          "expected_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "actual_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "passed": true
+        },
+        {
+          "claim_id": "C21",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+          "exists": true,
+          "expected_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "actual_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+          "passed": true
+        },
+        {
+          "claim_id": "C22",
+          "path": "research/early_cycle_shift/reproducibility/D_LFPDATA_USAGE_BOUNDARY_CURRENT_R7_20260828.json",
+          "exists": true,
+          "expected_sha256": "dd04aa05fb2f9f0240ef995dd32fe95125c2e8bde419295a3f9a0d3444294afc",
+          "actual_sha256": "dd04aa05fb2f9f0240ef995dd32fe95125c2e8bde419295a3f9a0d3444294afc",
+          "passed": true
+        },
+        {
+          "claim_id": "C22",
+          "path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json",
+          "exists": true,
+          "expected_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "actual_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+          "passed": true
+        },
+        {
+          "claim_id": "C23",
+          "path": "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_A72R2_ROUTE_CORRECTION1_20260828.json",
+          "exists": true,
+          "expected_sha256": "82aaf11a87d75075f10a6fc53a8a2851ceab33ae39f5290d7666cc90dfabfb99",
+          "actual_sha256": "82aaf11a87d75075f10a6fc53a8a2851ceab33ae39f5290d7666cc90dfabfb99",
+          "passed": true
+        },
+        {
+          "claim_id": "C23",
+          "path": "research/early_cycle_shift/manuscript/a74r2_assets/asset_manifest.json",
+          "exists": true,
+          "expected_sha256": "977f10f9a9a96b52633dedb77da12e24de5575b86a4820a3ad0b30094bf9a126",
+          "actual_sha256": "977f10f9a9a96b52633dedb77da12e24de5575b86a4820a3ad0b30094bf9a126",
+          "passed": true
+        }
+      ]
+    },
+    "s2_validation": {
+      "passed": true,
+      "status": "passed",
+      "summary": {
+        "manuscript_contract": {
+          "claim_marker_count": 23,
+          "required_phrase_count": 20,
+          "main_figure_count": 4,
+          "forbidden_positioning_hits": {}
+        },
+        "claim_map": {
+          "claim_count": 23,
+          "evidence_file_checks": 46
+        },
+        "assets": {
+          "asset_count": 14,
+          "margin_record_count": 40,
+          "difficulty_record_count": 38,
+          "difficulty_source_counts": {
+            "FARASIS_COMMERCIAL_NMC": 7,
+            "MATR_A123_FASTCHARGE": 7,
+            "MICHIGAN_BATTERY_LAB_NMC": 5,
+            "RWTH_NMC": 12,
+            "UCONN_ISU_ILCC_AGING": 7
+          }
+        },
+        "citations": {
+          "citation_key_count": 12,
+          "unresolved_keys": []
+        }
+      }
+    },
+    "a74_semantic_result": {
+      "passed": true,
+      "validation_status": "passed",
+      "machine_readable_conclusion": "no_clear_general_holdout_value_add_over_direct_pos5",
+      "fixed_margin_same_pair_count": 603,
+      "primary_minus_direct_accuracy": 0.0,
+      "primary_minus_direct_auc": 0.0022921120490160263
+    },
+    "margin_sensitivity": {
+      "passed": true,
+      "row_count": 40,
+      "unique_margins_by_source": {
+        "FARASIS_COMMERCIAL_NMC": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.4
+        ],
+        "MATR_A123_FASTCHARGE": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.4
+        ],
+        "MICHIGAN_BATTERY_LAB_NMC": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.4
+        ],
+        "UCONN_ISU_ILCC_AGING": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.4
+        ],
+        "RWTH_NMC": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.4
+        ]
+      }
+    },
+    "difficulty_stratification": {
+      "passed": true,
+      "row_count": 38,
+      "rows_by_source": {
+        "FARASIS_COMMERCIAL_NMC": 7,
+        "MATR_A123_FASTCHARGE": 7,
+        "MICHIGAN_BATTERY_LAB_NMC": 5,
+        "UCONN_ISU_ILCC_AGING": 7,
+        "RWTH_NMC": 12
+      }
+    },
+    "source_role_language": {
+      "passed": true,
+      "checks": {
+        "tongji_consumed_failed": true,
+        "rwth_internal_not_external": true,
+        "direct_comparator": true,
+        "probability_disadvantages": true,
+        "margin_result_informed": true,
+        "no_general_value_add": true
+      }
+    },
+    "no_superiority_positioning": {
+      "passed": true,
+      "forbidden_positioning_hits": {}
+    },
+    "current_status_and_science_boundary": {
+      "passed": true
+    }
+  },
+  "interpretation_boundary": "A passed S4 audit proves traceability and wording consistency only; it is not a new performance result, external validation, or JCR decision."
+}

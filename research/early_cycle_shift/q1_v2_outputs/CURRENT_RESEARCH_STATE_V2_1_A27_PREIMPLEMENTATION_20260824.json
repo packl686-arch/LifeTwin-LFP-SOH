@@ -1,0 +1,54 @@
+{
+  "schema_version": "lifetwin.current_research_state.v2.1.a27.preimplementation",
+  "status_time": "2026-08-24T12:03:30+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A27_20260824",
+    "effective_protocol_chain_sha256": "f23d0c8b5e4b626aca1c9ee912e80288a5267397789a1f1e696d969e363fe74d",
+    "protocol_pointer_sha256": "01adb057282489ea879bd9b2d49c8b10232ff96471c4b2868479a6adb53e6dd4",
+    "implementation_lock_exists": false,
+    "execution_status": "preimplementation_waiting_for_A26_atomic_pass"
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_PROTOCOL_ROLE_AND_CALLSITE_AUDIT_V2_1_A25_A1",
+    "status_json": "CURRENT_EXECUTION_STATUS_V2_1_A25_COMPLETE_20260824.json",
+    "evidence_role": "ID_based_static_role_result_cannot_prove_absence_of_cross_role_alias"
+  },
+  "A26_in_flight_prerequisite": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "last_seen_member_ordinal_at_A27_freeze": 20,
+    "expected_members": 181,
+    "final_aggregate_seen_at_A27_freeze": false,
+    "completion_marker_seen_at_A27_freeze": false,
+    "must_atomically_pass_before_A27_implementation_lock": true,
+    "numeric_semantic_access_authorized_during_A26": false
+  },
+  "A27_frozen_scope": {
+    "all_181_members_intention_to_qualify": true,
+    "nonexecuting_numeric_interpreter_required": true,
+    "p100_left_truncation_explicit": true,
+    "minimum_primary_p100_at_risk_cells": 25,
+    "minimum_primary_interval_event_cells": 25,
+    "prefix_endpoint_outputs_physically_separate": true,
+    "A27_numeric_access_started": false,
+    "training_authorized": false
+  },
+  "scientific_source_gate": {
+    "snapshot": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "snapshot_sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "support_qualified_development_families": 4,
+    "analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 0,
+    "gate_passed": false
+  },
+  "evidence_boundaries": {
+    "Stanford_pickle_object_deserialization": false,
+    "Stanford_numeric_semantic_access": false,
+    "Stanford_endpoint_support_or_measurement_comparability_evaluated": false,
+    "Stanford_source_count_increment": 0,
+    "V2_interval_model_results_exist": false,
+    "new_strong_baseline_results_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "schema_version": "lifetwin.snapshot_manifest.v0.1",
+  "campaign_id": "SNL_PREGER_MULTI_CHEM_2020",
+  "source_family_id": "SNL_COMMERCIAL_18650",
+  "snapshot_id": "SNL_PREGER_LFP_LOCAL_30PAIRS_60CSV_20260823",
+  "source_uri": "https://www.batteryarchive.org/snl_study.html",
+  "license_id": "BATTERYARCHIVE_ATTRIBUTION_POLICY_NO_STANDARD_LICENSE",
+  "file_count": 60,
+  "total_bytes": 1157422326,
+  "entries": [
+    {
+      "relative_path": "SNL_18650_LFP_15C_0-100_0.5-1C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 534667,
+      "sha256": "59f0d300ce9b9d9539d53f82db08e38b6ba9c9210e2b87609a047244ea03db47"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_15C_0-100_0.5-1C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 43288029,
+      "sha256": "0c9cfabb3146173fa4c6d41690cf68f55fdbf3d6a5c8ea7d6c825e9b1812c1df"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_15C_0-100_0.5-1C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 422357,
+      "sha256": "c85375c839b51a7384a0b403ab3589dcb1c88dd486589ebc467fd2f707593a13"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_15C_0-100_0.5-1C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 45815066,
+      "sha256": "299b38af9e37554d600753494798d355954710f8fd8285c6d2904c2902b1e7c4"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_15C_0-100_0.5-2C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 445538,
+      "sha256": "a9863abf273eca39427af44a868034aed400d01ac4959d3112707fd75ea431b3"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_15C_0-100_0.5-2C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 31050834,
+      "sha256": "d87f62685fcfc8d91dc9eafb7e7cc9a365a7aae64de2c1e0d8356fc81bb42a35"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_15C_0-100_0.5-2C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 441873,
+      "sha256": "8586c348ec2967efffe252f9d56f954a7d1672d8b3137b6c0173f4029229d665"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_15C_0-100_0.5-2C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 30801798,
+      "sha256": "64d25ce8bbd4603bbf78c22bfc63b93b46bb641688f3d4307cb5cc18b20453b0"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-0.5C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 365064,
+      "sha256": "454eb4c3f91b1ee216ac9743d31e05cb9f532f2fa6ab1a75dcbb32b83ca2c538"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-0.5C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 38500350,
+      "sha256": "6f70c3c7cedcbb7618914c6d90dfbf4cc2ad45599b1df5ac836ca0aca845e448"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-1C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 422541,
+      "sha256": "722e04aacd4868f7c83bc5b42a430fa6ad54f38a802ec45bf0849af8fcbc5202"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-1C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 44912796,
+      "sha256": "4a65fed6e856bba8a1bb921fc6e5dd94dcd7a97fb03acfc9e61bb194719e7126"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-1C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 418632,
+      "sha256": "3c8cb9c0c63f92648045853062f60e840e524c164a75bcdf5fe420ad1b0425f7"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-1C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 45051300,
+      "sha256": "6aa168cab2455542320cf82827f20fc911bc95935777fc105ad18dae4e115876"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-1C_c_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 359351,
+      "sha256": "986aa3c525fda00489d6fb0680bf0d9f1d91cd5d002b36346ec5190203c0a3bb"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-1C_c_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 29376126,
+      "sha256": "1e4640368a48a2d3fd1a277e25662d04377169ee1b4015fb9e254e6767247737"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-1C_d_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 361248,
+      "sha256": "a3561419fdac05c34ada292ba97fa682e0ee7d19a660cf25e335daa6d3f20b04"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-1C_d_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 29576405,
+      "sha256": "84e4cea06ec20c16d21de4edc37e65dea22820b6fc291035e50340e5b0fda045"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-2C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 422168,
+      "sha256": "a50422566192dd72c9ff91bea854ff8aa6398d9fd7b570dc879180a7084b92a6"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-2C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 29088588,
+      "sha256": "57db9596f1c1824c806436dd05cf1d171d34cf1429cd5203424b974f6b8c7cfb"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-2C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 480042,
+      "sha256": "da6ba53a1a0ffe94abe763dbe3a0f0e4d2fec3b303c59a1568d604c2e5b803c2"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-2C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 32525417,
+      "sha256": "99b57f30a84515e8c105821f57e19d0cdc57868e8c391cff23a4d69e57c82ebb"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-3C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 538619,
+      "sha256": "f758867a02761bddf32d252b9c4ab66ab8c92b9403c562158976fad5887ee89b"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-3C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 34372878,
+      "sha256": "46f5b51ed6d626139a78b7839052f76bd0275ba67777c40bb8a32bc6e9ee4a53"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-3C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 475778,
+      "sha256": "81a2992cd64538f840035dc6027b2c34db7dff5f3ac904f6d827397748fcc6f3"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-3C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 30791648,
+      "sha256": "f0c753de6206f20ab29fcc739ba8ea31adaf8169421d013d5201b1db9879d693"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-3C_c_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 415313,
+      "sha256": "2ca3114d9c1923be87cd45db6543486599c9966fe4715b8a52bbada607974eed"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-3C_c_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 26518445,
+      "sha256": "17d7395a5af00cc6d07eb7a640f84099a56f08e4c9b456d4f219f9b2ec788a10"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-3C_d_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 479122,
+      "sha256": "aad2325b239d99989406adcf11daeae2c3bfc1379d55e9e856261728812c784b"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_0-100_0.5-3C_d_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 31308979,
+      "sha256": "c1be6d5aba8840cb54708d8de5f1e3f336ecde753de362f616c7e1de2a1819ef"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-0.5C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 890741,
+      "sha256": "c9bd11065e6afe76706fed2170b7202bcd177ad4afde59b9778245386a058cf6"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-0.5C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 56277835,
+      "sha256": "5bf002c5ec966e449d9a0ccc684124a428a95ed2aa930c4a6562898b0b38828f"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-0.5C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 901315,
+      "sha256": "6a113d92578e771da22b49c3712fd4c8f5ebdf1fb48c17dab2b54fab6901645a"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-0.5C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 50587468,
+      "sha256": "9c1234f7ad5c801a874a7eb7e06ca856201708b894f7803c71b18b733fa1cf30"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-0.5C_c_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 720033,
+      "sha256": "c8da5ea95b6ee94c4a38503b540e482e24badf68d61a2b9c32e358d00389a18e"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-0.5C_c_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 52562667,
+      "sha256": "2d8537efc865ca8cd88451205034b519c8af6e219e77e1aeb20dab608e0e79dd"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-0.5C_d_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 798226,
+      "sha256": "1b1cb36c8e4bd4e715559bd0d14e55d617ca03407d6350867b136a744f031e87"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-0.5C_d_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 56377875,
+      "sha256": "0ae09ce5d278b366cea2bf8c35ece7138b3c2784be540ae917ae71de04dacdc4"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-3C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 351452,
+      "sha256": "7fb7ab72c4fe2660712ec6ddf6e5975ac07a1e685cab61ffb62f4f913a773802"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_20-80_0.5-3C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 16491977,
+      "sha256": "2d2eedd5a37805b313f685c46a01ddf7b5d4789a233107d2b0cf143f5175f37d"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_40-60_0.5-0.5C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 2347062,
+      "sha256": "fe92f69f9e909d06377aa845690d2c0445875ca2c8f2585588f51128dcfb93b7"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_40-60_0.5-0.5C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 52419229,
+      "sha256": "382bd2cb327592299ea3de87dcc28332953cbc5468eb0494060468d4e0931947"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_40-60_0.5-0.5C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 2225866,
+      "sha256": "f459dd8ea537adcc2c35fa09deb6633a67a996766c992c58b5852e27891a5328"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_40-60_0.5-0.5C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 53938407,
+      "sha256": "0de645c9a62fc668180db0e61d1b75a9cd64ed9a2b00c2d1b336a4b41fb2bbe5"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_40-60_0.5-3C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 1504531,
+      "sha256": "6f1236aba331c884655be64c71467d07dcfca764358f86fddc926e03702948fa"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_40-60_0.5-3C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 33293558,
+      "sha256": "db1318a0ad47b10e851c2f5feebfc10147dafd1a8b0a2c1b56cb6a41241fc4ba"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_40-60_0.5-3C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 1382736,
+      "sha256": "dcfa02fd6c5d82eb1b93530f4f0fd9d9cd4a5d0dd889da510d4006ba5ae88074"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_25C_40-60_0.5-3C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 30963483,
+      "sha256": "fd8e85e96570bf1040b652e310a7a16eb95fb1e958cb8549243559e916a6bc1a"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-1C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 373571,
+      "sha256": "57efe7200d73af075ed1fb0638080a3669ed9c3cd691991159ee2800547241b3"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-1C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 34189402,
+      "sha256": "8b58de16f9e175f3863c9c1b90a6ded79aac2ae9b88e2cd64a8d5ab90ded769e"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-1C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 395725,
+      "sha256": "4649b6cc38589c36c916feaf00c53d62b5ede5bc6cb9dbb125167c9077fad98b"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-1C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 34810784,
+      "sha256": "e7d9d8de3dd78f47698885decbe85d798c0ea04163f0a84a384e96a5be2e92e9"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-1C_c_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 391946,
+      "sha256": "fb1f944c44a1444e5d12befafb451a1abaf17ba7aa0c6c35461a0a4f26520a43"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-1C_c_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 34410951,
+      "sha256": "5c4a8ce199255dbd3050da0bd5edd2f2208cb28b99e6805f0fe39700e8b56038"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-1C_d_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 444425,
+      "sha256": "4c789642f5072a9fb0ef9a472f36fcfb7d3eeedf3666c354500e748f084cd6a4"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-1C_d_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 39606654,
+      "sha256": "c7843d33c1675b9252c9575e2f7978d3a945141b87f22e8fdaa26598e80e1ef3"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-2C_a_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 453148,
+      "sha256": "6792e03f21e3b66f63675a8443138b5d16558e8d0bd29816f56359165c4f0cf5"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-2C_a_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 35968389,
+      "sha256": "7800c68e9352cd18c9d73c569cbdf8150bf2e8cfef0a11fd9f2ad44ce161994d"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-2C_b_cycle_data.csv",
+      "file_role": "raw_cycle_summary_candidate",
+      "size_bytes": 423201,
+      "sha256": "1e56848c84c25600f728edc2f7f22b2d86ea251fe62e32cf169a23d4a209808b"
+    },
+    {
+      "relative_path": "SNL_18650_LFP_35C_0-100_0.5-2C_b_timeseries.csv",
+      "file_role": "raw_timeseries_ancillary",
+      "size_bytes": 32358697,
+      "sha256": "81125bd7d84b49d9e8dfa51bf41813ba9392f3d5d6cae1e947727ba9248c26ae"
+    }
+  ],
+  "assertions": {
+    "all_expected_files_present": true,
+    "no_unexpected_files": true,
+    "symbolic_links_absent": true,
+    "file_bytes_streamed_for_hash_only": true,
+    "semantic_content_parse_performed": false,
+    "individual_outcomes_materialized": false,
+    "training_authorized_by_manifest": false
+  },
+  "manifest_content_sha256": "bdaefc02f6abbfdfb67889a8649410944efcb70d145d4fe9b7db89608000cdc6"
+}

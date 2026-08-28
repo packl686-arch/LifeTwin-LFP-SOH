@@ -1,0 +1,14 @@
+{
+  "A26_atomic_pass_required_before_A27_implementation_or_execution": true,
+  "all_181_members_intention_to_qualify": true,
+  "amendment_a27_bundle_sha256": "0d00c31c5ad3382641d844e4a474bd17c8ef4364b6db34fe26b4f6413a45608b",
+  "effective_protocol_chain_sha256": "f23d0c8b5e4b626aca1c9ee912e80288a5267397789a1f1e696d969e363fe74d",
+  "holdout_numeric_access_or_scoring_authorized": false,
+  "minimum_primary_interval_event_cells": 25,
+  "minimum_primary_p100_at_risk_cells": 25,
+  "numeric_semantic_access_authorized_only_after_A26_pass": true,
+  "parent_effective_protocol_chain_sha256": "5968f4db8a09a3eb6899cad5c8bb29e523fad6b1981dddcb475178b6f860fd9f",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A27_20260824",
+  "run_id": "STANFORD_NUMERIC_SEMANTIC_INTERVAL_QUALIFICATION_V2_1_A27_A1",
+  "training_authorized": false
+}

@@ -1,0 +1,84 @@
+{
+  "engineering_verification": {
+    "ruff_command": "ruff check A56 implementation/test files",
+    "targeted_tests_passed": 14,
+    "test_command": "python -m pytest -q tests/test_farasis_rpt_observation_a56.py tests/test_farasis_a56_rpt_runner.py --basetemp .pytest-tmp-a56-final",
+    "tests_are_scientific_evidence": false,
+    "verification_time": "2026-08-27T17:35:38.5183523+08:00"
+  },
+  "execution_boundary": {
+    "Tongji_access_authorized": false,
+    "current_scientific_increment_before_run": 0,
+    "development_only": true,
+    "training_authorized": false
+  },
+  "external_inputs": [
+    {
+      "key": "rpt_archive",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "size_bytes": 1728551
+    },
+    {
+      "key": "readme",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/readme.txt",
+      "sha256": "b515699ac44e3b5bc81b9b60a6b78ed4b2afc8811f5a1dc4f2a7362097867ef7",
+      "size_bytes": 1760
+    },
+    {
+      "key": "compatibility_snapshot",
+      "path": "research/early_cycle_shift/q1_protocol_v2/FARASIS_METHOD_AND_ENDPOINT_COMPATIBILITY_SNAPSHOT_20260824.json",
+      "sha256": "06e0443da804bd42ca19718e22257d5d4897ce7ca3003d52fed1c1412823a34d",
+      "size_bytes": 3636
+    }
+  ],
+  "implementation_bundle_sha256": "14ff7652952bd075f088f14e98a16c35e499af303b59639cf45dc65405dcf2bc",
+  "implementation_files": [
+    {
+      "path": "src/lifetwin/data/farasis_rpt_observation_a56.py",
+      "sha256": "b26c3055d6f88fc54b413b1bb612dc11959c70319631441f714e37af487894f2",
+      "size_bytes": 21957
+    },
+    {
+      "path": "src/lifetwin/experiments/farasis_a56_rpt_lock.py",
+      "sha256": "5589b82db7268707713957939dee4ebd6b08a1f325ed5b448f653af9e0adf798",
+      "size_bytes": 6055
+    },
+    {
+      "path": "src/lifetwin/experiments/farasis_a56_rpt_runner.py",
+      "sha256": "d934c209ba171c982eee1d64a90b701db222c6aafdb2fd7e235c018066e26217",
+      "size_bytes": 10946
+    },
+    {
+      "path": "scripts/freeze_farasis_a56_rpt_implementation.py",
+      "sha256": "ad1551b7c7d6f81f4c81c79d7ad3bded6c98592a9d245314cdf26d74cf0751d2",
+      "size_bytes": 1449
+    },
+    {
+      "path": "scripts/audit_farasis_rpt_observation_a56.py",
+      "sha256": "fe9e41ecdc027d0ba73726757358b34827ae040d277e25767bdb0291531ebf5e",
+      "size_bytes": 780
+    },
+    {
+      "path": "tests/test_farasis_rpt_observation_a56.py",
+      "sha256": "2898a4af2a5574c542dc1714e734d2b58fd6cdd610466e684cb3a7bf37e1d259",
+      "size_bytes": 7739
+    },
+    {
+      "path": "tests/test_farasis_a56_rpt_runner.py",
+      "sha256": "a527c51d8727a0204a0d49e5cc23bd659ed9c39cb8acb78175e62736bc82099d",
+      "size_bytes": 2162
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    }
+  ],
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A56_FARASIS_RPT_OBSERVATION_QUALIFICATION_20260827.json",
+  "protocol_sha256": "22ab91b4a7c18af4f36b4de14a1b284aeb59cddfab47e59d89e50db58d22469c",
+  "run_basename": "farasis_a56_rpt_observation_qualification_a1",
+  "run_id": "FARASIS_A56_RPT_OBSERVATION_QUALIFICATION_A1_20260827",
+  "schema_version": "lifetwin.farasis_a56.rpt_qualification.lock.v1",
+  "status": "locked_for_one_development_only_numeric_qualification_run"
+}

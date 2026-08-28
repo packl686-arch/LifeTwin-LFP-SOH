@@ -1,0 +1,10 @@
+{
+  "A25_closed_and_preserved": true,
+  "completion_marker_written_last": true,
+  "deserialization_or_numeric_semantics": false,
+  "implementation_lock_sha256": "b54048440146b8b9a46a30a54c280da492be68b859a4971c20be2217a39fd7a9",
+  "protocol_effective_sha256": "5968f4db8a09a3eb6899cad5c8bb29e523fad6b1981dddcb475178b6f860fd9f",
+  "result_sha256": "f55de41202cf0c14330ec89febd40075b42989673e718009f78441cdf78ac066",
+  "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+  "source_count_increment": 0
+}

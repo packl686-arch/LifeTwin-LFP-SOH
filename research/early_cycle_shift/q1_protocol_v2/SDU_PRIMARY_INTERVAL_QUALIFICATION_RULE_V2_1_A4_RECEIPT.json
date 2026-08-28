@@ -1,0 +1,22 @@
+{
+  "assertions": {
+    "development_only": true,
+    "holdout_scoring_authorized": false,
+    "interval_endpoint_primary": true,
+    "numeric_unseen_at_rule_freeze": true,
+    "raw_order_preserved": true,
+    "training_authorized": false
+  },
+  "decision": "sdu_numeric_qualification_may_run_once_development_only",
+  "effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/SDU_PRIMARY_INTERVAL_QUALIFICATION_RULE_V2_1_A4_20260824.json": "c3092b10e48b066683f3fcca31b2c09d2ae4e4d896b5e4c7038e82341b4457e5",
+    "research/early_cycle_shift/q1_protocol_v2/SDU_PRIMARY_INTERVAL_QUALIFICATION_RULE_V2_1_A4_20260824.md": "fac257bedcdfdbf7b2ad9c363be0ce0b587e1dfd53d0ad3b5c0a97d9418ab275",
+    "research/early_cycle_shift/q1_protocol_v2/SDU_RAW_STRUCTURE_AUDIT_PRENUMERIC_20260824.json": "9cc36e664de77404ab0094d01b7da16c2eb4780f1ab7d25f974beae8cba3eb5a",
+    "src/lifetwin/data/sdu_interval_qualification_v2.py": "68ad71507049f6a147675a6f3d9497d973e0a3d945391ece2859a97cbea7b193",
+    "tests/test_sdu_interval_qualification_v2.py": "446a9ee0c005adc5ac6f97854d2abeaa86f021ad79fe94fa9d5e31855ecdb91e"
+  },
+  "interval_score_lock_bundle_sha256": "d55e490c90948c9e14abdde3ea27ff7857a3d82b208a0c06c77fa5c06c4faa55",
+  "rule_bundle_sha256": "dec5d8e8585998a0d5f4da2f94a4e583f7eea5c04538171313ad80b115adacef",
+  "rule_id": "SDU_PRIMARY_INTERVAL_QUALIFICATION_V2_1_A4_20260824"
+}

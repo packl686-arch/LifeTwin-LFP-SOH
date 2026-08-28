@@ -1,0 +1,27 @@
+{
+  "Stanford_custody_run_id": "STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1",
+  "chain": [
+    {
+      "sha256": "eb973861b4894536f88bd0175af4c22ba232f0bc90e2aa314f0589199d4ebbb1",
+      "stage": "A13_effective_parent"
+    },
+    {
+      "sha256": "621464f8a5d66aced617e116ea8747ca753564391386493e12703ba23fdb2a86",
+      "stage": "A14_Stanford_181_fresh_processed_byte_custody"
+    }
+  ],
+  "effective_protocol_chain_sha256": "100e40b6e77a94af130b92729eed648d4a38a1f7cfe226d684ed85ee86e1a4dd",
+  "holdout_scoring_authorized": false,
+  "member_listing_authorized": false,
+  "numeric_access_authorized": false,
+  "pickle_static_or_deserialization_access_authorized": false,
+  "preacquisition_filesystem_state": {
+    "free_bytes_before_effective_receipt": 42811162624,
+    "legacy_partial_preserved_with_frozen_identity": true,
+    "new_completed_archive_absent_before_effective_receipt": true,
+    "new_partial_archive_absent_before_effective_receipt": true,
+    "new_target_directory_absent_before_effective_receipt": true
+  },
+  "protocol_id": "LIFETWIN_Q1_V2_1_A14_20260824",
+  "training_authorized": false
+}

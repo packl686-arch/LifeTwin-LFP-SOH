@@ -1,0 +1,82 @@
+{
+  "schema_version": "lifetwin.early_cycle_experiment_implementation_status.v0.2",
+  "generated_at_utc": "2026-08-23T04:58:02.158Z",
+  "status_id": "EXPERIMENT_IMPLEMENTATION_20260823_A6",
+  "status": "week9_h1_synthetic_analysis_implementation_complete_real_h1_no_go",
+  "supersedes_status_file": "EXPERIMENT_IMPLEMENTATION_STATUS_20260823_A5.json",
+  "supersedes_status_file_sha256": "a289bcc8227e2448ccc26f77c3e0ca93c6173a31574275c56201aa73b5f7d4e7",
+  "base_protocol_freeze_record_file": "PROTOCOL_FREEZE_RECORD_V1_20260823.json",
+  "base_protocol_freeze_record_file_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "base_protocol_freeze_machine_valid_after_change": true,
+  "new_component": {
+    "component_id": "week9_h1_development_evaluator",
+    "implementation_file": "src/lifetwin/experiments/early_cycle_h1.py",
+    "implementation_file_sha256": "4d28441c18476c95a2ab7481853a9b7dcdbf23c5abc436e0a22c9437dcbdc402",
+    "test_file": "tests/test_early_cycle_h1.py",
+    "test_file_sha256": "bc775d62ed40f67a14e82e0a40637ee83d8cd9ee61299a8dfde0ec01180b8c96",
+    "analysis_schema_version": "lifetwin.early_cycle_h1_analysis.v0.2",
+    "execution_role": "development_only_not_process_sealed_confirmation",
+    "primary_error": "absolute_natural_log_L80_error",
+    "primary_landmarks": [
+      50,
+      100
+    ],
+    "model_seeds": [
+      2026082311,
+      2026082312,
+      2026082313,
+      2026082314,
+      2026082315
+    ],
+    "bootstrap_seed": 2026082371,
+    "bootstrap_resamples": 2000,
+    "tie_break_seed": 2026082391,
+    "minimum_observed_events_per_campaign_prefix": 25,
+    "h1_support_rule": "for_at_least_one_primary_landmark_both_development_target_folds_have_positive_median_seed_Spearman_and_campaign_macro_95pct_bootstrap_lower_bound_above_zero_and_ambiguity_addition_reduces_macro_AURC",
+    "h1_failure_action": "remove_forecastability_as_core_contribution_do_not_redefine_score_after_results"
+  },
+  "implemented_guards": {
+    "risk_score_and_outcome_tables_are_separate_inputs": true,
+    "authorization_preflight_precedes_outcome_validation": true,
+    "risk_score_hash_validated_before_label_join": true,
+    "score_receipt_requires_zero_target_labels": true,
+    "score_and_outcome_identity_sets_must_match_exactly": true,
+    "right_censored_l80_is_never_point_scored_or_extrapolated": true,
+    "within_campaign_risk_quartiles_report_ties": true,
+    "bootstrap_resamples_physical_cells_within_campaign": true,
+    "same_physical_cell_draw_is_paired_across_model_seeds": true,
+    "zero_selected_ambiguity_weight_returns_not_estimable": true,
+    "sealed_holdout_rows_accepted_by_h1_evaluator": false
+  },
+  "validation_evidence": {
+    "targeted_h1_tests_passed": 8,
+    "integrated_changed_research_tests_passed": 275,
+    "integrated_changed_research_tests_failed": 0,
+    "integrated_changed_research_test_errors": 0,
+    "warnings": 1,
+    "warning_scope": "synthetic Gaussian-process optimizer lower-bound warning only",
+    "pytest_basetemp": ".tmp_pytest_week9_integrated_20260823_001",
+    "initial_infrastructure_run_note": "an earlier run had 100 tmp_path setup errors from denied access to the Windows global pytest temp root and 175 passes; the unchanged suite then passed cleanly with an explicit repository basetemp",
+    "ruff_changed_python_files_checked": 123,
+    "ruff_status": "passed"
+  },
+  "execution_state": {
+    "synthetic_h1_engineering_complete": true,
+    "formal_h1_performed": false,
+    "real_development_package_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false,
+    "scientific_h1_result_exists": false
+  },
+  "freeze_boundary": {
+    "base_protocol_freeze_rewritten": false,
+    "week9_analysis_code_in_base_protocol_freeze_graph": false,
+    "supplemental_analysis_code_lock_required_before_real_h1": true,
+    "this_status_authorizes_training_or_analysis": false
+  },
+  "next_safe_action_without_training_authorization": "implement_and_synthetically_validate_week10_12_h2_comparative_evaluator_then_issue_one_supplemental_analysis_code_lock_before_any_real_execution",
+  "status_content_sha256": "497c1b0f2edc2969ca7e2b25706af41cffcddeef6e42a0fa90e5b8e0856673e4"
+}

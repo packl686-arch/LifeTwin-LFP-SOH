@@ -1,0 +1,83 @@
+{
+  "archive_sha256": "cc1108acd1ffa6a1a5da5916ceb216da16cdcc0c01d19ff79dfbd932e539fdee",
+  "campaign_id": "MICH_FORMATION_PROTOCOL_40",
+  "counts": {
+    "coordinate_eligible_cells": 40,
+    "p100_at_risk_cells": 40,
+    "p100_evaluable_cells": 40,
+    "p100_observed_events": 40,
+    "p50_at_risk_cells": 40,
+    "p50_observed_events": 40,
+    "pickle_members": 40,
+    "qualifying_capacity_observations": 19881,
+    "stored_cycle_records": 19895
+  },
+  "evidence_role": "development_only_source_specific_qualification_candidate",
+  "gate": {
+    "michigan_family_qualified": true,
+    "minimum_at_risk_cells_p100": 25,
+    "minimum_observed_post_p100_events": 25,
+    "subgroups_counted_as_independent_families": false,
+    "threshold_lowered_after_result": false
+  },
+  "imported_life_labels_used": false,
+  "measurement_class": "BatteryLife_v11_published_standardized_post_cleaning_cycle_coordinate",
+  "mich_exp_used": false,
+  "rights_boundary": {
+    "batteryarchive_citation_guidance_found": true,
+    "final_rights_review_required": true,
+    "first_party_record_access_status": "open_access_deposited",
+    "processed_zenodo_named_license_found": false,
+    "public_release_scope": "code_rules_aggregate_counts_and_nonindividual_summaries_only_pending_final_institutional_review",
+    "raw_or_processed_member_redistribution": false
+  },
+  "rule_bundle_sha256": "6eabdd676bb059640aa889ceda3293f9269f41ae1b5149042a374ba72f713a96",
+  "rule_id": "LIFETWIN_Q1_V2_MICHIGAN_FORMATION_QUALIFICATION_20260823",
+  "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+  "source_snapshot_sha256": "1a6031debc9b9d295fb3b4e1143a650eddbb7d9016e7e61b1df434cf22dfac77",
+  "status": "completed",
+  "subgroups_nested_in_one_source_family": [
+    {
+      "cell_count": 11,
+      "filename_formation_group": "BLForm",
+      "p100_at_risk_count": 11,
+      "p100_evaluable_count": 11,
+      "p100_event_count": 11,
+      "p50_at_risk_count": 11,
+      "p50_event_count": 11,
+      "temperature_c": 25
+    },
+    {
+      "cell_count": 9,
+      "filename_formation_group": "BLForm",
+      "p100_at_risk_count": 9,
+      "p100_evaluable_count": 9,
+      "p100_event_count": 9,
+      "p50_at_risk_count": 9,
+      "p50_event_count": 9,
+      "temperature_c": 45
+    },
+    {
+      "cell_count": 10,
+      "filename_formation_group": "MCForm",
+      "p100_at_risk_count": 10,
+      "p100_evaluable_count": 10,
+      "p100_event_count": 10,
+      "p50_at_risk_count": 10,
+      "p50_event_count": 10,
+      "temperature_c": 25
+    },
+    {
+      "cell_count": 10,
+      "filename_formation_group": "MCForm",
+      "p100_at_risk_count": 10,
+      "p100_evaluable_count": 10,
+      "p100_event_count": 10,
+      "p50_at_risk_count": 10,
+      "p50_event_count": 10,
+      "temperature_c": 45
+    }
+  ],
+  "tongji_accessed": false,
+  "training_authorized": false
+}

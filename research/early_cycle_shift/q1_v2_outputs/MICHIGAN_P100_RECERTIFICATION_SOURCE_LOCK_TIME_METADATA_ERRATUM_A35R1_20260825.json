@@ -1,0 +1,34 @@
+{
+  "affected_files_preserved_without_modification": true,
+  "authoritative_chronology": [
+    "source-lock and receipt filesystem creation/last-write metadata",
+    "RUN_STARTED.started_at_local embedded in COMPLETE",
+    "COMPLETE.finalized_at_local"
+  ],
+  "classification": "forward_time_metadata_erratum_not_rewrite",
+  "engineering_or_scientific_evidence_increased_by_erratum": false,
+  "erratum_status_time": "2026-08-26T00:18:00+08:00",
+  "interpretation": "receipt content_time_basis 2026-08-25T02:42:00+08:00 was an incorrect planned verification label and is not an actual file-write timestamp; the immutable original is retained",
+  "schema_version": "lifetwin.michigan_a35r1.source_lock_time_metadata_erratum.v1",
+  "scientific_counts_or_support_decision_changed_by_erratum": false,
+  "source_lock": {
+    "filesystem_creation_time_local": "2026-08-25T02:41:02.830262+08:00",
+    "filesystem_last_write_time_local": "2026-08-25T02:41:02.831357+08:00",
+    "path": "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260825.json",
+    "sha256": "f9bac6ba870618ff99eb72141ff673ff128fef6e44e5d230068d3846f3ce64d7"
+  },
+  "source_lock_receipt": {
+    "content_time_basis_as_written": "2026-08-25T02:42:00+08:00",
+    "filesystem_creation_time_local": "2026-08-25T02:41:02.834401+08:00",
+    "filesystem_last_write_time_local": "2026-08-25T02:41:02.834401+08:00",
+    "path": "research/early_cycle_shift/q1_protocol_v2/MICHIGAN_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_RECEIPT_20260825.json",
+    "planned_label_ahead_of_observed_write_seconds": 57.165599,
+    "sha256": "3a66ea35bece69768a6994decdcd5f8981772304c91e358fc673ffa9c8a85da7"
+  },
+  "terminal_completion": {
+    "COMPLETE_finalized_at_local": "2026-08-25T02:41:39.370859+08:00",
+    "RUN_STARTED_started_at_local": "2026-08-25T02:41:39.170826+08:00",
+    "path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/COMPLETE.json",
+    "sha256": "5ba66d2ac10d347df26091ecf258133ed596153ac78f7aa9b603cb4e5a2fbbde"
+  }
+}

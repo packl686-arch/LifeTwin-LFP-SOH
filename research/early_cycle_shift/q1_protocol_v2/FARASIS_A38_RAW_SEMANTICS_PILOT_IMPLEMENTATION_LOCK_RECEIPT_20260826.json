@@ -1,0 +1,9 @@
+{
+  "implementation_bundle_sha256": "840fde590721ec6a74df3b7c3246f78440cdf768913b18ecbf7cfa1d47ebdd64",
+  "row_values_read_before_run": false,
+  "run_id": "FARASIS_A38_RAW_SEMANTICS_PILOT_V2_1_A1",
+  "schema_version": "lifetwin.farasis_a38.pilot_lock_receipt.v0.1",
+  "source_implementation_lock_sha256": "84c276de6169ea0e40edde84483d8440e0aea8a8f930e7a75924eadc3b6bf0a2",
+  "status": "pilot_lock_ready",
+  "support_or_model_count_increment": 0
+}

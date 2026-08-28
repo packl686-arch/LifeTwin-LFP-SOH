@@ -1,0 +1,28 @@
+{
+  "rule_id": "ISU_A6_POSTCLOSE_LANDMARK_RISK_AUDIT_RULE_20260824",
+  "run_id": "ISU_A6_POSTCLOSE_LANDMARK_RISK_AUDIT_20260824",
+  "timing": {
+    "A6_risk_set_flaw_identified_before_A6_completion": true,
+    "A6_final_aggregate_seen_before_this_rule": true,
+    "post_result_diagnostic": true
+  },
+  "input": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/isu_interval_recertification_a6_a1/cell_interval_endpoints_development_only.jsonl",
+    "sha256": "90ebd51f9d858c5ae627eecb505b4e9a1d061002c0fcd1d5b22e2aa9c88f6425",
+    "raw_archive_reopened": false
+  },
+  "classification": {
+    "exact_p100_above_confirmed": "exact mapped p100 RPT exists and A6 marked the cell at risk",
+    "post_p100_above_confirmed": "a threshold-above RPT mapped after p100 precedes event or censoring",
+    "crossing_landmark_ambiguous": "A6 event interval has L below p100 and R above p100",
+    "no_post_landmark_followup": "no valid RPT mapped after p100"
+  },
+  "output_contract": {
+    "aggregate_counts_only": true,
+    "individual_identity_or_endpoint_exported": false,
+    "A6_files_modified": false,
+    "A6_support_count_countable": false,
+    "training_authorized": false
+  }
+}
+

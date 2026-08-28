@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.nasa.a42.path_contract_failure.v0.1",
+  "parent_run_id": "NASA_AMES_RANDOM_WALK_COORDINATE_ENDPOINT_A42_V2_1_A1",
+  "failure_stage": "pre_reservation_output_root_contract",
+  "failure_reason": "runner was called with the run directory instead of its parent output root",
+  "D_LFPData_access_started": false,
+  "numeric_values_opened": false,
+  "individual_rows_opened": false,
+  "scientific_gate_status": "not_evaluable_execution_path_failure",
+  "retry_policy": "same_run_id_not_reused; forward A42R1 amendment required"
+}

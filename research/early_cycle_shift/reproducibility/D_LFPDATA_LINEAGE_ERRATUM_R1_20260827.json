@@ -1,0 +1,92 @@
+{
+  "schema_version": "lifetwin.d_lfpdata.lineage_erratum.v1",
+  "erratum_id": "D_LFPDATA_LINEAGE_ERRATUM_R1_20260827",
+  "status": "current_lineage_correction_metadata_only",
+  "generated_date": "2026-08-27",
+  "supersedes_interpretation": "D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V1_20260827.unassessed_MATLAB_root_files_as_independent_candidate",
+  "scope": "D:/LFPData root MATLAB header inventory; no payload values or labels opened",
+  "correction": {
+    "statement": "The five root MATLAB objects are lineage-linked to the existing MATR_A123_FASTCHARGE/MIT-Stanford representation and must not be counted as a new source family.",
+    "source_family_id": "MATR_A123_FASTCHARGE",
+    "role": "historical_family_representation_not_new_candidate",
+    "historical_v1_training_status": "the same family entered the historical V1 MATR+ISU complete-case training/LODO release via FastCharge; these root files are not a new current training input",
+    "current_v2_training": false,
+    "source_family_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_increment": 0
+  },
+  "evidence": {
+    "local_header_inventory": {
+      "path": "research/early_cycle_shift/q1_v2_outputs/a53r2_d_lfpdata_matlab_header_inventory_a1/aggregate_matlab_header_inventory.json",
+      "sha256": "85a63d34b09cd59c338a69338673f4ac473136bab67d56ad52e621c94e6c66e7",
+      "scope": "A53R2 MATLAB whos-file metadata only; payload_values_read=false"
+    },
+    "historical_matr_manifest": {
+      "path": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/development_release_matr_severson_fastcharge_2019_v0/package_manifest.json",
+      "sha256": "7e6f211ebccc89ab1a76b2ac6779cddde18aea1557b9687a3d7ea95a0f0f2e2f",
+      "source_family_id": "MATR_A123_FASTCHARGE"
+    },
+    "public_lineage_reference": {
+      "url": "https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation/blob/master/Figure4_mac.m",
+      "retrieved_date": "2026-08-27",
+      "interpretation": "Public reproduction code loads the same named MATLAB files from data.matr.io/1/; this is provenance/lineage evidence only, not numeric qualification or a claim of official completeness."
+    }
+  },
+  "objects": [
+    {
+      "path": "D:/LFPData/2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+      "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+      "file_size_bytes": 2022599329,
+      "a53_metadata_status": "completed_header_only",
+      "payload_values_read": false,
+      "mapped_source_family_id": "MATR_A123_FASTCHARGE",
+      "new_family": false
+    },
+    {
+      "path": "D:/LFPData/2018-04-03_varcharge_batchdata_updated_struct_errorcorrect.mat",
+      "sha256": "348626d881c273847405f6cf87de4f3a998f181322d8aae2b62c3c38f0d76995",
+      "file_size_bytes": 89125795,
+      "a53_metadata_status": "completed_header_only",
+      "payload_values_read": false,
+      "mapped_source_family_id": "MATR_A123_FASTCHARGE",
+      "new_family": false
+    },
+    {
+      "path": "D:/LFPData/initialdata_all.mat",
+      "sha256": "6749aee75bee6f6efc0218ecf7dfa58515350ded91e4dd7f6d2c447049c6680d",
+      "file_size_bytes": 12611247,
+      "a53_metadata_status": "completed_header_only",
+      "payload_values_read": false,
+      "mapped_source_family_id": "MATR_A123_FASTCHARGE",
+      "new_family": false
+    },
+    {
+      "path": "D:/LFPData/finaldata_4.mat",
+      "sha256": "a84a4fc6203e9b9ad5ef626aef334fe66576e06aeac7a825b23b314c8373bf41",
+      "file_size_bytes": 74727,
+      "a53_metadata_status": "completed_header_only",
+      "payload_values_read": false,
+      "mapped_source_family_id": "MATR_A123_FASTCHARGE",
+      "new_family": false
+    },
+    {
+      "path": "D:/LFPData/finaldata_6and8.mat",
+      "sha256": "bf69dc8c4301b9380f0889db5e0773a196b3f3aa5cf4fb689aece1810c3b4574",
+      "file_size_bytes": 150568,
+      "a53_metadata_status": "completed_header_only",
+      "payload_values_read": false,
+      "mapped_source_family_id": "MATR_A123_FASTCHARGE",
+      "new_family": false
+    }
+  ],
+  "scientific_boundaries": {
+    "numeric_qualification": false,
+    "endpoint_or_l80_constructed": false,
+    "physical_cell_count_established": false,
+    "current_v2_model_use": false,
+    "current_scientific_increment": 0,
+    "current_state": "A44R2; current comparable=0; model-ready=0; interval holdout=0"
+  },
+  "required_follow_up": "If values are ever accessed, use a new append-only source-specific protocol and RUN_STARTED; this erratum does not authorize numerical access or training."
+}

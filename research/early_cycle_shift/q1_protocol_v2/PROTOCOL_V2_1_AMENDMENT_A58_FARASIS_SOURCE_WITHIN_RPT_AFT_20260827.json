@@ -1,0 +1,92 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a58_farasis_source_within_rpt_aft.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A58_FARASIS_SOURCE_WITHIN_RPT_AFT_20260827",
+  "status": "post_result_forward_exploratory_preexecution",
+  "created_date": "2026-08-27",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A57_FARASIS_RAW_COORDINATE_SCHEDULE_AUDIT_20260827",
+  "supersedes": null,
+  "current_pointer_effect": "A58 is non-current and exploratory; A44R2 remains the current scientific state",
+  "standing_user_authorization": "continue_the_full_research_workflow_autonomously",
+  "execution_decision": "authorized_for_one_post_result_source_within_development_diagnostic",
+  "scientific_status_at_freeze": {
+    "current_analysis_eligible_comparable_development_families": 0,
+    "current_model_ready_development_families": 0,
+    "interval_holdout_families": 0,
+    "training_authorized": false,
+    "tongji_accessed": false,
+    "scientific_evidence_increment": 0
+  },
+  "bound_input": {
+    "archive_path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+    "archive_size_bytes": 1728551,
+    "archive_sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+    "expected_workbooks": 123,
+    "forbidden_input": "number_relationship.xlsx and any imported lifetime/RUL labels"
+  },
+  "estimand": {
+    "name": "source_specific_observation_defined_grouped_RPT_capacity_crossing_after_fifth_unique_RPT",
+    "coordinate": "remaining grouped RPT ordinal = absolute unique RPT ordinal - fifth unique RPT ordinal",
+    "landmark": "fifth unique RPT ordinal; entry=0 in remaining coordinate",
+    "threshold": 0.8,
+    "reference": "median of the first five canonical grouped-RPT discharge capacities",
+    "event": "L<T<=R for the first post-landmark observed threshold crossing",
+    "right_censor": "T>C at the last post-landmark RPT when no crossing is observed",
+    "not_physical_cycle": true,
+    "not_p100": true,
+    "not_EFC": true,
+    "delayed_entry": "not applicable after the fifth-RPT landmark; entry is exactly zero in the remaining RPT-ordinal coordinate",
+    "persistence": "primary retains first observed crossing; persistence-confirmed variant is not used for model selection and is reported only as a descriptive sensitivity"
+  },
+  "feature_matrix": {
+    "feature_set_id": "A58_farasis_first_five_grouped_rpt_capacity_v1",
+    "columns_in_order": [
+      "rpt_capacity_norm_pos_01",
+      "rpt_capacity_norm_pos_02",
+      "rpt_capacity_norm_pos_03",
+      "rpt_capacity_norm_pos_04",
+      "rpt_capacity_norm_pos_05",
+      "rpt_capacity_delta_pos_01_to_05",
+      "rpt_capacity_slope_pos_01_to_05",
+      "rpt_capacity_iqr_pos_01_to_05",
+      "rpt_capacity_valid_count_pos_01_to_05"
+    ],
+    "formula": "first five canonical median capacities divided by their median reference; delta=pos05-pos01; slope=OLS slope against ordinal 1..5; IQR=linear-interpolation IQR; valid_count=5",
+    "missing_value_contract": "first five finite positive capacities are required; no imputation and no silent row deletion; malformed workbook is a run-level failure",
+    "forbidden_features": ["RPTs after the fifth landmark", "endpoint bounds", "follow-up length", "final RPT count", "lifetime/RUL labels", "number_relationship.xlsx", "raw member path", "cell_type or protocol as a predictor"],
+    "matrix_binding": "each row binds source_family_id, anonymous_cell_key, feature schema and values in one canonical record digest"
+  },
+  "fold_and_selection": {
+    "grouping_unit": "anonymous physical cell; no campaign/protocol/batch split is available and no cross-group generalization claim is allowed",
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "assignment": "sort unique anonymous cell keys by SHA-256('A58|purpose|source_family_id|anonymous_cell_key') bytes, then round-robin index modulo fold count",
+    "selection_metric": "row-pooled mean negative interval log probability over all inner validation rows",
+    "penalty_grid": [0.0, 0.001, 0.01],
+    "tie_rule": "minimum finite row-pooled NLL; only when absolute difference <=1e-12 choose smaller penalty",
+    "outer_role": "score only; no outer-test values enter feature transformation, fitting, imputation or tuning",
+    "interpretation": "source-within-family diagnostic only; not LODO, external validation, or current model-ready evidence"
+  },
+  "models": {
+    "primary": "interval_log_normal_aft_full_likelihood",
+    "baseline": "interval_log_normal_aft_intercept_only_same_likelihood",
+    "likelihood": "interval log probability = log(S(L)-S(R)); right censor = log(S(C)); entry=0",
+    "implementation": "lifetwin.models.survival_baselines_v2.IntervalLogNormalAFTBaseline",
+    "optimizer": "three deterministic scale starts; finite objective and gradient diagnostics required"
+  },
+  "outputs": {
+    "required": ["paired per-cell OOF log probabilities", "fold-level finite diagnostics", "row-pooled model/baseline NLL and paired delta", "source and terminal flow counts"],
+    "scientific_increment": 0,
+    "capacity_or_lifetime_values_exported": false,
+    "holdout_accessed": false
+  },
+  "required_tests": [
+    "first_five_reference_and_feature_digest_are_deterministic",
+    "landmark_relative_interval_and_censor_bounds_are_nonnegative",
+    "hash_sort_round_robin_assignment_is_order_invariant",
+    "inner_selection_is_row_pooled_and_tie_tolerant",
+    "paired_oof_rows_have_identical_model_and_baseline_identity",
+    "suffix_and_endpoint_fields_never_enter_feature_matrix",
+    "invalid_first_five_capacity_fails_closed"
+  ],
+  "claim_boundary": "A58 is a post-result source-within Farasis RPT-ordinal exploratory diagnostic. Any finite improvement is hypothesis-generating only and does not establish physical-cycle L80, cross-source comparability, LODO, external validation, model readiness, or Q1 efficacy."
+}

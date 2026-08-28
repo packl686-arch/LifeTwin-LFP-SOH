@@ -1,0 +1,32 @@
+{
+  "A35_original_candidate_status": "permanently_superseded_before_effective",
+  "JCR_Q1_readiness": "not_reached",
+  "content_time_basis": "2026-08-25T01:51:00+08:00",
+  "corrected_endpoint_model_ready_development_families": 0,
+  "effective_manifest_sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "historical_interval_analysis_eligible_comparable_development_families": 3,
+  "holdout_numeric_access_authorized": false,
+  "holdout_scoring_authorized": false,
+  "implementation_lock_sha256": "3e0f9e6933bdb11e79e3ff500401c260c9ba04abf723cd3195cf1e01f5d80f0b",
+  "in_flight_execution": null,
+  "interval_internal_holdout_families": 0,
+  "latest_completed_execution": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1_diagnostic_only",
+  "latest_terminal_attempt": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1_failed_scientific_gate_not_evaluated",
+  "next_fixed_source": "MICHIGAN_BATTERY_LAB_NMC",
+  "non_effective_future_candidate": {
+    "changes_A35R1_chain_or_counts": false,
+    "protocol_candidate_id": "LIFETWIN_Q1_V2_1_A36_CANDIDATE_20260825",
+    "scope": "Stanford_forward_candidate_outside_A35R1",
+    "status": "candidate_only_not_effective_not_implemented_not_executed"
+  },
+  "prediction_commitment_authorized": false,
+  "receipt_sha256": "afc1e1affb0db3dbc08a02d99ec731d1af8fbab5017ba9047bc8dd31deafe4fe",
+  "schema_version": "lifetwin.current_research_state.v2.1.a35r1.preexecution",
+  "scientific_evidence_increased_by_protocol_activation": false,
+  "source_endpoint_recertification_execution_authorized": true,
+  "state": "A35R1_effective_development_recertification_ready_not_started",
+  "support_qualified_development_families": 4,
+  "training_authorized": false
+}

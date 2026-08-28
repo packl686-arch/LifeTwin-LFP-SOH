@@ -1,0 +1,21 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-26T02:07:33.614716+08:00",
+  "finalized_at_utc": "2026-08-25T18:07:33.614716Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "failure_report.json",
+      "sha256": "58bd64a59b08094af80c9e2dbe1a1a0f49f79dd73e27c628da407e32bf07528a",
+      "size_bytes": 531
+    }
+  ],
+  "payload_file_count": 1,
+  "payload_total_size_bytes": 531,
+  "relative_path_encoding": "posix",
+  "reservation_id": "66c1cf15649b4a76bbc8bfef9b994742",
+  "run_basename": "farasis37r1a1",
+  "run_id": "FARASIS_A37R1_STRUCTURE_AUDIT_V2_1_A1",
+  "schema_version": 1
+}

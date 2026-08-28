@@ -1,0 +1,21 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-26T00:52:57.252218+08:00",
+  "finalized_at_utc": "2026-08-25T16:52:57.252218Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "failure_report.json",
+      "sha256": "fd7bc57c9108eedee2736fd0caf0bf81a3c29398a82b26d50704e5c0b8ca854e",
+      "size_bytes": 459
+    }
+  ],
+  "payload_file_count": 1,
+  "payload_total_size_bytes": 459,
+  "relative_path_encoding": "posix",
+  "reservation_id": "68f673a3b72447be9837e7b537a4c580",
+  "run_basename": "isu35r1a1",
+  "run_id": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": 1
+}

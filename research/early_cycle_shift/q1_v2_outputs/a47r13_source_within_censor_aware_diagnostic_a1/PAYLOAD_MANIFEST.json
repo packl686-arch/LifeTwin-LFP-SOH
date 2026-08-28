@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.a47r9.payload_manifest.v0.1",
+  "run_id": "A47R13_SOURCE_WITHIN_CENSOR_AWARE_DIAGNOSTIC_A1_20260826",
+  "payloads": {
+    "aggregate_source_within_censor_aware.json": "6cb2b16f0c350f33b13ca29096a54ae9ddb4a72fec54e12b52824213112604af",
+    "diagnostic_report.md": "ba18f013fd229e5033d8a1a5ae0b0732a19b853fc5285f9cbfc993e7f0afbcb1",
+    "protocol.json": "6f93a5536470c4fc664de794189c348c092036742ed927613e17f144c7ebac24"
+  },
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true
+}

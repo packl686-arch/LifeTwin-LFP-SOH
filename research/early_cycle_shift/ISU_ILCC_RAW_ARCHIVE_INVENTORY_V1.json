@@ -1,0 +1,124 @@
+{
+  "schema_version": "lifetwin.isu_ilcc_archive_inventory.v0.2",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+  "upstream_document_snapshot_id": "ISU_ILCC_FIGSHARE_V2_SMALL_DOCS_20260823",
+  "official_identity_commitment_content_sha256": "c4e64f6d1ad5b4a46053658c630caa15102534353b692329f386f8d0fb4db17d",
+  "inventory_rule_id": "ISU_ILCC_ARCHIVE_IDENTITY_AND_SUPPLEMENT_V1_20260823",
+  "inventory_rule_file_sha256": "dbdd932798f4febce54a12560454ce16c2ef3db193d35b923c07728f3e3bb95b",
+  "expected_identity_count_from_guarded_document_probe": 251,
+  "archives": [
+    {
+      "archive_name": "Cycling_json.zip",
+      "central_directory_entry_count": 253,
+      "file_count": 251,
+      "directory_count": 2,
+      "json_file_count": 251,
+      "non_json_file_count": 0,
+      "identity_member_extension": ".json",
+      "identity_file_count": 251,
+      "non_identity_file_count": 0,
+      "duplicate_normalized_identity_count": 0,
+      "supplemental_file_count": 0,
+      "disallowed_extension_file_count": 0,
+      "total_uncompressed_supplemental_bytes": 0,
+      "maximum_uncompressed_supplemental_member_bytes": 0,
+      "duplicate_normalized_path_count": 0,
+      "encrypted_file_count": 0,
+      "symbolic_link_count": 0,
+      "total_compressed_member_bytes": 10208049979,
+      "total_uncompressed_member_bytes": 66334788215,
+      "maximum_compressed_member_bytes": 162627455,
+      "maximum_uncompressed_member_bytes": 1125136975,
+      "archive_comment_bytes": 0,
+      "extension_counts": {
+        ".json": 251
+      },
+      "compression_type_counts": {
+        "8": 251
+      },
+      "central_directory_content_sha256": "83b5853cca86f8d587f29944cd08bd40907c36180e0682149ee43e03d66693df",
+      "normalized_identity_set_sha256": "dc7281cb27d25cd4f2268687a1a6faa685e5b9fcdbd607f4fbd798a8673336fe",
+      "individual_member_names_exported": false,
+      "member_payload_opened": false,
+      "member_extracted": false
+    },
+    {
+      "archive_name": "RPT_json.zip",
+      "central_directory_entry_count": 252,
+      "file_count": 252,
+      "directory_count": 0,
+      "json_file_count": 251,
+      "non_json_file_count": 1,
+      "identity_member_extension": ".json",
+      "identity_file_count": 251,
+      "non_identity_file_count": 1,
+      "duplicate_normalized_identity_count": 0,
+      "supplemental_file_count": 1,
+      "disallowed_extension_file_count": 0,
+      "total_uncompressed_supplemental_bytes": 238,
+      "maximum_uncompressed_supplemental_member_bytes": 238,
+      "duplicate_normalized_path_count": 0,
+      "encrypted_file_count": 0,
+      "symbolic_link_count": 0,
+      "total_compressed_member_bytes": 929362630,
+      "total_uncompressed_member_bytes": 7126883327,
+      "maximum_compressed_member_bytes": 14262974,
+      "maximum_uncompressed_member_bytes": 118703961,
+      "archive_comment_bytes": 0,
+      "extension_counts": {
+        ".json": 251,
+        ".m": 1
+      },
+      "compression_type_counts": {
+        "8": 252
+      },
+      "central_directory_content_sha256": "28a3109eeef6aaa824653c4bf6f133c82e4da865ab6c5c41613501c59224afc4",
+      "normalized_identity_set_sha256": "dc7281cb27d25cd4f2268687a1a6faa685e5b9fcdbd607f4fbd798a8673336fe",
+      "individual_member_names_exported": false,
+      "member_payload_opened": false,
+      "member_extracted": false
+    }
+  ],
+  "pair_conservation": {
+    "exact_normalized_basename_set_match": true,
+    "exact_official_valid_cells_identity_set_match": true,
+    "rpt_only_identity_count": 0,
+    "cycling_only_identity_count": 0,
+    "per_archive_identity_count_matches_document_probe": true,
+    "unique_identity_per_archive": true,
+    "no_encrypted_members": true,
+    "no_symbolic_link_members": true,
+    "no_duplicate_member_paths": true,
+    "supplemental_non_data_policy": {
+      "passed": true,
+      "allowed_extensions": [
+        ".m"
+      ],
+      "observed_total_count": 1,
+      "maximum_total_count": 1,
+      "observed_maximum_uncompressed_member_bytes": 238,
+      "maximum_uncompressed_bytes_per_member": 1048576,
+      "observed_total_uncompressed_bytes": 238,
+      "maximum_total_uncompressed_bytes": 1048576,
+      "no_disallowed_extensions": true,
+      "payload_opened": false,
+      "executed": false
+    },
+    "identity_gate_passed": true
+  },
+  "assertions": {
+    "full_archive_snapshot_verified_before_inventory": true,
+    "zip_central_directory_only": true,
+    "individual_member_names_exported": false,
+    "member_payload_opened": false,
+    "member_extracted": false,
+    "downloaded_code_executed": false,
+    "individual_capacity_or_l80_accessed": false,
+    "capacity_fade_or_q_interpolated_opened": false,
+    "model_training_performed": false,
+    "training_authorized": false
+  },
+  "inventory_content_sha256": "12af412e4597cffe541d1dba554b5e55ddffb04dfbf5877a271d1fe42d7a39c0"
+}

@@ -1,0 +1,16 @@
+{
+  "A21_inventory_only": true,
+  "deserialization_or_numeric_semantic_access_authorized": false,
+  "freeze_time": "2026-08-24T09:25:46+08:00",
+  "implementation_sha256": {
+    "scripts/audit_stanford_mapping_key_a22.py": "5bc3c9d74ceac39e7e358ac59de3ae8d4b88f419525838c01cda071b799bcb1f",
+    "src/lifetwin/data/stanford_mapping_key_a22.py": "7b396e0cdf795dae4dc4eea2f6740ebf6f89980aa936fec0adfd5d6713075752",
+    "tests/test_stanford_mapping_key_a22.py": "a9415978723aef7b562262e87dd0665bf0491fa3491eded804390e31f920af83"
+  },
+  "mapping_key_position_proof_required": true,
+  "protocol_effective_sha256": "622f47121e3cab3522feb42748c39c3614ae7e6b481264fa14852a363682e66e",
+  "run_id": "STANFORD_MAPPING_KEY_AND_RECONSTRUCTION_AUDIT_V2_1_A22_A1",
+  "source_count_increment": 0,
+  "timing_class": "post_A22_receipt_pre_A21_final_aggregate_and_pre_A22_corrected_scan",
+  "training_authorized": false
+}

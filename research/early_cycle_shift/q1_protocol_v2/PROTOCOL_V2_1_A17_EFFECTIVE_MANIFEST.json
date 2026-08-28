@@ -1,0 +1,20 @@
+{
+  "A16_failure_immutable": true,
+  "additional_blob_fetch_authorized": false,
+  "chain": [
+    {
+      "sha256": "ff3568c8f69735bca25399b8889e270c54de26be58fe283430c89d73741d7e48",
+      "stage": "A16_effective_parent_with_failed_representation_gate"
+    },
+    {
+      "sha256": "a4beecd54282de7c348a755d37bca8a38af293670cc55858e3fd7c2990cd769e",
+      "stage": "A17_post_result_public_identity_crosswalk_mechanism"
+    }
+  ],
+  "effective_protocol_chain_sha256": "d9663c1eda7c139d63b59b6a2f0e9a9c19c126e6a7a7bb66e428cc2942488d97",
+  "payload_or_numeric_access_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A17_20260824",
+  "run_id": "STANFORD_PUBLIC_IDENTITY_CROSSWALK_V2_1_A17_A1",
+  "source_count_increment": 0,
+  "training_authorized": false
+}

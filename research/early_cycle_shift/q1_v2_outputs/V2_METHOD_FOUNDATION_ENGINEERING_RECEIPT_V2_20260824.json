@@ -1,0 +1,172 @@
+{
+  "schema_version": "lifetwin.v2_method_foundation_engineering_receipt.v2",
+  "receipt_time": "2026-08-25T01:28:19.753454+08:00",
+  "test_finished_at": "2026-08-25T01:28:18.644183+08:00",
+  "hash_computed_at": "2026-08-25T01:28:19.753454+08:00",
+  "classification": "engineering_traceability_only_not_scientific_evidence",
+  "authenticated_files": {
+    "implementation": [
+      {
+        "path": "src/lifetwin/evaluation/interval_survival_scoring.py",
+        "size_bytes": 35581,
+        "sha256": "9a1bcbd672300e5c11ffdef48cd7237ae111bd87402809a8b320cd312b3c3e87"
+      },
+      {
+        "path": "src/lifetwin/evaluation/interval_time_origin.py",
+        "size_bytes": 18089,
+        "sha256": "17d21a1196b3c7e4eef5372e27268e3e5bc7121688e0bda5b5b32bd593f042b8"
+      },
+      {
+        "path": "src/lifetwin/evaluation/interval_survival_v3.py",
+        "size_bytes": 8534,
+        "sha256": "5d35aaaa8e73ffd7eccf9feffa20cca53c97f39b90b9448416ffcd31ebf2534f"
+      },
+      {
+        "path": "src/lifetwin/models/survival_baselines_v2.py",
+        "size_bytes": 61401,
+        "sha256": "480789350e63ad860a98a82498b65d2e599c49ece655f59215a2ddcee24640ec"
+      },
+      {
+        "path": "src/lifetwin/models/interval_discrete_time.py",
+        "size_bytes": 26078,
+        "sha256": "49929216da127c59c2a99625930b03235169ada85097a679479f06c248f48cba"
+      },
+      {
+        "path": "src/lifetwin/data/multi_source_left_truncation.py",
+        "size_bytes": 38820,
+        "sha256": "6d7d79ffadcd0c9c32ef052bf4f4b332cc69156e169ad479d06ab1d63b6e8ecf"
+      },
+      {
+        "path": "src/lifetwin/experiments/run_reservation.py",
+        "size_bytes": 26111,
+        "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609"
+      },
+      {
+        "path": "src/lifetwin/experiments/engineering_receipt.py",
+        "size_bytes": 20222,
+        "sha256": "c6e6ddc44761f3d1a54c353b199426e2e833a3c1096d7bce987b8550001b8c54"
+      },
+      {
+        "path": "src/lifetwin/evaluation/selective_identifiability_v2.py",
+        "size_bytes": 24581,
+        "sha256": "e282080a3132005db9629797537368ffebaae5a3ad3c943bddca815320db0c0a"
+      },
+      {
+        "path": "scripts/build_v2_method_foundation_engineering_receipt_v2.py",
+        "size_bytes": 30421,
+        "sha256": "4dcdc7532e342fe48000fe9c834437b3073c9951c4e6d775a5ed13cd4feba113"
+      }
+    ],
+    "test": [
+      {
+        "path": "tests/test_interval_survival_scoring.py",
+        "size_bytes": 23703,
+        "sha256": "b922731fa1cbbd69bfa31c7f1eec15329b57a067b183dd9665cb0af5c499f0d0"
+      },
+      {
+        "path": "tests/test_interval_time_origin.py",
+        "size_bytes": 7523,
+        "sha256": "97c709ee0cd2a4e39373b274b69ef5247d865c795b5bd874df80cc5ee54e007c"
+      },
+      {
+        "path": "tests/test_interval_survival_v3.py",
+        "size_bytes": 3629,
+        "sha256": "1614115a50145e004101ed597cca8af48a5d0a066628ae4cce193511c9541216"
+      },
+      {
+        "path": "tests/test_interval_survival_a5.py",
+        "size_bytes": 614,
+        "sha256": "ccbe2c5724bfb773db20a0a60f3391f5c1e81ccd539f55bbdf2098a212e34827"
+      },
+      {
+        "path": "tests/test_interval_endpoint_left_truncation_a30.py",
+        "size_bytes": 6368,
+        "sha256": "713e5a47fede64dbb1862ddec74367cb019ab1934696c0435264a2f3f4b65eb6"
+      },
+      {
+        "path": "tests/test_survival_baselines_v2_a4.py",
+        "size_bytes": 20128,
+        "sha256": "cb9b7e312ea9c8e4547bcf4e27bea0335c2772c3aecdd9af97a0fa0f47d37de9"
+      },
+      {
+        "path": "tests/test_interval_discrete_time.py",
+        "size_bytes": 11907,
+        "sha256": "06b186286794b8a7e744975dfa78e89b48a42caa7e2e3afd7f30ec5a7009403f"
+      },
+      {
+        "path": "tests/test_multi_source_left_truncation.py",
+        "size_bytes": 16082,
+        "sha256": "c31d0690dc2e6d2cfa474e392b1333402e0b88df026567469718db932b008c3c"
+      },
+      {
+        "path": "tests/test_run_reservation.py",
+        "size_bytes": 15616,
+        "sha256": "d593ea74541abdec09290793cc63a38fc81249c7cdb585a667f7acd0ab19130b"
+      },
+      {
+        "path": "tests/test_engineering_receipt.py",
+        "size_bytes": 12522,
+        "sha256": "e884bec605b73fffb9488f2e9a844d182d173cd6ea2b0e2b74099310c8bfb460"
+      },
+      {
+        "path": "tests/test_selective_identifiability_v2.py",
+        "size_bytes": 16675,
+        "sha256": "8df926fb0ab417e3dc8181fb0566cc02e9fc7162f7d0b102ae6c1640c53885bf"
+      },
+      {
+        "path": "tests/test_build_v2_method_foundation_engineering_receipt_v2.py",
+        "size_bytes": 13758,
+        "sha256": "41e2401966b1e4aaaa5f542a58a83e1f33f2df1efad2ba03674804d2ac0541d4"
+      }
+    ],
+    "artifact": [
+      {
+        "path": "research/early_cycle_shift/V2_MODEL_BASELINE_AND_INTERVAL_EVALUATION_READINESS_20260824.md",
+        "size_bytes": 16700,
+        "sha256": "a112be4638f2bad6ba1e7cd3114544a6f67cc68bf8423a1a77939466a6765119"
+      },
+      {
+        "path": "research/early_cycle_shift/V2_PRIMARY_METHOD_CLAIM_AND_ABLATION_CANDIDATE_V0_20260824.md",
+        "size_bytes": 8644,
+        "sha256": "28e6b917bc5ade9b83a6a573b3aa6c8a25815c8a59ee7ee2cf484db2864ad4f5"
+      },
+      {
+        "path": "src/lifetwin/evaluation/interval_survival.py",
+        "size_bytes": 7831,
+        "sha256": "3ccf20ef9e8cd717ff646d1c94f73cf6c1da2095c8fa044fa0bccc366c4de7d0"
+      },
+      {
+        "path": "tests/test_interval_survival_evaluation_v2_a4.py",
+        "size_bytes": 2599,
+        "sha256": "60ce6272e61e2a01ad1e4ffd29a54b2a739429d86f50247ca009879dc5e52b0d"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/INTERVAL_SURVIVAL_IMPLEMENTATION_LOCK_V2_1_A4_20260824.json",
+        "size_bytes": 2675,
+        "sha256": "a3ade79665d0696a441dd055134e2dda3a324635e40435454c2554fa42e7c91b"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_protocol_v2/INTERVAL_SURVIVAL_IMPLEMENTATION_LOCK_V2_1_A4_RECEIPT.json",
+        "size_bytes": 1208,
+        "sha256": "982e044e0643e36625faec96fd0a5b7d4d91ea7fe5c1f3b21473d734102d4c75"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_VERIFICATION_SUMMARY_V2_20260824.json",
+        "size_bytes": 5578,
+        "sha256": "483f9ff3e83b776c14884c2a64a1d5fff2fa9ec6637789bad1316f516ebc1513"
+      },
+      {
+        "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_NO_CURRENT_POINTER_SNAPSHOT_V2_20260824.json",
+        "size_bytes": 739,
+        "sha256": "591bd1649d46fa45fa99721bffec5ab977dd8517fcd8a7f3ee190323cd44da09"
+      }
+    ]
+  },
+  "scientific_evidence_boundary": {
+    "engineering_traceability_only": true,
+    "scientific_evidence_increased": false,
+    "development_family_count_increment": 0,
+    "holdout_family_count_increment": 0
+  },
+  "mandatory_interpretation_boundary": "Passing authenticated engineering checks establishes file traceability only. It does not establish endpoint validity, model accuracy, source transportability, holdout confirmation, or JCR-Q1 readiness."
+}

@@ -1,0 +1,171 @@
+{
+  "development_qc": {
+    "MATR_A123_FASTCHARGE": {
+      "at_risk_complete_prefix_count": 134,
+      "non_primary_endpoint_count": 405,
+      "not_at_risk_complete_prefix_count": 0,
+      "prefix_count_complete": 134,
+      "prefix_count_total": 135,
+      "prefix_incomplete_exclusion_count": 1,
+      "prefix_incomplete_exclusions": [
+        {
+          "anonymous_cell_key": "7d0020182425fd85ae8dfc95d78484cac602b0acede08cd6a1ab6e9b638c5476",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 1,
+          "record_index": 127
+        }
+      ],
+      "primary_endpoint_count": 135
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "at_risk_complete_prefix_count": 40,
+      "non_primary_endpoint_count": 120,
+      "not_at_risk_complete_prefix_count": 0,
+      "prefix_count_complete": 40,
+      "prefix_count_total": 40,
+      "prefix_incomplete_exclusion_count": 0,
+      "prefix_incomplete_exclusions": [],
+      "primary_endpoint_count": 40
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "at_risk_complete_prefix_count": 189,
+      "non_primary_endpoint_count": 753,
+      "not_at_risk_complete_prefix_count": 58,
+      "prefix_count_complete": 247,
+      "prefix_count_total": 251,
+      "prefix_incomplete_exclusion_count": 4,
+      "prefix_incomplete_exclusions": [
+        {
+          "anonymous_cell_key": "2607ae0c1049668ccdc927463f56a6a96ee303e0312e31d1a254df581fc9022d",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 62,
+          "record_index": 4
+        },
+        {
+          "anonymous_cell_key": "491ed1767037fc5ccb14eb4e39b8385d1e8ca59c3ae9986ece223258e84b71b9",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 86,
+          "record_index": 230
+        },
+        {
+          "anonymous_cell_key": "d043f515bc2a31f37c8ef4fbd8aed7d42c439b1a9975ad3f789d607cc037853b",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 63,
+          "record_index": 231
+        },
+        {
+          "anonymous_cell_key": "1c7ec42a7e17e7006b8534d6c57347f14ceb1af84757fbf074a44ef2bb13920e",
+          "endpoint_or_suffix_values_exported": false,
+          "exclusion_reason": "prefix_incomplete_before_landmark",
+          "observed_prefix_length": 62,
+          "record_index": 232
+        }
+      ],
+      "primary_endpoint_count": 251
+    }
+  },
+  "experts": [
+    {
+      "coefficient": [
+        0.12376266493486134,
+        1.0445899013642537,
+        1.0487276012451239,
+        -0.8046332000376112,
+        0.0
+      ],
+      "fixed_c": 0.01,
+      "scaler": {
+        "mean": [
+          0.9766207143826324,
+          -0.590465729308005,
+          -0.03190009238518147,
+          1.034374787313433,
+          10.0
+        ],
+        "scale": [
+          0.008879834156697098,
+          0.14897950137212504,
+          0.008062628339898441,
+          0.018657156315493625,
+          1.0
+        ]
+      },
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "training_cell_count": 134,
+      "training_pair_count": 7024
+    },
+    {
+      "coefficient": [
+        -0.00267867198335861,
+        -0.02752172350077811,
+        0.014873755854336264,
+        -0.12572677825797715,
+        0.0
+      ],
+      "fixed_c": 0.01,
+      "scaler": {
+        "mean": [
+          0.9986660061043106,
+          -0.0014465581605188182,
+          -0.0001507981338977378,
+          0.9999133800089945,
+          10.0
+        ],
+        "scale": [
+          0.0017789276430132174,
+          0.0030492406785010456,
+          0.00032421485179931356,
+          0.00017526072061809642,
+          1.0
+        ]
+      },
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "training_cell_count": 40,
+      "training_pair_count": 777
+    },
+    {
+      "coefficient": [
+        -1.1850395063073051,
+        0.6443043605802516,
+        0.350543253448709,
+        -1.1492384166332503,
+        0.0
+      ],
+      "fixed_c": 0.01,
+      "scaler": {
+        "mean": [
+          0.794553861610817,
+          -0.0103248363315697,
+          -0.001508562360109033,
+          0.8012228077601414,
+          10.0
+        ],
+        "scale": [
+          0.23762399483677052,
+          0.02544453153367509,
+          0.002827333451782181,
+          0.24215609838286392,
+          1.0
+        ]
+      },
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "training_cell_count": 189,
+      "training_pair_count": 14813
+    }
+  ],
+  "fit_completed_before_tongji_prefix_open": true,
+  "fixed_c": 0.01,
+  "minimum_family_coverage_to_issue": 0.2,
+  "model_id": "A63_THREE_SOURCE_EARLY10_PAIRWISE_EXPERT_ENSEMBLE",
+  "model_reselection_after_target_prefix": false,
+  "primary_margin": 0.1,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A63_TONGJI_PAIRWISE_PREDICTION_COMMITMENT_20260827",
+  "run_id": "A63_TONGJI_PAIRWISE_PREDICTION_COMMITMENT_A1_20260827",
+  "schema_version": 1,
+  "tongji_prefix_accessed_at_model_write": false,
+  "tongji_truth_accessed": false
+}

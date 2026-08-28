@@ -1,0 +1,67 @@
+{
+  "schema_version": "lifetwin.d_lfpdata.numeric_access_roadmap.v5",
+  "roadmap_id": "D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V5_20260828",
+  "status": "current_forward_route_after_a72r2_waiting_for_user_confirmation",
+  "generated_date": "2026-08-28",
+  "supersedes": "D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V4_20260827",
+  "supersession_reason": "V4 predates Tongji A64 truth access/failure and RWTH A72R2 scoring",
+  "scientific_target": "SCI_JCR_Q1_predictive_efficacy_paper",
+  "current_scientific_state": {
+    "pointer": "A72R2_RWTH_HOLDOUT_SCORE_COMPLETE_20260828",
+    "latest_completed_execution": "A72R2_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_A1_20260828",
+    "in_flight_execution": null,
+    "current_absolute_l80_comparable": 0,
+    "current_absolute_l80_model_ready": 0,
+    "source_specific_pairwise_development_model_families": 4,
+    "scored_process_sealed_internal_holdout_families": 1,
+    "external_or_blinded_holdout_families": 0,
+    "current_v2_source_specific_training_completed": true,
+    "tongji_truth_accessed": true,
+    "tongji_role": "consumed_failed_internal_holdout_never_training_never_reused",
+    "rwth_truth_accessed_and_scored": true,
+    "rwth_role": "scored_process_sealed_internal_holdout_not_external_or_blinded",
+    "existing_unseen_holdout_families": 0,
+    "jcr_q1_readiness": "not_reached"
+  },
+  "role_summary": [
+    {
+      "role": "historical_V1_training",
+      "families": ["MATR_A123_FASTCHARGE", "UCONN_ISU_ILCC_AGING"],
+      "note": "historical complete-case training/LODO; not current V2 evidence"
+    },
+    {
+      "role": "current_V2_source_specific_pairwise_development",
+      "families": ["FARASIS_COMMERCIAL_NMC", "MATR_A123_FASTCHARGE", "MICHIGAN_BATTERY_LAB_NMC", "UCONN_ISU_ILCC_AGING"],
+      "run_id": "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260828",
+      "training_pair_count": 25943,
+      "note": "development model; does not establish common absolute-L80 comparability"
+    },
+    {
+      "role": "consumed_holdouts",
+      "families": ["TONGJI_COMMERCIAL_18650", "RWTH_NMC"],
+      "note": "Tongji failed in A64; RWTH scored in A72R2; neither may be reused or relabeled"
+    },
+    {
+      "role": "development_diagnostic_failure_or_duplicate_only",
+      "families": ["SNL_COMMERCIAL_18650", "OXFORD_BATTERY_DEGRADATION", "CALCE_A123", "HUST_LFP_DISCHARGE_PROTOCOLS", "XJTU_NMC", "STANFORD_PROCESSED_SELECTED_181", "NASA_AMES_18650", "SDU_MULTI_STAGE_NMC", "custody_and_wrapper_duplicates"],
+      "note": "none may be promoted to holdout from the existing byte-exposed inventory"
+    }
+  ],
+  "holdout_inventory": {
+    "consumed_failed": ["TONGJI_COMMERCIAL_18650"],
+    "consumed_scored": ["RWTH_NMC"],
+    "available_unseen": [],
+    "existing_objects_may_be_promoted_to_holdout": false,
+    "future_new_data_holdout_condition": "role must be frozen before any byte access"
+  },
+  "next_scientific_sequence": [
+    "pause after correction one and wait for user confirmation",
+    "after confirmation only: execute correction three attribution and ablation on frozen A72R2 evidence",
+    "do not create a new source or holdout attempt from existing D-drive objects",
+    "after attribution: narrow manuscript claims and update release once"
+  ],
+  "correction_three_status": "not_started_waiting_user_confirmation",
+  "no_one_shot_40gb_training": true,
+  "scientific_increment_by_roadmap": 0,
+  "fact_correction_increment": 1
+}

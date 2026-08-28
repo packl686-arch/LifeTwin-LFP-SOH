@@ -1,0 +1,543 @@
+{
+  "advance_gate": {
+    "checks": {
+      "at_least_one_incompatible_family_rejected": true,
+      "at_least_two_held_out_families_issue_selected_pairs": true,
+      "input_numerical_identity_contracts_passed": true,
+      "issued_family_accuracy_at_least_0p80": true,
+      "issued_family_auc_at_least_0p90": true,
+      "issued_family_coverage_at_least_0p20": true
+    },
+    "passed": true,
+    "passing_does_not_authorize_tongji_truth_access": true,
+    "passing_only_authorizes_a_separate_final_model_and_prefix_commitment_protocol": true
+  },
+  "analysis_eligible_comparable_increment": 0,
+  "computation_status": "completed_post_result_selective_pairwise_lodo",
+  "current_pointer_unchanged": "A44R2",
+  "development_model_training_performed": true,
+  "folds": [
+    {
+      "ensemble_probability_clipped_count": 0,
+      "experts": [
+        {
+          "coefficient": [
+            -0.00267867198335861,
+            -0.02752172350077811,
+            0.014873755854336264,
+            -0.12572677825797715,
+            0.0
+          ],
+          "fixed_c": 0.01,
+          "scaler": {
+            "mean": [
+              0.9986660061043106,
+              -0.0014465581605188182,
+              -0.0001507981338977378,
+              0.9999133800089945,
+              10.0
+            ],
+            "scale": [
+              0.0017789276430132174,
+              0.0030492406785010456,
+              0.00032421485179931356,
+              0.00017526072061809642,
+              1.0
+            ]
+          },
+          "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+          "target_probability_clipped_count": 1153,
+          "training_pair_count": 777
+        },
+        {
+          "coefficient": [
+            -1.1850395063073051,
+            0.6443043605802516,
+            0.350543253448709,
+            -1.1492384166332503,
+            0.0
+          ],
+          "fixed_c": 0.01,
+          "scaler": {
+            "mean": [
+              0.794553861610817,
+              -0.0103248363315697,
+              -0.001508562360109033,
+              0.8012228077601414,
+              10.0
+            ],
+            "scale": [
+              0.23762399483677052,
+              0.02544453153367509,
+              0.002827333451782181,
+              0.24215609838286392,
+              1.0
+            ]
+          },
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "target_probability_clipped_count": 0,
+          "training_pair_count": 14813
+        }
+      ],
+      "held_out_source": "MATR_A123_FASTCHARGE",
+      "identifiable_pair_count": 7024,
+      "primary_margin": 0.1,
+      "primary_selective_metrics": {
+        "accepted_pair_count": 5311,
+        "coverage": 0.756121867881549,
+        "pair_accuracy": 0.9819243080399171,
+        "pair_auc": 0.9972747634616077,
+        "pair_log_loss": 0.0855816850736789,
+        "selective_risk": 0.01807569196008285,
+        "status": "scored"
+      },
+      "qc": {
+        "at_risk_complete_prefix_count": 134,
+        "non_primary_endpoint_count": 405,
+        "not_at_risk_complete_prefix_count": 0,
+        "prefix_count_complete": 134,
+        "prefix_count_total": 135,
+        "prefix_incomplete_exclusion_count": 1,
+        "prefix_incomplete_exclusions": [
+          {
+            "anonymous_cell_key": "7d0020182425fd85ae8dfc95d78484cac602b0acede08cd6a1ab6e9b638c5476",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 1,
+            "record_index": 127
+          }
+        ],
+        "primary_endpoint_count": 135
+      },
+      "risk_coverage_by_minimum_margin": {
+        "0.00": {
+          "accepted_pair_count": 6161,
+          "coverage": 0.8771355353075171,
+          "pair_accuracy": 0.9131634474922902,
+          "pair_auc": 0.9802101947532671,
+          "pair_log_loss": 0.30415061105983354,
+          "selective_risk": 0.08683655250770983,
+          "status": "scored"
+        },
+        "0.05": {
+          "accepted_pair_count": 5571,
+          "coverage": 0.7931378132118451,
+          "pair_accuracy": 0.9579967689822294,
+          "pair_auc": 0.9930758707939239,
+          "pair_log_loss": 0.17070452625567356,
+          "selective_risk": 0.04200323101777059,
+          "status": "scored"
+        },
+        "0.10": {
+          "accepted_pair_count": 5311,
+          "coverage": 0.756121867881549,
+          "pair_accuracy": 0.9819243080399171,
+          "pair_auc": 0.9972747634616077,
+          "pair_log_loss": 0.0855816850736789,
+          "selective_risk": 0.01807569196008285,
+          "status": "scored"
+        },
+        "0.20": {
+          "accepted_pair_count": 5130,
+          "coverage": 0.7303530751708428,
+          "pair_accuracy": 0.9925925925925926,
+          "pair_auc": 0.9989668838941349,
+          "pair_log_loss": 0.03987348590519375,
+          "selective_risk": 0.007407407407407418,
+          "status": "scored"
+        },
+        "0.30": {
+          "accepted_pair_count": 5098,
+          "coverage": 0.7257972665148064,
+          "pair_accuracy": 0.9931345625735583,
+          "pair_auc": 0.9990289670712252,
+          "pair_log_loss": 0.03830580617518693,
+          "selective_risk": 0.006865437426441745,
+          "status": "scored"
+        },
+        "0.40": {
+          "accepted_pair_count": 4998,
+          "coverage": 0.7115603644646925,
+          "pair_accuracy": 0.9983993597438976,
+          "pair_auc": 0.9995535583465454,
+          "pair_log_loss": 0.01201622426120375,
+          "selective_risk": 0.0016006402561024036,
+          "status": "scored"
+        }
+      },
+      "source_family_decision": "issue_selected_pairs",
+      "training_sources": [
+        "MICHIGAN_BATTERY_LAB_NMC",
+        "UCONN_ISU_ILCC_AGING"
+      ],
+      "unselective_metrics": {
+        "accepted_pair_count": 7024,
+        "coverage": 1.0,
+        "pair_accuracy": 0.8600512528473804,
+        "pair_auc": 0.9561346263348399,
+        "pair_log_loss": 0.4291354328665566,
+        "selective_risk": 0.13994874715261962,
+        "status": "scored"
+      }
+    },
+    {
+      "ensemble_probability_clipped_count": 0,
+      "experts": [
+        {
+          "coefficient": [
+            0.12376266493486134,
+            1.0445899013642537,
+            1.0487276012451239,
+            -0.8046332000376112,
+            0.0
+          ],
+          "fixed_c": 0.01,
+          "scaler": {
+            "mean": [
+              0.9766207143826324,
+              -0.590465729308005,
+              -0.03190009238518147,
+              1.034374787313433,
+              10.0
+            ],
+            "scale": [
+              0.008879834156697098,
+              0.14897950137212504,
+              0.008062628339898441,
+              0.018657156315493625,
+              1.0
+            ]
+          },
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "target_probability_clipped_count": 0,
+          "training_pair_count": 7024
+        },
+        {
+          "coefficient": [
+            -1.1850395063073051,
+            0.6443043605802516,
+            0.350543253448709,
+            -1.1492384166332503,
+            0.0
+          ],
+          "fixed_c": 0.01,
+          "scaler": {
+            "mean": [
+              0.794553861610817,
+              -0.0103248363315697,
+              -0.001508562360109033,
+              0.8012228077601414,
+              10.0
+            ],
+            "scale": [
+              0.23762399483677052,
+              0.02544453153367509,
+              0.002827333451782181,
+              0.24215609838286392,
+              1.0
+            ]
+          },
+          "source_family_id": "UCONN_ISU_ILCC_AGING",
+          "target_probability_clipped_count": 0,
+          "training_pair_count": 14813
+        }
+      ],
+      "held_out_source": "MICHIGAN_BATTERY_LAB_NMC",
+      "identifiable_pair_count": 777,
+      "primary_margin": 0.1,
+      "primary_selective_metrics": {
+        "accepted_pair_count": 0,
+        "coverage": 0.0,
+        "pair_accuracy": null,
+        "pair_auc": null,
+        "pair_log_loss": null,
+        "selective_risk": null,
+        "status": "no_predictions"
+      },
+      "qc": {
+        "at_risk_complete_prefix_count": 40,
+        "non_primary_endpoint_count": 120,
+        "not_at_risk_complete_prefix_count": 0,
+        "prefix_count_complete": 40,
+        "prefix_count_total": 40,
+        "prefix_incomplete_exclusion_count": 0,
+        "prefix_incomplete_exclusions": [],
+        "primary_endpoint_count": 40
+      },
+      "risk_coverage_by_minimum_margin": {
+        "0.00": {
+          "accepted_pair_count": 746,
+          "coverage": 0.9601029601029601,
+          "pair_accuracy": 0.532171581769437,
+          "pair_auc": 0.5318974447513812,
+          "pair_log_loss": 0.6942332035065639,
+          "selective_risk": 0.467828418230563,
+          "status": "scored"
+        },
+        "0.05": {
+          "accepted_pair_count": 64,
+          "coverage": 0.08236808236808237,
+          "pair_accuracy": 0.515625,
+          "pair_auc": 0.39803921568627454,
+          "pair_log_loss": 0.7004056531875815,
+          "selective_risk": 0.484375,
+          "status": "scored"
+        },
+        "0.10": {
+          "accepted_pair_count": 0,
+          "coverage": 0.0,
+          "pair_accuracy": null,
+          "pair_auc": null,
+          "pair_log_loss": null,
+          "selective_risk": null,
+          "status": "no_predictions"
+        },
+        "0.20": {
+          "accepted_pair_count": 0,
+          "coverage": 0.0,
+          "pair_accuracy": null,
+          "pair_auc": null,
+          "pair_log_loss": null,
+          "selective_risk": null,
+          "status": "no_predictions"
+        },
+        "0.30": {
+          "accepted_pair_count": 0,
+          "coverage": 0.0,
+          "pair_accuracy": null,
+          "pair_auc": null,
+          "pair_log_loss": null,
+          "selective_risk": null,
+          "status": "no_predictions"
+        },
+        "0.40": {
+          "accepted_pair_count": 0,
+          "coverage": 0.0,
+          "pair_accuracy": null,
+          "pair_auc": null,
+          "pair_log_loss": null,
+          "selective_risk": null,
+          "status": "no_predictions"
+        }
+      },
+      "source_family_decision": "reject_entire_source_family",
+      "training_sources": [
+        "MATR_A123_FASTCHARGE",
+        "UCONN_ISU_ILCC_AGING"
+      ],
+      "unselective_metrics": {
+        "accepted_pair_count": 777,
+        "coverage": 1.0,
+        "pair_accuracy": 0.5225225225225225,
+        "pair_auc": 0.5314638934578447,
+        "pair_log_loss": 0.6942104599717632,
+        "selective_risk": 0.4774774774774775,
+        "status": "scored"
+      }
+    },
+    {
+      "ensemble_probability_clipped_count": 0,
+      "experts": [
+        {
+          "coefficient": [
+            0.12376266493486134,
+            1.0445899013642537,
+            1.0487276012451239,
+            -0.8046332000376112,
+            0.0
+          ],
+          "fixed_c": 0.01,
+          "scaler": {
+            "mean": [
+              0.9766207143826324,
+              -0.590465729308005,
+              -0.03190009238518147,
+              1.034374787313433,
+              10.0
+            ],
+            "scale": [
+              0.008879834156697098,
+              0.14897950137212504,
+              0.008062628339898441,
+              0.018657156315493625,
+              1.0
+            ]
+          },
+          "source_family_id": "MATR_A123_FASTCHARGE",
+          "target_probability_clipped_count": 0,
+          "training_pair_count": 7024
+        },
+        {
+          "coefficient": [
+            -0.00267867198335861,
+            -0.02752172350077811,
+            0.014873755854336264,
+            -0.12572677825797715,
+            0.0
+          ],
+          "fixed_c": 0.01,
+          "scaler": {
+            "mean": [
+              0.9986660061043106,
+              -0.0014465581605188182,
+              -0.0001507981338977378,
+              0.9999133800089945,
+              10.0
+            ],
+            "scale": [
+              0.0017789276430132174,
+              0.0030492406785010456,
+              0.00032421485179931356,
+              0.00017526072061809642,
+              1.0
+            ]
+          },
+          "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+          "target_probability_clipped_count": 13172,
+          "training_pair_count": 777
+        }
+      ],
+      "held_out_source": "UCONN_ISU_ILCC_AGING",
+      "identifiable_pair_count": 14813,
+      "primary_margin": 0.1,
+      "primary_selective_metrics": {
+        "accepted_pair_count": 13556,
+        "coverage": 0.9151421049078512,
+        "pair_accuracy": 0.9187813514311006,
+        "pair_auc": 0.9721899865614789,
+        "pair_log_loss": 1.187814837759678,
+        "selective_risk": 0.08121864856889938,
+        "status": "scored"
+      },
+      "qc": {
+        "at_risk_complete_prefix_count": 189,
+        "non_primary_endpoint_count": 753,
+        "not_at_risk_complete_prefix_count": 58,
+        "prefix_count_complete": 247,
+        "prefix_count_total": 251,
+        "prefix_incomplete_exclusion_count": 4,
+        "prefix_incomplete_exclusions": [
+          {
+            "anonymous_cell_key": "2607ae0c1049668ccdc927463f56a6a96ee303e0312e31d1a254df581fc9022d",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 62,
+            "record_index": 4
+          },
+          {
+            "anonymous_cell_key": "491ed1767037fc5ccb14eb4e39b8385d1e8ca59c3ae9986ece223258e84b71b9",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 86,
+            "record_index": 230
+          },
+          {
+            "anonymous_cell_key": "d043f515bc2a31f37c8ef4fbd8aed7d42c439b1a9975ad3f789d607cc037853b",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 63,
+            "record_index": 231
+          },
+          {
+            "anonymous_cell_key": "1c7ec42a7e17e7006b8534d6c57347f14ceb1af84757fbf074a44ef2bb13920e",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 62,
+            "record_index": 232
+          }
+        ],
+        "primary_endpoint_count": 251
+      },
+      "risk_coverage_by_minimum_margin": {
+        "0.00": {
+          "accepted_pair_count": 14126,
+          "coverage": 0.9536218186727874,
+          "pair_accuracy": 0.9011751380433244,
+          "pair_auc": 0.9667529603850391,
+          "pair_log_loss": 1.2927714398531456,
+          "selective_risk": 0.09882486195667561,
+          "status": "scored"
+        },
+        "0.05": {
+          "accepted_pair_count": 13872,
+          "coverage": 0.9364747181529738,
+          "pair_accuracy": 0.9087370242214533,
+          "pair_auc": 0.969294381123742,
+          "pair_log_loss": 1.2501100052790108,
+          "selective_risk": 0.0912629757785467,
+          "status": "scored"
+        },
+        "0.10": {
+          "accepted_pair_count": 13556,
+          "coverage": 0.9151421049078512,
+          "pair_accuracy": 0.9187813514311006,
+          "pair_auc": 0.9721899865614789,
+          "pair_log_loss": 1.187814837759678,
+          "selective_risk": 0.08121864856889938,
+          "status": "scored"
+        },
+        "0.20": {
+          "accepted_pair_count": 13095,
+          "coverage": 0.884020792547087,
+          "pair_accuracy": 0.930889652539137,
+          "pair_auc": 0.9758938004378521,
+          "pair_log_loss": 1.0749141032239593,
+          "selective_risk": 0.06911034746086298,
+          "status": "scored"
+        },
+        "0.30": {
+          "accepted_pair_count": 12714,
+          "coverage": 0.8583001417673665,
+          "pair_accuracy": 0.940773949976404,
+          "pair_auc": 0.9784506089519167,
+          "pair_log_loss": 0.9529015431034153,
+          "selective_risk": 0.059226050023596044,
+          "status": "scored"
+        },
+        "0.40": {
+          "accepted_pair_count": 12209,
+          "coverage": 0.8242084655370283,
+          "pair_accuracy": 0.9520026210172823,
+          "pair_auc": 0.9811897827331707,
+          "pair_log_loss": 0.7958694344809683,
+          "selective_risk": 0.04799737898271772,
+          "status": "scored"
+        }
+      },
+      "source_family_decision": "issue_selected_pairs",
+      "training_sources": [
+        "MATR_A123_FASTCHARGE",
+        "MICHIGAN_BATTERY_LAB_NMC"
+      ],
+      "unselective_metrics": {
+        "accepted_pair_count": 14813,
+        "coverage": 1.0,
+        "pair_accuracy": 0.8697090393573212,
+        "pair_auc": 0.9576528858822948,
+        "pair_log_loss": 1.511804441349553,
+        "selective_risk": 0.13029096064267875,
+        "status": "scored"
+      }
+    }
+  ],
+  "interpretation": "post-A61R1 result-informed selective source-within-pair LODO development benchmark; requires sealed holdout confirmation",
+  "interval_holdout_increment": 0,
+  "issued_source_families": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING"
+  ],
+  "minimum_family_coverage_to_issue": 0.2,
+  "model_ready_increment": 0,
+  "prediction_commitment_created": false,
+  "primary_margin": 0.1,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A62_SELECTIVE_PAIRWISE_LODO_20260827",
+  "rejected_source_families": [
+    "MICHIGAN_BATTERY_LAB_NMC"
+  ],
+  "run_id": "A62_SELECTIVE_PAIRWISE_LODO_A1_20260827",
+  "schema_version": 1,
+  "scientific_evidence_increment": 0,
+  "source_gate_increment": 0,
+  "tongji_prefix_accessed": false,
+  "tongji_truth_accessed": false
+}

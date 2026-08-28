@@ -1,0 +1,21 @@
+{
+  "amendment_a5_bundle_sha256": "b2fe06c875cff9814e92b65ea2cb35bf242fadc1bcf40309dc018c37977a4a3a",
+  "assertions": {
+    "V1_negative_A4_no_results_separated": true,
+    "holdout_scoring_authorized": false,
+    "persistence_and_79_81_sensitivities_frozen": true,
+    "status_vocabulary_separated": true,
+    "training_authorized": false,
+    "xjtu_54_cell_exclusion_sensitivity": true,
+    "xjtu_55_cell_itt_primary": true,
+    "xjtu_aggregate_unseen_at_freeze": true
+  },
+  "decision": "effective_55_cell_itt_and_endpoint_sensitivities_locked_training_no_go",
+  "effective_protocol_chain_sha256": "32292c94d4a78e62cb08ec2acfa8ae456f46b170cd948b2673f6193532d89f6c",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A5_20260824.json": "16d7124a6e45fdf3dc212f40ee14accb621e3dfb121d55b7250d5ec8b6056776",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A5_CUSTODY_AND_ENDPOINT_SENSITIVITY_20260824.md": "0f35390263df034c607e4a0ea965407aa67bdd546eeaf40ddd6d43d7bbe3b502"
+  },
+  "parent_effective_protocol_chain_sha256": "bdbd0afa27f1ad189365c7e97d3183ca2787ba6554de4f3839024a71335dd77b",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A5_20260824"
+}

@@ -1,0 +1,21 @@
+{
+  "amendment_a8_bundle_sha256": "776d5cc62892790f661e6d0d1e13886d79addac4f5abdef83bf964a4fabde793",
+  "assertions": {
+    "A1_and_A6_failures_preserved": true,
+    "Test_Time_stage_reset_only": true,
+    "holdout_scoring_authorized": false,
+    "observation_defined_estimand": true,
+    "post_failure_timing_disclosed": true,
+    "raw_order_and_Cycle_Index_coordinate_frozen": true,
+    "sixteen_protocols_one_source_family": true,
+    "training_authorized": false
+  },
+  "decision": "SDU_A8_coordinate_corrected_development_qualification_may_run_once_training_no_go",
+  "effective_protocol_chain_sha256": "7efd3a15695ab18d817fc5f33e1b7c10965076a82ed6f472bf0f8fa06394498e",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A8_20260824.json": "821bab693f5a4c8cac5a962ace38072cb7b0269cacd4a5efc9020beadc1e0881",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A8_SDU_COORDINATE_20260824.md": "89a31baf55fb339f70ccff9b81fce531879c7667fcde1191c7b399a0fc811717"
+  },
+  "parent_effective_protocol_chain_sha256": "dbe91ed6dcc683d387860abd90bf0c8b1b251f83828cf3ec303f3c8468276472",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A8_20260824"
+}

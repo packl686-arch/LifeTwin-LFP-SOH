@@ -1,0 +1,20 @@
+{
+  "schema_version": "lifetwin.a51.complete.v1",
+  "run_id": "A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826",
+  "terminal_status": "completed_exploratory_diagnostic",
+  "completed_at": "2026-08-26T22:13:52+08:00",
+  "payload_manifest": {
+    "path": "PAYLOAD_MANIFEST.json",
+    "sha256": "0fded763ca4aa963369812e0b4130e4d0a9e5f1c51275d83918bb1bb6c4af800"
+  },
+  "input_sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2",
+  "scientific_evidence_increment": 0,
+  "source_gate_increment": 0,
+  "comparable_family_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "tongji_accessed": false,
+  "cross_source_ranking_performed": false,
+  "interpretation_boundary": "conditional fixed-OOF-row cell-bootstrap uncertainty within already exposed sources; not an algorithmic performance CI, LODO, external validation, or current model-ready evidence"
+}

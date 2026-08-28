@@ -1,0 +1,62 @@
+{
+  "notice_id": "A50R2_RESULT_BOUNDARY_NOTICE_20260826",
+  "run_id": "STANFORD_NUMERIC_CAPACITY_ONLY_V2_1_A50R2_A1",
+  "computation_status": "completed",
+  "evidence_role": "post_result_development_only_processed_181_capacity_only_sensitivity",
+  "current_pointer_effect": "non_current_a44r2_remains_current",
+  "archive": {
+    "path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip",
+    "sha256": "0b79cbec6b28adebb0511df60f28cc8e9bf88eb13101cd660a744112de1e2548",
+    "processed_member_count": 181,
+    "selection_boundary_186_to_181_resolved": false
+  },
+  "flow_primary": {
+    "total_physical_cells": 181,
+    "at_risk": 181,
+    "interval_events": 181,
+    "right_censored": 0,
+    "flow_conservation": true,
+    "event_estimand": "observation_defined_capacity_threshold_crossing_interval",
+    "coordinate_class": "processed_valid_discharge_observation_index",
+    "physical_cycle_100_claim": false
+  },
+  "qc": {
+    "members_with_invalid_capacity_records": 92,
+    "noncapacity_qc_issues_are_metadata_only": true,
+    "noncapacity_fields_can_delete_capacity_observation": false,
+    "reference_incomplete_member_count": 0
+  },
+  "paired_versions": {
+    "a50r1": {
+      "result_path": "research/early_cycle_shift/q1_v2_outputs/stanford_numeric_optional_missingness_v2_1_a50r1_a1/stanford_numeric_interval_a50r1_result.json",
+      "erratum_path": "research/early_cycle_shift/reproducibility/A50R1_RESULT_ERRATUM_20260826.json",
+      "interpretation": "strict_complete_record_multichannel_sensitivity",
+      "raw_result_direct_read": "superseded_for_interpretation"
+    },
+    "a50r2": {
+      "result_path": "research/early_cycle_shift/q1_v2_outputs/stanford_numeric_capacity_only_v2_1_a50r2_a1/stanford_numeric_interval_a50r2_result.json",
+      "manifest_path": "research/early_cycle_shift/q1_v2_outputs/stanford_numeric_capacity_only_v2_1_a50r2_a1/manifest.json",
+      "boundary_notice_path": "research/early_cycle_shift/reproducibility/A50R2_RESULT_BOUNDARY_NOTICE_20260826.md",
+      "interpretation": "capacity_only_processed_cohort_sensitivity"
+    }
+  },
+  "execution_facts": {
+    "restricted_builtin_pickle_deserialization_executed": true,
+    "arbitrary_global_or_class_reconstruction_executed": false,
+    "anonymized_individual_prefix_rows_exported": true,
+    "anonymized_individual_endpoint_rows_exported": true,
+    "raw_cell_ids_or_member_paths_exported": false,
+    "third_party_split_labels_used": false,
+    "training_or_model_selection_performed": false,
+    "holdout_or_tongji_access": false
+  },
+  "scientific_increment": {
+    "current_support_family_increment": 0,
+    "current_comparable_increment": 0,
+    "current_model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "external_validation_increment": 0,
+    "tests_or_hashes_equal_scientific_support": false,
+    "reason": "processed-cohort selection, non-physical coordinate, and inspection-process comparability remain unresolved"
+  }
+}

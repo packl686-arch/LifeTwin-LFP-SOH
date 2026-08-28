@@ -1,0 +1,17 @@
+{
+  "schema_version": "lifetwin.engineering_receipt_supersession.v1",
+  "recorded_at": "2026-08-24T22:34:34.5940001+08:00",
+  "superseded_receipt": {
+    "path": "research/early_cycle_shift/q1_v2_outputs/V2_METHOD_FOUNDATION_ENGINEERING_RECEIPT_20260824.json",
+    "sha256": "4afaea5ff54351cbc620256cbc0406ffbf4c7c2e72fc6ab77d30c1a29fadeb40",
+    "receipt_time": "2026-08-24T22:19:06.2418122+08:00"
+  },
+  "status": "superseded_intermediate_engineering_snapshot",
+  "reason": "Certified implementation and test files changed after the receipt time while forward L=0, coordinate-basis, multistart, time-origin, discrete-time, and immutable-history corrections were still being integrated.",
+  "mandatory_interpretation": "The superseded receipt and its 130-passed statement do not authenticate the current file set and must not be cited as a current reproducibility receipt or scientific result.",
+  "replacement_status": "pending_stable_code_matrix_and_post_test_hashing",
+  "scientific_count_increment": {
+    "development_families": 0,
+    "holdout_families": 0
+  }
+}

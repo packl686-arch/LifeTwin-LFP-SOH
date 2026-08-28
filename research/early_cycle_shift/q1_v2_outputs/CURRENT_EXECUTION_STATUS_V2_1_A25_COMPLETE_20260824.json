@@ -1,0 +1,41 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a25.complete",
+  "status_time": "2026-08-24T11:53:10+08:00",
+  "latest_completed_execution": {
+    "run_id": "STANFORD_HIERARCHICAL_SCHEMA_PROTOCOL_ROLE_AND_CALLSITE_AUDIT_V2_1_A25_A1",
+    "execution_status": "completed",
+    "completed_member_count": 181,
+    "expected_member_count": 181,
+    "result_sha256": "e9e885fe176144966d48bd18db9c3b4a9d44ccfa1e7d06d7ba98ea87c19252f4",
+    "manifest_sha256": "dd8a7bfd3e68f549bb307b97e2aabd76e63e70f4279d378b9ca5c4c0aefcf84b",
+    "completion_marker_sha256": "0826d1c7840313f35bf40387249a8191b50628466ff133811b84d7612c18f389",
+    "internal_hierarchy_status": "passed",
+    "protocol_entry_roles_present_all_members": true,
+    "reconstruction_callsites_present": false,
+    "current_interpretation": "static_ID_based_role_result_only_cannot_prove_absence_of_cross_role_alias",
+    "numeric_semantics_endpoint_support_or_measurement_comparability_evaluated": false,
+    "source_count_increment": 0
+  },
+  "current_effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A26_20260824",
+    "effective_protocol_chain_sha256": "5968f4db8a09a3eb6899cad5c8bb29e523fad6b1981dddcb475178b6f860fd9f",
+    "protocol_pointer_sha256": "0a6c97cd1c0b4f2598190321bcc92a012c92dbe5559e14fca93aa1fd26b9d8f4",
+    "implementation_lock_sha256": "b54048440146b8b9a46a30a54c280da492be68b859a4971c20be2217a39fd7a9",
+    "engineering_validation_receipt_sha256": "5f919a6f418db83d3e9e9f4294c95ec5db72b7202f6776c891159ee982661eb8",
+    "execution_status": "running_to_natural_close"
+  },
+  "A26_in_flight": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "status": "running",
+    "last_seen_member_ordinal": 1,
+    "numeric_semantic_access_authorized": false
+  },
+  "source_gate_counts": {
+    "support_qualified_development": 4,
+    "analysis_eligible_comparable_development": 3,
+    "interval_internal_holdout": 0
+  },
+  "training_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

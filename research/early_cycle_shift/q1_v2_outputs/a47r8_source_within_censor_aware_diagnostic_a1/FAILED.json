@@ -1,0 +1,9 @@
+{
+  "schema_version": "lifetwin.a47r8.failed.v0.1",
+  "run_id": "A47R8_SOURCE_WITHIN_CENSOR_AWARE_DIAGNOSTIC_A1_20260826",
+  "terminal_status": "failed_engineering_or_diagnostic",
+  "exception_type": "TypeError",
+  "exception_message": "_log_probs() takes 5 positional arguments but 6 were given",
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true
+}

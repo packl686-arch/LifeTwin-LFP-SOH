@@ -1,0 +1,28 @@
+{
+  "lock_id": "FARASIS_RAW_ACQUISITION_IMPLEMENTATION_LOCK_A12_20260824",
+  "freeze_time": "2026-08-24T04:38:00+08:00",
+  "timing_class": "post_A12_effective_protocol_post_unit_tests_pre_first_download_request",
+  "protocol_effective_sha256": "f0593eca7fef906b7f50ec8aa921ea07b5fe2d1e49b71977172d1a5b9549e220",
+  "run_id": "FARASIS_RAW_ACQUISITION_V2_1_A12_A1",
+  "implementation_sha256": {
+    "src/lifetwin/data/byte_custody.py": "5e45ae35fa08fcca03fc28833c79c587270d580dcb092d15c26d5288f6bfac0d",
+    "scripts/acquire_farasis_raw_a12.py": "1db7b90b8bdfd66865c5e4bd0f821f83dd94d118f53949633401fedd83bb60f8",
+    "tests/test_byte_custody.py": "4cdab13bdab486c41c2b1758e68fe9bbd60ce3eb32062314c7390b78de41ea52"
+  },
+  "pre_execution_test_evidence": {
+    "result": "5 passed",
+    "ruff_result": "passed",
+    "covered_cases": [
+      "streaming byte count MD5 SHA256 and leading magic",
+      "size mutation failure",
+      "MD5 mutation failure",
+      "ZIP magic mutation failure",
+      "existing partial refusal"
+    ]
+  },
+  "partial_archive_exists_before_execution": false,
+  "completed_archive_exists_before_execution": false,
+  "member_listing_authorized": false,
+  "numeric_access_authorized": false,
+  "training_authorized": false
+}

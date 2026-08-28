@@ -1,0 +1,12 @@
+{
+  "PDF_or_supplement_access_authorized": false,
+  "amendment_a19_bundle_sha256": "46a0b4d680d890d40f9575085ce492c83a1c5ec5d04a85518fb93fe8c8803cc0",
+  "effective_protocol_chain_sha256": "e87e82005dced664afb8302dbf020fd5095cf00c645f3afbe86a5206b76a84fb",
+  "parent_effective_protocol_chain_sha256": "66ffc0df45f8934306bf9ac4926bac16cd78779b62544830bacf85754d4570d8",
+  "payload_or_numeric_access_authorized": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A19_20260824",
+  "run_id": "STANFORD_FIRST_PARTY_DOI_LINEAGE_V2_1_A19_A1",
+  "source_count_increment": 0,
+  "third_party_split_firewall_persists": true,
+  "training_authorized": false
+}

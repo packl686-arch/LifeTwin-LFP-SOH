@@ -1,0 +1,124 @@
+{
+  "analysis_role": "post_result_development_descriptive_sensitivity",
+  "cell_count": 40,
+  "comparisons": {
+    "persistence_80": {
+      "both_interval_count": 40,
+      "censor_type_change_count_within_overlap": 0,
+      "changed_interval_count": 0,
+      "changed_interval_fraction": 0.0,
+      "comparator": "persistence_80",
+      "comparator_risk_set_count": 40,
+      "interval_width_shift_comparator_minus_primary": {
+        "max_abs": 0.0,
+        "max_signed": 0.0,
+        "median": 0.0,
+        "min_signed": 0.0,
+        "n": 40,
+        "q90_abs": 0.0
+      },
+      "left_bound_shift_comparator_minus_primary": {
+        "max_abs": 0.0,
+        "max_signed": 0.0,
+        "median": 0.0,
+        "min_signed": 0.0,
+        "n": 40,
+        "q90_abs": 0.0
+      },
+      "primary_risk_set_count": 40,
+      "right_bound_shift_comparator_minus_primary": {
+        "max_abs": 0.0,
+        "max_signed": 0.0,
+        "median": 0.0,
+        "min_signed": 0.0,
+        "n": 40,
+        "q90_abs": 0.0
+      },
+      "risk_set_comparator_only_count": 0,
+      "risk_set_jaccard": 1.0,
+      "risk_set_overlap_count": 40,
+      "risk_set_primary_only_count": 0
+    },
+    "threshold_79": {
+      "both_interval_count": 40,
+      "censor_type_change_count_within_overlap": 0,
+      "changed_interval_count": 40,
+      "changed_interval_fraction": 1.0,
+      "comparator": "threshold_79",
+      "comparator_risk_set_count": 40,
+      "interval_width_shift_comparator_minus_primary": {
+        "max_abs": 0.0,
+        "max_signed": 0.0,
+        "median": 0.0,
+        "min_signed": 0.0,
+        "n": 40,
+        "q90_abs": 0.0
+      },
+      "left_bound_shift_comparator_minus_primary": {
+        "max_abs": 15.0,
+        "max_signed": 15.0,
+        "median": 4.0,
+        "min_signed": 2.0,
+        "n": 40,
+        "q90_abs": 7.0
+      },
+      "primary_risk_set_count": 40,
+      "right_bound_shift_comparator_minus_primary": {
+        "max_abs": 15.0,
+        "max_signed": 15.0,
+        "median": 4.0,
+        "min_signed": 2.0,
+        "n": 40,
+        "q90_abs": 7.0
+      },
+      "risk_set_comparator_only_count": 0,
+      "risk_set_jaccard": 1.0,
+      "risk_set_overlap_count": 40,
+      "risk_set_primary_only_count": 0
+    },
+    "threshold_81": {
+      "both_interval_count": 40,
+      "censor_type_change_count_within_overlap": 0,
+      "changed_interval_count": 40,
+      "changed_interval_fraction": 1.0,
+      "comparator": "threshold_81",
+      "comparator_risk_set_count": 40,
+      "interval_width_shift_comparator_minus_primary": {
+        "max_abs": 0.0,
+        "max_signed": 0.0,
+        "median": 0.0,
+        "min_signed": 0.0,
+        "n": 40,
+        "q90_abs": 0.0
+      },
+      "left_bound_shift_comparator_minus_primary": {
+        "max_abs": 9.0,
+        "max_signed": -1.0,
+        "median": -3.0,
+        "min_signed": -9.0,
+        "n": 40,
+        "q90_abs": 7.200000000000003
+      },
+      "primary_risk_set_count": 40,
+      "right_bound_shift_comparator_minus_primary": {
+        "max_abs": 9.0,
+        "max_signed": -1.0,
+        "median": -3.0,
+        "min_signed": -9.0,
+        "n": 40,
+        "q90_abs": 7.200000000000003
+      },
+      "risk_set_comparator_only_count": 0,
+      "risk_set_jaccard": 1.0,
+      "risk_set_overlap_count": 40,
+      "risk_set_primary_only_count": 0
+    }
+  },
+  "model_loss_or_nll_impact_computed": false,
+  "model_loss_or_nll_impact_pending_reason": "no_A5_frozen_predictions_exist; endpoint labels cannot be fed back into selection",
+  "primary_endpoint": "primary_80",
+  "schema_version": "lifetwin.interval_endpoint_shift_audit.a5.v1",
+  "source_file": "research/early_cycle_shift/q1_v2_outputs/michigan_interval_recertification_a5_a1/cell_interval_endpoints_development_only.jsonl",
+  "source_file_sha256": "70b0b1ebed5eb9bc345b33d8e76be00bc001e79cacb5741f956584736b6c55bd",
+  "training_authorized": false
+}

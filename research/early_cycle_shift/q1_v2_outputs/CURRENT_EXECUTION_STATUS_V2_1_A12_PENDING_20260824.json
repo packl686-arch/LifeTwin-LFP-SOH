@@ -1,0 +1,49 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a12.pending",
+  "status_time": "2026-08-24T04:33:40+08:00",
+  "effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A12_20260824",
+    "effective_protocol_chain_sha256": "f0593eca7fef906b7f50ec8aa921ea07b5fe2d1e49b71977172d1a5b9549e220",
+    "receipt_sha256": "e2207882555663e22f9e6ff6565db852fe4ff448962ef2c307da4003c9cb46c2",
+    "effective_manifest_sha256": "04de7936da67424ffdf23a683abb6cddd006874da06d4234a2011dac435279eb",
+    "candidate_draft_status": "03_53_draft_was_incomplete_and_never_effective",
+    "preacquisition_partial_path_absent": true,
+    "preacquisition_completed_path_absent": true
+  },
+  "current_source_gate_snapshot": {
+    "path": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "counts": {
+      "support_qualified_development": 4,
+      "analysis_eligible_comparable_development": 3,
+      "interval_internal_holdout": 0
+    }
+  },
+  "Farasis": {
+    "canonical_role": "development_candidate",
+    "raw_byte_custody_status": "authorized_pending_not_started",
+    "raw_archive_expected_size_bytes": 8988222015,
+    "raw_archive_expected_md5": "f52a422126fd80c6722eb6e05508f4e1",
+    "raw_archive_partial_exists": false,
+    "raw_archive_completed_exists": false,
+    "raw_member_names_seen": false,
+    "raw_headers_or_rows_seen": false,
+    "raw_numeric_or_outcome_values_seen": false,
+    "imported_lifetime_workbook_opened": false,
+    "development_family_count_increment": 0,
+    "measurement_comparability_status": "not_evaluated",
+    "scientific_support_status": "not_evaluated"
+  },
+  "RWTH": {
+    "canonical_role": "process-sealed internal holdout candidate with validated byte custody; not qualified or scored",
+    "container_metadata_scope": "ZIP64 trailer and central-directory metadata structure internally consistent",
+    "member_payload_CRC_verified": false,
+    "local_header_consistency_verified": false,
+    "source_count_increment": 0
+  },
+  "source_gate_passed": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

@@ -1,0 +1,8 @@
+{
+  "completion_marker_written_last": true,
+  "payload_manifest_sha256": "dcbdf98feb865a2b0cf0de1ca09018ea23d9d31a1fda8ef049e30d0d8c8638bd",
+  "protocol_sha256": "7f6ac2fbefaa0c45109550eca93ce06b103e93c2c320db1a1dca265828580b5d",
+  "run_id": "NASA_AMES_ORDINARY_AGEING_COORDINATE_QC_A43R2R1_V2_1_A1",
+  "schema_version": "lifetwin.run_complete.v1.a43r2r1",
+  "scientific_gate_status": "post_result_coordinate_qc_complete_no_scientific_increment"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.a47.complete.v0.1",
+  "run_id": "A47_INTERVAL_AFT_BASELINE_COMPARISON_A1",
+  "terminal_status": "completed_source_within_family_aft_baseline_diagnostic",
+  "aggregate_sha256": "c457dad3f9f43b57d4bed06bfa43f76ccce75bf8ccdad05d63d5d23aef3fde50",
+  "payload_manifest_sha256": "002d69eacbb678dab86ed71dbeaeb7f587db72ff0b6d5c8961ec0f7bbe4a7221",
+  "scientific_evidence_increment": 0,
+  "source_gate_or_model_ready_increment": 0,
+  "holdout_accessed": false,
+  "tongji_accessed": false
+}

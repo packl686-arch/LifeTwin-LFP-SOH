@@ -1,0 +1,8 @@
+{
+  "schema_version": "lifetwin.a46.diagnostic.supersession_notice.v0.1",
+  "run_id": "A46_SOURCE_WITHIN_FAMILY_INTERVAL_DIAGNOSTIC_A1",
+  "status": "intermediate_payload_superseded",
+  "superseded_by": "A46_SOURCE_WITHIN_FAMILY_INTERVAL_DIAGNOSTIC_A1R1",
+  "reason": "the first output was written before COMPLETE.json, PAYLOAD_MANIFEST.json, and diagnostic_report.md were added; its aggregate is retained but must not be used as the public reproduction entry",
+  "scientific_evidence_increment": 0
+}

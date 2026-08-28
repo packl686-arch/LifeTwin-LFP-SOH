@@ -1,0 +1,67 @@
+{
+  "cohort": {
+    "all_135_locally_frozen_physical_cells_required": true,
+    "all_segments_required": true,
+    "paper_124_cell_subset_used_as_filter": false,
+    "subgroups_count_as_one_source_family": true
+  },
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "endpoint_variants": [
+    [
+      "primary_80",
+      0.8,
+      false
+    ],
+    [
+      "persistence_80",
+      0.8,
+      true
+    ],
+    [
+      "threshold_79",
+      0.79,
+      false
+    ],
+    [
+      "threshold_81",
+      0.81,
+      false
+    ]
+  ],
+  "implementation_sha256": {
+    "scripts/recertify_matr_interval_a6.py": "d23cd31013858988b60ff68db395dbcbeae2f8bb38cc6b9504725f0f5bee1643",
+    "src/lifetwin/data/interval_endpoint_variants_a5.py": "25ebc09ed31aac60d8f0b854e126c412efe0fd53125111e2309a2b8ed39d0049",
+    "src/lifetwin/data/matr_interval_recertification_a6.py": "beb4c97171691ca840006dd9f7e191b954e4e9919ca867f3e4a7e2fb406211ce",
+    "tests/test_matr_interval_recertification_a6.py": "bc746ff43f6f1ec8aa66c0d14a41a70a7c984d36ca3059e94e45707e34cdf7dd"
+  },
+  "input_sha256": {
+    "research/early_cycle_shift/MATR_CAMPAIGN_ASSIGNMENT_V0.csv": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+    "research/early_cycle_shift/MATR_FASTCHARGE_SNAPSHOT_MANIFEST_V0.json": "0e5f3fef73129df75fbe8405d6220e311f983057f5789340c849d1e75d7b71ef",
+    "research/early_cycle_shift/MATR_QUALIFICATION_RULE_V0.json": "0172307c1825676e3ac679b06d85033352005a3eb54a67aa231a4ba7b56ddda9"
+  },
+  "measurement_and_coordinate": {
+    "coordinate_class": "one_based_chronological_concatenated_BEEP_summary_position",
+    "fixed_reference_capacity_Ah": 1.1,
+    "interpolation_extrapolation_or_monotonic_repair": false,
+    "landmark_coordinate": 100,
+    "measurement_class": "BEEP_summary_per_recorded_cycle_discharge_capacity_Ah"
+  },
+  "role": "development_only",
+  "rule_id": "MATR_INTERVAL_RECERTIFICATION_RULE_A6_20260824",
+  "run_id": "MATR_INTERVAL_RECERTIFICATION_A6_A1",
+  "same_run_id_retry_allowed": false,
+  "scientific_gate": {
+    "both_required": true,
+    "minimum_p100_at_risk_cells": 25,
+    "minimum_p100_interval_events": 25,
+    "threshold_reduction_allowed": false
+  },
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "timing": {
+    "A6_model_prediction_seen": false,
+    "V1_model_results_seen": true,
+    "legacy_first_recorded_counts_seen": true,
+    "post_result_mechanical_recertification": true
+  },
+  "training_authorized": false
+}

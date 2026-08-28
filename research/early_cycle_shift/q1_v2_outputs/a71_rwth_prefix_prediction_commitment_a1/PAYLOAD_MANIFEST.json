@@ -1,0 +1,21 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-28T10:14:12.157889+08:00",
+  "finalized_at_utc": "2026-08-28T02:14:12.157889Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "failure_report.json",
+      "sha256": "93947a0fed2fece32ba706854cb38ae233cbf0053c288cd9dcff80484727c75f",
+      "size_bytes": 356
+    }
+  ],
+  "payload_file_count": 1,
+  "payload_total_size_bytes": 356,
+  "relative_path_encoding": "posix",
+  "reservation_id": "8e0e52a7738a47adb220bb649f033aae",
+  "run_basename": "a71_rwth_prefix_prediction_commitment_a1",
+  "run_id": "A71_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828",
+  "schema_version": 1
+}

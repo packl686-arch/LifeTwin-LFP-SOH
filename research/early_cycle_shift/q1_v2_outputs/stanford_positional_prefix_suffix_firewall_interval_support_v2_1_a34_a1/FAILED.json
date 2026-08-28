@@ -1,0 +1,14 @@
+{
+  "A30_result_remains_immutable_and_diagnostic_only": true,
+  "A31_run_id_remains_unexecuted_and_not_reused": true,
+  "A32_scientific_engine_remains_immutable": true,
+  "A33_interrupted_run_remains_immutable_and_not_retried": true,
+  "computation_status": "failed",
+  "exception_message": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\76827\\\\Documents\\\\Codex\\\\2026-07-19\\\\ai\\\\LifeTwin-Competition-Workspace\\\\research\\\\early_cycle_shift\\\\q1_v2_outputs\\\\stanford_positional_prefix_suffix_firewall_interval_support_v2_1_a34_a1.inprogress-259452\\\\stanford_positional_prefix_suffix_interval_support_audit.json'",
+  "exception_type": "FileNotFoundError",
+  "holdout_input_truth_or_score_accessed": false,
+  "pickle_reconstruction_or_object_deserialization_executed": false,
+  "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+  "source_count_increment": 0,
+  "training_or_model_selection_performed": false
+}

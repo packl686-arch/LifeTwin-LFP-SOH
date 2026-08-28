@@ -1,0 +1,16 @@
+{
+  "schema_version": "lifetwin.a53.payload_manifest.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A53_D_LFPDATA_MATLAB_HEADER_INVENTORY_20260826",
+  "run_id": "A53_D_LFPDATA_MATLAB_HEADER_INVENTORY_A1_20260826",
+  "payloads": {
+    "aggregate_matlab_header_inventory.json": "7c7b9381f508985539e462eaddeb789efaafd53aacf600b680ece736a3fe455b",
+    "structure_inventory_report.md": "86a610d79045f35fb87d366546c3c242050ba3cc8541618361a2563a924f62e0"
+  },
+  "scientific_evidence_increment": 0,
+  "source_family_increment": 0,
+  "comparable_family_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "payload_values_read": false,
+  "individual_rows_exported": false
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "lifetwin.snl_lfp_local_qualification_rule.v0.1",
+  "generated_at_utc": "2026-08-22T17:48:35.205Z",
+  "rule_id": "SNL_LFP_LOCAL_PREFIX_AND_L80_V0_20260823",
+  "campaign_id": "SNL_PREGER_MULTI_CHEM_2020",
+  "source_family_id": "SNL_COMMERCIAL_18650",
+  "source_snapshot_id": "SNL_PREGER_LFP_LOCAL_30PAIRS_60CSV_20260823",
+  "source_manifest_content_sha256": "bdaefc02f6abbfdfb67889a8649410944efcb70d145d4fe9b7db89608000cdc6",
+  "source_manifest_file_sha256": "b11fc5d258f59c476e008c1491689a0a4fd9ee944b47eb569d6e51b6c0f110cd",
+  "header_schema_file_sha256": "c869ce4578f2375fb62646320a2d7cf173153172d330710438011c74f57ece5d",
+  "evidence": {
+    "official_study_uri": "https://www.batteryarchive.org/snl_study.html",
+    "official_usage_policy_uri": "https://www.batteryarchive.org/study_summaries.html",
+    "primary_paper_doi": "10.1149/1945-7111/abae37",
+    "published_lfp_cell": "A123 APR18650M1A commercial LFP/graphite 1.1 Ah",
+    "published_full_window_v": [
+      2.0,
+      3.6
+    ],
+    "published_capacity_check": "three 0-100 percent SOC charge-discharge cycles at 0.5C",
+    "published_regular_soc_windows": [
+      "0-100",
+      "20-80",
+      "40-60"
+    ]
+  },
+  "rules": {
+    "landmark_cycles": [
+      50,
+      100
+    ],
+    "qualification_input_file_kind": "cycle_data",
+    "timeseries_numeric_access": false,
+    "cycle_index_rule_id": "SNL_CYCLE_INDEX_ZERO_OR_ONE_BASED_CONSECUTIVE_V0",
+    "cycle_index_definition": "Cycle_Index must be finite integral strictly increasing and consecutive; the first value must be 0 or 1 and an offset is applied so canonical cycle_index is exactly 1 through N",
+    "row_order_policy": "source row order must agree with increasing Cycle_Index; no sorting repair",
+    "complete_prefix_definition": "canonical cycle_index contains every exact integer 1 through p",
+    "q_ref_rule_id": "SNL_PREGER_LFP_NOMINAL_1P1AH_V0",
+    "q_ref_ah": 1.1,
+    "capacity_column": "Discharge_Capacity (Ah)",
+    "required_numeric_columns_policy": "Cycle_Index, Min_Voltage (V), Max_Voltage (V), and Discharge_Capacity (Ah) must parse as finite numeric values for every cycle_data row; any violation fails the complete run",
+    "capacity_value_policy": "all discharge capacities must be non-negative; selected full-window capacity observations and every released prefix capacity must be strictly positive",
+    "capacity_check_rule_id": "SNL_FULL_VOLTAGE_WINDOW_2P0_3P6_TOL0P1_V0",
+    "capacity_check_definition": "a cycle is an L80 capacity-check observation only when Min_Voltage (V) <= 2.10 and Max_Voltage (V) >= 3.50",
+    "capacity_check_min_voltage_upper_bound_v": 2.1,
+    "capacity_check_max_voltage_lower_bound_v": 3.5,
+    "capacity_check_tolerance_basis": "fixed 0.10 V inward tolerance from the published 2.0-3.6 V full LFP window; prevents 20-80 and 40-60 regular partial-window capacities from being misclassified as SOH",
+    "soh_definition": "selected full-window Discharge_Capacity (Ah) / 1.1 Ah",
+    "l80_rule_id": "first_observed_full_window_soh_le_0p8_no_interpolation_v0",
+    "l80_definition": "first selected full-window cycle with SOH <= 0.8",
+    "threshold_inclusive": true,
+    "interpolation": false,
+    "extrapolation": false,
+    "monotonic_repair": false,
+    "outlier_removal": false,
+    "recovery_policy": "an earlier observed full-window SOH <= 0.8 remains the event after recovery",
+    "soh_at_landmark_definition": "most recent selected full-window SOH at or before canonical cycle p",
+    "at_risk_definition": "complete prefix, a selected full-window observation at or before p, latest SOH(p) > 0.8, and no selected L80 at or before p",
+    "right_censor_definition": "at risk at p, at least one selected full-window observation after p, and no selected L80 through the final selected observation",
+    "outcome_missing_definition": "at risk at p but no selected full-window observation after p",
+    "release_population_definition": "at risk at p with observed post-p L80 or right-censored full-window follow-up",
+    "released_prefix_columns": [
+      "source_family_id",
+      "campaign_id",
+      "snapshot_id",
+      "physical_cell_id",
+      "cycle_index",
+      "discharge_capacity_ah",
+      "min_voltage_v",
+      "max_voltage_v",
+      "q_ref_ah",
+      "q_ref_rule_id",
+      "is_full_window_capacity_check",
+      "capacity_rule_id",
+      "cycle_index_rule_id",
+      "upstream_snapshot_id"
+    ],
+    "separate_prefix_rule": "p50 and p100 independently verify and reread the frozen 30 cycle_data files; p50 is never derived from a p100 release",
+    "minimum_sample_gate_id": "MAIN_LODO_MIN25_V0_20260822",
+    "minimum_at_risk_per_prefix": 25,
+    "minimum_observed_l80_after_landmark_per_prefix": 25,
+    "minimum_common_p50_p100_observed_l80": 25
+  },
+  "custody": {
+    "allowed_role": "development",
+    "raw_csv_redistribution": false,
+    "individual_l80_exported": false,
+    "timeseries_numeric_values_opened": false,
+    "confirmation_eligible": false,
+    "training_authorized_by_rule": false
+  },
+  "pre_numeric_access_assertions": {
+    "known_physical_cell_count": 30,
+    "known_file_pair_count": 30,
+    "cycle_data_header_open_count": 30,
+    "timeseries_header_open_count": 30,
+    "csv_data_row_parse_count": 0,
+    "numeric_capacity_value_parse_count": 0,
+    "individual_l80_or_followup_parse_count": 0
+  }
+}

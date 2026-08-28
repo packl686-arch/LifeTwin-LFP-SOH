@@ -1,0 +1,17 @@
+{
+  "assertions": {
+    "active_ambiguous_status_absent": true,
+    "holdout_scoring_authorized": false,
+    "metric_does_not_assign_scientific_gate": true,
+    "numerical_likelihood_unchanged": true,
+    "training_authorized": false
+  },
+  "bundle_sha256": "2c7e20653c22b66bdc257633d75b6c5894c1aeaa054017c50a016abad102f433",
+  "decision": "A5_interval_status_vocabulary_locked_computation_only",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/INTERVAL_STATUS_VOCABULARY_LOCK_A5_20260824.json": "b3d8ff96f73783a4b27f0f9bea586457acf7d1399109facbeea31473d4765989",
+    "research/early_cycle_shift/q1_protocol_v2/INTERVAL_STATUS_VOCABULARY_LOCK_A5_20260824.md": "ec4efb8f189eb2f5fab979abf7f5603c319f615f068567b713a9aa4ab43cf82f",
+    "src/lifetwin/evaluation/interval_survival_a5.py": "142a387049cde8e15ce28d2a81932c3d1b5f7af7128c1292c82f4888affe401a",
+    "tests/test_interval_survival_a5.py": "ccbe2c5724bfb773db20a0a60f3391f5c1e81ccd539f55bbdf2098a212e34827"
+  }
+}

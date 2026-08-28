@@ -1,0 +1,35 @@
+﻿{
+    "package":  "LifeTwin-v029-fitting-handoff-20260814",
+    "created_utc":  "2026-08-14T13:15:18.0401590Z",
+    "repository":  "https://github.com/packl686-arch/LifeTwin-LFP-SOH.git",
+    "source_branch":  "codex/v029-formalization-20260814",
+    "source_commit":  "dea1dfe6f7b809db9bfa16dd91d5f3c3672ef880",
+    "purpose":  "development fitting-component reproduction and result-blind diagnosis only",
+    "formal_attempt_reuse_allowed":  false,
+    "excluded":  [
+                     "artifacts",
+                     "sealed truth",
+                     "raw data",
+                     "operator evidence",
+                     "large model outputs",
+                     "virtual environments",
+                     "local caches"
+                 ],
+    "files":  [
+                  {
+                      "name":  "LifeTwin-v029-source-dea1dfe6.zip",
+                      "bytes":  3687888,
+                      "sha256":  "2dcb2bc384e629fcad295189107f4c8f9c19ae3c233d2e5ee6d6b9f4b5171292"
+                  },
+                  {
+                      "name":  "LifeTwin-v029-repository.bundle",
+                      "bytes":  3104403,
+                      "sha256":  "71780702c650a042619117908d7695e4d8ad2b2c6c9394a8a71df957ad27ddc0"
+                  },
+                  {
+                      "name":  "RECIPIENT_CODEX_GUIDE.md",
+                      "bytes":  9165,
+                      "sha256":  "950f2c23fd5f9c1e095c650a767c6fc230c5b18edd247aef726ba44cbd6d979b"
+                  }
+              ]
+}

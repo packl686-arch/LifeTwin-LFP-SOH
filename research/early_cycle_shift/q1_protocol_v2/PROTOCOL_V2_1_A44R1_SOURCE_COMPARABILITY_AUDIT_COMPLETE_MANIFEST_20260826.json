@@ -1,0 +1,24 @@
+{
+  "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/a44r1a1/comparability_aggregate.json",
+  "aggregate_sha256": "5795982b29f4d3c4fc843894b5b8648fee7c72dc6f3442bbade625fe1eb6d55d",
+  "audit_protocol_id": "LIFETWIN_Q1_V2_1_A44R1_20260826",
+  "comparable_increment": 0,
+  "complete_path": "research/early_cycle_shift/q1_v2_outputs/a44r1a1/COMPLETE.json",
+  "complete_sha256": "8bfb461b4d8645d5c987d6d0450b75be7941207c9dac14ea2ba021ceea6a2e61",
+  "effective_at": "2026-08-26T07:48:06.569526+08:00",
+  "holdout_increment": 0,
+  "model_ready_increment": 0,
+  "overlay_id": "LIFETWIN_Q1_V2_1_A44R1_SOURCE_COMPARABILITY_AUDIT_COMPLETE_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "protocol_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A44R1_SOURCE_COMPARABILITY_AUDIT_20260826.json",
+  "protocol_sha256": "831501fc560b38a8f39e3b8eb55fd563ac718d2c338e175ace31832a4993ded8",
+  "schedule_car_common_sensitivity_all_false": true,
+  "schema_version": "lifetwin.source_overlay_manifest.v1.a44r1.complete",
+  "scientific_evidence_increased": false,
+  "source_family_ids": [
+    "MATR_A123_FASTCHARGE",
+    "MICHIGAN_BATTERY_LAB_NMC",
+    "UCONN_ISU_ILCC_AGING"
+  ],
+  "support_increment": 0
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "lifetwin.a53r1.failure.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A53R1_D_LFPDATA_MATLAB_HEADER_INVENTORY_20260826",
+  "run_id": "A53R1_D_LFPDATA_MATLAB_HEADER_INVENTORY_A1_20260826",
+  "terminal_status": "failed_execution_before_aggregate_write",
+  "failure_stage": "MATLAB_header_metadata_shape_parser",
+  "exception_type": "A53ContractError",
+  "exception_summary": "MATLAB whos-file table metadata uses shape text [] not accepted by the initial parser",
+  "payload_values_read": false,
+  "cell_identity_read": false,
+  "capacity_or_endpoint_read": false,
+  "scientific_qualification_attempted": false,
+  "scientific_evidence_increment": 0,
+  "source_family_increment": 0,
+  "comparable_family_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "interpretation": "engineering metadata-parser failure only; not source invalidity, zero events, or a scientific gate result",
+  "superseded_by": "LIFETWIN_Q1_V2_1_A53R2_D_LFPDATA_MATLAB_HEADER_INVENTORY_20260826"
+}

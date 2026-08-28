@@ -1,0 +1,75 @@
+{
+  "schema_version": "lifetwin.s3.failure_lineage.v1",
+  "registry_id": "S3_FAILURE_LINEAGE_A74R2_20260828",
+  "status": "immutable_failure_markers_for_release_candidate",
+  "scientific_evidence_increment": 0,
+  "failed_markers": [
+    {
+      "attempt": "A55",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a55_source_specific_endpoint_coarsening_a1/FAILED.json",
+      "sha256": "2697eb53f0d41c39c83770c4cd5c052c22c1d882ee2673d2b5eaba06bb826fbc",
+      "superseded_by": "A55R2"
+    },
+    {
+      "attempt": "A55R1",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a55r1_source_specific_endpoint_coarsening_a1/FAILED.json",
+      "sha256": "e6e3d4519303c9c01af776cf7a3d2864f27ed80a3cbea60925ed9f829c4edb6e",
+      "superseded_by": "A55R2"
+    },
+    {
+      "attempt": "A59R1",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a59r1_trajectory_source_within_efficacy_a1/FAILED.json",
+      "sha256": "6718286e73730d809de6143ae8961eb384cb9d268d85aa777f675fbd80990ea8",
+      "superseded_by": "A59R3"
+    },
+    {
+      "attempt": "A59R2",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a59r2_trajectory_source_within_efficacy_a1/FAILED.json",
+      "sha256": "3c0b09ad104075665a6b89e5c0e14fb58b458516d8aeca5179bc4e40f2796fc7",
+      "superseded_by": "A59R3"
+    },
+    {
+      "attempt": "A61",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a61_interval_pairwise_lodo_a1/FAILED.json",
+      "sha256": "6f9c27279d23c8ab9b76d5a2e75e840f6d565e7c638c247cec516986c99d1a24",
+      "superseded_by": "A61R1"
+    },
+    {
+      "attempt": "A71",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71_rwth_prefix_prediction_commitment_a1/FAILED.json",
+      "sha256": "4747cfe1a9d73254dcd1cff1f9fa301bf7850441e3979243dd5a4761d837fa1e",
+      "superseded_by": "A71R3"
+    },
+    {
+      "attempt": "A71R1",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71r1_rwth_prefix_prediction_commitment_a1/FAILED.json",
+      "sha256": "405afe24f61a6c93ae3d52461effc156d1edb34c05e44d2021e2956f1505271e",
+      "superseded_by": "A71R3"
+    },
+    {
+      "attempt": "A71R2",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a71r2_rwth_prefix_prediction_commitment_a1/FAILED.json",
+      "sha256": "c80ccf0a1c8574a57880c1170a6c12f4b881db19353152e69ec8c8544e8f63dd",
+      "superseded_by": "A71R3"
+    },
+    {
+      "attempt": "A72",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a72_rwth_endpoint_qualification_and_holdout_score_a1/FAILED.json",
+      "sha256": "40688588e4cf59659aa17ff4523f44c8de0e65dd745d8f1be9b040cf71b990ea",
+      "superseded_by": "A72R2"
+    },
+    {
+      "attempt": "A72R1",
+      "path": "research/early_cycle_shift/q1_v2_outputs/a72r1_rwth_endpoint_qualification_and_holdout_score_a1/FAILED.json",
+      "sha256": "155967031b091997f494b0ebb872d82308d9fd00b2897bc32703adc9a00b5687",
+      "superseded_by": "A72R2"
+    }
+  ],
+  "current_successor_indices": [
+    "research/early_cycle_shift/reproducibility/A55R2_SOURCE_SPECIFIC_COARSENING_RESULT_INDEX_20260827.json",
+    "research/early_cycle_shift/reproducibility/A59R3_RESULT_INDEX_20260827.json",
+    "research/early_cycle_shift/reproducibility/A61R1_RESULT_INDEX_20260827.json",
+    "research/early_cycle_shift/reproducibility/A74_ATTRIBUTION_ABLATION_RESULT_INDEX_20260828.json"
+  ],
+  "interpretation_boundary": "A FAILED marker records an engineering or contract terminal state, not zero events, scientific null evidence, or an interchangeable source result."
+}

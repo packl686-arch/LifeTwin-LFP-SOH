@@ -1,0 +1,174 @@
+{
+  "schema_version": "lifetwin.a51.source_within_oof_uncertainty.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A51_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826",
+  "run_id": "A51_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "parent_run_id": "A47R14_SOURCE_WITHIN_FINITE_METRIC_DIAGNOSTIC_A1_20260826",
+  "analysis_role": "post_result_exploratory_source_within_paired_oof_uncertainty",
+  "input": {
+    "path": "research\\early_cycle_shift\\q1_v2_outputs\\a47r14_source_within_finite_metric_diagnostic_a1\\aggregate_source_within_censor_aware.json",
+    "sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2"
+  },
+  "bootstrap": {
+    "sampling_unit": "anonymous_physical_cell",
+    "cluster_bootstrap_available": false,
+    "replicates": 2000,
+    "seed": 20260826,
+    "percentile_method": "linear",
+    "confidence_level": 0.95
+  },
+  "scientific_evidence_increment": 0,
+  "source_gate_increment": 0,
+  "comparable_family_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_accessed": false,
+  "tongji_accessed": false,
+  "cross_source_ranking_performed": false,
+  "sources": {
+    "MATR_A123_FASTCHARGE": {
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "models": {
+        "lognormal": {
+          "status": "NA",
+          "failure_reason": "critical metric is not finite: folds[1].model.inner_nll_by_penalty['1.0']",
+          "n_oof_rows": 0,
+          "bootstrap": null
+        },
+        "weibull": {
+          "status": "complete",
+          "n_oof_rows": 134,
+          "n_unique_cells": 134,
+          "metrics": {
+            "model_nll": 4.394583781456675,
+            "baseline_nll": 4.940717319155851,
+            "delta_nll": -0.546133537699176,
+            "model_better_fraction": 0.15671641791044777
+          },
+          "bootstrap": {
+            "bootstrap_replicates": 2000,
+            "bootstrap_seed": 20260826,
+            "bootstrap_failed_reps": 0,
+            "model_nll_ci_95": [
+              3.7522456807941786,
+              5.046440446159963
+            ],
+            "baseline_nll_ci_95": [
+              4.399652344411324,
+              5.47280108174135
+            ],
+            "delta_nll_ci_95": [
+              -0.7811313255398973,
+              -0.2222427266982961
+            ],
+            "delta_bootstrap_sd": 0.14075679873934369
+          }
+        }
+      },
+      "cross_source_ranking_performed": false
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "models": {
+        "lognormal": {
+          "status": "complete",
+          "n_oof_rows": 189,
+          "n_unique_cells": 189,
+          "metrics": {
+            "model_nll": 2.275200338548703,
+            "baseline_nll": 3.0656671676967258,
+            "delta_nll": -0.7904668291480226,
+            "model_better_fraction": 0.10052910052910052
+          },
+          "bootstrap": {
+            "bootstrap_replicates": 2000,
+            "bootstrap_seed": 20260826,
+            "bootstrap_failed_reps": 0,
+            "model_nll_ci_95": [
+              2.1104868944008515,
+              2.4469994083208726
+            ],
+            "baseline_nll_ci_95": [
+              2.9318837418918706,
+              3.191449864112
+            ],
+            "delta_nll_ci_95": [
+              -0.933769935335167,
+              -0.6369973720555937
+            ],
+            "delta_bootstrap_sd": 0.0753069662412432
+          }
+        },
+        "weibull": {
+          "status": "complete",
+          "n_oof_rows": 189,
+          "n_unique_cells": 189,
+          "metrics": {
+            "model_nll": 2.2746823090561508,
+            "baseline_nll": 3.0310815767923884,
+            "delta_nll": -0.7563992677362376,
+            "model_better_fraction": 0.12169312169312169
+          },
+          "bootstrap": {
+            "bootstrap_replicates": 2000,
+            "bootstrap_seed": 20260826,
+            "bootstrap_failed_reps": 0,
+            "model_nll_ci_95": [
+              2.124671170745034,
+              2.4194182719689477
+            ],
+            "baseline_nll_ci_95": [
+              2.9054439973146553,
+              3.1520294999557663
+            ],
+            "delta_nll_ci_95": [
+              -0.875957151734278,
+              -0.6316877106740906
+            ],
+            "delta_bootstrap_sd": 0.0637492325940522
+          }
+        }
+      },
+      "cross_source_ranking_performed": false
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "models": {
+        "lognormal": {
+          "status": "complete",
+          "n_oof_rows": 40,
+          "n_unique_cells": 40,
+          "metrics": {
+            "model_nll": 5.79509032922211,
+            "baseline_nll": 5.621916077017952,
+            "delta_nll": 0.17317425220415844,
+            "model_better_fraction": 0.575
+          },
+          "bootstrap": {
+            "bootstrap_replicates": 2000,
+            "bootstrap_seed": 20260826,
+            "bootstrap_failed_reps": 0,
+            "model_nll_ci_95": [
+              5.3384865553026515,
+              6.495685931526654
+            ],
+            "baseline_nll_ci_95": [
+              5.229170586083509,
+              6.261795364628161
+            ],
+            "delta_nll_ci_95": [
+              0.042522197617507036,
+              0.3387584826409286
+            ],
+            "delta_bootstrap_sd": 0.07549586038641433
+          }
+        },
+        "weibull": {
+          "status": "NA",
+          "failure_reason": "A47R7ContractError: no finite inner NLL",
+          "n_oof_rows": 0,
+          "bootstrap": null
+        }
+      },
+      "cross_source_ranking_performed": false
+    }
+  }
+}

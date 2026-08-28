@@ -1,0 +1,145 @@
+{
+  "schema_version": "lifetwin.analysis_code_supplement_lock.v0.1",
+  "lock_id": "EARLY_CYCLE_WEEK9_12_ANALYSIS_CODE_SUPPLEMENT_V1_20260823",
+  "generated_at_utc": "2026-08-23T05:22:47.963Z",
+  "status": "frozen_ready_for_separate_human_authorization",
+  "base_protocol_freeze_record_file": "research/early_cycle_shift/PROTOCOL_FREEZE_RECORD_V1_20260823.json",
+  "base_protocol_freeze_record_file_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "protocol_amendment_v2_file": "research/early_cycle_shift/PROTOCOL_AMENDMENT_V2_20260823.json",
+  "protocol_amendment_v2_file_sha256": "c8da892d712add1462542a2f09475f2dd898bfa875c40e8c817f7cec500a19bd",
+  "protocol_amendment_v2_content_sha256": "be10b14044a3a93d6f54864bb836108452bee690053d1921a0ae2255501beec7",
+  "scope": "post_base_freeze_week9_h1_and_week10_12_h2_analysis_code_only",
+  "artifacts": [
+    {
+      "artifact_id": "protocol_amendment_v2",
+      "relative_path": "research/early_cycle_shift/PROTOCOL_AMENDMENT_V2_20260823.json",
+      "file_sha256": "c8da892d712add1462542a2f09475f2dd898bfa875c40e8c817f7cec500a19bd"
+    },
+    {
+      "artifact_id": "environment_lock_v1",
+      "relative_path": "research/early_cycle_shift/ENVIRONMENT_LOCK_V1_20260823.json",
+      "file_sha256": "f280f50ce409371a6714a477ff43bbd67958144bb286019dc4b536570b920616"
+    },
+    {
+      "artifact_id": "h1_analysis_code",
+      "relative_path": "src/lifetwin/experiments/early_cycle_h1.py",
+      "file_sha256": "86576b1abebc5d8e2d79fa2064226e4f7e3f3e6ae8f26e9c50d2be7cba06522b"
+    },
+    {
+      "artifact_id": "h1_analysis_tests",
+      "relative_path": "tests/test_early_cycle_h1.py",
+      "file_sha256": "9789020d95f949aa0cd951b2f57c8bcb6253ef1786c6b66bcff941a331aaece2"
+    },
+    {
+      "artifact_id": "h2_development_code",
+      "relative_path": "src/lifetwin/experiments/early_cycle_h2.py",
+      "file_sha256": "d22ffc7e662dde86e45abcfeb244df9d8616f4673ff87ee77825ef16ca61f123"
+    },
+    {
+      "artifact_id": "h2_development_tests",
+      "relative_path": "tests/test_early_cycle_h2.py",
+      "file_sha256": "6efca4d56873572bbb39a81f5e37d4ac69ade48ef4083e7ebf5a01e5d90c26f4"
+    },
+    {
+      "artifact_id": "h2_sealed_scoring_code",
+      "relative_path": "src/lifetwin/experiments/early_cycle_h2_sealed_scoring.py",
+      "file_sha256": "5454f4717002b0f54676b1b2fb4087c31ee19da355d75f96944cdd863b78b57d"
+    },
+    {
+      "artifact_id": "h2_sealed_scoring_tests",
+      "relative_path": "tests/test_early_cycle_h2_sealed_scoring.py",
+      "file_sha256": "026bde5f9a8bcba036c7fd0c7ae357df7286bfbc408847975b831b6333ba75c6"
+    },
+    {
+      "artifact_id": "analysis_lock_validator_code",
+      "relative_path": "src/lifetwin/experiments/early_cycle_analysis_lock.py",
+      "file_sha256": "1bc89c570a1d66fc92291546365ccb6ad643cb2d805b332d9132ab24dcfb7937"
+    },
+    {
+      "artifact_id": "analysis_lock_validator_tests",
+      "relative_path": "tests/test_early_cycle_analysis_lock.py",
+      "file_sha256": "156421ef32ae9e460e1fe273749f4305c32e7dcca04f000b473e7eef91dff25f"
+    },
+    {
+      "artifact_id": "canonical_integrity_dependency",
+      "relative_path": "src/lifetwin/data/integrity.py",
+      "file_sha256": "168e0833caf529d0e34e465f04e63b4f0e08716f0e54a89682b07a032d515893"
+    },
+    {
+      "artifact_id": "selective_metrics_dependency",
+      "relative_path": "src/lifetwin/evaluation/selective.py",
+      "file_sha256": "2296e6a49da2197fe7fd95fcdcebae69484b09755e9cbfd1798c9643efc66ded"
+    },
+    {
+      "artifact_id": "selective_scores_dependency",
+      "relative_path": "src/lifetwin/experiments/early_cycle_scores.py",
+      "file_sha256": "51d568206e8c5a8729ac053c3540db7bd9e729a6aaad0c6c7d6fe00faee0a5bf"
+    },
+    {
+      "artifact_id": "prediction_commitment_dependency",
+      "relative_path": "src/lifetwin/experiments/early_cycle_commitment.py",
+      "file_sha256": "e3a624bdbb3289716f5dd82a24ca7fecad951d62528c870f24a6ccf75f71da3c"
+    },
+    {
+      "artifact_id": "base_sealed_scoring_dependency",
+      "relative_path": "src/lifetwin/experiments/early_cycle_sealed_scoring.py",
+      "file_sha256": "4037d052d6452716b8ab4bbebfa7be0cc18a346988c7d9503ae9e3c3ddb9af66"
+    }
+  ],
+  "frozen_analysis_design": {
+    "primary_landmarks": [
+      50,
+      100
+    ],
+    "model_seeds": [
+      2026082311,
+      2026082312,
+      2026082313,
+      2026082314,
+      2026082315
+    ],
+    "bootstrap_seed": 2026082371,
+    "bootstrap_resamples": 2000,
+    "tie_break_seed": 2026082391,
+    "random_rejection_seed": 2026082381,
+    "random_rejection_permutations": 1000,
+    "target_selective_coverage": 0.8,
+    "h2_single_method_ids": [
+      "ambiguity_only",
+      "domain_only",
+      "uncertainty_only"
+    ],
+    "h2_joint_method_id": "joint_ambiguity_domain_uncertainty",
+    "h2_per_prefix_rule": "all_three_single_nonrandom_baselines_must_pass",
+    "h2_cross_landmark_rule": "both_p50_and_p100_must_pass",
+    "h3_status": "excluded_blocked_no_role_locked_few_shot_target"
+  },
+  "validation_evidence": {
+    "integrated_tests_passed": 295,
+    "integrated_tests_failed": 0,
+    "integrated_test_errors": 0,
+    "warnings": 1,
+    "warning_scope": "synthetic Gaussian-process optimizer lower-bound warning only",
+    "real_model_training_in_test_suite": false,
+    "synthetic_model_fit_tests_only": true,
+    "ruff_status": "passed"
+  },
+  "result_exposure_state": {
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_h1_h2_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "authorization_boundary": {
+    "train_authorization_artifact_exists": false,
+    "training_authorized": false,
+    "real_h1_h2_authorized": false,
+    "holdout_input_open_authorized": false,
+    "holdout_truth_release_authorized": false,
+    "holdout_scoring_authorized": false,
+    "lock_validation_authorizes_execution": false
+  },
+  "lock_content_sha256": "f38e0ff9e07076424a24d9f8064a99a89fdd27a01dafe51b41a088546ba03caa"
+}

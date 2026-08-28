@@ -1,0 +1,68 @@
+{
+  "bindings": {
+    "base_model_module": {
+      "path": "src/lifetwin/experiments/a59_trajectory_source_within_efficacy.py",
+      "sha256": "c33ac370f9ebe2a4a44df1ddffae19ddb251c4dbad6d2856c7d08e6e9b65938a"
+    },
+    "environment": {
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+    },
+    "model_module": {
+      "path": "src/lifetwin/models/survival_baselines_v2.py",
+      "sha256": "480789350e63ad860a98a82498b65d2e599c49ece655f59215a2ddcee24640ec"
+    },
+    "protocol": {
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A59R2_TRAJECTORY_SOURCE_WITHIN_EFFICACY_20260827.json",
+      "sha256": "5611843087216adc356eaa511ea06949c8a5de9022f12006e668d81029546020"
+    },
+    "runner": {
+      "path": "scripts/run_a59r2_trajectory_source_within_efficacy.py",
+      "sha256": "8855e546fb396bc82f8607b588df69342bb8b6f74c6ad719abb1048f31c53c56"
+    },
+    "runner_module": {
+      "path": "src/lifetwin/experiments/a59r2_trajectory_source_within_efficacy.py",
+      "sha256": "a9a05fbdd21518056b05d02adde0ab3a45b6485d2f46bf1292a4b84c9c5a061c"
+    },
+    "test": {
+      "path": "tests/test_a59r2_trajectory_source_within_efficacy.py",
+      "sha256": "c69af411e49fb8e9bbeb74c2a4323ec95ae16d61c4f64bf3da5159a5cd0f8ac8"
+    }
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a",
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3"
+    }
+  },
+  "execution_boundary": {
+    "current_pointer_unchanged": true,
+    "development_only": true,
+    "endpoint_or_suffix_values_exported": false,
+    "raw_archive_accessed": false,
+    "scientific_evidence_increment": 0,
+    "source_within_family_only": true,
+    "tongji_accessed": false
+  },
+  "implementation_bundle_sha256": "982133e5f7b23b7c3b44c0331167a7dcbf841c347282706fd74c9841e4292476",
+  "lock_type": "A59R2_IMPLEMENTATION_LOCK",
+  "post_result_forward_correction": true,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A59R2_TRAJECTORY_SOURCE_WITHIN_EFFICACY_20260827",
+  "protocol_sha256": "5611843087216adc356eaa511ea06949c8a5de9022f12006e668d81029546020",
+  "schema_version": 1,
+  "supersedes": "A59R1_TRAJECTORY_SOURCE_WITHIN_EFFICACY_A1_20260827"
+}

@@ -1,0 +1,558 @@
+{
+  "a61_failure_retained": "numerically saturated logistic probabilities rejected before any A61 result",
+  "a61r1_forward_correction": "finite probabilities clipped to the frozen epsilon with counts reported before scoring",
+  "advance_gate": {
+    "checks": {
+      "input_numerical_identity_contracts_passed": true,
+      "minimum_25_identifiable_pairs_every_source": true,
+      "trajectory_auc_at_least_0p55_every_source": false,
+      "trajectory_macro_auc_at_least_0p65": true,
+      "trajectory_macro_auc_gain_over_early10_at_least_0p02": false
+    },
+    "early10_macro_pair_auc": 0.8178686408091922,
+    "passed": false,
+    "passing_does_not_authorize_tongji_truth_access": true,
+    "trajectory_macro_pair_auc": 0.7849032188866483,
+    "trajectory_minus_early10_macro_pair_auc": -0.032965421922543925,
+    "trajectory_pair_auc_by_held_out_source": {
+      "MATR_A123_FASTCHARGE": 0.9604617658669687,
+      "MICHIGAN_BATTERY_LAB_NMC": 0.434074388496843,
+      "UCONN_ISU_ILCC_AGING": 0.9601735022961331
+    }
+  },
+  "analysis_eligible_comparable_increment": 0,
+  "computation_status": "completed_post_result_pairwise_source_family_lodo",
+  "current_pointer_unchanged": "A44R2",
+  "development_model_training_performed": true,
+  "family_macro_metrics": {
+    "direct_pos100_capacity_rank": {
+      "pair_accuracy": 0.3587992618159915,
+      "pair_auc": 0.31900491050937835,
+      "pair_log_loss": 5.780652707429099
+    },
+    "pairwise_logistic_early10": {
+      "pair_accuracy": 0.7630940121898492,
+      "pair_auc": 0.8178686408091922,
+      "pair_log_loss": 0.44697407247230386
+    },
+    "pairwise_logistic_trajectory": {
+      "pair_accuracy": 0.7468884688338041,
+      "pair_auc": 0.7849032188866483,
+      "pair_log_loss": 0.5916555673027585
+    },
+    "pairwise_random_forest_trajectory": {
+      "pair_accuracy": 0.61326103562073,
+      "pair_auc": 0.6378584945166965,
+      "pair_log_loss": 0.69720841462476
+    }
+  },
+  "folds": [
+    {
+      "at_risk_rows": 134,
+      "comparable_pair_count": 7024,
+      "held_out_source": "MATR_A123_FASTCHARGE",
+      "models": [
+        {
+          "coef": [
+            -0.5894903355188972,
+            -0.752930847061313,
+            -0.5968931625981669,
+            0.7360321467716615,
+            -0.06200425264555728
+          ],
+          "feature_kind": "trajectory",
+          "inner_family_lodo_log_loss_by_c": {
+            "0.01": 2.570511044850842,
+            "0.1": 11.021497610353343,
+            "1.0": 10.910374774940644,
+            "10.0": 10.612121260443201
+          },
+          "inner_probability_clipped_count_by_c": {
+            "0.01": 1,
+            "0.1": 10183,
+            "1.0": 9965,
+            "10.0": 9258
+          },
+          "model_id": "pairwise_logistic_trajectory",
+          "outer_probability_clipped_count": 0,
+          "pair_accuracy": 0.880125284738041,
+          "pair_auc": 0.9604617658669687,
+          "pair_log_loss": 0.5119880567959042,
+          "probability_clip_epsilon": 1e-12,
+          "scaler": {
+            "mean": [
+              0.8302066379415586,
+              0.8144840972754723,
+              0.8045419138464031,
+              -0.00029587273727382915,
+              0.0002776008810990623
+            ],
+            "scale": [
+              0.22936619041982573,
+              0.2268286630279765,
+              0.22015628129805753,
+              0.00026629218522475383,
+              0.00048180666705056386
+            ]
+          },
+          "selected_c": 0.01,
+          "test_pair_count": 7024,
+          "train_pair_count": 15590
+        },
+        {
+          "coef": [
+            -1.0599448182255502,
+            0.49026155054159676,
+            0.33920479891664645,
+            -1.0391307064684325,
+            0.0
+          ],
+          "feature_kind": "early10",
+          "inner_family_lodo_log_loss_by_c": {
+            "0.01": 1.7359241450118437,
+            "0.1": 1.8233265195091015,
+            "1.0": 1.8787440681717649,
+            "10.0": 1.9158557821744164
+          },
+          "inner_probability_clipped_count_by_c": {
+            "0.01": 13172,
+            "0.1": 13470,
+            "1.0": 13666,
+            "10.0": 13764
+          },
+          "model_id": "pairwise_logistic_early10",
+          "outer_probability_clipped_count": 0,
+          "pair_accuracy": 0.8794134396355353,
+          "pair_auc": 0.9686734394467617,
+          "pair_log_loss": 0.20595728370879884,
+          "probability_clip_epsilon": 1e-12,
+          "scaler": {
+            "mean": [
+              0.8302066379415586,
+              -0.008774045384661245,
+              -0.0012713983031288941,
+              0.8359285845721682,
+              10.0
+            ],
+            "scale": [
+              0.22936619041982573,
+              0.02339496684780206,
+              0.002623288357959137,
+              0.23256844232269902,
+              1.0
+            ]
+          },
+          "selected_c": 0.01,
+          "test_pair_count": 7024,
+          "train_pair_count": 15590
+        },
+        {
+          "feature_kind": "trajectory",
+          "fixed_hyperparameters": {
+            "max_depth": 4,
+            "max_features": "sqrt",
+            "min_samples_leaf": 5,
+            "n_estimators": 300,
+            "random_state": 20260827
+          },
+          "model_id": "pairwise_random_forest_trajectory",
+          "pair_accuracy": 0.6601651480637813,
+          "pair_auc": 0.7468074474798203,
+          "pair_log_loss": 0.6193976123761408,
+          "test_pair_count": 7024,
+          "train_pair_count": 15590
+        },
+        {
+          "feature_kind": "pos100",
+          "fit_role": "outcome_free_training_family_scaler_no_label_fit",
+          "model_id": "direct_pos100_capacity_rank",
+          "pair_accuracy": 0.45743166287015946,
+          "pair_auc": 0.45151921352921476,
+          "pair_log_loss": 0.6930454387251318,
+          "test_pair_count": 7024,
+          "training_family_scaler": {
+            "mean": [
+              0.8045419138464034
+            ],
+            "scale": [
+              0.22015628129805753
+            ]
+          }
+        }
+      ],
+      "qc": {
+        "at_risk_complete_prefix_count": 134,
+        "non_primary_endpoint_count": 405,
+        "not_at_risk_complete_prefix_count": 0,
+        "prefix_count_complete": 134,
+        "prefix_count_total": 135,
+        "prefix_incomplete_exclusion_count": 1,
+        "prefix_incomplete_exclusions": [
+          {
+            "anonymous_cell_key": "7d0020182425fd85ae8dfc95d78484cac602b0acede08cd6a1ab6e9b638c5476",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 1,
+            "record_index": 127
+          }
+        ],
+        "primary_endpoint_count": 135
+      },
+      "training_sources": [
+        "MICHIGAN_BATTERY_LAB_NMC",
+        "UCONN_ISU_ILCC_AGING"
+      ]
+    },
+    {
+      "at_risk_rows": 40,
+      "comparable_pair_count": 777,
+      "held_out_source": "MICHIGAN_BATTERY_LAB_NMC",
+      "models": [
+        {
+          "coef": [
+            -0.4992324979566604,
+            -1.0194824957289896,
+            -0.8076927238546775,
+            1.8075608240248808,
+            -0.7363042299706952
+          ],
+          "feature_kind": "trajectory",
+          "inner_family_lodo_log_loss_by_c": {
+            "0.01": 0.46935282188664734,
+            "0.1": 0.5069855372162575,
+            "1.0": 0.5596512067051352,
+            "10.0": 0.8537375769477425
+          },
+          "inner_probability_clipped_count_by_c": {
+            "0.01": 986,
+            "0.1": 1489,
+            "1.0": 1708,
+            "10.0": 2109
+          },
+          "model_id": "pairwise_logistic_trajectory",
+          "outer_probability_clipped_count": 0,
+          "pair_accuracy": 0.47361647361647363,
+          "pair_auc": 0.434074388496843,
+          "pair_log_loss": 0.7852141063387624,
+          "probability_clip_epsilon": 1e-12,
+          "scaler": {
+            "mean": [
+              0.8700862401601156,
+              0.858917255896425,
+              0.8516069523501263,
+              -0.00035491563475230576,
+              0.0007573803328262588
+            ],
+            "scale": [
+              0.20277944071515802,
+              0.2030738409441413,
+              0.19942698762778022,
+              0.0002262731257410272,
+              0.0006281510198082889
+            ]
+          },
+          "selected_c": 0.01,
+          "test_pair_count": 777,
+          "train_pair_count": 21837
+        },
+        {
+          "coef": [
+            -0.8463550223579487,
+            3.212780249181811,
+            3.9128658299228523,
+            -1.4482109799240408,
+            0.0
+          ],
+          "feature_kind": "early10",
+          "inner_family_lodo_log_loss_by_c": {
+            "0.01": 0.2734002519568533,
+            "0.1": 0.23230153046610186,
+            "1.0": 0.24920766233743885,
+            "10.0": 0.3460511715057294
+          },
+          "inner_probability_clipped_count_by_c": {
+            "0.01": 0,
+            "0.1": 0,
+            "1.0": 0,
+            "10.0": 299
+          },
+          "model_id": "pairwise_logistic_early10",
+          "outer_probability_clipped_count": 0,
+          "pair_accuracy": 0.5276705276705277,
+          "pair_auc": 0.5262840239825967,
+          "pair_log_loss": 0.6945307120707039,
+          "probability_clip_epsilon": 1e-12,
+          "scaler": {
+            "mean": [
+              0.8700862401601156,
+              -0.25100248233417727,
+              -0.014116813206423932,
+              0.8979483968008252,
+              10.0
+            ],
+            "scale": [
+              0.20277944071515802,
+              0.3021387702268013,
+              0.01599568577060779,
+              0.21829487665436093,
+              1.0
+            ]
+          },
+          "selected_c": 0.1,
+          "test_pair_count": 777,
+          "train_pair_count": 21837
+        },
+        {
+          "feature_kind": "trajectory",
+          "fixed_hyperparameters": {
+            "max_depth": 4,
+            "max_features": "sqrt",
+            "min_samples_leaf": 5,
+            "n_estimators": 300,
+            "random_state": 20260827
+          },
+          "model_id": "pairwise_random_forest_trajectory",
+          "pair_accuracy": 0.47361647361647363,
+          "pair_auc": 0.41894930227622434,
+          "pair_log_loss": 0.8536903246137539,
+          "test_pair_count": 777,
+          "train_pair_count": 21837
+        },
+        {
+          "feature_kind": "pos100",
+          "fit_role": "outcome_free_training_family_scaler_no_label_fit",
+          "model_id": "direct_pos100_capacity_rank",
+          "pair_accuracy": 0.4749034749034749,
+          "pair_auc": 0.44370788454395926,
+          "pair_log_loss": 0.6953927257768929,
+          "test_pair_count": 777,
+          "training_family_scaler": {
+            "mean": [
+              0.8516069523501266
+            ],
+            "scale": [
+              0.19942698762778027
+            ]
+          }
+        }
+      ],
+      "qc": {
+        "at_risk_complete_prefix_count": 40,
+        "non_primary_endpoint_count": 120,
+        "not_at_risk_complete_prefix_count": 0,
+        "prefix_count_complete": 40,
+        "prefix_count_total": 40,
+        "prefix_incomplete_exclusion_count": 0,
+        "prefix_incomplete_exclusions": [],
+        "primary_endpoint_count": 40
+      },
+      "training_sources": [
+        "MATR_A123_FASTCHARGE",
+        "UCONN_ISU_ILCC_AGING"
+      ]
+    },
+    {
+      "at_risk_rows": 189,
+      "comparable_pair_count": 14813,
+      "held_out_source": "UCONN_ISU_ILCC_AGING",
+      "models": [
+        {
+          "coef": [
+            0.44927614303090113,
+            -0.927769558487278,
+            -0.11706780219811934,
+            1.1219416786955043,
+            -1.3852390408377893
+          ],
+          "feature_kind": "trajectory",
+          "inner_family_lodo_log_loss_by_c": {
+            "0.01": 2.015197266562227,
+            "0.1": 3.3342843412348557,
+            "1.0": 3.2019014308969522,
+            "10.0": 3.204533979806163
+          },
+          "inner_probability_clipped_count_by_c": {
+            "0.01": 0,
+            "0.1": 0,
+            "1.0": 0,
+            "10.0": 0
+          },
+          "model_id": "pairwise_logistic_trajectory",
+          "outer_probability_clipped_count": 949,
+          "pair_accuracy": 0.886923648146898,
+          "pair_auc": 0.9601735022961331,
+          "pair_log_loss": 0.4777645387736089,
+          "probability_clip_epsilon": 1e-12,
+          "scaler": {
+            "mean": [
+              0.9816885975370413,
+              0.9818223191415438,
+              0.9783231234478008,
+              -0.0003041782194327701,
+              0.0009715552381285192
+            ],
+            "scale": [
+              0.012144615960307987,
+              0.01293251819409403,
+              0.014289143944520135,
+              0.0001791970505696202,
+              0.0006764827124215815
+            ]
+          },
+          "selected_c": 0.01,
+          "test_pair_count": 14813,
+          "train_pair_count": 7801
+        },
+        {
+          "coef": [
+            0.17993796364359588,
+            0.9906835889099365,
+            0.992049711346102,
+            -1.1577550561392291,
+            0.0
+          ],
+          "feature_kind": "early10",
+          "inner_family_lodo_log_loss_by_c": {
+            "0.01": 0.7588728239117839,
+            "0.1": 1.0840417297614078,
+            "1.0": 9.271843945020269,
+            "10.0": 10.899426538358133
+          },
+          "inner_probability_clipped_count_by_c": {
+            "0.01": 1153,
+            "0.1": 605,
+            "1.0": 3995,
+            "10.0": 4679
+          },
+          "model_id": "pairwise_logistic_early10",
+          "outer_probability_clipped_count": 139,
+          "pair_accuracy": 0.8821980692634848,
+          "pair_auc": 0.9586484589982185,
+          "pair_log_loss": 0.4404342216374088,
+          "probability_clip_epsilon": 1e-12,
+          "scaler": {
+            "mean": [
+              0.9816885975370413,
+              -0.4550590232970887,
+              -0.024601404051553023,
+              1.0264526247147114,
+              10.0
+            ],
+            "scale": [
+              0.012144615960307987,
+              0.28020871684533205,
+              0.015117658213755655,
+              0.021870623774493267,
+              1.0
+            ]
+          },
+          "selected_c": 0.01,
+          "test_pair_count": 14813,
+          "train_pair_count": 7801
+        },
+        {
+          "feature_kind": "trajectory",
+          "fixed_hyperparameters": {
+            "max_depth": 4,
+            "max_features": "sqrt",
+            "min_samples_leaf": 5,
+            "n_estimators": 300,
+            "random_state": 20260827
+          },
+          "model_id": "pairwise_random_forest_trajectory",
+          "pair_accuracy": 0.7060014851819348,
+          "pair_auc": 0.7478187337940451,
+          "pair_log_loss": 0.6185373068843855,
+          "test_pair_count": 14813,
+          "train_pair_count": 7801
+        },
+        {
+          "feature_kind": "pos100",
+          "fit_role": "outcome_free_training_family_scaler_no_label_fit",
+          "model_id": "direct_pos100_capacity_rank",
+          "pair_accuracy": 0.1440626476743401,
+          "pair_auc": 0.06178763345496102,
+          "pair_log_loss": 15.953519957785275,
+          "test_pair_count": 14813,
+          "training_family_scaler": {
+            "mean": [
+              0.9783231234478004
+            ],
+            "scale": [
+              0.014289143944520138
+            ]
+          }
+        }
+      ],
+      "qc": {
+        "at_risk_complete_prefix_count": 189,
+        "non_primary_endpoint_count": 753,
+        "not_at_risk_complete_prefix_count": 58,
+        "prefix_count_complete": 247,
+        "prefix_count_total": 251,
+        "prefix_incomplete_exclusion_count": 4,
+        "prefix_incomplete_exclusions": [
+          {
+            "anonymous_cell_key": "2607ae0c1049668ccdc927463f56a6a96ee303e0312e31d1a254df581fc9022d",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 62,
+            "record_index": 4
+          },
+          {
+            "anonymous_cell_key": "491ed1767037fc5ccb14eb4e39b8385d1e8ca59c3ae9986ece223258e84b71b9",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 86,
+            "record_index": 230
+          },
+          {
+            "anonymous_cell_key": "d043f515bc2a31f37c8ef4fbd8aed7d42c439b1a9975ad3f789d607cc037853b",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 63,
+            "record_index": 231
+          },
+          {
+            "anonymous_cell_key": "1c7ec42a7e17e7006b8534d6c57347f14ceb1af84757fbf074a44ef2bb13920e",
+            "endpoint_or_suffix_values_exported": false,
+            "exclusion_reason": "prefix_incomplete_before_landmark",
+            "observed_prefix_length": 62,
+            "record_index": 232
+          }
+        ],
+        "primary_endpoint_count": 251
+      },
+      "training_sources": [
+        "MATR_A123_FASTCHARGE",
+        "MICHIGAN_BATTERY_LAB_NMC"
+      ]
+    }
+  ],
+  "interpretation": "post-result forward cross-family pairwise LODO diagnostic; requires a separately frozen model and sealed target-family confirmation before efficacy claim",
+  "interval_holdout_increment": 0,
+  "model_ready_increment": 0,
+  "pair_count_by_source": {
+    "MATR_A123_FASTCHARGE": 7024,
+    "MICHIGAN_BATTERY_LAB_NMC": 777,
+    "UCONN_ISU_ILCC_AGING": 14813
+  },
+  "prediction_commitment_created": false,
+  "protocol_id": "LIFETWIN_Q1_V2_1_A61R1_INTERVAL_PAIRWISE_LODO_20260827",
+  "run_id": "A61R1_INTERVAL_PAIRWISE_LODO_A1_20260827",
+  "schema_version": 1,
+  "scientific_evidence_increment": 0,
+  "source_gate_increment": 0,
+  "tongji_prefix_accessed": false,
+  "tongji_truth_accessed": false,
+  "total_possible_pair_count_by_source": {
+    "MATR_A123_FASTCHARGE": 8911,
+    "MICHIGAN_BATTERY_LAB_NMC": 780,
+    "UCONN_ISU_ILCC_AGING": 17766
+  },
+  "unidentified_pair_count_by_source": {
+    "MATR_A123_FASTCHARGE": 1887,
+    "MICHIGAN_BATTERY_LAB_NMC": 3,
+    "UCONN_ISU_ILCC_AGING": 2953
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "RWTH_fixed_margin_same_pair_count": 603,
+  "RWTH_primary_minus_direct_accuracy": 0.0,
+  "RWTH_primary_minus_direct_auc": 0.0022921120490160263,
+  "checks": {
+    "clean_recomputation_exact_match": "passed",
+    "no_individual_identity_export": "passed",
+    "payload_hashes": "passed",
+    "report_semantics": "passed",
+    "same_pair_JSONL_exact_match": "passed"
+  },
+  "machine_readable_conclusion": "no_clear_general_holdout_value_add_over_direct_pos5",
+  "output_complete_sha256": "e6f5b9d2c09844845875a0d43b0a6402c90c08576c25dfe0dd0a1fea64d22895",
+  "output_manifest_sha256": "16e3987d51f15ec2ac3ec8e9f3a037f33a91fb41429066fca9d0033cd6131ad4",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A74_ATTRIBUTION_ABLATION_20260828",
+  "run_id": "A74_ATTRIBUTION_ABLATION_A1_20260828",
+  "schema_version": "lifetwin.a74.attribution_ablation.semantic_audit.v1",
+  "scientific_evidence_increment": 0,
+  "validated_at_utc": "2026-08-28T04:44:19.495454+00:00",
+  "validation_status": "passed",
+  "validator_sha256": "c5fe819d00cf8090cb67134ef2109bd47a8c362412f73cafb4bffab7d92497f1"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "lifetwin.a52r1.execution_receipt.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_20260826",
+  "run_id": "A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_A1_20260826",
+  "execution_status": "completed_outcome_free_container_metadata_inventory",
+  "command": ".\\.venv\\Scripts\\python.exe -m lifetwin.experiments.mat_structure_inventory_a52 --protocol research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_20260826.json --output research/early_cycle_shift/q1_v2_outputs/a52r1_d_lfpdata_mat_structure_inventory_a1/aggregate_structure_inventory.json",
+  "exit_code": 0,
+  "environment": {
+    "python_executable": ".venv\\Scripts\\python.exe",
+    "runner_sha256": "dc4d87f2f0acca03510d4edd4204ea0ec43ec75bb893ffbecd1d95fc9158bb98",
+    "test_sha256": "e179938352744e8c9b2b380c0fe52329899ce50ec74b6f83c856adc9e1c7fe65"
+  },
+  "protocol_sha256": "727d9fc3e694ae8d04d64e8be04f2b3fb5cda41362b8cdf3422cf21cd02f4590",
+  "input_file_sha256": {
+    "D:/LFPData/2018-02-20_batchdata_updated_struct_errorcorrect.mat": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+    "D:/LFPData/2018-04-03_varcharge_batchdata_updated_struct_errorcorrect.mat": "348626d881c273847405f6cf87de4f3a998f181322d8aae2b62c3c38f0d76995",
+    "D:/LFPData/initialdata_all.mat": "6749aee75bee6f6efc0218ecf7dfa58515350ded91e4dd7f6d2c447049c6680d",
+    "D:/LFPData/finaldata_4.mat": "a84a4fc6203e9b9ad5ef626aef334fe66576e06aeac7a825b23b314c8373bf41",
+    "D:/LFPData/finaldata_6and8.mat": "bf69dc8c4301b9380f0889db5e0773a196b3f3aa5cf4fb689aece1810c3b4574"
+  },
+  "payload_sha256": {
+    "aggregate_structure_inventory.json": "deda58b97e25e3a721863e687ea17067cdbe092b024e0f01f7b688910e54ecb8",
+    "structure_inventory_report.md": "ca0480b32d8d55d76493e054edcdb45b3e7354c9628282fd1b07dbcd91bcfc6c",
+    "PAYLOAD_MANIFEST.json": "33364e10cc29f167a296add97c10b773e3d558b5f9663eefb1df0e1d6c7e5c3b",
+    "COMPLETE.json": "13d2f227fb5a9c3c3a30b73551983357784d3199d2ab9d36da01b16c9928a085"
+  },
+  "scientific_boundary": "header-only candidate screen; no array values, identities, capacity, lifetime, L80, censoring or model features; all scientific increments zero"
+}

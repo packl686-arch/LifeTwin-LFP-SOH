@@ -1,0 +1,243 @@
+{
+  "schema_version": "lifetwin.jes.claim_evidence_map.v1",
+  "map_id": "LIFETWIN_JES_CLAIM_EVIDENCE_MAP_A74R2_20260828",
+  "status": "s2_full_manuscript_claim_map",
+  "evidence_cutoff": "2026-08-28",
+  "scientific_evidence_increment": 0,
+  "new_model_fit_or_statistical_test": false,
+  "manuscript": "research/early_cycle_shift/manuscript/LIFETWIN_JES_FULL_MANUSCRIPT_A74R2_20260828.md",
+  "supplement": "research/early_cycle_shift/manuscript/LIFETWIN_JES_SUPPLEMENT_A74R2_20260828.md",
+  "interpretation_rule": "Each manuscript EVIDENCE:Cxx marker must resolve exactly once here. Hash identity establishes provenance, not scientific validity. Boundaries remain part of every claim.",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "summary": "Article positioning, internal-holdout terminology, and no-superiority boundary follow the user-approved claim lock.",
+      "run_ids": ["LIFETWIN_CORRECTION4_MANUSCRIPT_CLAIM_LOCK_A74R1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_protocol_v2/LIFETWIN_CORRECTION4_MANUSCRIPT_CLAIM_LOCK_A74R1_20260828.json", "sha256": "b8bae0a33d617318ad40ca651c6ec18b46940d04aa4fc53d8458cbdde8fc1d81"}
+      ],
+      "boundary": "Positioning lock; not a scientific result."
+    },
+    {
+      "claim_id": "C02",
+      "summary": "Four development families, pair-identifiability scoring, and the two process-sealed sequences.",
+      "run_ids": ["A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_A1_20260827", "A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827", "A72R2_RWTH_ENDPOINT_QUALIFICATION_HOLDOUT_SCORE_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/aggregate_four_source_lodo.json", "sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1/aggregate_pairwise_score.json", "sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json", "sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958"}
+      ],
+      "boundary": "The two holdouts used different frozen model generations and are not a same-model comparison."
+    },
+    {
+      "claim_id": "C03",
+      "summary": "A74 source reversal, RWTH same-pair metrics, and eight-margin sensitivity.",
+      "run_ids": ["A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json", "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308"},
+        {"path": "research/early_cycle_shift/reproducibility/A74_ATTRIBUTION_ABLATION_SEMANTIC_VALIDATION_20260828.json", "sha256": "7dcb861b42428da5c007ad223dca10165db2b19128f14e1aaf695032a391a8be"}
+      ],
+      "boundary": "Margin 0.10 was selected after development results; all margins are descriptive post-result attribution."
+    },
+    {
+      "claim_id": "C04",
+      "summary": "Development and holdout roles, Tongji consumption, and RWTH internal process-sealed status.",
+      "run_ids": ["A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827", "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260827", "A71R3_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828", "A72R2_RWTH_ENDPOINT_QUALIFICATION_HOLDOUT_SCORE_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1/aggregate_pairwise_score.json", "sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json", "sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/rwth_prediction_commitment.json", "sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba"}
+      ],
+      "boundary": "Neither holdout is external, independent-institutional, or blinded validation."
+    },
+    {
+      "claim_id": "C05",
+      "summary": "Source-specific observation coordinates and blocked absolute-L80 comparability.",
+      "run_ids": ["A49_OBSERVATION_PROCESS_AUDIT_20260826", "A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a49_observation_process_audit_20260826/aggregate_observation_process_audit.json", "sha256": "efaa72e19ee2cf48e3971e38ada955bb8c21f90f8f9cb4aaef07e28447b44655"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json", "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308"}
+      ],
+      "boundary": "Observation ordinals are not renamed as a common physical-cycle clock."
+    },
+    {
+      "claim_id": "C06",
+      "summary": "Four-family development flow, 480 feature rows, 25,943 identifiable pairs, and family-equal weighting.",
+      "run_ids": ["A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_A1_20260827", "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260827"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/aggregate_four_source_lodo.json", "sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json", "sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e"}
+      ],
+      "boundary": "Equal fitting weight does not establish physical measurement interchangeability."
+    },
+    {
+      "claim_id": "C07",
+      "summary": "Interval/censoring pair-order identifiability rules.",
+      "run_ids": ["A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_A1_20260827", "A72R2_RWTH_ENDPOINT_QUALIFICATION_HOLDOUT_SCORE_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/aggregate_four_source_lodo.json", "sha256": "d75864199a6e95efb443fac026b23caff23440d204c37e2c3af2e566aee59091"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_accepted_pair_truth_and_scores.jsonl", "sha256": "a032ed4d3d1a5f6360d48cb4e472b8bb534f436a153dee44468f210145133831"}
+      ],
+      "boundary": "Overlapping intervals and censor-versus-censor pairs remain unlabelled."
+    },
+    {
+      "claim_id": "C08",
+      "summary": "Five-position outcome-free prefix and nine frozen features.",
+      "run_ids": ["A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_A1_20260827", "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260827"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a65_four_source_pairwise_ood_lodo_a1/feature_records.jsonl", "sha256": "24b75ff3e100448da715af8e907fa579a9d17aa267bd0853b1c7e2d15f4c2d11"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json", "sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e"}
+      ],
+      "boundary": "No follow-up, event, censoring, or target-truth field is a prefix predictor."
+    },
+    {
+      "claim_id": "C09",
+      "summary": "Executed fair same-pair comparators and non-executed literature comparator boundary.",
+      "run_ids": ["A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/same_pair_metrics.jsonl", "sha256": "a0858c84a00e9a3799d4c6d3eccc49baf881d9943351cdfeb488f4d1726f46d8"},
+        {"path": "research/early_cycle_shift/q1_protocol_v2/LIFETWIN_CORRECTION4_MANUSCRIPT_CLAIM_LOCK_A74R1_20260828.json", "sha256": "b8bae0a33d617318ad40ca651c6ec18b46940d04aa4fc53d8458cbdde8fc1d81"}
+      ],
+      "boundary": "Delta-Q(V), BatteryLife/CyclePatch, and BatLiNet are not claimed inferior without same-input execution."
+    },
+    {
+      "claim_id": "C10",
+      "summary": "Issuance rule, result-informed margin 0.10, and complete margin grid.",
+      "run_ids": ["A66_POOLED_CONFIDENCE_SELECTOR_A1_20260827", "A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a66_pooled_confidence_selector_a1/aggregate_confidence_selector.json", "sha256": "9081eee465640a17eb1b0058bfda8711bf761b0a9b83a7a77aa07ceff4bde954"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/margin_sensitivity.jsonl", "sha256": "0d52d4d85d264e15fcc1d8cc5f515c7c157d55e59a4a334b721dcd4c0dc48b49"}
+      ],
+      "boundary": "The sensitivity grid is descriptive; it did not redefine the primary metric or drop a source."
+    },
+    {
+      "claim_id": "C11",
+      "summary": "RWTH prediction commitment preceded permitted truth access.",
+      "run_ids": ["A67_FINAL_FOUR_SOURCE_MODEL_A1_20260827", "A71R3_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828", "A72R2_RWTH_ENDPOINT_QUALIFICATION_HOLDOUT_SCORE_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json", "sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/rwth_prediction_commitment.json", "sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json", "sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958"},
+        {"path": "research/early_cycle_shift/reproducibility/A72R2_RWTH_HOLDOUT_SCORE_SEMANTIC_VALIDATION_20260828.json", "sha256": "531d4ee79a3dede759491c40b894e8d06cde68f724e669364d9d206e0d3ede90"}
+      ],
+      "boundary": "Same-repository procedural sealing; not third-party blinding."
+    },
+    {
+      "claim_id": "C12",
+      "summary": "A73 conditional fixed-prediction physical-cell bootstrap design.",
+      "run_ids": ["A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/reproducibility/A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828.json", "sha256": "3e42468bad1e68309beaad202670176422d3f39174758a4d80cf2754a60b9c1b"}
+      ],
+      "boundary": "Conditional on frozen predictions; excludes refitting, selection, and new-source uncertainty."
+    },
+    {
+      "claim_id": "C13",
+      "summary": "RWTH cell, pair, issuance, rejection, and identifiability flow.",
+      "run_ids": ["A71R3_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828", "A72R2_RWTH_ENDPOINT_QUALIFICATION_HOLDOUT_SCORE_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a71r3_rwth_prefix_prediction_commitment_a1/rwth_prediction_commitment.json", "sha256": "e1162356ce3ee23dd4e95bc530c1222d0eeaef07ac81ad5f3fed41b0111e20ba"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json", "sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958"}
+      ],
+      "boundary": "Performance denominator is the 603 issued and truth-identifiable pairs, not all 1,128 pairs."
+    },
+    {
+      "claim_id": "C14",
+      "summary": "Development-source reversal on identical accepted pairs at margin 0.10.",
+      "run_ids": ["A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/same_pair_metrics.jsonl", "sha256": "a0858c84a00e9a3799d4c6d3eccc49baf881d9943351cdfeb488f4d1726f46d8"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json", "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308"}
+      ],
+      "boundary": "Post-result attribution; Farasis is retained and direct position-5 is a fair comparator."
+    },
+    {
+      "claim_id": "C15",
+      "summary": "RWTH same-pair point metrics for primary, direct position-5, and random forest.",
+      "run_ids": ["A72R2_RWTH_ENDPOINT_QUALIFICATION_HOLDOUT_SCORE_A1_20260828", "A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json", "sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json", "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308"}
+      ],
+      "boundary": "Primary does not dominate direct position-5; its RWTH log loss and Brier score are worse."
+    },
+    {
+      "claim_id": "C16",
+      "summary": "A73 paired AUC-difference bootstrap intervals cross zero.",
+      "run_ids": ["A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/reproducibility/A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828.json", "sha256": "3e42468bad1e68309beaad202670176422d3f39174758a4d80cf2754a60b9c1b"}
+      ],
+      "boundary": "Supplementary conditional stability diagnostic, not algorithm-level inference."
+    },
+    {
+      "claim_id": "C17",
+      "summary": "RWTH coverage and accuracy across all eight margins.",
+      "run_ids": ["A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/margin_sensitivity.jsonl", "sha256": "0d52d4d85d264e15fcc1d8cc5f515c7c157d55e59a4a334b721dcd4c0dc48b49"}
+      ],
+      "boundary": "Higher accuracy at larger margins reflects easier selected pairs and lower coverage."
+    },
+    {
+      "claim_id": "C18",
+      "summary": "Confidence-margin difficulty strata retain unfavorable and tied rows.",
+      "run_ids": ["A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/pair_difficulty_metrics.jsonl", "sha256": "0cc40cf7c6069baf02479654b7471c54e3d45e263e91e60fe30a62f3845309c0"}
+      ],
+      "boundary": "No result-driven stratum deletion."
+    },
+    {
+      "claim_id": "C19",
+      "summary": "Truth-separation and interval-width strata, including empty rows, show no predeclared >=25-pair simultaneous accuracy-and-AUC gain.",
+      "run_ids": ["A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/pair_difficulty_metrics.jsonl", "sha256": "0cc40cf7c6069baf02479654b7471c54e3d45e263e91e60fe30a62f3845309c0"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json", "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308"}
+      ],
+      "boundary": "Empty and degenerate strata remain explicit."
+    },
+    {
+      "claim_id": "C20",
+      "summary": "Tongji committed holdout failed, rejection worsened risk, and the source was consumed.",
+      "run_ids": ["A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827", "A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1/aggregate_pairwise_score.json", "sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/tongji_failure_attribution.json", "sha256": "834a9ecb2e78cb88ebbdb43afe7338b43a5710e71cafb6d62e787ea09c303cfe"}
+      ],
+      "boundary": "No sign flip, retraining, reopening, or conversion to development data."
+    },
+    {
+      "claim_id": "C21",
+      "summary": "RWTH task-gate success does not establish clear incremental model value; Tongji and RWTH are different model generations.",
+      "run_ids": ["A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827", "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260827", "A72R2_RWTH_ENDPOINT_QUALIFICATION_HOLDOUT_SCORE_A1_20260828", "A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a64_tongji_custody_pairwise_score_a1/aggregate_pairwise_score.json", "sha256": "8514e749aab7c31d64e4c8e75148283348d145ba371fc584a84d8ad84a42e4fe"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json", "sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json", "sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308"}
+      ],
+      "boundary": "Procedural contrast only; causal mechanism is not established by aggregate evidence."
+    },
+    {
+      "claim_id": "C22",
+      "summary": "Data roles, historical V1 use, current development/holdout roles, and redistribution boundaries.",
+      "run_ids": ["D_LFPDATA_USAGE_BOUNDARY_CURRENT_R7_20260828", "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260827"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/reproducibility/D_LFPDATA_USAGE_BOUNDARY_CURRENT_R7_20260828.json", "sha256": "dd04aa05fb2f9f0240ef995dd32fe95125c2e8bde419295a3f9a0d3444294afc"},
+        {"path": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json", "sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e"}
+      ],
+      "boundary": "Historical complete-case results are not current evidence; custody-only data are not redistributed."
+    },
+    {
+      "claim_id": "C23",
+      "summary": "Evidence-bearing run list, generated A74 tables/figures, and open release-closure boundary.",
+      "run_ids": ["A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827", "A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_A1_20260827", "A66_POOLED_CONFIDENCE_SELECTOR_A1_20260827", "A67_FINAL_FOUR_SOURCE_MODEL_A1_20260827", "A71R3_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828", "A72R2_RWTH_ENDPOINT_QUALIFICATION_HOLDOUT_SCORE_A1_20260828", "A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828", "A74_ATTRIBUTION_ABLATION_A1_20260828"],
+      "evidence": [
+        {"path": "research/early_cycle_shift/reproducibility/CURRENT_EVIDENCE_MAP_A72R2_ROUTE_CORRECTION1_20260828.json", "sha256": "82aaf11a87d75075f10a6fc53a8a2851ceab33ae39f5290d7666cc90dfabfb99"},
+        {"path": "research/early_cycle_shift/manuscript/a74r2_assets/asset_manifest.json", "sha256": "977f10f9a9a96b52633dedb77da12e24de5575b86a4820a3ad0b30094bf9a126"}
+      ],
+      "boundary": "No public repository, archive, DOI, or clean-extract replay is claimed at S2."
+    }
+  ]
+}

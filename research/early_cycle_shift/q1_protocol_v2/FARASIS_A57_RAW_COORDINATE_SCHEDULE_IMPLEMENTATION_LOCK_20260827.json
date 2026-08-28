@@ -1,0 +1,102 @@
+{
+  "bound_files": [
+    {
+      "key": "protocol",
+      "path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A57_FARASIS_RAW_COORDINATE_SCHEDULE_AUDIT_20260827.json",
+      "sha256": "ba2c55d51619112e9068cd64699f18c19136f2e9c019e6e1a9267d247ff57cb6",
+      "size_bytes": 4596
+    },
+    {
+      "key": "data_module",
+      "path": "src/lifetwin/data/farasis_raw_coordinate_a57.py",
+      "sha256": "9dc45a7dc4a19a6b70067a647b84552e77be1da869253fc7880250ae8c3c7f86",
+      "size_bytes": 9952
+    },
+    {
+      "key": "runner",
+      "path": "scripts/audit_farasis_raw_coordinate_a57.py",
+      "sha256": "5ebd37d279f7220a8ea6289b0adb9f6896811cf6f216b35d4142a8dc050ec3ad",
+      "size_bytes": 4666
+    },
+    {
+      "key": "freezer",
+      "path": "scripts/freeze_farasis_a57_raw_coordinate_implementation.py",
+      "sha256": "7e54f06f87b3b7bc10f62708f5227330948100093111a2e2ab57aba317d6b0c9",
+      "size_bytes": 4570
+    },
+    {
+      "key": "test",
+      "path": "tests/test_farasis_raw_coordinate_a57.py",
+      "sha256": "f7c36b1544eb8dbfee596c5383b0d0cb79f9fec6cce4651ee5edee858bef4fa3",
+      "size_bytes": 2585
+    },
+    {
+      "key": "run_reservation",
+      "path": "src/lifetwin/experiments/run_reservation.py",
+      "sha256": "bbcd9b6b3506253beaa6fe4d438cb9e68b0a47c344597e00cb313d8d54131609",
+      "size_bytes": 26111
+    },
+    {
+      "key": "environment",
+      "path": "uv.lock",
+      "sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+      "size_bytes": 303285
+    },
+    {
+      "key": "A56R6_lock",
+      "path": "research/early_cycle_shift/q1_protocol_v2/FARASIS_A56R6_GROUPED_RPT_QUALIFICATION_IMPLEMENTATION_LOCK_20260827.json",
+      "sha256": "2ff76bb039a01a829a37a0e8a33201750f9729696a94f56c9dca482f51aee484",
+      "size_bytes": 4801
+    },
+    {
+      "key": "A56R6_aggregate",
+      "path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r6_grouped_rpt_qualification_a1/aggregate_grouped_rpt_qualification.json",
+      "sha256": "1b60ab0de5e72ef8ecdc1ed42a4138f5602d388b1f2fa415d400224a6a24c87b",
+      "size_bytes": 4353
+    },
+    {
+      "key": "official_readme",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/readme.txt",
+      "sha256": "b515699ac44e3b5bc81b9b60a6b78ed4b2afc8811f5a1dc4f2a7362097867ef7",
+      "size_bytes": 1760
+    },
+    {
+      "key": "official_supplement",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/Nature_2026_supplementary.pdf",
+      "sha256": "430bba9558f3097492eda63f780c585a5f8a4f3392458813a31ebbf8e7e274c1",
+      "size_bytes": 9461874
+    },
+    {
+      "key": "imported_lifetime_workbook",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/number_relationship.xlsx",
+      "sha256": "3274c77e71ef5dd42436e9d09ac08108154b3b87ace6059b7ff985f320cb3086",
+      "size_bytes": 17446
+    },
+    {
+      "key": "raw_archive",
+      "path": "D:/LFPData/_lifetwin_custody/FARASIS_RAW_ACQUISITION_V2_1_A12_A1/raw_data.zip",
+      "sha256": "12f5dbbc4c00196c23c3b5d1a3df58c9681b1918e1b04253d24f5c6c8811b2e0",
+      "size_bytes": 8988222015
+    },
+    {
+      "key": "rpt_archive",
+      "path": "D:/LFPData/Farasis_Discovery_Learning_Zenodo_17654407_v1/rpt_data.zip",
+      "sha256": "fe688b126846715f493a8141b19c233487754bbcc3836270e566076be1842f3f",
+      "size_bytes": 1728551
+    }
+  ],
+  "engineering_verification": {
+    "targeted_tests_passed": 4,
+    "tests_are_scientific_evidence": false,
+    "verification_time": "2026-08-27T18:20:23.9587055+08:00"
+  },
+  "forbidden_value_sources": [
+    "number_relationship.xlsx lifetime labels"
+  ],
+  "implementation_bundle_sha256": "f0305266a16dce025a1472c43366b7aa144779cfd455fc61fe88001d89965bc4",
+  "protocol_sha256": "ba2c55d51619112e9068cd64699f18c19136f2e9c019e6e1a9267d247ff57cb6",
+  "run_basename": "farasis_a57_raw_coordinate_schedule_audit_a1",
+  "run_id": "FARASIS_A57_RAW_COORDINATE_SCHEDULE_AUDIT_A1_20260827",
+  "schema_version": "lifetwin.farasis.a57.raw_coordinate_schedule.lock.v1",
+  "status": "locked_pre_raw_parquet_numeric_access"
+}

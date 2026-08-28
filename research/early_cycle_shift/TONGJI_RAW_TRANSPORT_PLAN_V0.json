@@ -1,0 +1,69 @@
+{
+  "schema_version": "lifetwin.raw_transport_plan.v0.1",
+  "generated_at_utc": "2026-08-22T22:08:50.378Z",
+  "campaign_id": "TONGJI_MULTI_CHEM_2022",
+  "source_family_id": "TONGJI_COMMERCIAL_18650",
+  "upstream_metadata_snapshot_id": "ZENODO_RECORD_6405084_REVISION_2_20260823",
+  "target_root": "D:/LFPData/TONGJI_Zenodo_6405084_raw",
+  "required_files": [
+    {
+      "zenodo_file_id": "deda961f-f471-4294-94bc-9ccc845b6831",
+      "name": "Dataset_1_NCA_battery.zip",
+      "download_uri": "https://zenodo.org/api/records/6405084/files/Dataset_1_NCA_battery.zip/content",
+      "expected_size_bytes": 579629324,
+      "expected_md5": "cbd6d7eab2a296b52385e025e8d0f42a",
+      "semantic_role": "raw_cycling_dataset_1_nca"
+    },
+    {
+      "zenodo_file_id": "cb8ebfd5-296b-4e8a-94d0-6ff0f33f415a",
+      "name": "Dataset_2_NCM_battery.zip",
+      "download_uri": "https://zenodo.org/api/records/6405084/files/Dataset_2_NCM_battery.zip/content",
+      "expected_size_bytes": 737047539,
+      "expected_md5": "a05c485df92f4af560d1d8d7f659ce1b",
+      "semantic_role": "raw_cycling_dataset_2_ncm"
+    },
+    {
+      "zenodo_file_id": "fd511fa7-0832-401d-a314-d8779651fe7b",
+      "name": "Dataset_3_NCM_NCA_battery.zip",
+      "download_uri": "https://zenodo.org/api/records/6405084/files/Dataset_3_NCM_NCA_battery.zip/content",
+      "expected_size_bytes": 356066478,
+      "expected_md5": "d11e68e410a638058906af5e2f5f60f3",
+      "semantic_role": "raw_cycling_dataset_3_ncm_nca_blend"
+    }
+  ],
+  "excluded_files": [
+    {
+      "name": "Impedance raw data and fitting data.zip",
+      "reason": "not required for p50 p100 capacity-prefix or observed-L80 qualification"
+    }
+  ],
+  "storage_gate": {
+    "observed_free_bytes_before_transport": 40444030976,
+    "observed_free_gib": 37.67,
+    "required_download_bytes": 1672743341,
+    "minimum_post_download_free_bytes": 25000000000,
+    "projected_post_download_free_bytes": 38771287635,
+    "passed": true
+  },
+  "transport_policy": {
+    "resumable_part_files": true,
+    "part_suffix": ".part",
+    "promote_to_final_name_only_after_exact_size_and_md5_match": true,
+    "compute_sha256_after_complete_transport": true,
+    "archive_content_open_before_complete_hash": false,
+    "archive_extraction_before_static_inventory": false,
+    "source_directory_writeback": false,
+    "individual_capacity_or_l80_access": false,
+    "model_training": false,
+    "training_authorized": false
+  },
+  "post_transport_gate": {
+    "zip_central_directory_inventory_only": true,
+    "all_three_archives_remain_one_campaign_and_one_source_family": true,
+    "cross_archive_physical_identity_uniqueness_required": true,
+    "archive_member_payload_access_before_identity_gate": false,
+    "source_specific_qref_l80_prefix_and_missingness_rule_must_be_frozen_before_csv_values": true,
+    "project_training_authorization_on_transport_completion": false
+  }
+}
+

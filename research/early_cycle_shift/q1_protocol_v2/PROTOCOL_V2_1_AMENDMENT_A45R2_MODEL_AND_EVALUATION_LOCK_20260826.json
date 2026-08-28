@@ -1,0 +1,187 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a45r2.model_and_evaluation_lock",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A45R2_20260826",
+  "status": "post_result_forward_model_and_evaluation_lock_frozen_preexecution",
+  "amendment_timing": "post_result_forward_amendment_after_A45R1; not a complete preregistration",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A45R1_20260826",
+  "supersedes_protocol_id": "LIFETWIN_Q1_V2_1_A45R1_20260826",
+  "current_pointer_effect": "A45R2 is a non-current candidate lock; A44R2 remains the current scientific state until a separate transaction is deliberately committed",
+  "purpose": "Freeze the exact outcome-free predictor matrix, nested source-internal scoring, interval-censored baseline mathematics, coordinate transform, inference, and selective-prediction estimators before any new fitting or result access.",
+  "scientific_role": "planning_and_preexecution_lock_only",
+  "scientific_status_at_freeze": {
+    "historical_analysis_eligible_comparable_development_families": 3,
+    "current_analysis_eligible_comparable_development_families": 0,
+    "corrected_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_authorized": false,
+    "prediction_commitment_authorized": false,
+    "holdout_numeric_access_or_scoring_authorized": false,
+    "scientific_evidence_increment": 0
+  },
+  "time_origin_contract": {
+    "internal_coordinate_basis": "remaining_after_frozen_landmark",
+    "transform": "t = absolute_endpoint_coordinate - frozen_landmark_coordinate",
+    "origin": 0.0,
+    "absolute_endpoint_provenance_retained": true,
+    "landmark_is_physical_cycle_claim": false,
+    "translation_invariance_test": "adding one constant to every absolute endpoint and the landmark must leave every remaining t, interval width, grid index, and score unchanged",
+    "entry_and_endpoint_order": "0 <= E <= L < R for events; 0 <= E <= C for right censoring",
+    "off_grid_action": "fixed-grid piecewise hazard integrates partial bins exactly; values outside the declared overflow range fail closed"
+  },
+  "prefix_feature_contract": {
+    "feature_set_id": "A45R2_prefix_capacity_schema_v1",
+    "source_rows": "validated prefix package positions 1..100 only; no endpoint or suffix package is joined before matrix construction",
+    "columns_in_order": [
+      "prefix_capacity_norm_pos_01", "prefix_capacity_norm_pos_02", "prefix_capacity_norm_pos_03", "prefix_capacity_norm_pos_04", "prefix_capacity_norm_pos_05", "prefix_capacity_norm_pos_06", "prefix_capacity_norm_pos_07", "prefix_capacity_norm_pos_08", "prefix_capacity_norm_pos_09", "prefix_capacity_norm_pos_10",
+      "prefix_capacity_missing_pos_01", "prefix_capacity_missing_pos_02", "prefix_capacity_missing_pos_03", "prefix_capacity_missing_pos_04", "prefix_capacity_missing_pos_05", "prefix_capacity_missing_pos_06", "prefix_capacity_missing_pos_07", "prefix_capacity_missing_pos_08", "prefix_capacity_missing_pos_09", "prefix_capacity_missing_pos_10",
+      "prefix_capacity_delta_pos_01_to_10", "prefix_capacity_slope_pos_01_to_10", "prefix_capacity_mean_pos_01_to_10", "prefix_capacity_iqr_pos_01_to_10", "prefix_capacity_valid_count_pos_01_to_10", "prefix_coordinate_span_pos_01_to_10"
+    ],
+    "column_definitions": {
+      "prefix_capacity_norm_pos_01_to_10": "capacity at the numbered prefix observation divided by the source-frozen pre-landmark reference capacity; null only when the matching missing indicator is one",
+      "prefix_capacity_missing_pos_01_to_10": "binary indicator of an invalid or absent prefix capacity at that position; no value from positions >100 may set it",
+      "prefix_capacity_delta_pos_01_to_10": "normalized capacity at position 10 minus position 1, requiring both values valid",
+      "prefix_capacity_slope_pos_01_to_10": "ordinary least-squares slope of normalized capacity on positions 1..10 using valid positions only; requires at least five valid values",
+      "prefix_capacity_mean_pos_01_to_10": "arithmetic mean of valid normalized capacities in positions 1..10",
+      "prefix_capacity_iqr_pos_01_to_10": "75th minus 25th percentile of valid normalized capacities using fixed linear interpolation",
+      "prefix_capacity_valid_count_pos_01_to_10": "integer count of valid normalized capacities in positions 1..10",
+      "prefix_coordinate_span_pos_01_to_10": "last valid prefix coordinate minus first valid prefix coordinate; no post-landmark coordinate"
+    },
+    "maximum_dimension": 26,
+    "interaction_terms": "none",
+    "source_missing_mapping": "missing capacity values remain null with their paired binary indicator; missing reference capacity removes the cell before matrix construction and is reported as reference_incomplete, never imputed from post-landmark data",
+    "standardization": "training outer-fold rows only; mean and scale are reused unchanged in inner validation and outer test rows; zero-variance columns are dropped by the fixed training-fold rule",
+    "unknown_or_forbidden_column_action": "fail closed",
+    "forbidden_inputs": ["all positions >100", "event bounds", "right-censor bounds", "inspection gaps", "follow-up length", "capacity labels", "L80 labels", "BatteryLife train/validation/test labels", "source test labels"]
+  },
+  "nested_scoring_contract": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "grouping_unit": "anonymous physical-cell key",
+    "fold_assignment": "SHA-256('LIFETWIN_Q1_V2_1_A45R2|outer_or_inner_label|cell_key') modulo fold count",
+    "outer_role": "test/scoring only; no feature selection, standardization, imputation, hyperparameter selection, threshold selection, or calibration fit may read outer-test outcomes",
+    "inner_role": "model and hyperparameter selection only inside the outer training cells",
+    "cross_fitting": "each outer-test prediction is produced by a model fit without that cell in any inner fold",
+    "minimum_unique_cells": {"outer": 5, "inner_training": 5},
+    "seed_summary": "five fixed optimizer seeds are averaged within a cell prediction; seeds are not independent domains or bootstrap units",
+    "source_family_lodo": "disabled until current comparable family count is at least four and one development family is held out before model selection",
+    "matrix_digest": "canonical SHA-256 over fixed column list and row values; any suffix or outcome-derived column invalidates the digest contract"
+  },
+  "model_menu": {
+    "primary": {
+      "id": "weibull_aft_interval",
+      "formula": "log(lambda_i)=beta_0+X_i beta; S_i(t)=exp(-(t/lambda_i)^k)",
+      "event_log_likelihood": "log(S_i(L)-S_i(R))-log(S_i(E))",
+      "right_censor_log_likelihood": "log(S_i(C))-log(S_i(E))"
+    },
+    "secondary": {
+      "id": "log_normal_aft_interval",
+      "formula": "log(T_i)~Normal(beta_0+X_i beta,sigma^2)",
+      "event_log_likelihood": "log(P(L<T_i<=R))-log(S_i(E))",
+      "right_censor_log_likelihood": "log(S_i(C))-log(S_i(E))"
+    },
+    "interval_ph_full_likelihood": {
+      "id": "interval_censored_ph_full_likelihood",
+      "legacy_name_blocked": "ordinary Cox partial likelihood or Breslow point-event approximation",
+      "formula": "S_i(t)=exp(-H_0(t) exp(X_i beta)); event uses log(S_i(L)-S_i(R))-log(S_i(E))",
+      "baseline": "fixed piecewise-exponential H_0 with exact partial-bin integration; no point event time is substituted",
+      "run_rule": "run iff at_risk>=25, interval_events>=25, distinct event left bounds>=5, and right_censored>=5; otherwise report not_run_support_gate"
+    },
+    "piecewise_discrete_time": {
+      "id": "piecewise_discrete_time_interval_likelihood",
+      "formula": "P(L<T<=R|T>E)=(S(L)-S(R))/S(E), equivalently the sum of event masses over every covered bin divided by S(E)",
+      "partial_bin_rule": "piecewise-exponential cumulative hazard integrates a fractional first/last bin exactly",
+      "right_censor_rule": "S(C)/S(E)",
+      "run_rule": "run iff fixed grid has at least five occupied event bins, at_risk>=25, interval_events>=25, and right_censored>=5; otherwise report not_run_support_gate",
+      "fixed_grid_source": "A45R1 fixed grid only; no outcome-derived knots or maximum-follow-up grid"
+    },
+    "naive_midpoint_sensitivity": {
+      "id": "naive_midpoint_or_left_bound_imputation",
+      "status": "sensitivity_only_not_interval_censoring_aware",
+      "formula": "replace interval with a predeclared midpoint or left bound and fit a right-censored/point-event model",
+      "interpretation": "never label as a fair interval-censored baseline or use it as the primary comparison"
+    }
+  },
+  "optimizer_and_budget": {
+    "optimizer": "L-BFGS-B",
+    "max_iterations": 2000,
+    "gradient_tolerance": 1e-8,
+    "random_seeds": [0, 1, 2, 3, 4],
+    "penalty_grid": [0.0, 0.001, 0.01],
+    "tie_break": "smallest penalty, then lowest inner NLL, then lexicographically smallest parameter digest",
+    "maximum_fits_per_model_per_outer_fold": 75,
+    "adaptive_budget": false
+  },
+  "evaluation_contract": {
+    "primary_metric": {
+      "id": "source_level_delayed_entry_interval_nll",
+      "formula": "mean_i[-log p_i] over outer-test cells within one source family; p_i is the frozen interval/right-censor likelihood",
+      "aggregation": "source-specific only; no direct cross-coordinate mean"
+    },
+    "secondary_metrics": {
+      "horizon_brier": {
+        "formula": "IPCW-weighted mean (I(T<=h)-q_i(h))^2 over horizon-identifiable rows only",
+        "identifiable_rows": "R<=h means event by h; L>=h means alive at h; L<h<R is ambiguous and is reported, not silently imputed",
+        "support_gate": "at-risk-at-horizon>=10 and event-before-horizon>=5; otherwise NA"
+      },
+      "calibration": {
+        "id": "horizon_identifiable_ipcw_calibration",
+        "formula": "fixed ten-bin absolute calibration error between IPCW observed event rate and mean q_i(h)",
+        "bins": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+        "support_gate": "at least five identifiable rows in every reported bin; otherwise bin and overall value are NA"
+      },
+      "time_dependent_discrimination": {
+        "formula": "IPCW pairwise concordance/AUC at each fixed horizon using only horizon-identifiable event/alive pairs",
+        "support_gate": "at least five events and five alive rows at the horizon; otherwise NA"
+      },
+      "risk_coverage": {
+        "coverage_grid": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+        "risk": "outer-test interval NLL of accepted cells",
+        "AURC": "trapezoidal integral of risk over the fixed coverage grid after sorting by frozen uncertainty score",
+        "rejection_cost_matrix": {"correct_accept": 0.0, "false_accept": 5.0, "false_reject": 1.0, "abstain": 0.2},
+        "deployment_claim": false
+      }
+    },
+    "evaluation_horizons": {
+      "MATR_A123_FASTCHARGE": [25, 50, 75, 100],
+      "MICHIGAN_BATTERY_LAB_NMC": [25, 50, 75, 100],
+      "UCONN_ISU_ILCC_AGING": [100, 200, 400, 800]
+    },
+    "unidentifiable_metric_action": "report NA with an explicit reason; do not replace the metric, horizon, or endpoint after seeing results"
+  },
+  "inference_contract": {
+    "sampling_unit": "anonymous physical cell within each source family",
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20260826,
+    "confidence_interval": "percentile 95% interval at 0.025 and 0.975",
+    "p_value": "two-sided paired cell bootstrap sign probability for each predeclared source-level primary contrast",
+    "multiple_comparison": "Holm step-down across exactly three source-level primary contrasts at alpha=0.05; all source/model rows remain visible",
+    "campaign_cluster_sensitivity": "reported separately when campaign IDs exist; it cannot replace the primary cell-cluster unit"
+  },
+  "inspection_process_and_sensitivity": {
+    "primary": "observed source-specific inspection process",
+    "fixed_coarsening_grid": {"MATR_A123_FASTCHARGE": 10, "MICHIGAN_BATTERY_LAB_NMC": 10, "UCONN_ISU_ILCC_AGING": 100},
+    "fixed_entry_shift": [0, 20],
+    "planned_schedule_or_CAR_unproven_action": "retain source-specific interpretation and block pooled/comparable claims",
+    "future_information_rule": "inspection gaps, endpoint bounds, and censoring reasons are evaluation fields only and never prefix predictors"
+  },
+  "chemistry_and_aggregation_boundary": {
+    "source_first_reporting": true,
+    "direct_cross_source_average": false,
+    "common_summary_allowed_only_if": ["common estimand", "common support", "unit-free effect", "predeclared chemistry stratification"],
+    "chemistry_scope": {"MATR_A123_FASTCHARGE": "LFP-only claim limited to MATR", "MICHIGAN_BATTERY_LAB_NMC": "NMC source-specific", "UCONN_ISU_ILCC_AGING": "source-specific chemistry/mixture only"},
+    "multi_lfp_generalization": false
+  },
+  "required_synthetic_tests": [
+    "suffix_or_label_feature_injection_fails_closed",
+    "outer_test_cell_never_enters_inner_selection",
+    "prefix_matrix_digest_uses_fixed_columns_only",
+    "interval_ph_full_likelihood_matches_analytic_weibull_shape_one",
+    "discrete_interval_probability_sums_event_mass_not_survival_product",
+    "partial_bin_interval_boundary_is_integrated",
+    "entry_overlap_and_censor_before_entry_fail_closed",
+    "remaining_coordinate_is_translation_invariant",
+    "bootstrap_unit_is_cell_and_seed_is_not_domain",
+    "risk_coverage_grid_and_cost_matrix_are_fixed"
+  ],
+  "interpretation_boundary": "A45R2 is a post-result forward statistical lock candidate, not a model result. It does not increase comparable/model-ready/holdout counts and does not authorize D:/LFPData numeric reuse, Tongji, or RWTH truth access."
+}

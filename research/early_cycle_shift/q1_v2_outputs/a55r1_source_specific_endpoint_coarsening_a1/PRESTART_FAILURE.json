@@ -1,0 +1,20 @@
+{
+  "schema_version": "lifetwin.a55r1.prestart_failure.v0.1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A55R1_SOURCE_SPECIFIC_ENDPOINT_COARSENING_20260827",
+  "run_id": "A55R1_SOURCE_SPECIFIC_ENDPOINT_COARSENING_A1",
+  "terminal_status": "failed_before_run_started",
+  "recorded_at": "2026-08-27T16:54:24.1363257+08:00",
+  "failure_stage": "python_module_import_before_protocol_load",
+  "exception_type": "ModuleNotFoundError",
+  "exception_message": "No module named 'scripts'",
+  "run_started_written": false,
+  "protocol_loaded": false,
+  "released_endpoint_semantic_read": false,
+  "raw_capacity_access": false,
+  "prefix_feature_access": false,
+  "tongji_access": false,
+  "model_training": false,
+  "prediction_or_scoring": false,
+  "scientific_evidence_increment": 0,
+  "forward_action": "Do not reuse this run_id. Remove the scripts-namespace runtime dependency in an append-only runner revision and add a direct-CLI smoke test."
+}

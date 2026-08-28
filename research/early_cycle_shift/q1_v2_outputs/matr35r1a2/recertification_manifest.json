@@ -1,0 +1,20 @@
+{
+  "analysis_eligible_comparable_family_increment": 0,
+  "assignment_sha256": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+  "current_state_sha256": "0d845397639e738501e54ffe424b5b1490a0190a1040a7255f8c4aefa2f962b6",
+  "effective_manifest_sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1",
+  "execution_A1_preserved": true,
+  "holdout_scoring_authorized": false,
+  "implementation_bundle_sha256": "e7b9cca1360d21fa86e9389be5a235eafefbbb419a61957ccb07be7e672d09a4",
+  "implementation_lock_receipt_sha256": "e8fb60bf93b4689a48426ef06540b14b7b1eda8eca258b13ad4099002d3a25f5",
+  "implementation_lock_sha256": "0da4904ab05619993c237d94fcfcc7d365fb22eb618f473715d876b8b511577f",
+  "model_ready_family_increment": 0,
+  "parent_effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "reference_erratum_sha256": "8af80825eef978087a0fd26922fb31e3928f4e77831505e1d56b58845d7420e0",
+  "reference_rule": "frozen_nominal_1p1_Ah",
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+  "schema_version": "lifetwin.matr_a35r1_nominal_a2.recertification_manifest.v0.1",
+  "snapshot_sha256": "0e5f3fef73129df75fbe8405d6220e311f983057f5789340c849d1e75d7b71ef",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "training_authorized": false
+}

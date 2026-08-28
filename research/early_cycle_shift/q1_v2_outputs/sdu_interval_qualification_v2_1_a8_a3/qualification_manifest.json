@@ -1,0 +1,36 @@
+{
+  "Cycle_Index_nondecreasing_checked": true,
+  "Test_Time_stage_reset_audit_only": true,
+  "computation_status": "completed",
+  "effective_protocol_chain_sha256": "7efd3a15695ab18d817fc5f33e1b7c10965076a82ed6f472bf0f8fa06394498e",
+  "execution_status": "completed",
+  "files": {
+    "aggregate_qualification.json": {
+      "sha256": "ad159c9da32d05eb1256294004f47d12d55870fbb49f072b3253deda54fc562a",
+      "size_bytes": 4293
+    },
+    "cell_interval_endpoints_development_only.jsonl": {
+      "sha256": "2b65b7263e05dda58848f0cf6c94175e76a869aad476eba07a9e7fdd31452b25",
+      "size_bytes": 277866
+    },
+    "qualification_report.md": {
+      "sha256": "88ff55023ecdc6573b382a074c2ca7bd1c1fdd0e91cbbb417d25b9cb06bfc308",
+      "size_bytes": 998
+    }
+  },
+  "historical_A1_or_A6_retried_or_overwritten": false,
+  "holdout_scoring_authorized": false,
+  "identity_crosswalk_sha256": "737bb69c1d71872f201cb70e73df7d02b96e26a1a18ab8a151de534ecfd9124a",
+  "individual_endpoint_rows_public_release_allowed": false,
+  "physical_Battery_ID_count": 86,
+  "protocols_count_as_source_families": 1,
+  "raw_record_order_preserved": true,
+  "run_id": "SDU_INTERVAL_QUALIFICATION_V2_1_A8_A3",
+  "same_run_id_retry_allowed": false,
+  "scientific_gate_status": "passed_support_gate",
+  "source_rule_bundle_sha256": "b22ddf08ae44089949a8579c1ce98d36d04a1de8bbed757a37121133a15d7d16",
+  "support_status": "sufficient_25_25",
+  "test_time_reset_counts_reconciled": true,
+  "training_authorized": false,
+  "unique_Protocol_ID_count": 16
+}

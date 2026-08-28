@@ -1,0 +1,10 @@
+{
+  "aggregate_sha256": "c74112084bc670c82e13ad0bea81acdf6c4afae803c4ff0fa982b72fe773d665",
+  "individual_capacity_or_endpoint_rows_exported": false,
+  "manifest_path": "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_A43R2R1_COORDINATE_QC_COMPLETE_MANIFEST_20260826.json",
+  "manifest_sha256": "469debd55cdfbac77e1b573e9bdb9afd6def7285a45c501f694287c833f14d75",
+  "overlay_id": "LIFETWIN_Q1_V2_1_A43R2R1_COORDINATE_QC_COMPLETE_20260826",
+  "receipt_time": "2026-08-26T06:13:44.423823+08:00",
+  "schema_version": "lifetwin.source_overlay_receipt.v1.a43r2r1.complete",
+  "scientific_evidence_increased": false
+}

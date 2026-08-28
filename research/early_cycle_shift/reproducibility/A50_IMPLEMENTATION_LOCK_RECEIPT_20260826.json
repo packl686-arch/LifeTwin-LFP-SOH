@@ -1,0 +1,26 @@
+{
+  "receipt_id": "A50_IMPLEMENTATION_LOCK_RECEIPT_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A50_STANFORD_OPTIONAL_MISSINGNESS_20260826",
+  "protocol_sha256": "d5328a46d054e60bc50c5088e0c16f55e00537f5060907bf90534f95a51e1cfb",
+  "run_id": "STANFORD_NUMERIC_OPTIONAL_MISSINGNESS_V2_1_A50_A1",
+  "implementation_sha256": {
+    "scripts/audit_stanford_numeric_interval_a50.py": "6b175aaeb031abb746a76b60504b500ca38e14e557487ef659efc459cd8942bd",
+    "src/lifetwin/data/stanford_numeric_interval_a50.py": "9d51bad6b694ac5bcbd5c34db96afe20165fb6bcb206fea4175295537eda79b6",
+    "tests/test_stanford_numeric_interval_a50.py": "d3e94f7b24444e4ab5dff37daa1845526338158144ef5eb234b017d58a1c8112",
+    "uv.lock": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+  },
+  "test_evidence": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q --basetemp .tmp_pytest_a50_unit tests/test_stanford_numeric_interval_a50.py",
+    "result": "3 passed",
+    "tests_equal_scientific_support": false
+  },
+  "execution": {
+    "status_at_receipt": "started_after_lock",
+    "numeric_archive_access": true,
+    "training_or_model_selection": false,
+    "holdout_or_Tongji_access": false,
+    "current_pointer_updated": false,
+    "scientific_increment": 0,
+    "result_boundary": "A50 is post-result development-only; any terminal output is source-specific diagnostic evidence and cannot be used as current comparable/model-ready or holdout evidence without a new measurement-harmonization decision."
+  }
+}

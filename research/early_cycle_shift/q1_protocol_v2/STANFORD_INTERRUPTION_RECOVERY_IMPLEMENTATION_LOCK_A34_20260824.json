@@ -1,0 +1,39 @@
+{
+  "A32_scientific_engine_lock_sha256": "1a2c02493f1980884f66962a0307c65893a95f9237e3bef8a93e97ae4716d787",
+  "A32_scientific_engine_unchanged": true,
+  "A33_failed_run_retried_or_resumed": false,
+  "A33_failure_sha256": "83d031b6f98a677ab4eb912ceb2b12fd80a398e8cdb02ba968ec7ad0dcec5cd1",
+  "A33_partial_state_reused": false,
+  "freeze_time": "2026-08-24T20:45:40+08:00",
+  "implementation_sha256": {
+    "scripts/audit_stanford_positional_prefix_suffix_firewall_a34.py": "3b15836ab6a223c39fd30a38d485ea94502e211d47b3f5dbade71bbc16cbb068",
+    "scripts/freeze_protocol_a34.py": "501e010fa3a81c800dcafeca05b153d3add86888945d9a52e1ee1bf4632bb428",
+    "scripts/freeze_stanford_a34_implementation.py": "f12543c9c061fd028caf82181cff1a674ea72cd323a6f249db59ae72b817d05a",
+    "scripts/validate_stanford_a34_engineering.py": "7f79b64b98c6b8e01286ea4c9e64186de0a1ed3f8c8dae9a9753bb6d98f0147c",
+    "src/lifetwin/experiments/q1_protocol_v2_a34.py": "401b7a4b52a305a9c39d5d120aeaf5870432f07319d2562e1299fc93ac8d0bc2",
+    "tests/test_audit_stanford_positional_prefix_suffix_firewall_a34.py": "9947cff1143414536981895f2bd7ac1a01ed0afa7c7eda11588b3ebdeb25b56e",
+    "tests/test_q1_protocol_v2_a34.py": "d53fbfa686798828f96de7178460a3de342341283d9d1347bb35d3de4c2cae98"
+  },
+  "measurement_comparability_increment_under_A34": 0,
+  "module_import_smoke_test_required": true,
+  "protocol_effective_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+  "required_entrypoint": "python -m scripts.audit_stanford_positional_prefix_suffix_firewall_a34",
+  "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+  "support_increment_if_future_scientific_gate_passes": 1,
+  "targeted_test_suite": [
+    "tests/test_q1_protocol_v2_a32.py",
+    "tests/test_q1_protocol_v2_a33.py",
+    "tests/test_q1_protocol_v2_a34.py",
+    "tests/test_interval_endpoint_left_truncation_a30.py",
+    "tests/test_stanford_numeric_interval_a30.py",
+    "tests/test_stanford_prefix_suffix_firewall_a31.py",
+    "tests/test_stanford_prefix_suffix_firewall_a32.py",
+    "tests/test_audit_stanford_prefix_suffix_firewall_a31.py",
+    "tests/test_audit_stanford_positional_prefix_suffix_firewall_a32.py",
+    "tests/test_audit_stanford_positional_prefix_suffix_firewall_a33.py",
+    "tests/test_audit_stanford_positional_prefix_suffix_firewall_a34.py"
+  ],
+  "tests_passed_does_not_mean_numeric_science_model_or_Q1_passed": true,
+  "timing_class": "post_A34_receipt_pre_A34_real_archive_execution",
+  "training_or_holdout_access_authorized": false
+}

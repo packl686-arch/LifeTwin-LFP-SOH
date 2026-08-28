@@ -1,0 +1,27 @@
+{
+  "A8_result_modified_or_overwritten": false,
+  "A9_endpoint_created": false,
+  "computation_status": "completed",
+  "files": {
+    "primary_diagnostic_schedule_audit.json": {
+      "sha256": "72261c66eef3d3773e017c530ac644d9911b3e14b2be76836fd89e50aa9e7c7b",
+      "size_bytes": 130635
+    },
+    "primary_diagnostic_schedule_audit_report.md": {
+      "sha256": "06a4dbb0b8b617dd8d40d318d7c72a2998a8a6f5454211dbf93d4569e5c79086",
+      "size_bytes": 445
+    },
+    "protocol_residue_schedule_flow.csv": {
+      "sha256": "7dd4c1bb1a506696466b269074cc647c90e7dd517863cac936aa7e4723c526a2",
+      "size_bytes": 2463
+    }
+  },
+  "holdout_scoring_authorized": false,
+  "individual_cycle_rows_exported": false,
+  "individual_member_rows_exported": false,
+  "rule_bundle_sha256": "df6abfbcf463a74f48d50b1a6591073a0a8d16e25b4f945f4bead031c8278440",
+  "run_id": "SDU_PRIMARY_DIAGNOSTIC_SCHEDULE_AUDIT_20260824",
+  "scientific_gate_status": "insufficient_structure_for_A9_RPT_endpoint",
+  "source_family_count_increment": 0,
+  "training_authorized": false
+}

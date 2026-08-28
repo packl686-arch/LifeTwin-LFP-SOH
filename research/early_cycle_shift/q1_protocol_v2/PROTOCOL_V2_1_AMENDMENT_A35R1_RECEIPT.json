@@ -1,0 +1,62 @@
+{
+  "A34_closeout_transaction_sha256": "e6fb76392f9ee5f7bbb4e22174f80a4524c3849c2faeb7bdaf72a62f481f4b13",
+  "A34_terminal_marker_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8",
+  "A35R1_method_implementation_bundle_sha256": "7195767ba137f3258db6914b7bb0b77e29e4c541be09c3a30425db58ca7c1c55",
+  "A35R1_protocol_bundle_sha256": "bb5b033fc00de67005f2d368c6f9b861a20015da271de33afa0999cbe9a878f6",
+  "A35_original_candidate_status": "permanently_superseded_before_effective",
+  "classification": "protocol_and_engineering_traceability_not_scientific_evidence",
+  "content_time_basis": "2026-08-25T01:51:00+08:00",
+  "current_pointer_preconditions": {
+    "research/early_cycle_shift/CURRENT_STATUS.md": "3b78bc080ec5b6046c3b5d685bf0002cd93baadb4deef025d50aa032c0d537cb",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json": "2a21fe4b0ba97ba58a07137f54832ec05dd9624941a567df419b3c318b9a6aeb",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": "b10d705e05acc98a880da88c0af5c1b002a0b7bb246c0cd57fd14638e3201dc7",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATE_TRANSACTION_POINTER.json": "48a995808c8e1e7f6dba55914361f0dfc86d317ed5b3208f915983d4312b288c",
+    "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": "d8158556cbb7afaadb10a24a6dacea20c648f92990a456c25f8668b703e9361a",
+    "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": "9dc16bc932be2977c7b211c45c0d6317d87eac44352027a765069a21f0505d30",
+    "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json": "4ca312b6123536d020cd6b9f0b35554e5931d447443310cb51bd6fc2ed2c2e8b"
+  },
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "engineering_checks": {
+    "pytest_command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_q1_protocol_v2_a35_candidate.py",
+      "tests/test_q1_protocol_v2_a35r1_candidate.py",
+      "tests/test_q1_protocol_v2_a35r1_effective.py",
+      "tests/test_multi_source_left_truncation.py",
+      "tests/test_interval_time_origin.py",
+      "tests/test_interval_survival_scoring.py",
+      "tests/test_survival_baselines_v2_a4.py",
+      "tests/test_interval_discrete_time.py",
+      "tests/test_v2_measurement_construct_harmonization_gate_plan.py",
+      "tests/test_run_reservation.py"
+    ],
+    "pytest_exit_code": 0,
+    "pytest_passed_count": 317,
+    "ruff_command": [
+      "python",
+      "-m",
+      "ruff",
+      "check",
+      "src/lifetwin/experiments/q1_protocol_v2_a35r1.py",
+      "src/lifetwin/experiments/a35r1_effective_builder.py",
+      "scripts/freeze_protocol_a35r1.py",
+      "tests/test_q1_protocol_v2_a35r1_effective.py"
+    ],
+    "ruff_exit_code": 0
+  },
+  "holdout_access_or_scoring_authorized": false,
+  "implementation_lock_sha256": "3e0f9e6933bdb11e79e3ff500401c260c9ba04abf723cd3195cf1e01f5d80f0b",
+  "parent_effective_protocol_chain_sha256": "eb383af6f0b29304e9ca12912d45e4ade248919584bb141e15ff7db6553326f9",
+  "preimage_journal_path": "research/early_cycle_shift/q1_v2_outputs/A35R1_EFFECTIVE_PREEXECUTION_PREIMAGE_JOURNAL_20260825.json",
+  "preimage_journal_sha256": "e779f38d35f5071e00659c0453f3547bbbfb0265e21219fd0a33db6bc345cadd",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "schema_version": "lifetwin.a35r1.protocol_receipt.v1",
+  "scientific_evidence_increased": false,
+  "source_count_increment": 0,
+  "source_or_holdout_data_read_by_receipt_builder": false,
+  "status": "validated_for_effective_activation",
+  "training_authorized": false
+}

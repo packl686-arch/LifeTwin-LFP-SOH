@@ -1,0 +1,27 @@
+{
+  "schema_version": "lifetwin.a47r5.implementation_lock_receipt.v0.1",
+  "receipt_status": "engineering_lock_candidate_only_non_current",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R5_SOURCE_WITHIN_AFT_LOCK_20260826",
+  "protocol_sha256": "f0044c5b97aae4bcc37e86c5ecaf2f160a2177374885d417d91c53771f0b8c1d",
+  "runner_path": "src/lifetwin/experiments/a47r5_source_within_aft_runner.py",
+  "runner_sha256": "3db2b06ea97f203440227c553e2a53115dcb638760a56b6fb327d33bbb237f16",
+  "test_path": "tests/test_a47r5_source_within_aft_runner.py",
+  "test_sha256": "34ba9a4c9c0b775d62d71095680b451a63dec2db91ae102c9314cf313cea3aff",
+  "environment_path": ".venv/pyvenv.cfg",
+  "environment_sha256": "768ea33323f51d7a07adc601e14350307556e1a6b6637dd2197f387d9e81590c",
+  "input_bindings": {
+    "MATR_A123_FASTCHARGE": {"prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl", "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805", "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl", "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"},
+    "UCONN_ISU_ILCC_AGING": {"prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl", "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3", "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl", "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"},
+    "MICHIGAN_BATTERY_LAB_NMC": {"prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl", "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13", "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl", "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"}
+  },
+  "validation": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q --basetemp .tmp_pytest_a47r5 tests/test_a47r5_source_within_aft_runner.py",
+    "exit_code": 0,
+    "test_count": 4,
+    "ruff_command": ".venv\\Scripts\\python.exe -m ruff check src/lifetwin/experiments/a47r5_source_within_aft_runner.py tests/test_a47r5_source_within_aft_runner.py",
+    "ruff_exit_code": 0,
+    "git_diff_check_exit_code": 0
+  },
+  "execution": {"execution_authorized": false, "inputs_opened": false, "numeric_or_endpoint_results_created": false, "current_state_changed": false, "model_ready_increment": 0, "holdout_increment": 0},
+  "scope_note": "A47R5 fixes A47R4's complete-case loader and row-pooled/failure/receipt gaps but remains a post-result source-within diagnostic candidate. Engineering tests are not scientific evidence."
+}

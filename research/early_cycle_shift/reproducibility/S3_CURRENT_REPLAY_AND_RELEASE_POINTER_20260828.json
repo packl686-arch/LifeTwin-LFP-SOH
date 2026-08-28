@@ -1,0 +1,16 @@
+{
+  "schema_version": "lifetwin.s3.current_replay_release_pointer.v1",
+  "pointer_id": "S3_CURRENT_REPLAY_AND_RELEASE_POINTER_20260828",
+  "status": "candidate_ready_for_user_publication_confirmation",
+  "archive_manifest": "research/early_cycle_shift/reproducibility/S3_PUBLIC_RELEASE_CANDIDATE_MANIFEST_A74R2_R1_20260828.json",
+  "archive_manifest_sha256": "533bfb989c3cb197547d9a90e284239c347d5665684f0ab5067254c7b5702e8d",
+  "archive": "research/early_cycle_shift/reproducibility/LIFETWIN_S3_PUBLIC_RELEASE_CANDIDATE_A74R2_20260828.zip",
+  "archive_sha256": "e6a21ce4cb61f5337d2f3034f12d9ad3d0fc96ab120f3bc31f070d2ebc3ccef2",
+  "clean_extract_replay": "research/early_cycle_shift/reproducibility/S3_CLEAN_EXTRACT_REPLAY_A1_20260828/replay_receipt.json",
+  "clean_extract_replay_sha256": "938fb921630e64c99ec2210adfccdddc9b3250e32f816cd90f8b36099633bcda",
+  "publication_authorized": false,
+  "repository_push_authorized": false,
+  "doi_registration_authorized": false,
+  "scientific_evidence_increment": 0,
+  "note": "The manifest hash was computed after the final manifest bytes were fixed; no external publication action is authorized."
+}

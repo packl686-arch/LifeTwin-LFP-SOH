@@ -1,0 +1,90 @@
+{
+  "schema_version": "lifetwin.farasis.a56_a56r6.result_index.v1",
+  "index_id": "FARASIS_A56_A56R6_RESULT_INDEX_20260827",
+  "status": "canonical_append_only_interpretation",
+  "generated_date": "2026-08-27",
+  "source_family_id": "FARASIS_COMMERCIAL_NMC",
+  "source_role": "post_result_development_only_candidate",
+  "attempts": [
+    {
+      "version": "A56",
+      "terminal_status": "FAILED",
+      "interpretation": "implementation_header_alias_failure_not_scientific_failure",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56_rpt_observation_qualification_a1/FAILED.json",
+      "terminal_sha256": "49254a215e99a5330a7a866e3b0aea389b77f77d8bf1bcf7fce2a376ca299d4c"
+    },
+    {
+      "version": "A56R1",
+      "terminal_status": "COMPLETE",
+      "interpretation": "outcome_free_header_inventory_only",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r1_rpt_header_inventory_a1/COMPLETE.json",
+      "terminal_sha256": "ab2e0f32508df72850e28a8effb04926a2b2a7c1dd2ececed65055ca1a84b217"
+    },
+    {
+      "version": "A56R2",
+      "terminal_status": "FAILED",
+      "interpretation": "wide_format_assumption_failure_not_scientific_failure",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r2_wide_rpt_observation_qualification_a1/FAILED.json",
+      "terminal_sha256": "7bb2951fafe21ef736ef922af81e01d497d8acfdd131e2315b79c42fc57e4537"
+    },
+    {
+      "version": "A56R3",
+      "terminal_status": "COMPLETE",
+      "interpretation": "outcome_free_long_row_layout_inventory_only",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r3_rpt_layout_inventory_a1/COMPLETE.json",
+      "terminal_sha256": "27d7a8be830ccd5808219662a8122c43f70390a1a1736c7004950879187808fa"
+    },
+    {
+      "version": "A56R4",
+      "terminal_status": "FAILED",
+      "interpretation": "unique_RPT_row_assumption_failure_not_scientific_failure",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r4_long_rpt_observation_qualification_a1/FAILED.json",
+      "terminal_sha256": "7cfc95777e42d8c7e5fcf9ac3df9a221a596de68cdc604610bd2c14a5e25a8a0"
+    },
+    {
+      "version": "A56R5",
+      "terminal_status": "COMPLETE",
+      "interpretation": "outcome_free_coordinate_sequence_audit_only",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r5_rpt_coordinate_sequence_audit_a1/COMPLETE.json",
+      "terminal_sha256": "b8997a0a15c4b4cd8a5fa71091160f791ae7b25fd11ad9c1cc55c7b050b86bb3"
+    },
+    {
+      "version": "A56R6",
+      "terminal_status": "COMPLETE",
+      "interpretation": "post_result_grouped_RPT_numeric_support_qualification",
+      "terminal_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r6_grouped_rpt_qualification_a1/COMPLETE.json",
+      "terminal_sha256": "c8d815f916197611fd773000bb6f39414f506cbfbe18948d37a241f9dbbf3f6f",
+      "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/farasis_a56r6_grouped_rpt_qualification_a1/aggregate_grouped_rpt_qualification.json",
+      "aggregate_sha256": "1b60ab0de5e72ef8ecdc1ed42a4138f5602d388b1f2fa415d400224a6a24c87b"
+    }
+  ],
+  "canonical_numeric_result": {
+    "version": "A56R6",
+    "estimand": "grouped_C_over_3_RPT_capacity_crossing_after_fifth_unique_RPT_ordinal",
+    "not_p100": true,
+    "not_physical_cycle_100": true,
+    "total_cells": 123,
+    "already_failed_at_or_before_landmark": 6,
+    "at_risk": 117,
+    "interval_events": 58,
+    "right_censored": 59,
+    "threshold79_events": 55,
+    "threshold81_events": 63,
+    "persistence_confirmed_events": 48,
+    "mean_reducer_events": 55,
+    "support_count_gate_passed": true,
+    "physical_cycle_or_EFC_mapping_established": false,
+    "planned_vs_realized_RPT_schedule_established": false,
+    "measurement_comparability_established": false
+  },
+  "current_scientific_increments": {
+    "support_family": 0,
+    "analysis_eligible_comparable_family": 0,
+    "model_ready_family": 0,
+    "interval_holdout_family": 0
+  },
+  "training_authorized": false,
+  "Tongji_accessed": false,
+  "current_scientific_state_pointer_remains": "A44R2",
+  "claim_boundary": "A56R6 establishes adequate source-specific grouped-RPT event and censoring support. It does not yet establish a common physical-cycle/EFC estimand, an ignorable inspection process, model efficacy, LODO performance, or holdout validation."
+}

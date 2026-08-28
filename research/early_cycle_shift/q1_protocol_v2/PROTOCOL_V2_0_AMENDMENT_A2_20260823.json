@@ -1,0 +1,93 @@
+{
+  "amendment_id": "LIFETWIN_Q1_V2_0_A2_20260823",
+  "issued_time": "2026-08-23T22:42:20+08:00",
+  "timing_class": "post_qualification_result_amendment_before_new_source_numeric_outcomes",
+  "base_protocol_bundle_sha256": "14ebc607c588bf18839ae0289d47db329eb8c9ffe2697a4cb27bde240a725b57",
+  "amendment_a1_bundle_sha256": "01c2a689271290ef507e5b978448999257c88673881f8c1f4e9ed86425a56c02",
+  "trigger": {
+    "source_family_id": "NASA_AMES_18650",
+    "qualification_output": "research/early_cycle_shift/q1_v2_outputs/nasa_ames_aging_qualification_v2_a1/aggregate_qualification.json",
+    "qualification_output_sha256": "aa11f3507774780b3d2ce8135e9d55b305613b2d26804c64b550531f1901d9f7",
+    "p100_at_risk_cells_seen": 7,
+    "p100_observed_events_seen": 3,
+    "frozen_gate": "25_at_risk_and_25_events",
+    "gate_passed": false
+  },
+  "new_source_families": [
+    {
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "campaign_ids": [
+        "MICH_STRESS_EXPANSION_31",
+        "MICH_FORMATION_PROTOCOL_40"
+      ],
+      "role": "prospective_development_candidate",
+      "all_campaigns_joint_outer_holdout": true,
+      "counts_as_one_source_family": true,
+      "numeric_cycle_or_capacity_outcomes_opened_locally_before_amendment": false,
+      "imported_life_labels_allowed": false,
+      "metadata_known": "31_and_40_cell_counts_chemistry_protocol_and_study_descriptions"
+    },
+    {
+      "source_family_id": "SDU_MULTI_STAGE_NMC",
+      "campaign_ids": ["SDU_MULTI_STAGE_2025"],
+      "role": "prospective_development_reserve",
+      "all_campaigns_joint_outer_holdout": true,
+      "counts_as_one_source_family": true,
+      "numeric_cycle_or_capacity_outcomes_opened_locally_before_amendment": false,
+      "imported_life_labels_allowed": false,
+      "metadata_known": "public_dataset_exists_only"
+    },
+    {
+      "source_family_id": "FARASIS_COMMERCIAL_NMC",
+      "campaign_ids": ["FARASIS_COMMERCIAL_AGING_2026"],
+      "role": "prospective_development_reserve",
+      "all_campaigns_joint_outer_holdout": true,
+      "counts_as_one_source_family": true,
+      "numeric_cycle_or_capacity_outcomes_opened_locally_before_amendment": false,
+      "imported_life_labels_allowed": false,
+      "metadata_known": "public_dataset_exists_only"
+    }
+  ],
+  "existing_source_updates": {
+    "NASA_AMES_18650": "primary_gate_failed_7_at_risk_3_events_development_diagnostic_only",
+    "STANFORD_FORMATION_NMC": "still_prospective_development_candidate_official_original_archive_preferred",
+    "TONGJI_COMMERCIAL_18650": "unchanged_process_sealed_internal_holdout",
+    "RWTH_NMC": "unchanged_untouched_holdout_candidate",
+    "XJTU_NMC": "unchanged_untouched_holdout_reserve"
+  },
+  "effects": {
+    "source_registry_change": true,
+    "acquisition_order_change": true,
+    "source_family_definition_change_for_existing_sources": false,
+    "minimum_development_family_gate_change": false,
+    "minimum_holdout_family_gate_change": false,
+    "minimum_event_gate_change": false,
+    "endpoint_change": false,
+    "landmark_change": false,
+    "metric_change": false,
+    "estimand_change": false,
+    "success_rule_change": false,
+    "tongji_input_change": false,
+    "tongji_truth_change": false,
+    "tongji_scoring_change": false,
+    "training_authorized_now": false
+  },
+  "revised_acquisition_order": [
+    "MICHIGAN_BATTERY_LAB_NMC",
+    "STANFORD_FORMATION_NMC",
+    "SDU_MULTI_STAGE_NMC",
+    "FARASIS_COMMERCIAL_NMC",
+    "RWTH_NMC",
+    "XJTU_NMC",
+    "TONGJI_COMMERCIAL_18650"
+  ],
+  "stanford_download_state_at_amendment": {
+    "official_url": "https://data.matr.io/8/data.tar.gz",
+    "official_version_date": "2024-07-31",
+    "expected_content_length_bytes": 3254154716,
+    "partial_bytes_downloaded": 18079744,
+    "archive_members_listed_or_opened": false,
+    "numeric_outcomes_opened": false,
+    "license": "CC-BY-NC-4.0"
+  }
+}

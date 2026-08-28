@@ -1,0 +1,50 @@
+{
+  "schema_version": "lifetwin.formal_h1_h2_attempt.v0.1",
+  "attempt_id": "FORMAL_H1_H2_20260823_A1",
+  "executed_at_utc": "2026-08-23T11:09:00.628Z",
+  "status": "failed_closed_before_analysis_output",
+  "authorization_id": "USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z",
+  "failed_stage": "h2_source_crossfit_receipt_validation",
+  "error": "source CV receipt does not bind this source fold",
+  "root_cause": "pandas default CSV float parsing did not reproduce the exact binary float values serialized by to_csv, while float_precision=round_trip reproduced the frozen in-memory receipt hash exactly",
+  "trigger_fold_aggregate_identity": {
+    "held_out_source_family_id": "MATR_A123_FASTCHARGE",
+    "prefix_p": 50,
+    "model_seed": 2026082311,
+    "source_physical_cell_count": 249,
+    "source_observed_event_count": 203
+  },
+  "receipt_diagnostic": {
+    "expected_cross_fitted_prediction_content_sha256": "afd4e07d30f4474b877efa103d7654558893eb96a95a5ee5b7fa3236b36c2c0a",
+    "default_parser_observed_content_sha256": "52fde76840ff552708f2db77885304423ff76d659364f9741e00973c3f026ee9",
+    "round_trip_parser_observed_content_sha256": "afd4e07d30f4474b877efa103d7654558893eb96a95a5ee5b7fa3236b36c2c0a",
+    "round_trip_matches_frozen_receipt": true,
+    "source_crossfit_file_sha256_still_matches_lodo_manifest": true,
+    "scientific_values_recomputed": false,
+    "model_refit_performed": false
+  },
+  "result_exposure_state": {
+    "formal_lodo_already_completed": true,
+    "lodo_selection_results_exposed": true,
+    "formal_h1_result_produced": false,
+    "formal_h2_result_produced": false,
+    "real_robustness_result_produced": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false
+  },
+  "failed_output_directory": "research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/analysis_v1",
+  "failed_output_directory_created": false,
+  "required_correction": "read frozen CSV prediction artifacts with pandas float_precision=round_trip before validating their canonical receipt hashes",
+  "correction_boundary": {
+    "serialization_only": true,
+    "models_or_hyperparameters_may_change": false,
+    "selection_or_success_rules_may_change": false,
+    "weights_or_thresholds_may_change": false,
+    "random_seeds_may_change": false,
+    "lodo_may_be_rerun": false,
+    "new_protocol_amendment_required": true,
+    "new_execution_lock_required": true
+  },
+  "attempt_content_sha256": "d36ac2ecfdaee847954d2d4cb893fac4aba0abfa9811e7061511224921ecf31c"
+}

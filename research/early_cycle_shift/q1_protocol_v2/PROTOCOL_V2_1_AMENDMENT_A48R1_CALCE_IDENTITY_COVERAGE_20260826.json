@@ -1,0 +1,15 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a48r1.calce.identity_coverage",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A48R1_CALCE_20260826",
+  "status": "effective_outcome_free_metadata_audit",
+  "amendment_timing": "forward correction after A48 pre-payload identity failure",
+  "supersedes": "LIFETWIN_Q1_V2_1_A48_CALCE_20260826",
+  "source_family_id": "CALCE_A123",
+  "root": "D:/LFPData/CALCE_A123",
+  "allowed_access": ["directory names", "file names", "file sizes", "extensions", "relative paths"],
+  "forbidden_access": ["spreadsheet cells", "capacity values", "cycle/lifetime labels", "individual endpoint truth"],
+  "temporary_file_rule": "ignore filesystem lock files whose basename starts with '~$'; record their count and relative names only",
+  "identity_rule": "physical cell key must be recovered from A1-<digits> filename token; repeated condition/measurement files do not create new cells",
+  "scientific_scope": {"payload_bytes_opened": false, "numeric_values_opened": false, "individual_truth_opened": false, "support_increment": 0, "analysis_eligible_increment": 0, "model_ready_increment": 0, "holdout_increment": 0},
+  "run_identity": {"run_id": "A48R1_CALCE_IDENTITY_COVERAGE_AUDIT_20260826", "output_dir": "research/early_cycle_shift/q1_v2_outputs/calce_a48r1", "overwrite_existing_output": false}
+}

@@ -1,0 +1,50 @@
+{
+  "protocol_id": "LIFETWIN_Q1_V2_1_A47R6_SOURCE_WITHIN_AFT_LOCK_20260826",
+  "status": "forward_correction_candidate_preexecution",
+  "supersedes": "LIFETWIN_Q1_V2_1_A47R5_SOURCE_WITHIN_AFT_LOCK_20260826",
+  "current_pointer_effect": "non_current_a44r2_remains_current",
+  "execution_authorized": false,
+  "source_scope": "development_only_source_within_family_diagnostic",
+  "hard_contract_failures": [
+    "missing_or_invalid_prefix_identity",
+    "duplicate_prefix_cell_key",
+    "missing_or_invalid_endpoint_identity",
+    "duplicate_endpoint_cell_key",
+    "endpoint_without_prefix_identity",
+    "invalid_entry_coordinate",
+    "invalid_event_bounds",
+    "invalid_right_censor_bound",
+    "endpoint_ordering_failure",
+    "no_retained_primary_at_risk_rows"
+  ],
+  "predeclared_exclusions": {
+    "non_primary_variant": "count_and_skip",
+    "not_at_risk": "count_and_skip",
+    "partial_feature_missingness": "retain_and_impute_within_outer_training_only"
+  },
+  "identity_invariants": {
+    "prefix_keys_unique": true,
+    "endpoint_keys_unique": true,
+    "one_prefix_per_cell": true,
+    "one_primary_endpoint_per_cell": true,
+    "no_dictionary_overwrite": true,
+    "source_family_id_is_not_a_cell_key": true
+  },
+  "implementation_binding": {
+    "module": "src/lifetwin/experiments/a47r6_source_within_aft_runner.py",
+    "test_module": "tests/test_a47r6_source_within_aft_runner.py",
+    "runner_execution": "not_started_and_not_authorized",
+    "module_sha256": "dd75419858bff5d16b6ec9513cc16c57b26c6b905f43d82ee7b603d9cf89031d",
+    "test_sha256": "fb4b8582e8fda8e1f1e63bba87d527f2e07ff2809d01c1e27e8dee3123bf9bd2",
+    "environment": "uv.lock",
+    "environment_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5"
+  },
+  "result_boundary": {
+    "no_input_jsonl_opened": true,
+    "no_model_fitted": true,
+    "no_prediction_or_score": true,
+    "no_holdout_or_Tongji_access": true,
+    "current_source_gate_unchanged": true,
+    "tests_or_hashes_equal_scientific_support": false
+  }
+}

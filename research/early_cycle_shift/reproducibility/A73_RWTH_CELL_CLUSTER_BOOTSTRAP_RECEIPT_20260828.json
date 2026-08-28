@@ -1,0 +1,26 @@
+{
+  "command": "scripts/run_a73_rwth_cell_cluster_bootstrap.py --score-dir research/early_cycle_shift/q1_v2_outputs/rwth_a72r2 --output research/early_cycle_shift/reproducibility/A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828.json --replicates 5000 --seed 20260828",
+  "exit_code": 0,
+  "inputs": {
+    "endpoint_file_sha256": "54fd8efad77ab49efb57ae7caccf6fb5c2ffd38995b606c332ed212218d8d9dd",
+    "implementation_sha256": "f5a6b68ffa6ec6c11d59e496030e08f31b6664dcbddc302aa221de78a77b1502",
+    "pair_file_sha256": "a032ed4d3d1a5f6360d48cb4e472b8bb534f436a153dee44468f210145133831",
+    "protocol_sha256": "beb94e9191d30e62bfd8a938474c74a0b8d9479a888c7bc1fe0126b99e018bf8",
+    "test_sha256": "d4a3033f3638f5068c49ecb6ebe5594e2517cd8673158240110f4b03da112aff"
+  },
+  "model_or_holdout_mutation": false,
+  "output": {
+    "cell_count": 48,
+    "identifiable_pair_count": 603,
+    "path": "research/early_cycle_shift/reproducibility/A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828.json",
+    "replicates_non_degenerate": 5000,
+    "replicates_requested": 5000,
+    "sha256": "3e42468bad1e68309beaad202670176422d3f39174758a4d80cf2754a60b9c1b"
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A73_RWTH_CELL_CLUSTER_BOOTSTRAP_20260828",
+  "python": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+  "schema_version": "lifetwin.a73.rwth_cell_cluster_bootstrap.receipt.v1",
+  "scientific_boundary": "conditional fixed-prediction physical-cell cluster bootstrap; supplementary only",
+  "status": "completed_exploratory_supplementary"
+}

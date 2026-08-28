@@ -1,0 +1,170 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a61.interval_pairwise_lodo",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A61_INTERVAL_PAIRWISE_LODO_20260827",
+  "status": "post_result_forward_development_lodo_lock_preexecution",
+  "frozen_at": "2026-08-27T19:55:14+08:00",
+  "time_note": "The timestamp was captured during the forward protocol write. This file is not represented as preregistration or confirmation.",
+  "supersedes": null,
+  "current_pointer_effect": "non_current; A44R2 remains the scientific current state",
+  "scientific_scope": {
+    "development_only": true,
+    "execution_authorized": true,
+    "post_result_design": true,
+    "source_gate_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "interval_holdout_increment": 0,
+    "tongji_prefix_accessed": false,
+    "tongji_truth_accessed": false,
+    "external_validation_claim": false
+  },
+  "primary_question": "Do frozen full-landmark trajectory features transfer across complete source families better than early-10 and direct-position-100 comparators when the outcome is restricted to cell pairs whose observation-defined threshold-crossing order is identified by interval/right-censor bounds?",
+  "estimand": {
+    "name": "source-specific observation-defined capacity-threshold-crossing order among identifiable at-risk cell pairs",
+    "not_claimed": [
+      "physical L80 order",
+      "absolute remaining-life accuracy",
+      "common cross-source survival time",
+      "external or blinded validation"
+    ],
+    "event_event_pair": "cell i is provably earlier than cell j only when R_i <= L_j; overlapping intervals are unidentified",
+    "event_censor_pair": "event cell i is provably earlier than censored cell j only when R_i <= C_j",
+    "censor_censor_pair": "always unidentified",
+    "entry_boundary": "released source-specific delayed-entry/risk-set decisions are retained; A61 does not repair unproven inspection CAR",
+    "pair_order": "within each source, eligible rows are first sorted by anonymous_cell_key; unordered pairs are enumerated in that canonical order",
+    "pair_orientation": "SHA-256('A61|source_family_id|cell_i|cell_j') low-bit orientation; label=1 means the first exported anonymous cell crosses later",
+    "unknown_pairs": "excluded before fitting and reported by source; no midpoint or censor-time imputation"
+  },
+  "eligibility": {
+    "prefix": "exact complete positions 1..100 from A59R3 loader; incomplete prefixes remain in the outcome-free exclusion ledger",
+    "endpoint": "released primary_80 observation-defined interval/right-censor endpoint",
+    "identity": "strict source_family_id and anonymous_cell_key, exactly one prefix and one primary endpoint per cell",
+    "minimum_identifiable_pairs_per_held_out_source": 25,
+    "forbidden": [
+      "suffix or endpoint values in predictors",
+      "cross-source pairs",
+      "event midpoint imputation",
+      "censor time treated as event time",
+      "target-source labels for scaling or tuning",
+      "Tongji prefix or truth",
+      "absolute NLL ranking across source coordinate systems"
+    ]
+  },
+  "features": {
+    "trajectory": [
+      "capacity_norm_pos_10",
+      "capacity_norm_pos_50",
+      "capacity_norm_pos_100",
+      "OLS_slope_1_100",
+      "slope_51_100_minus_slope_1_50"
+    ],
+    "early10": [
+      "capacity_norm_pos_10",
+      "delta_1_10",
+      "OLS_slope_1_10",
+      "mean_1_10",
+      "valid_count_1_10"
+    ],
+    "direct_position100": "capacity_norm_pos_100 only",
+    "scaling": "mean and population standard deviation fitted only on rows from the two training source families; zero-variance columns use scale 1; target-source prefix distribution does not fit the scaler"
+  },
+  "outer_design": {
+    "split": "three deterministic leave-one-source-family-out folds",
+    "folds": [
+      {
+        "held_out": "MATR_A123_FASTCHARGE",
+        "training": ["MICHIGAN_BATTERY_LAB_NMC", "UCONN_ISU_ILCC_AGING"]
+      },
+      {
+        "held_out": "MICHIGAN_BATTERY_LAB_NMC",
+        "training": ["MATR_A123_FASTCHARGE", "UCONN_ISU_ILCC_AGING"]
+      },
+      {
+        "held_out": "UCONN_ISU_ILCC_AGING",
+        "training": ["MATR_A123_FASTCHARGE", "MICHIGAN_BATTERY_LAB_NMC"]
+      }
+    ],
+    "training_pairs": "only identifiable within-source pairs from the two training families",
+    "training_weight": "each training source family contributes equal total pair weight",
+    "held_out_use": "features are transformed with training-family parameters; held-out endpoints are used only for final pair scoring"
+  },
+  "model_and_comparator_lock": {
+    "primary_model": {
+      "id": "pairwise_logistic_trajectory",
+      "formula": "logit P(first cell crosses later) = beta' (X_first - X_second)",
+      "intercept": false,
+      "penalty": "L2 via l1_ratio=0.0",
+      "C_grid": [0.01, 0.1, 1.0, 10.0],
+      "solver": "scikit-learn LogisticRegression lbfgs, max_iter=5000",
+      "inner_selection": "leave one of the two training source families out; minimize family-macro pair log loss; differences <=1e-12 break toward the smaller C"
+    },
+    "primary_comparator": {
+      "id": "pairwise_logistic_early10",
+      "same_fit_and_budget": true
+    },
+    "secondary_comparators": [
+      {
+        "id": "direct_pos100_capacity_rank",
+        "rule": "sigmoid of the training-family-standardized position-100 capacity difference; no target label fitting"
+      },
+      {
+        "id": "pairwise_random_forest_trajectory",
+        "hyperparameters": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt",
+          "random_state": 20260827,
+          "n_jobs": 1
+        },
+        "antisymmetry": "0.5 * [P(difference) + 1 - P(-difference)]"
+      }
+    ]
+  },
+  "evaluation_lock": {
+    "primary_metric": "held-out-source pair AUC, summarized as an equal-family macro mean",
+    "secondary_metrics": ["pair accuracy at 0.5", "pair log loss"],
+    "cross_source_absolute_metric_ranking": false,
+    "pair_dependency_boundary": "pair rows share physical cells; this first run reports point estimates only and is not a confidence interval or significance test",
+    "required_outputs": [
+      "pair count and unidentified-pair count by held-out source",
+      "all model metrics by held-out source",
+      "family-macro metrics",
+      "anonymous pair-level predictions",
+      "training-only scaler and selected C by fold"
+    ]
+  },
+  "advance_gate": {
+    "purpose": "decide whether the trajectory-ranking route merits a separately frozen final model and sealed-prefix prediction commitment; passing does not itself open Tongji truth",
+    "all_required": [
+      "at least 25 identifiable held-out pairs in every source",
+      "trajectory logistic family-macro pair AUC >= 0.65",
+      "trajectory logistic family-macro pair AUC exceeds early10 logistic by at least 0.02",
+      "trajectory logistic pair AUC >= 0.55 in every held-out source",
+      "no input, numerical, or identity contract failure"
+    ],
+    "secondary_random_forest": "reported regardless of direction; the primary model is not changed after seeing A61",
+    "failure_action": "retain the result as development evidence, do not open Tongji, and return to the pre-ranked source/model plan without threshold relaxation"
+  },
+  "exact_input_bindings": {
+    "MATR_A123_FASTCHARGE": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "36a28c7fcebfde1ab57e1d1eb86e5c5a945d19fd68e7b983678520ca130ed805",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/matr35r1a2/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "2a3df8ac864030519ec882c68b1622e80349cb8e4e59eba5aa7fdff17ed4a3cf"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "f0eeffe386ecece90fcbe59aafa4e87e053788fc514662d3bfc054a8307720a3",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/isu35r1a2r1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "6d663aa05694bba83b5c68c66d7032c7817a7319cca5682b12a1f40b92f6bf0a"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "prefix_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/prefix_inputs_development_only.jsonl",
+      "prefix_sha256": "75db0917f493658c991b05bded92f3d4ebcd55fff97ab54ad94b91153b0b8a13",
+      "endpoint_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/cell_interval_endpoints_development_only.jsonl",
+      "endpoint_sha256": "9bf9bc236c178f123c4e1d2bd3c99694cb83a240e22b1a6ee3dfaf831d88ae62"
+    }
+  },
+  "interpretation_boundary": "A61 is a post-result development LODO benchmark on an observation-process-specific relative-order estimand. It cannot by itself make any source comparable/model-ready, establish physical L80, or support an external/confirmatory claim. Tongji remains sealed."
+}

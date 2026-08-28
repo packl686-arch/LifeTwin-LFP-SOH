@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "scripts/run_a62_selective_pairwise_lodo.py"
+  ],
+  "command": "scripts/run_a62_selective_pairwise_lodo.py",
+  "command_format": "windows_list2cmdline",
+  "event": "RUN_STARTED",
+  "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a62_selective_pairwise_lodo_a1",
+  "implementation_sha256": "e420ef5983936d2a487bea15a94b98b7b51367f6e97e3feda21e35943fbc25f6",
+  "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a62_selective_pairwise_lodo_a1.inprogress-8e9ae9a8f8764b71b2d016fa91c1f84c",
+  "local_timezone": "中国标准时间",
+  "log_capture_performed_by_reservation_tool": false,
+  "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+  "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+  "pid": 61532,
+  "protocol_sha256": "2772e406a1532de08bbe010ce69eb797853ae3e4f4932b861825093ac207e593",
+  "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a62_selective_pairwise_lodo_a1.reservation",
+  "reservation_id": "8e9ae9a8f8764b71b2d016fa91c1f84c",
+  "run_basename": "a62_selective_pairwise_lodo_a1",
+  "run_id": "A62_SELECTIVE_PAIRWISE_LODO_A1_20260827",
+  "schema_version": 1,
+  "started_at_local": "2026-08-27T20:23:05.388090+08:00",
+  "started_at_utc": "2026-08-27T12:23:05.388090Z",
+  "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a62_stderr.log",
+  "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a62_stdout.log",
+  "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+}

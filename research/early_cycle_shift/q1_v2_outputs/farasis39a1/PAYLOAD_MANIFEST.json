@@ -1,0 +1,26 @@
+{
+  "event": "PAYLOAD_MANIFEST_SEALED_BEFORE_TERMINAL_MARKER",
+  "finalized_at_local": "2026-08-26T02:34:48.299121+08:00",
+  "finalized_at_utc": "2026-08-25T18:34:48.299121Z",
+  "hash_algorithm": "sha256",
+  "local_timezone": "中国标准时间",
+  "payload_entries": [
+    {
+      "relative_path": "coordinate_audit_aggregate.json",
+      "sha256": "e22c3b3b113d595d85ef890e3de5aeae2dcf0b6c617a211c7be564cfef747534",
+      "size_bytes": 12958
+    },
+    {
+      "relative_path": "coordinate_audit_report.md",
+      "sha256": "d2241345480cc871e78e068f161d7277f9a81e0a11ef8a1ccf9ea05c97677c4e",
+      "size_bytes": 164
+    }
+  ],
+  "payload_file_count": 2,
+  "payload_total_size_bytes": 13122,
+  "relative_path_encoding": "posix",
+  "reservation_id": "f19731e089294bf29f3466bdebc61739",
+  "run_basename": "farasis39a1",
+  "run_id": "FARASIS_A39_COORDINATE_AUDIT_V2_1_A1",
+  "schema_version": 1
+}

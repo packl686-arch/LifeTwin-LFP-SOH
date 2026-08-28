@@ -1,0 +1,82 @@
+{
+  "schema_version": "lifetwin.isu_ilcc_qualification_run_plan.v0.1",
+  "generated_at_utc": "2026-08-22T19:44:42.873Z",
+  "plan_id": "ISU_ILCC_TWO_PASS_AGGREGATE_QUALIFICATION_V0_20260823",
+  "campaign_id": "ISU_ILCC_2024",
+  "source_family_id": "UCONN_ISU_ILCC_AGING",
+  "snapshot_id": "ISU_ILCC_FIGSHARE_V2_RAW_20260823",
+  "frozen_before_full_251_pair_qualification": true,
+  "upstream_artifacts": {
+    "raw_snapshot_file_sha256": "387931be96ac4835d12990284a507c57c5a501dd7539453101c137ec11b4b265",
+    "raw_snapshot_content_sha256": "f45f17ae76833347cd3fba4c88268048aaa693914b1ea54b6a980f0f524030b2",
+    "archive_inventory_v1_file_sha256": "7d4ad57923a5099ab5176f16d0c53df4a713bcf405f1764972630c0f8d84352c",
+    "archive_inventory_v1_content_sha256": "12af412e4597cffe541d1dba554b5e55ddffb04dfbf5877a271d1fe42d7a39c0",
+    "qualification_rule_file_sha256": "7810cb6377f5f3970bc69ab74d3d4c89d0dac237502d978a9a8984d6e0b127a8",
+    "streaming_access_rule_file_sha256": "f9660ea88b0eef5869d42343bff801fd9648b11bd70b4890f9a43d423d416bd4",
+    "streaming_member_probe_file_sha256": "845d6a3990ac04a2335cba6a2785a6e931095c58efafb479c5fadf778e274099",
+    "streaming_member_probe_content_sha256": "6f99d3511ec02a15f062d5a1ad77dcb91b547a83f2730f78fb1984ceefeddca0",
+    "streaming_member_probe_status": "streaming_probe_passed_not_a_qualification_result"
+  },
+  "implementation_freeze": {
+    "streaming_reader_file_sha256": "aa313f0e7d2fde3afe671a3879de14df8ae2d1b84c19cc30e06fc07dfa779a78",
+    "member_probe_file_sha256": "ebcad74519610741645447bc283727c581cbb7459cd16beb49c988b4ce07a66d",
+    "qualification_logic_file_sha256": "182e0f338cf28abdf5c3ce6f8a8f7d87d4e570b7f30e82743258eaf45ef43890",
+    "qualification_run_file_sha256": "7fc11f4f8dbf50a9a06a7ebb58967dac27c3a2bfd7f47859319ee0e072e3b33a",
+    "qualification_script_file_sha256": "6859aa191663447373a8ca2a48176ef4cee02fcbdbea8af829116c91cbbc1f10",
+    "dependency_lock_file_sha256": "5a3717a28954c0b06a8822c80f655a0d19c7844819f61d4948067f65478e5ff5",
+    "python_environment": ".venv Python 3.12",
+    "ijson_version": "3.5.1"
+  },
+  "execution": {
+    "landmarks_in_order": [
+      50,
+      100
+    ],
+    "expected_paired_identity_count": 251,
+    "full_snapshot_hash_verification_before_each_landmark": true,
+    "fresh_zip_handles_per_landmark": true,
+    "every_paired_json_member_read_to_eof_per_landmark": true,
+    "p100_may_be_derived_from_p50_read": false,
+    "raw_chunk_size_bytes": 8388608,
+    "maximum_selected_projection_bytes_per_member": 67108864,
+    "processing_order": "sorted normalized identity used internally only",
+    "parallel_member_processing": false,
+    "member_extraction_to_disk": false,
+    "supplemental_m_member_open_or_execution": false
+  },
+  "qualification_gates": {
+    "minimum_sample_gate_id": "MAIN_LODO_MIN25_V0_20260822",
+    "minimum_at_risk_per_prefix": 25,
+    "minimum_observed_l80_after_landmark_per_prefix": 25,
+    "minimum_common_p50_p100_observed_l80": 25,
+    "thresholds_may_not_change_after_run": true,
+    "q_ref_or_l80_rule_may_not_change_after_run": true
+  },
+  "output_custody": {
+    "p50_aggregate_checkpoint": "ISU_ILCC_P50_QUALIFICATION_CHECKPOINT_V0.json",
+    "aggregate_summary": "ISU_ILCC_QUALIFICATION_SUMMARY_V0.csv",
+    "aggregate_audit": "ISU_ILCC_QUALIFICATION_AUDIT_V0.json",
+    "aggregate_validation": "ISU_ILCC_QUALIFICATION_VALIDATION_V0.json",
+    "individual_identity_exported": false,
+    "individual_prefix_package_written": false,
+    "individual_capacity_l80_or_followup_exported": false,
+    "common_observed_identity_set_retained_in_memory_only": true
+  },
+  "stop_conditions": [
+    "snapshot or implementation hash mismatch",
+    "archive identity count or pairing mismatch",
+    "selected projection exceeds 64 MiB",
+    "member does not drain to EOF or ZIP CRC fails",
+    "required raw schema is missing or malformed",
+    "count conservation or aggregate validator fails"
+  ],
+  "policy": {
+    "counts_as_lfp_source_family": false,
+    "same_family_joint_holdout_with_uconn": true,
+    "confirmation_eligible": false,
+    "qualification_pass_alone_authorizes_project_training": false,
+    "model_training_performed": false,
+    "training_authorized": false,
+    "team_member_review_required": false
+  }
+}

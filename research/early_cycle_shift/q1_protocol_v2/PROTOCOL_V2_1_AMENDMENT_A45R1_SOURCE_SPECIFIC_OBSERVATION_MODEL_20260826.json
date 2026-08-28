@@ -1,0 +1,202 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a45r1.source_specific_observation_model",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A45R1_20260826",
+  "status": "post_result_forward_statistical_lock_frozen_preexecution",
+  "amendment_timing": "post_result_forward_amendment_after_A44R2; not a complete preregistration",
+  "parent_protocol_id": "LIFETWIN_Q1_V2_1_A45_20260826",
+  "supersedes_protocol_id": "LIFETWIN_Q1_V2_1_A45_20260826",
+  "purpose": "Freeze a deterministic, source-specific observation-model analysis before any new fitting, prediction commitment, endpoint aggregate, or holdout truth access.",
+  "scientific_role": "planning_and_preexecution_lock_only",
+  "current_counts_at_freeze": {
+    "historical_analysis_eligible_comparable_development_families": 3,
+    "current_analysis_eligible_comparable_development_families": 0,
+    "support_qualified_unique_development_families": 4,
+    "current_generation_support_development_families": 3,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0
+  },
+  "training_authorized": false,
+  "prediction_commitment_authorized": false,
+  "holdout_numeric_access_or_scoring_authorized": false,
+  "no_result_claim": "A45R1 has no fit, prediction, score, LODO, or holdout result; tests of this contract are engineering evidence only.",
+  "estimand": {
+    "name": "source-specific observation-defined capacity-threshold crossing interval",
+    "event_definition": "L < T <= R for the first recorded threshold crossing under the source-frozen observation rule",
+    "right_censor_definition": "T > C when follow-up ends without a recorded crossing",
+    "physical_cycle_claim": false,
+    "measurement_process_claim": "Inspection schedule and measurement construct are part of each source-specific estimand; no pooled LFP claim is permitted by this lock."
+  },
+  "source_specific_estimands": {
+    "MATR_A123_FASTCHARGE": {
+      "measurement_construct": "BEEP summary discharge capacity per recorded observation",
+      "coordinate_class": "observation-order coordinate; equivalence to physical cycle remains unproven",
+      "reference_rule": "nominal 1.1 Ah",
+      "entry_mode": "exact landmark or explicitly confirmed delayed entry",
+      "chemistry_claim": "LFP-only source-specific"
+    },
+    "UCONN_ISU_ILCC_AGING": {
+      "measurement_construct": "sparse RPT C/5 discharge capacity",
+      "coordinate_class": "raw cycling position mapped from sparse RPT timestamps",
+      "reference_rule": "source-frozen pre-landmark observations only",
+      "entry_mode": "delayed entry at first post-landmark RPT that confirms survival",
+      "chemistry_claim": "source-specific chemistry/mixture only"
+    },
+    "MICHIGAN_BATTERY_LAB_NMC": {
+      "measurement_construct": "processed capacity rows under the source artifact's measurement class",
+      "coordinate_class": "dense processed observation coordinate; cross-source physical equivalence unproven",
+      "reference_rule": "source-frozen pre-landmark rule from A35R1 artifact",
+      "entry_mode": "exact landmark",
+      "chemistry_claim": "NMC source-specific"
+    }
+  },
+  "source_specific_models": {
+    "primary": {
+      "model_id": "weibull_aft",
+      "run_rule": "run only after the source-specific support and endpoint QC gates pass; otherwise emit not_run_support_gate",
+      "formula": "log(lambda_i) = beta_0 + X_i beta; h_i(t) = (k/lambda_i) * (t/lambda_i)^(k-1)",
+      "interval_likelihood": "(S_i(L)-S_i(R))/S_i(E) for admissible delayed entry; S_i(C)/S_i(E) for right censoring",
+      "parameterization": "one global shape k per source and linear log-scale; no free parameter per time bin"
+    },
+    "secondary": {
+      "model_id": "log_normal_aft",
+      "run_rule": "run under exactly the same source split, features, seeds, optimizer, and support gates as weibull_aft",
+      "formula": "log(T_i) ~ Normal(mu_i, sigma^2); mu_i = beta_0 + X_i beta",
+      "interval_likelihood": "Phi((log(R)-mu_i)/sigma)-Phi((log(L)-mu_i)/sigma), conditionally divided by S_i(E) when delayed entry is present"
+    },
+    "cox_ph": {
+      "model_id": "cox_ph_delayed_entry",
+      "run_rule": "run iff at_risk >= 25, interval_events >= 25, distinct_event_left_bounds >= 5, delayed_entry_rejections == 0, and right_censored >= 5; otherwise report not_run_support_gate",
+      "formula": "h_i(t)=h_0(t) exp(X_i beta) with entry E_i and risk set restricted to t > E_i",
+      "baseline": "Breslow baseline estimated inside each training fold; no cross-source baseline pooling"
+    },
+    "discrete_time": {
+      "model_id": "piecewise_discrete_time_delayed_entry",
+      "run_rule": "run iff the fixed source grid has at least 5 occupied event bins, at_risk >= 25, interval_events >= 25, and right_censored >= 5; otherwise report not_run_support_gate",
+      "formula": "logit(h_i,b)=alpha_b + X_i beta; interval probability is the product of bin survivals over the admissible interval",
+      "baseline_parameterization": "fixed eight-piece basis selected by the protocol grid; fused/ridge penalty is selected only inside the training folds",
+      "no_data_derived_knots": true
+    },
+    "naive_source_median": {
+      "model_id": "source_median_reference",
+      "run_rule": "always report when the source endpoint gate passes; it is a comparator, never a learned pooled model",
+      "formula": "source-training median crossing coordinate with the same interval/right-censor scoring contract"
+    }
+  },
+  "feature_and_split_contract": {
+    "feature_set_id": "A45R1_prefix_positions_1_100_only",
+    "forbidden_inputs": ["post_landmark_features", "event_bounds", "right_censor_bounds", "inspection_gap", "source_test_labels", "BatteryLife_train_val_test_split_labels"],
+    "missing_value_rule": "training-fold median plus missingness indicator; the training-fold median is reused unchanged in validation and evaluation",
+    "standardization_rule": "training-fold mean and scale only; constant columns are dropped by a fixed zero-variance rule",
+    "inner_selection": "five grouped folds by anonymous physical-cell key using SHA-256(cell_key + '|A45R1|fold') modulo 5; no third-party split labels",
+    "outer_source_role": "source-family leave-one-out is disabled until current_analysis_eligible_comparable_development_families >= 4; an outer family is never used for model selection",
+    "random_seeds": [0, 1, 2, 3, 4],
+    "seed_is_not_an_independent_domain": true
+  },
+  "optimizer_and_budget": {
+    "optimizer": "L-BFGS-B",
+    "max_iterations": 2000,
+    "gradient_tolerance": 1e-8,
+    "coefficient_bounds": [-10.0, 10.0],
+    "log_shape_or_scale_bounds": [-5.0, 12.0],
+    "penalty_grid": [0.0, 0.001, 0.01],
+    "tie_break": "smallest penalty, then lowest inner interval NLL, then lexicographically smallest parameter digest",
+    "maximum_fits_per_source_model_seed": 15,
+    "no_adaptive_budget": true
+  },
+  "delayed_entry_contract": {
+    "coordinate_origin_symbol": "O",
+    "entry_symbol": "E",
+    "interval_symbols": ["L", "R"],
+    "censor_symbol": "C",
+    "endpoint_convention": "event is L < T <= R; right censor is T > C; entry confirmation means T > E",
+    "admissible_interval_branch": {
+      "condition": "O <= E <= L < R",
+      "formula": "P(L < T <= R | T > E) = (S(L)-S(R))/S(E)",
+      "action": "score"
+    },
+    "entry_inside_interval_branch": {
+      "condition": "O <= L < E < R",
+      "formula": "not identified by this contract",
+      "action": "reject_interval_entry_after_left; do not replace L by max(E,L)"
+    },
+    "entry_at_or_after_right_branch": {
+      "condition": "E >= R",
+      "formula": "not an admissible event row",
+      "action": "reject_entry_at_or_after_right"
+    },
+    "right_censor_branch": {
+      "condition": "O <= E <= C",
+      "formula": "P(T > C | T > E) = S(C)/S(E)",
+      "action": "score"
+    },
+    "censor_before_entry_branch": {
+      "condition": "C < E",
+      "formula": "not an admissible right-censor row",
+      "action": "reject_censor_before_entry"
+    },
+    "exact_origin_degenerate_case": "E = O and S(O)=1; omit the denominator numerically but retain the same conditional estimand",
+    "probability_invariants": ["S(E) > 0", "0 <= numerator <= S(E)", "0 <= likelihood <= 1", "nonfinite or negative mass fails closed"]
+  },
+  "fixed_time_and_evaluation_contract": {
+    "continuous_models": "Weibull_AFT and log_normal_AFT use the source coordinate directly; no outcome-derived grid",
+    "discrete_grid": {
+      "MATR_A123_FASTCHARGE": {"edges": [0, 25, 50, 75, 100, 125, 150, 200, 300, 500, 800, 1200], "overflow": ">=1200"},
+      "MICHIGAN_BATTERY_LAB_NMC": {"edges": [0, 25, 50, 75, 100, 125, 150, 200, 300, 500, 800, 1200], "overflow": ">=1200"},
+      "UCONN_ISU_ILCC_AGING": {"edges": [0, 100, 200, 300, 500, 800, 1200, 1600, 2400], "overflow": ">=2400"}
+    },
+    "evaluation_times": {
+      "MATR_A123_FASTCHARGE": [25, 50, 75, 100],
+      "MICHIGAN_BATTERY_LAB_NMC": [25, 50, 75, 100],
+      "UCONN_ISU_ILCC_AGING": [100, 200, 400, 800]
+    },
+    "off_grid_rule": "use the fixed overflow bin only when the coordinate is at or beyond the declared last edge; otherwise fail closed",
+    "primary_metrics": ["delayed_entry_interval_negative_log_likelihood", "right_censoring_aware_calibration"],
+    "secondary_metrics": ["integrated_brier_score", "time_dependent_discrimination", "risk_coverage_and_rejection_cost"],
+    "metric_support_rules": {"at_risk_at_horizon_min": 10, "events_before_horizon_min": 5, "right_censored_min_for_censoring_metric": 5},
+    "source_first_reporting": true
+  },
+  "inspection_process_contract": {
+    "primary": "observed source-specific inspection process, reported without pooling",
+    "reason_taxonomy": ["planned_or_recorded_visit", "missing_visit", "early_termination", "capacity_qc_failure", "charge_or_rest_non_endpoint", "unknown"],
+    "unknown_reason_action": "fail comparability gate; never silently reclassify",
+    "fixed_coarsening_sensitivity": {"MATR_A123_FASTCHARGE": 10, "MICHIGAN_BATTERY_LAB_NMC": 10, "UCONN_ISU_ILCC_AGING": 100},
+    "fixed_entry_shift_sensitivity": [0, 20],
+    "car_assumption": "not assumed; if planned schedule or CAR is unproven, claims remain measurement-schedule-specific"
+  },
+  "comparison_and_multiplicity": {
+    "primary_comparison": "weibull_aft minus naive_source_median on source-level delayed-entry interval NLL",
+    "secondary_comparisons": ["log_normal_aft minus naive_source_median", "cox_ph minus naive_source_median when its fixed support rule passes", "discrete_time minus naive_source_median when its fixed support rule passes"],
+    "alpha": 0.05,
+    "familywise_correction": "Holm across the three predeclared source-level primary comparisons; no correction after seeing which source is favorable",
+    "all_rows_reported": true,
+    "non_estimable_action": "report NA with the failed support reason; do not substitute another metric or source"
+  },
+  "aggregation_contract": {
+    "source_family_equal_aggregation": false,
+    "source_family_equal_reporting": true,
+    "default": "report each source family separately; no direct average of NLL, Brier, calibration, or risk-coverage across heterogeneous coordinates",
+    "permitted_cross_source_summary": "only a predeclared unit-free effect on a common estimand and common support; otherwise no pooled summary",
+    "permitted_future_effect_model": "source-level random-effects interval for a unit-free delta with heterogeneity interval, only after all comparability gates pass",
+    "chemistry_scope": {"MATR_A123_FASTCHARGE": "LFP-only claim is limited to this source", "MICHIGAN_BATTERY_LAB_NMC": "NMC source-specific result", "UCONN_ISU_ILCC_AGING": "source-specific chemistry/mixture claim only; no LFP generalization"},
+    "no_multi_lfp_claim": true
+  },
+  "gate_rules": {
+    "source_specific_fit_requires": ["endpoint_QC_complete", "coordinate_and_time_origin_declared", "delayed_entry_contract_tested", "inspection_reason_taxonomy_complete"],
+    "current_comparable_increment_requires": ["shared_estimand_or_explicit_transport_map", "measurement_construct_audit_pass", "inspection_process_sensitivity_pass", "source_family_independent_role"],
+    "pooled_or_lodo_requires": ["current_analysis_eligible_comparable_family_count_at_least_4", "one_development_family_not_used_for_model_selection", "all_primary_metrics_and_baselines_locked"],
+    "holdout_requires": ["prediction_commitment_before_any_individual_truth_release", "custodian_visibility_log", "process_sealed_role_unchanged"]
+  },
+  "required_synthetic_tests": [
+    "entry_before_left_scores_interval_probability",
+    "entry_equal_left_scores_interval_probability",
+    "entry_inside_interval_rejects_without_max_substitution",
+    "entry_at_or_after_right_rejects",
+    "right_censor_before_entry_rejects",
+    "exact_origin_E_zero_degenerates_to_unconditioned_term",
+    "probability_nonnegative_and_at_most_one",
+    "fixed_grid_is_unchanged_by_outer_endpoint_values",
+    "source_first_aggregation_never_averages_heterogeneous_time_units",
+    "chemistry_scope_blocks_multi_lfp_claim"
+  ],
+  "interpretation_boundary": "A45R1 is a post-result forward statistical lock candidate. It does not create a comparable family, authorize training, establish model performance, or open Tongji/RWTH truth. The original A45 candidate remains immutable and is superseded by this version."
+}

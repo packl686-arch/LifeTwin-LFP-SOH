@@ -1,0 +1,10 @@
+{
+  "exception_message": "Battery_ID does not match member",
+  "exception_type": "SDUIntervalQualificationError",
+  "execution_status": "failed",
+  "rule_bundle_sha256": "dec5d8e8585998a0d5f4da2f94a4e583f7eea5c04538171313ad80b115adacef",
+  "run_id": "SDU_PRIMARY_INTERVAL_QUALIFICATION_V2_1_A4_A1",
+  "same_run_id_retry_allowed": false,
+  "scientific_gate_status": "not_evaluable_due_execution_failure",
+  "training_authorized": false
+}

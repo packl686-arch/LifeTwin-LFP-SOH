@@ -1,0 +1,92 @@
+{
+  "commit_pointer_must_be_written_last": true,
+  "current_pointer_candidate_sha256": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json": "2a21fe4b0ba97ba58a07137f54832ec05dd9624941a567df419b3c318b9a6aeb",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": "b10d705e05acc98a880da88c0af5c1b002a0b7bb246c0cd57fd14638e3201dc7",
+    "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": "d8158556cbb7afaadb10a24a6dacea20c648f92990a456c25f8668b703e9361a",
+    "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": "9dc16bc932be2977c7b211c45c0d6317d87eac44352027a765069a21f0505d30",
+    "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json": "4ca312b6123536d020cd6b9f0b35554e5931d447443310cb51bd6fc2ed2c2e8b"
+  },
+  "current_status_candidate_sha256": "3b78bc080ec5b6046c3b5d685bf0002cd93baadb4deef025d50aa032c0d537cb",
+  "immutable_state_sha256": {
+    "research/early_cycle_shift/q1_v2_outputs/A34_TERMINAL_CURRENT_POINTER_BUNDLE_FAILED_20260824.json": "45dd102abb8983dcd77385624b609aa7088c11a3caed0b14e28845fc4df84ee8",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_FAILED_20260824.json": "4c0a25dfb4a04f141f06a5b54ce351914d38535830e638f565f5e7b3110de16a",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_FAILED_20260824.md": "1e9d4c22e09b91969b2eeb9ca6512327b618c41a8a13a005e6d23a440eeec305",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A34_FAILED_20260824.json": "70b6a7d3a027179be9074bfed65dfc86ff134f457934ddacc305fea1db2e56ce",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A34_FAILED_20260824.md": "b86cbc16076c0d49d2774aeec26d9cbe18241e1b49c71e2cb2c2c1ec144120f2",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A34_FAILED_20260824.json": "5c193181f06355137a912ffdbcffe3e824b87d354ab556d480c99d9f2e679527",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A34_FAILED_20260824.md": "52ca65bdb236300071e819652f5e0e6fc58897d669263bd9dea29a1a7443c273",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.json": "961eb6f6cb3e216c66ac0620d3edb0eaccc10c646badc753a846b3cb64e89781",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A34_FAILED_20260824.md": "45c1678241a385cf0d740591f48623d60cb24ea1f2b1a3c1a82e5b1669bf46cb",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_STATUS_A34_TERMINAL_FAILED_20260824.md": "3b78bc080ec5b6046c3b5d685bf0002cd93baadb4deef025d50aa032c0d537cb"
+  },
+  "partial_update_without_commit_pointer_is_current": false,
+  "pre_update_sha256": {
+    "research/early_cycle_shift/CURRENT_STATUS.md": "e4edb17f4b28d74baf8a95ee442528c17e78937c6e04eb5ac60ffa6ee738dbc0",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_CURRENT_POINTER.json": "c273e4f8b975002beeb972bfcea55a3a413155027685f96304a139e6f2460137",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_ENDPOINT_RECERTIFICATION_STATUS_V2_1_A34_RUNNING_20260824.json": "0c0d7be66a811e2b1a7a7e96e776c5eace05f7129e96106e089dc6b9f1c8943f",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_EXECUTION_STATUS_V2_1_A30_COMPLETE_A33_INTERRUPTED_A34_RUNNING_R1_20260824.json": "1aaa2008cd19c0a6b886ffedb8bb2f06d6be41fba529223511588653c7a60716",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_POINTER.json": "83fdd29931c86f9ef1e8f1d057afd99a7ba9f21f190b5982f1a6b2dd51dcdcc5",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_RESEARCH_STATE_V2_1_A34_RUNNING_A30_COMPLETE_A33_INTERRUPTED_20260824.json": "fc2df35536e6aeca000e5489dc01af129145e956c59d7051d7e71807f4c93fef",
+    "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "research/early_cycle_shift/q1_v2_outputs/ENDPOINT_RECERTIFICATION_CURRENT_POINTER.json": "fc620a7417123697437213834149cd8e9e33ee9b4a4c84babd11cf610329c3fa",
+    "research/early_cycle_shift/q1_v2_outputs/EXECUTION_STATUS_CURRENT_POINTER.json": "b6400411d5909c5c75363acd5b984f1b3297cbd5e862f4671fd00edddb15359b",
+    "research/early_cycle_shift/q1_v2_outputs/SOURCE_GATE_CURRENT_POINTER.json": "f6b9bb7e77d1cbd895ad65485727052c635e53be3dbd7268869acb3c3825cb15"
+  },
+  "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+  "schema_version": "lifetwin.a34_terminal_closeout_transaction.v1",
+  "scientific_evidence_increased_by_transaction": false,
+  "status_time": "2026-08-25T01:15:00+08:00",
+  "terminal_evidence": {
+    "comparable_increment": 0,
+    "completed_member_count": null,
+    "computation_status": "failed",
+    "endpoint_qc_failure_member_count": null,
+    "endpoint_qc_pass_member_count": null,
+    "endpoint_row_count": null,
+    "holdout_increment": 0,
+    "manifest_sha256": null,
+    "model_ready_increment": 0,
+    "payload_files": [
+      {
+        "mtime_ns": 1787585563066853600,
+        "relative_path": "FAILED.json",
+        "sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8",
+        "size_bytes": 981
+      },
+      {
+        "mtime_ns": 1787585563064635800,
+        "relative_path": "interval_endpoints_development_only.jsonl",
+        "sha256": "9f600b8ba416394543ddae154bd83ed100fbff95d64e06f43e8ad05eb24fb8c6",
+        "size_bytes": 704814
+      },
+      {
+        "mtime_ns": 1787585563051039500,
+        "relative_path": "prefix_position_100_development_only.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      {
+        "mtime_ns": 1787585563050040900,
+        "relative_path": "prefix_qualification_ledger_181.jsonl",
+        "sha256": "55b178ef0576c6dad3d421e4ce97d447d8e94237b284ffbf7a7341d97c04cdf2",
+        "size_bytes": 58282
+      }
+    ],
+    "payload_manifest_sha256": "4c8c59cec43f230ad2e88820633af7a23fd029b87777b384925a7a60132f3aa7",
+    "prefix_row_count": null,
+    "primary_at_risk": null,
+    "primary_interval_events": null,
+    "primary_right_censored": null,
+    "result_sha256": null,
+    "scientific_gate_status": "not_evaluated",
+    "support_increment": 0,
+    "terminal_kind": "failed",
+    "terminal_marker_mtime_ns": 1787585563066853600,
+    "terminal_marker_name": "FAILED.json",
+    "terminal_marker_not_earlier_than_payloads": true,
+    "terminal_marker_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8"
+  },
+  "transaction_status": "prepared_payload_not_commit_marker",
+  "windows_cross_file_atomic_transaction_available": false
+}

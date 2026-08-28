@@ -1,0 +1,28 @@
+{
+  "schema_version": "lifetwin.formal_attempt_record.v0.1",
+  "attempt_id": "FORMAL_WEEK13_ROBUSTNESS_20260823_A2",
+  "status": "failed_closed_before_metric_computation",
+  "failure_stage": "authorized_prediction_cohort_validation",
+  "error_type": "KeyError",
+  "error_message": "('MATR_A123_FASTCHARGE', 'MATR_SEVERSON_FASTCHARGE_2019', 50)",
+  "root_cause": "The validator grouped campaign sizes by source_family_id, campaign_id, physical_cell_id but looked them up with source_family_id, campaign_id, prefix_p. The third MultiIndex level therefore received 50 or 100 where a physical-cell ID was expected.",
+  "truth_free_manifest_content_sha256": "99e40f99a2a4e5a4703f8936195efe3c74df78bc96dcd9cd4fd93d81f22f1524",
+  "frozen_prediction_file_sha256": "d403dd1b9ee0fdcc99068e2dd5ffc98ef8486819103a6cd48bdffeedf2183c01",
+  "resume_authorization_v1_content_sha256": "fb7d0175ed04656d10ccc8fadfdd09479287672a5490b47a81408cd163992e91",
+  "persisted_report_exists_after_failure": false,
+  "persisted_final_manifest_exists_after_failure": false,
+  "exposure": {
+    "development_outcomes_file_read_after_prediction_freeze": true,
+    "outcomes_joined_to_predictions": false,
+    "robustness_metrics_computed": false,
+    "tongji_input_or_truth_opened": false
+  },
+  "allowed_fix_scope": "Correct only the campaign-size grouping key to source_family_id, campaign_id, prefix_p; add a regression test; re-freeze execution code before retrying the same immutable predictions.",
+  "forbidden_changes": [
+    "regenerate predictions",
+    "rerun LODO",
+    "change model or hyperparameters",
+    "change features, cohorts, scenarios, seeds, scores, weights, thresholds, or metrics"
+  ],
+  "record_content_sha256": "6f4074dc1a35033162a040b8d31100c9d0ff5f549906c87bd674b2cdb52072e6"
+}

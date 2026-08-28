@@ -1,0 +1,16 @@
+{
+  "schema_version": "lifetwin.a47r14.numeric_result_audit.v0.1",
+  "audit_status": "passed",
+  "run_id": "A47R14_SOURCE_WITHIN_FINITE_METRIC_DIAGNOSTIC_A1_20260826",
+  "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/a47r14_source_within_finite_metric_diagnostic_a1/aggregate_source_within_censor_aware.json",
+  "validator": "scripts/validate_a47r13_result.py::audit_aggregate (explicit R14 path)",
+  "critical_metric_policy": "complete units require finite selected penalty, inner NLLs, initialization objectives/gradients, OOF model/baseline log probabilities, aggregate NLL and paired delta; NA units require structured failure fields",
+  "source_model_status": {
+    "MATR_A123_FASTCHARGE": {"lognormal": {"status": "NA", "failure_stage": "metric_validation_before_serialization", "metric_path": "folds[1].model.inner_nll_by_penalty['1.0']", "critical_path_count": 6}, "weibull": {"status": "complete", "oof_row_count": 134, "delta_nll": -0.546133537699176}},
+    "UCONN_ISU_ILCC_AGING": {"lognormal": {"status": "complete", "oof_row_count": 189, "delta_nll": -0.7904668291480221}, "weibull": {"status": "complete", "oof_row_count": 189, "delta_nll": -0.7563992677362372}},
+    "MICHIGAN_BATTERY_LAB_NMC": {"lognormal": {"status": "complete", "oof_row_count": 40, "delta_nll": 0.17317425220415839}, "weibull": {"status": "NA", "failure_stage": "source_model_execution", "metric_path": "source_model_execution", "failure_reason": "A47R7ContractError: no finite inner NLL"}}
+  },
+  "scientific_evidence_increment": 0,
+  "current_state_unchanged": true,
+  "interpretation": "source-within exploratory diagnostic only; no cross-source ranking, LODO, holdout, or model-ready claim"
+}

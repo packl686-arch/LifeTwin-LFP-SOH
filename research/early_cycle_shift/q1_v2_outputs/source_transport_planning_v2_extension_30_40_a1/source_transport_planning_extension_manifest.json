@@ -1,0 +1,16 @@
+{
+  "analysis_role": "planning_only_not_empirical_result",
+  "files": [
+    {
+      "bytes": 20690,
+      "name": "transport_estimand_sensitivity_30_40.csv",
+      "sha256": "8f44eae8d1031402f6b750f1a8ccb64a7649af299543aad231ef4e59babee1c2"
+    },
+    {
+      "bytes": 552,
+      "name": "source_transport_planning_extension_summary.json",
+      "sha256": "4d3253abdaa405c68c84b6c83007f4cce1284315ef1e41426be894f994383886"
+    }
+  ],
+  "schema_version": "lifetwin.source_transport_planning_extension_manifest.v2"
+}

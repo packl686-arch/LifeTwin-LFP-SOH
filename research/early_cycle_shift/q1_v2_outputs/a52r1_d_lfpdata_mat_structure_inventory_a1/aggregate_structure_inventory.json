@@ -1,0 +1,66 @@
+{
+  "schema_version": "lifetwin.a52.mat_structure_inventory.v1",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_20260826",
+  "run_id": "A52R1_D_LFPDATA_MAT_STRUCTURE_INVENTORY_A1_20260826",
+  "status": "completed_outcome_free_container_metadata_inventory",
+  "scope": "D:/LFPData candidate MATLAB headers only; no numeric payload, identity, capacity, lifetime or endpoint values",
+  "files": [
+    {
+      "path": "D:\\LFPData\\2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+      "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+      "file_size_bytes": 2022599329,
+      "container_format": "MATLAB_v7_3_or_unsupported_by_scipy_whosmat",
+      "variables": [],
+      "metadata_read_status": "unsupported_header_reader",
+      "metadata_error_type": "NotImplementedError"
+    },
+    {
+      "path": "D:\\LFPData\\2018-04-03_varcharge_batchdata_updated_struct_errorcorrect.mat",
+      "sha256": "348626d881c273847405f6cf87de4f3a998f181322d8aae2b62c3c38f0d76995",
+      "file_size_bytes": 89125795,
+      "container_format": "MATLAB_v7_3_or_unsupported_by_scipy_whosmat",
+      "variables": [],
+      "metadata_read_status": "unsupported_header_reader",
+      "metadata_error_type": "NotImplementedError"
+    },
+    {
+      "path": "D:\\LFPData\\initialdata_all.mat",
+      "sha256": "6749aee75bee6f6efc0218ecf7dfa58515350ded91e4dd7f6d2c447049c6680d",
+      "file_size_bytes": 12611247,
+      "container_format": "MATLAB_reader_error",
+      "variables": [],
+      "metadata_read_status": "failed_header_read",
+      "metadata_error_type": "TypeError"
+    },
+    {
+      "path": "D:\\LFPData\\finaldata_4.mat",
+      "sha256": "a84a4fc6203e9b9ad5ef626aef334fe66576e06aeac7a825b23b314c8373bf41",
+      "file_size_bytes": 74727,
+      "container_format": "MATLAB_reader_error",
+      "variables": [],
+      "metadata_read_status": "failed_header_read",
+      "metadata_error_type": "TypeError"
+    },
+    {
+      "path": "D:\\LFPData\\finaldata_6and8.mat",
+      "sha256": "bf69dc8c4301b9380f0889db5e0773a196b3f3aa5cf4fb689aece1810c3b4574",
+      "file_size_bytes": 150568,
+      "container_format": "MATLAB_reader_error",
+      "variables": [],
+      "metadata_read_status": "failed_header_read",
+      "metadata_error_type": "TypeError"
+    }
+  ],
+  "candidate_assessment": {
+    "qualification_attempted": false,
+    "measurement_comparability_evaluated": false,
+    "endpoint_events_evaluated": false,
+    "source_family_increment": 0,
+    "comparable_family_increment": 0,
+    "model_ready_increment": 0,
+    "holdout_accessed": false
+  },
+  "payload_values_read": false,
+  "individual_rows_exported": false,
+  "scientific_evidence_increment": 0
+}

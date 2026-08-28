@@ -1,0 +1,57 @@
+{
+  "details": {
+    "advance_gate_passed": false,
+    "computation_status": "completed_one_time_process_sealed_internal_holdout_score",
+    "independent_external_holdout_family_increment": 0,
+    "individual_truth_exported_to_workspace": false,
+    "model_or_threshold_changed_after_truth": false,
+    "tongji_truth_accessed": true,
+    "truth_scored_process_sealed_internal_holdout_family_increment": 0
+  },
+  "event": "COMPLETE",
+  "finalized_at_local": "2026-08-27T20:52:12.699344+08:00",
+  "finalized_at_utc": "2026-08-27T12:52:12.699344Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 3,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "277909229a7001a07c29a3920be1aac8ea550c6f51736a00fc18e6d9cf3ea10e",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a64_tongji_custody_pairwise_score_a1.reservation",
+    "reservation_id": "1aa4ec21902b47fb88556937af47eb6d",
+    "run_started": {
+      "argv": [
+        "scripts/run_a64_tongji_custody_pairwise_score.py"
+      ],
+      "command": "scripts/run_a64_tongji_custody_pairwise_score.py",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a64_tongji_custody_pairwise_score_a1",
+      "implementation_sha256": "c56a633c319744564dadd0fbed5a127426bb42d7640bd7c18d349b18f8e2802d",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a64_tongji_custody_pairwise_score_a1.inprogress-1aa4ec21902b47fb88556937af47eb6d",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 64828,
+      "protocol_sha256": "c5b81793fcdc499309ae5479547d65b0f99876ec06cd9434cbfa3abb3cfc0961",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a64_tongji_custody_pairwise_score_a1.reservation",
+      "reservation_id": "1aa4ec21902b47fb88556937af47eb6d",
+      "run_basename": "a64_tongji_custody_pairwise_score_a1",
+      "run_id": "A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827",
+      "schema_version": 1,
+      "started_at_local": "2026-08-27T20:50:37.456509+08:00",
+      "started_at_utc": "2026-08-27T12:50:37.456509Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a64_stderr.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a64_stdout.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a64_tongji_custody_pairwise_score_a1.reservation\\RUN_STARTED.json",
+    "sha256": "aed80ada71613bdf4a84da64dfb8c7f2de6830a320913c74e01bfb58d624d533"
+  },
+  "reservation_id": "1aa4ec21902b47fb88556937af47eb6d",
+  "reservation_integrity_verified": true,
+  "run_basename": "a64_tongji_custody_pairwise_score_a1",
+  "run_id": "A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

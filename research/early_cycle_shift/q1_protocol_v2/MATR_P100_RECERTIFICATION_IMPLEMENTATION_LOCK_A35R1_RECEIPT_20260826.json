@@ -1,0 +1,24 @@
+{
+  "assignment_sha256": "1ed7e4f245c0cb3b5a719f9d6e5d309f1d7a97afd572ea74b8e20abbfbbeb458",
+  "classification": "engineering_traceability_only_not_scientific_evidence",
+  "content_time_basis": "2026-08-26T00:26:02.3948494+08:00",
+  "effective_manifest_sha256": "2bf7e456d46f423d05ac2ce2e888f3a3b46f5968ed5f1d8a709eeb1ea75ccce1",
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "engineering_verification": {
+    "pytest_passed_count": 4,
+    "real_MATR_bytes_read": false,
+    "synthetic_only": true,
+    "tests_are_scientific_evidence": false
+  },
+  "holdout_scoring_authorized": false,
+  "implementation_bundle_sha256": "c8721ef93466855b1893c5bbddfdb27e379c986233672114342ed463192fd618",
+  "real_MATR_bytes_read_before_receipt": false,
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "schema_version": "lifetwin.matr_a35r1.source_lock_receipt.v0.1",
+  "snapshot_manifest_sha256": "0e5f3fef73129df75fbe8405d6220e311f983057f5789340c849d1e75d7b71ef",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "source_implementation_lock_path": "research/early_cycle_shift/q1_protocol_v2/MATR_P100_RECERTIFICATION_IMPLEMENTATION_LOCK_A35R1_20260826.json",
+  "source_implementation_lock_sha256": "c2b4116ad52fc68e836c24e974ed24a5e5da32986850a978e73bc22aec1a468c",
+  "status": "source_specific_lock_ready_for_apply",
+  "training_authorized": false
+}

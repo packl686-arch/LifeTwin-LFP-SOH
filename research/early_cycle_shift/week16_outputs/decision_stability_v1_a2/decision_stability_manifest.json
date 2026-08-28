@@ -1,0 +1,32 @@
+{
+  "schema_version": "lifetwin.post_result_decision_stability_manifest.v1",
+  "created_utc": "2026-08-23T12:32:46.017882+00:00",
+  "input": {
+    "path": "C:/Users/76827/Documents/Codex/2026-07-19/ai/LifeTwin-Competition-Workspace/research/early_cycle_shift/authorized_runs/USER_EXPLICIT_TRAIN_AUTHORIZATION_20260823_064022Z/formal_development_v0/robustness_v1/truth_free/robustness_predictions.csv",
+    "bytes": 28148961,
+    "sha256": "D403DD1B9EE0FDCC99068E2DD5FFC98EF8486819103A6CD48BDFFEEDF2183C01"
+  },
+  "outputs": [
+    {
+      "path": "decision_stability_units.csv",
+      "bytes": 115387,
+      "sha256": "CF67FA0763BB024A740E5DCA5302A172CF25AB1E5A0C63AF929B9C49C41504F5"
+    },
+    {
+      "path": "decision_stability_summary.csv",
+      "bytes": 3123,
+      "sha256": "05BD9EBA05DC817CECE3AF30982429FDEFA92DCE0057A31E6751C2E46BA19A4B"
+    },
+    {
+      "path": "decision_stability_report.json",
+      "bytes": 5455,
+      "sha256": "05B5501E7DD2297D0D0702E5297CE8C83C6BD65527ABDB638390116DB8D32B55"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.13",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

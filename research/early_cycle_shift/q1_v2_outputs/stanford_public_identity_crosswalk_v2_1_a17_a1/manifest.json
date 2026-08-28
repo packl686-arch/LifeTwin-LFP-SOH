@@ -1,0 +1,12 @@
+{
+  "A16_failure_immutable": true,
+  "additional_blobs_or_dataset_payloads_fetched": false,
+  "completion_marker_written_last": true,
+  "implementation_lock_sha256": "a8571da14b7444a46832e6d1a503d3571b13a9a56306f7ac6ec32da332884f6e",
+  "individual_names_paths_or_tokens_exported": false,
+  "member_payloads_or_numeric_values_seen": false,
+  "protocol_effective_sha256": "d9663c1eda7c139d63b59b6a2f0e9a9c19c126e6a7a7bb66e428cc2942488d97",
+  "result_sha256": "dea6ca24ab3ae008ee9185e8a8c21c9378c32454959060b0401f3e04922191c2",
+  "run_id": "STANFORD_PUBLIC_IDENTITY_CROSSWALK_V2_1_A17_A1",
+  "source_count_increment": 0
+}

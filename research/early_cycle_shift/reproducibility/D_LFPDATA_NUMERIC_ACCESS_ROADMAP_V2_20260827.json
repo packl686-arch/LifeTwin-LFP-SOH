@@ -1,0 +1,233 @@
+{
+  "schema_version": "lifetwin.d_lfpdata.numeric_access_roadmap.v2",
+  "roadmap_id": "D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V2_20260827",
+  "status": "current_forward_plan_not_scientific_result",
+  "generated_date": "2026-08-27",
+  "supersedes": "D_LFPDATA_NUMERIC_ACCESS_ROADMAP_V1_20260827",
+  "source_root": "D:/LFPData",
+  "paper_target": "SCI_JCR_Q1_predictive_efficacy_not_negative_audit_paper",
+  "current_scientific_state": {
+    "pointer": "A44R2",
+    "current_analysis_eligible_comparable_families": 0,
+    "current_model_ready_families": 0,
+    "interval_holdout_families": 0,
+    "current_v2_training_started": false,
+    "Tongji_truth_accessed": false,
+    "jcr_q1_reached": false
+  },
+  "rows": [
+    {
+      "classification": "entered_historical_V1_training",
+      "object": "FastCharge plus five root MATLAB representations",
+      "bytes": 3007071474,
+      "source_family_id": "MATR_A123_FASTCHARGE",
+      "chemistry": "A123_LFP_graphite",
+      "physical_cells": 135,
+      "endpoint_constructability": "historical V1 134 at-risk / 83 events / 51 right-censored; A35R1 nominal recertification restores the same 134/83/51 support flow",
+      "measurement_coordinate": "concatenated observation position; physical-cycle and planned-schedule equivalence not established",
+      "license": "official data.matr CC-BY-4.0 lineage; raw custody is not automatically redistributable",
+      "target_role": "historical V1 development; candidate current V2 source after observation-process gate",
+      "completion_gate": "source-specific physical coordinate and planned-vs-realized inspection audit plus common-estimand decision"
+    },
+    {
+      "classification": "entered_historical_V1_training",
+      "object": "ISU_ILCC_Figshare_v2_raw",
+      "bytes": 11137495369,
+      "source_family_id": "UCONN_ISU_ILCC_AGING",
+      "chemistry": "NMC_graphite_502030_Li_polymer",
+      "physical_cells": 251,
+      "endpoint_constructability": "historical V1 243/203/40; current A35R1 A2R1 189 at-risk / 174 events / 15 right-censored with delayed entry",
+      "measurement_coordinate": "sparse C/5 RPT mapped to cycling position; interval median 118, q90 357, max 741",
+      "license": "Figshare CC-BY-4.0",
+      "target_role": "historical V1 development; candidate current V2 source-specific delayed-entry model",
+      "completion_gate": "planned-vs-realized RPT schedule, CAR sensitivity and common-support observation-process rule"
+    },
+    {
+      "classification": "support_or_post_result_diagnostic",
+      "object": "BatteryLife_v11_Michigan_processed",
+      "bytes": 127508758,
+      "source_family_id": "MICHIGAN_BATTERY_LAB_NMC",
+      "chemistry": "NMC",
+      "physical_cells": 40,
+      "endpoint_constructability": "40 at-risk / 40 events / 0 right-censored under current source-specific support rule",
+      "measurement_coordinate": "dense observation order; gap=1 does not prove a planned schedule",
+      "license": "processed wrapper and original-source terms require release-level crosswalk",
+      "target_role": "candidate current V2 source-specific development only",
+      "completion_gate": "capacity-reason taxonomy, campaign/protocol groups, common sparsification and construct gate"
+    },
+    {
+      "classification": "support_or_measurement_diagnostic",
+      "object": "SDU_Zenodo_14859405_V1",
+      "bytes": 2694002794,
+      "source_family_id": "SDU_MULTI_STAGE_NMC",
+      "chemistry": "NMC",
+      "physical_cells": 86,
+      "endpoint_constructability": "operational routine-capacity rule 66 at-risk / 66 events / 0 censor; standardized-RPT endpoint not established",
+      "measurement_coordinate": "16 protocol strata; routine/RPT and stage mixture",
+      "license": "Zenodo source terms require final release crosswalk",
+      "target_role": "measurement diagnostic; not current pooled/model-ready",
+      "completion_gate": "standardized RPT endpoint or explicit protocol-conditioned estimand with complete protocol ITT flow"
+    },
+    {
+      "classification": "support_qualified_next_version_development_candidate",
+      "object": "Farasis_Discovery_Learning_Zenodo_17654407_v1",
+      "bytes": 11210402,
+      "source_family_id": "FARASIS_COMMERCIAL_NMC",
+      "chemistry": "commercial NMC family; cell-type stratification retained",
+      "physical_cells": 123,
+      "endpoint_constructability": "A56R6 grouped C/3 RPT: 123 total, 117 at-risk, 58 interval events, 59 right-censored; threshold79/81=55/63; persistence=48",
+      "measurement_coordinate": "ascending unique RPT ordinal after fifth RPT; not p100, physical cycle 100 or EFC",
+      "license": "Zenodo/public supplement plus local raw archive; imported lifetime workbook remains forbidden",
+      "target_role": "highest-priority new independent development candidate; support only until comparability gate",
+      "completion_gate": "physical-cycle or EFC mapping, planned-vs-realized RPT schedule, inspection sensitivity, prefix features and cross-source construct decision"
+    },
+    {
+      "classification": "post_result_processed_sensitivity",
+      "object": "Stanford_2.zip / processed selected 181",
+      "bytes": 6534047028,
+      "source_family_id": "STANFORD_PROCESSED_SELECTED_181",
+      "chemistry": "not established for an LFP-specific claim",
+      "physical_cells": "181 processed members; 186-to-181 selection unresolved",
+      "endpoint_constructability": "A50R1 and A50R2 both 181 events / 0 censor on processed observation index",
+      "measurement_coordinate": "discharge-observation sequence, not physical cycle 100",
+      "license": "restricted built-in pickle deserialization; anonymized rows only",
+      "target_role": "post-result sensitivity, not independent holdout or current model-ready source",
+      "completion_gate": "physical identity/selection crosswalk, physical coordinate, censoring and measurement construct"
+    },
+    {
+      "classification": "source_specific_diagnostic",
+      "object": "NASA ordinary plus randomized campaigns",
+      "bytes": 1406461661,
+      "source_family_id": "NASA_AMES_18650",
+      "chemistry": "unknown until campaign crosswalk",
+      "physical_cells": "34 ordinary entries audited; randomized campaign separate",
+      "endpoint_constructability": "ordinary diagnostic 34 total -> 8 observation-index at-risk -> 4 crossing + 4 censored",
+      "measurement_coordinate": "operation/discharge observation index; no physical p100",
+      "license": "public NASA lineage; campaign/value role remains development diagnostic",
+      "target_role": "diagnostic only",
+      "completion_gate": "campaign-cell-chemistry-protocol crosswalk and official cycle mapping"
+    },
+    {
+      "classification": "completed_support_failure_do_not_rerun",
+      "object": "SNL LFP plus metadata",
+      "bytes": 1157436322,
+      "source_family_id": "SNL_COMMERCIAL_18650",
+      "chemistry": "LFP_graphite subset",
+      "physical_cells": 30,
+      "endpoint_constructability": "30 total -> 28 prefix-complete at-risk -> 7 events + 21 right-censored; 0 outcome missing; frozen 25-event gate failed",
+      "measurement_coordinate": "raw cycle index with exact p50/p100 prefix packages",
+      "license": "public campaign/metadata lineage; release conditions retained",
+      "target_role": "immutable failed development qualification, not next candidate",
+      "completion_gate": "no retry or threshold relaxation; only an authoritative new source version can open a new audit"
+    },
+    {
+      "classification": "completed_support_failure_do_not_rerun",
+      "object": "HUST_Mendeley_v2 original plus processed wrapper",
+      "bytes": 1454647343,
+      "source_family_id": "HUST_LFP_DISCHARGE_PROTOCOLS",
+      "chemistry": "LFP_graphite",
+      "physical_cells": 77,
+      "endpoint_constructability": "77 at-risk / 0 observed events / 77 right-censored in both official original and processed representations",
+      "measurement_coordinate": "exact p50/p100 sequence positions under frozen nominal rule",
+      "license": "Mendeley CC-BY-4.0; processed representation is same family",
+      "target_role": "immutable failed event-support qualification",
+      "completion_gate": "do not import author RUL/lifetime labels or lower event threshold"
+    },
+    {
+      "classification": "small_diagnostic_only",
+      "object": "Oxford",
+      "bytes": 266242526,
+      "source_family_id": "OXFORD_KOKAM_POUCH_PENDING_CROSSWALK",
+      "chemistry": "not established as LFP",
+      "physical_cells": 8,
+      "endpoint_constructability": "periodic capacity checks possible but sample cannot meet the 25-event gate",
+      "measurement_coordinate": "sparse approximately 100-cycle inspection cadence",
+      "license": "paper and data terms pending final release audit",
+      "target_role": "mechanism/measurement pilot only",
+      "completion_gate": "identity, chemistry and endpoint audit; never count as a full model family on file count"
+    },
+    {
+      "classification": "small_diagnostic_only",
+      "object": "CALCE_A123",
+      "bytes": 268683400,
+      "source_family_id": "CALCE_A123_PENDING_CROSSWALK",
+      "chemistry": "A123/LFP label requires one-source confirmation",
+      "physical_cells": 2,
+      "endpoint_constructability": "A48R1 metadata only; insufficient for 25-event support",
+      "measurement_coordinate": "Excel protocol/cycle coordinate not qualified",
+      "license": "terms and raw representation pending",
+      "target_role": "small pilot only",
+      "completion_gate": "identity, endpoint and coordinate audit; no family increment"
+    },
+    {
+      "classification": "must_remain_true_unseen_holdout",
+      "object": "TONGJI_Zenodo_6405084_raw plus metadata",
+      "bytes": 1672750242,
+      "source_family_id": "TONGJI_COMMERCIAL_18650",
+      "chemistry": "sealed",
+      "physical_cells": "sealed",
+      "endpoint_constructability": "individual risk/event/censor truth sealed",
+      "measurement_coordinate": "sealed until full development/model/prediction lock",
+      "license": "process-sealed internal holdout",
+      "target_role": "never training; future minimal qualification and unseen scoring only",
+      "completion_gate": "full development release, final model/metric/reject lock and sealed prediction commitment before truth return"
+    },
+    {
+      "classification": "failed_or_role_locked",
+      "object": "XJTU_Zenodo_10963339_V1 plus preprocess",
+      "bytes": 2443196314,
+      "source_family_id": "XJTU_NMC",
+      "chemistry": "NMC",
+      "physical_cells": "not established in the failed A5 gate",
+      "endpoint_constructability": "A5 support/process-sealed route failed",
+      "measurement_coordinate": "not unified",
+      "license": "Zenodo plus processed wrapper lineage",
+      "target_role": "immutable failure lineage; not a replacement holdout or development rescue",
+      "completion_gate": "only a genuinely new pre-result protocol may re-audit without role drift"
+    },
+    {
+      "classification": "duplicate_custody_or_provenance",
+      "object": "_lifetwin_custody plus BatteryLife/XJTU wrappers",
+      "bytes": 21076137560,
+      "source_family_id": null,
+      "chemistry": "not_applicable",
+      "physical_cells": "not_applicable",
+      "endpoint_constructability": "not_applicable",
+      "measurement_coordinate": "not_applicable",
+      "license": "custody and third-party code provenance only",
+      "target_role": "never a new source family, training cohort or holdout",
+      "completion_gate": "byte/lineage integrity only"
+    }
+  ],
+  "priority_order": [
+    "FARASIS_physical_coordinate_and_inspection_gate",
+    "MATR_ISU_Michigan_common_estimand_and_observation_process_recertification",
+    "current_V2_source_specific_release",
+    "group_aware_nested_censor_aware_development_experiment",
+    "sealed_Tongji_prediction_commitment_and_scoring"
+  ],
+  "dated_forward_schedule": [
+    {
+      "date": "2026-08-27",
+      "status": "completed",
+      "action": "Farasis A56R6 grouped-RPT qualification completed at 117/58/59; no training or current scientific increment"
+    },
+    {
+      "date": "2026-08-28",
+      "status": "planned_not_promised",
+      "action": "freeze Farasis physical-cycle/EFC and planned-vs-realized RPT schedule audit before further coordinate interpretation"
+    },
+    {
+      "date": "after_gate_pass",
+      "status": "conditional",
+      "action": "generate a source-specific Farasis prefix/endpoint release and run the common construct gate with MATR, ISU and Michigan"
+    },
+    {
+      "date": "after_development_release_and_model_lock",
+      "status": "conditional",
+      "action": "run group-aware nested censor-aware models and strong baselines, then create sealed Tongji predictions before any truth access"
+    }
+  ],
+  "no_one_shot_40gb_training": true,
+  "scientific_increment_by_roadmap": 0
+}

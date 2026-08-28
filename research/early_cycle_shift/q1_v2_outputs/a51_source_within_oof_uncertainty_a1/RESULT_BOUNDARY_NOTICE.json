@@ -1,0 +1,10 @@
+{
+  "notice_type": "A51R1 canonical interpretation",
+  "run_id": "A51R1_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "supersedes_run_id": "A51_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "superseded_reason": "The first A51 protocol described the delta sign and model_better_fraction direction incorrectly; A51R1 fixes the interpretation without changing the underlying parent OOF rows.",
+  "parent_input_sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2",
+  "scientific_evidence_increment": 0,
+  "current_state_pointer_effect": "none",
+  "canonical_entrypoint": "A51R1_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826/aggregate_oof_uncertainty.json"
+}

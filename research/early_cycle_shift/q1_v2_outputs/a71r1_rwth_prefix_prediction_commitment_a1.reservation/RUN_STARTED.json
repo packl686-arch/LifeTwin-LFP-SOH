@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "scripts/run_a71r1_rwth_prefix_prediction_commitment.py"
+  ],
+  "command": "scripts/run_a71r1_rwth_prefix_prediction_commitment.py",
+  "command_format": "windows_list2cmdline",
+  "event": "RUN_STARTED",
+  "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a71r1_rwth_prefix_prediction_commitment_a1",
+  "implementation_sha256": "e8ff0f3a0389b7732b315bff30ff82d1b4466b612beb169e6f6a5403637e8fbe",
+  "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a71r1_rwth_prefix_prediction_commitment_a1.inprogress-05353db9c06a4655bd34e90bbd62f26b",
+  "local_timezone": "中国标准时间",
+  "log_capture_performed_by_reservation_tool": false,
+  "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+  "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+  "pid": 48812,
+  "protocol_sha256": "949b1914e66e90786a03cae6b4a9ee2b22f584317100573c2e256c8f1ce3af0f",
+  "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a71r1_rwth_prefix_prediction_commitment_a1.reservation",
+  "reservation_id": "05353db9c06a4655bd34e90bbd62f26b",
+  "run_basename": "a71r1_rwth_prefix_prediction_commitment_a1",
+  "run_id": "A71R1_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828",
+  "schema_version": 1,
+  "started_at_local": "2026-08-28T10:18:56.872470+08:00",
+  "started_at_utc": "2026-08-28T02:18:56.872470Z",
+  "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a71r1_stderr.log",
+  "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a71r1_stdout.log",
+  "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+}

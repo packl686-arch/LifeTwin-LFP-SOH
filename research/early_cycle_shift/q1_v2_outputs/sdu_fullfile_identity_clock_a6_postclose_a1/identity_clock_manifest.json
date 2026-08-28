@@ -1,0 +1,32 @@
+{
+  "capacity_or_endpoint_output": false,
+  "computation_status": "completed",
+  "effective_protocol_chain_sha256": "df9c04a3187307b1f93936c8238685defae340b16921283aca68f9818a5a8d15",
+  "execution_status": "completed",
+  "files": {
+    "identity_clock_aggregate.json": {
+      "sha256": "98a822c1cab07d8485d511b955224d5a1124952e25622429b29dfbfa23a98bf1",
+      "size_bytes": 1391
+    },
+    "identity_clock_report.md": {
+      "sha256": "c38ecf540fd20fd85e03458aef5235e1b128929bdb0ddb4ddbf766c5a90248fc",
+      "size_bytes": 446
+    },
+    "member_identity_clock_structure.csv": {
+      "sha256": "7fb9bf1820218dfe02ed76f506284f7f6cd190145fba220febf5c03afafd07d8",
+      "size_bytes": 2788
+    }
+  },
+  "historical_A6_retried_or_overwritten": false,
+  "run_id": "SDU_FULLFILE_IDENTITY_CLOCK_A6_POSTCLOSE_A1",
+  "scientific_gate_status": "not_evaluated_structure_only",
+  "selected_columns": [
+    "Test_Time(s)",
+    "Cycle_Index",
+    "Battery_ID",
+    "Protocol_ID"
+  ],
+  "source_family_count_increment": 0,
+  "source_rule_bundle_sha256": "ec809988f20430f26a6a63800ab105a57bd9fa49cef0961460f57c92abcd0254",
+  "training_authorized": false
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": "lifetwin.q1.protocol.v2.1.a71.rwth_prefix_prediction_commitment",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A71_RWTH_PREFIX_PREDICTION_COMMITMENT_20260828",
+  "status": "post_A70_schema_pre_first_RWTH_numeric_row_pre_endpoint_prequalification_preexecution",
+  "frozen_at": "2026-08-28T10:01:50.4034285+08:00",
+  "source_role": {
+    "source_family_id": "RWTH_NMC",
+    "declared_cell_tokens": "exact integers 002 through 049 inclusive",
+    "declared_physical_cell_count": 48,
+    "role": "irreversible_process_sealed_internal_holdout",
+    "development_role_allowed": false,
+    "external_blinded_or_independent_external_validation": false
+  },
+  "sealed_model": {
+    "directory": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1",
+    "COMPLETE_sha256": "7eb2d04a9fd055934fbf423f5c3a37fda903438badac5671e438c5777c8aac54",
+    "PAYLOAD_MANIFEST_sha256": "a02539eef58f82b95f13cd2a3dcfb6edaf78d5a8b286ac58fc36ec9824158191",
+    "final_model_commitment_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e",
+    "random_forest_joblib_sha256": "e143bf9dc62e64b5dcc741f746aa054c6442a75bda9109ea76fc489b50a269c6",
+    "logistic_model_digest": "c996e42f11c15f1e69d98c0ed5f297ed4680e31c6c2bcbc56353704dc5f6ddeb",
+    "completed_before_RWTH_member_and_numeric_access": true
+  },
+  "A70_parent": {
+    "directory": "research/early_cycle_shift/q1_v2_outputs/a70_rwth_session_leaf_schema_a1",
+    "COMPLETE_sha256": "87b1d552353c5018f73f732e80b2a7cf2cfc85030b754277ce897312f1aa54c1",
+    "PAYLOAD_MANIFEST_sha256": "61b1d96494fef26469f3bc4a56fff35c78d6e5f6221330e22ea5a0d8a734f7db",
+    "result_sha256": "c58623475c2a5dcbe9a0a33cdce3d59aefb16b39c1298fa8cbcf8f3a284ada7d",
+    "session_count": 2217,
+    "nonempty_single_CSV_session_count": 2216,
+    "known_empty_session_count": 1,
+    "unique_cell_tokens": 48,
+    "numeric_rows_read": false
+  },
+  "archive_binding": {
+    "path": "D:/LFPData/_lifetwin_custody/RWTH_RAW_ACQUISITION_V2_1_A9_A1/Rawdata.zip",
+    "size_bytes": 5444154862,
+    "sha256": "fec386d79321f4d38f521ec65964f526fc16e1fd230f390389db0a722769d85f",
+    "nested_member_name": "RWTH-2021-04545_818642/Rawdata.zip"
+  },
+  "prefix_selection": {
+    "allowed_session_types_exact": [
+      "TBA_BOL_P1",
+      "TBA_BOL_P1v2",
+      "TBA_BOL_P2",
+      "TBA_CU",
+      "TBA_CUv2"
+    ],
+    "excluded_types": "all other sessions including Zyk, EIS, CHA, EOL-only aliases, and unknown types",
+    "order": "parse filename timestamp YYYY-MM-DD HHMMSS and sort ascending then full session name",
+    "selected_per_cell": 5,
+    "total_selected_sessions": 240,
+    "selection_uses_numeric_values": false,
+    "sixth_or_later_session_payload_open_allowed": false,
+    "identity_anonymization": "SHA-256('A71|RWTH_NMC|three-digit raw cell token')"
+  },
+  "capacity_measurement": {
+    "official_semantics": "RWTH protocol documents regular 25 C 2 A RPT discharge capacity; partial-window ageing turnover is forbidden as SOH",
+    "required_columns_exact_names": ["Zeit", "Zyklus", "AhEla", "Strom"],
+    "csv_delimiter": ",",
+    "capacity_Ah": "maximum finite nonnegative AhEla within the selected capacity-check CSV",
+    "capacity_physical_range_Ah_inclusive": [0.5, 3.0],
+    "two_amp_corroboration": "at least one row has 1.8 <= abs(Strom) <= 2.2 A",
+    "reference_for_features": "within-cell median of the exact five selected capacities",
+    "feature_schema": [
+      "five normalized capacity positions",
+      "position5-position1 delta",
+      "OLS slope over positions 1..5",
+      "linear-method IQR",
+      "valid_count fixed at 5"
+    ]
+  },
+  "prediction_commitment": {
+    "population": "all 48 cells with an exact five-session valid prefix; any prefix contract failure fails the run before qualification",
+    "pair_set": "all 1128 unordered pairs in lexicographic anonymous-cell order",
+    "primary_model": "A67 family-equal pooled logistic",
+    "primary_probability": "sigmoid of standardized feature difference dot frozen coefficient",
+    "primary_pair_accept": "abs(primary_probability-0.5) >= 0.10",
+    "family_issue": "accepted all-prefix-pair coverage >= 0.20",
+    "comparators_committed_same_time": ["A67 random forest", "direct normalized-position-5 baseline"],
+    "if_family_rejected": "seal rejection and do not open endpoint truth",
+    "model_or_threshold_reselection_after_prefix": false
+  },
+  "execution_scope": {
+    "standing_user_authorization": true,
+    "execution_authorized": true,
+    "RUN_STARTED_required_before_archive_open": true,
+    "only_selected_240_prefix_CSV_numeric_rows_authorized": true,
+    "anonymous_prefix_feature_export_authorized": true,
+    "prediction_commitment_authorized": true,
+    "sixth_or_later_session_payload_access_authorized": false,
+    "endpoint_or_lifetime_access_authorized": false,
+    "qualification_counts_authorized": false,
+    "holdout_truth_scoring_authorized": false,
+    "Tongji_access_authorized": false
+  },
+  "required_outputs": [
+    "selected-session and prefix access receipt",
+    "48 identity-bound feature rows",
+    "1128 pair predictions for primary and both comparators",
+    "prefix-only coverage and family issue/reject decision",
+    "payload manifest and immutable terminal marker"
+  ],
+  "next_step_if_issue": "freeze a separate custody endpoint/qualification/scoring protocol that reuses the committed anonymous identity rule and never modifies A67/A71 predictions",
+  "scientific_evidence_increment_before_score": 0,
+  "current_pointer_effect": "none_A44R2_remains_current_until_prospective_score"
+}

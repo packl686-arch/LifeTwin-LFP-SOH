@@ -1,0 +1,51 @@
+{
+  "schema_version": "lifetwin.current_release_candidate_manifest.v0.1",
+  "manifest_id": "CURRENT_RELEASE_CANDIDATE_MANIFEST_R1_20260826",
+  "status": "candidate_not_published",
+  "scientific_boundary": "A44R2 current; current comparable=0; model-ready=0; interval holdout=0; JCR Q1 not reached",
+  "included_files": {
+    "state/source_gate_pointer": "8384da235b4d4d505e0f29d55e71ccfdd4b874267b6425c5bb07da961e719d31",
+    "state/research_pointer": "9a1469b0a9bdaf5279ff7de849bcd2d0ecebd6d89f128471d387f4fa362ec162",
+    "state/execution_pointer": "c4421ae075c6f126e43d5e2184548d8495905c44a51c46f2c87f7b088b205c0d",
+    "state/protocol_pointer": "ef107be5fc25620c33bb587c6e3f3e85f8115e9881d33303a66caddadb74fc24",
+    "state/CURRENT_STATUS.md": "cd37421fe4023a98e1cf0ec29ded2a0736a9df66d5f58764c255edfbf8da615a",
+    "state/current_evidence_map": "1611f0db9591388fdab04227bc1dc2a072506d17e58b4ec6379e8349cecc44fa",
+    "protocol/A47R14": "a019f54de88a38a5925eb6b4e2a43cd3c6711c9fc562ece8f5490f740252db36",
+    "code/A47R14_runner": "d637c4ff8f093fb52e3031c800065e7a70d45bde8404b29e3c0ae7a83e95b899",
+    "tests/A47R14_lock": "fa6114bfa5e5e1a15d33c53af3af1999b3edff02da8f89654046f6d154c234a6",
+    "tests/A47R14_result_validator": "4d4278b001afc64818f35c7308c88df824a6e00981c77bc65841138da1cccbbf",
+    "tests/manuscript_citations": "479b5e12a1b80cf4c7a0bc7656a1b169336060c864ff812221b6f4a7a55f62e6",
+    "protocol/A47R14_receipt": "4ac58286c33c216430a88d5c79fb4160f2c1f1bcd724a2482efcb1a048720879",
+    "result/A47R14_aggregate": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2",
+    "result/A47R14_payload_manifest": "2310061cd51ef2da05fbcee3bc34898a2508b1fafaf41f78e506920e1dc6a470",
+    "result/A47R14_complete": "c0e63fe443cb22e83f5b793550cf3c948010df4943bf11f8c2d3e3e6685c319a",
+    "result/A47R14_boundary_notice": "dcfb084e74da36b25a78c172bc94a9cb73798ba6966dcfe11cd30b6de6ed7997",
+    "result/A47R14_numeric_audit": "79bdf6e814af9677b6d63ab12b21399928450defd9cc3d46b400fb12620eb273",
+    "result/A47R14_index": "acda791d0a69f5d36429041a09f511c9916555365d0676db8b59aaf8bfff3763",
+    "result/post_A44R2_addendum_R3": "345aebefad2a4f1d5b2ad07013b5dcaaee310e23bc77ffab428f4c11bdc6f67c",
+    "manuscript/current_audit": "b1d93f93941b800ff0f5daabc1bd122547a89fd3fb83546cd6a8c74e6fdb7a11",
+    "manuscript/references": "6921616f4571b2c2d92248755f281b766af86053f26a0aec4d28be826d4a3308",
+    "manuscript/competitor_matrix": "03511ca6427ba6742d328965f582add3ac7a6bf36c9621dd7d3e226fa99c12c7",
+    "manuscript/citation_map": "ada85e7f7b104d4207c222e7b5915f6823f9595678d6cca2d1b048bae774f454",
+    "boundary/D_LFPData": "d08e5e4b36f711867cb4460b4f47e11e8625a51c9e5d8fb46db7b17249d84e67",
+    "boundary/A50R2": "120ad6eec3f4040363ccfc28be0a18b4d9c34c3b67909800a247e3269d10135b",
+    "delivery/index_V6": "70e7145c18e205040c3191ddb6b0394bc8623b36d78080bec020c8b47f66788f"
+  },
+  "excluded_by_policy": [
+    "raw_private_or_custody_archives",
+    "Tongji_individual_truth_and_scores",
+    "historical_or_superseded_manuscripts_and_results",
+    "pytest_cache_pycache_temp_directories",
+    "untracked_scratch_and_intermediate_files"
+  ],
+  "validation": {
+    "A47R14_lock_tests": "7 passed",
+    "A47R14_result_validator_test": "1 passed",
+    "citation_tests": "2 passed",
+    "ruff": "passed",
+    "git_diff_check": "passed",
+    "current_state_consistency": "passed",
+    "scientific_interpretation": "no_increment; source-within exploratory only"
+  },
+  "data_boundary": "D:/LFPData was used for bounded NASA and Stanford diagnostics; no D-drive object is promoted to current model-ready or holdout evidence."
+}

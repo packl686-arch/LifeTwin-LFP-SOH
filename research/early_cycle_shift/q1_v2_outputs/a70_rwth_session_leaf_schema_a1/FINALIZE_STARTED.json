@@ -1,0 +1,12 @@
+{
+  "event": "FINALIZE_STARTED",
+  "finalized_at_local": "2026-08-28T09:56:33.530828+08:00",
+  "finalized_at_utc": "2026-08-28T01:56:33.530828Z",
+  "local_timezone": "中国标准时间",
+  "reservation_id": "0cb490662ab4494abe7115a826c6cb3d",
+  "reservation_sha256": "700aad6194a08bc98e39de215be7e25e244c77b233a04606602871c0b4360538",
+  "run_basename": "a70_rwth_session_leaf_schema_a1",
+  "run_id": "A70_RWTH_SESSION_LEAF_SCHEMA_A1_20260828",
+  "schema_version": 1,
+  "terminal_status": "COMPLETE"
+}

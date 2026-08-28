@@ -1,0 +1,53 @@
+{
+  "Michigan_A35R1_terminal_evidence": {
+    "CAR_or_noninformative_inspection_established": false,
+    "aggregate_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/aggregate_recertification.json",
+    "aggregate_sha256": "1419c582ffe783e0ed60b96488f149bd0931ad3530d9938eb4b4406e05df77e4",
+    "analysis_eligible_comparable_family_increment": 0,
+    "common_schedule_sensitivity_executed": false,
+    "complete_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/COMPLETE.json",
+    "complete_sha256": "5ba66d2ac10d347df26091ecf258133ed596153ac78f7aa9b603cb4e5a2fbbde",
+    "computation_status": "completed",
+    "corrected_model_ready_family_increment": 0,
+    "finalized_at_local": "2026-08-25T02:41:39.370859+08:00",
+    "holdout_family_increment": 0,
+    "individual_JSONL_opened_by_state_transition": false,
+    "model_performance_evidence": false,
+    "payload_manifest_path": "research/early_cycle_shift/q1_v2_outputs/m35r1a1/PAYLOAD_MANIFEST.json",
+    "payload_manifest_sha256": "0f478d33318faa007c7da6ec2c9921cc09c7840782d84831765b8a614c47db70",
+    "planned_schedule_provenance": "not_established_by_candidate_adapter",
+    "primary_at_risk": 40,
+    "primary_interval_events": 40,
+    "primary_right_censored": 0,
+    "scientific_support_gate_status": "passed_support_gate"
+  },
+  "Michigan_source_lock_time_metadata_erratum": {
+    "changes_scientific_counts": false,
+    "path": "research/early_cycle_shift/q1_v2_outputs/MICHIGAN_P100_RECERTIFICATION_SOURCE_LOCK_TIME_METADATA_ERRATUM_A35R1_20260825.json",
+    "sha256": "a147eae62c9e2c2897b73e99949b90df5d7bd2b13133eaee1abb67a6af783985"
+  },
+  "corrected_endpoint_model_ready_development_families": 0,
+  "effective_protocol_chain_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A35R1_20260825",
+  "execution_status": "matr_a1_reference_inconsistent_matr_a2_pending",
+  "historical_interval_analysis_eligible_comparable_development_families": 3,
+  "holdout_numeric_access_authorized": false,
+  "holdout_scoring_authorized": false,
+  "in_flight_execution": null,
+  "interval_internal_holdout_families": 0,
+  "latest_completed_execution": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "latest_terminal_attempt": "ISU_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A1",
+  "next_fixed_run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+  "next_fixed_source": "MATR_A123_FASTCHARGE",
+  "prediction_commitment_authorized": false,
+  "remaining_fixed_source_order": [
+    "MATR_A123_FASTCHARGE",
+    "UCONN_ISU_ILCC_AGING"
+  ],
+  "same_run_id_retry_resume_or_overwrite": false,
+  "schema_version": "lifetwin.execution_status.v2.1.a35r1.matr_a1_reference_inconsistent_matr_a2_pending",
+  "source_endpoint_recertification_execution_authorized": true,
+  "status_time": "2026-08-26T01:01:23.658868+08:00",
+  "support_qualified_development_families": 4,
+  "training_authorized": false
+}

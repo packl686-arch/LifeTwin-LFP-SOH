@@ -1,0 +1,11 @@
+{
+  "schema_version": "lifetwin.run_started.v1",
+  "run_id": "A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_A1_20260826",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A51R5_SOURCE_WITHIN_OOF_UNCERTAINTY_20260826",
+  "started_at": "2026-08-26T22:13:19.814617+08:00",
+  "input_sha256": "a2203107108fea1c2d4b766ec06d06d3fb6dde4714ab0af11500ffa983d005f2",
+  "execution_mode": "module_api",
+  "model_refit": false,
+  "holdout_accessed": false,
+  "status": "started_before_source_rows_loaded"
+}

@@ -1,0 +1,67 @@
+{
+  "current_claims": [
+    {
+      "claim_boundary": "four source-specific pairwise development families; model sealed before RWTH truth; not absolute-L80 comparability or LODO by itself",
+      "claim_id": "A67_FOUR_SOURCE_MODEL_SEALED",
+      "evidence_status": "verified_development_model_commitment",
+      "machine_evidence": "research/early_cycle_shift/q1_v2_outputs/a67_final_four_source_model_a1/final_model_commitment.json",
+      "machine_evidence_sha256": "1ad610f241bd8e84673551f5efe0a56b9cb0e36655cf0f6e152db8309b7ee04e"
+    },
+    {
+      "claim_boundary": "48 at risk, 48 interval events, 0 right-censored; 603 identifiable pairs; primary accuracy 0.9536, AUC 0.9872; observation ordinal, not physical cycle L80; not external/blinded",
+      "claim_id": "A72R2_RWTH_PROSPECTIVE_INTERNAL_HOLDOUT",
+      "evidence_status": "verified_positive_process_sealed_internal_holdout",
+      "machine_evidence": "research/early_cycle_shift/q1_v2_outputs/rwth_a72r2/rwth_endpoint_qualification_and_holdout_score.json",
+      "machine_evidence_sha256": "004480c250e09762aa941f1b5e4d1ee3d6a81d66d58d3608ea5a15fde2dab958",
+      "semantic_audit": "research/early_cycle_shift/reproducibility/A72R2_RWTH_HOLDOUT_SCORE_SEMANTIC_VALIDATION_20260828.json",
+      "semantic_audit_sha256": "531d4ee79a3dede759491c40b894e8d06cde68f724e669364d9d206e0d3ede90"
+    },
+    {
+      "claim_boundary": "payload hashes, commitment-before-truth ordering, endpoint flow and all three metrics independently recomputed",
+      "claim_id": "A72R2_SEMANTIC_RECOMPUTATION",
+      "evidence_status": "verified_read_only_recomputation",
+      "machine_evidence": "research/early_cycle_shift/reproducibility/A72R2_RWTH_HOLDOUT_SCORE_SEMANTIC_VALIDATION_20260828.json",
+      "machine_evidence_sha256": "531d4ee79a3dede759491c40b894e8d06cde68f724e669364d9d206e0d3ede90"
+    },
+    {
+      "claim_boundary": "absolute-L80 comparable=0; source-specific pairwise route is separate estimand",
+      "claim_id": "A44R2_ABSOLUTE_COMPARABILITY_BOUNDARY",
+      "evidence_status": "current_boundary",
+      "machine_evidence": "research/early_cycle_shift/q1_v2_outputs/CURRENT_SOURCE_GATE_STATUS_V2_1_A35R1_A44R2_CURRENT_COMPARABLE_SEMANTICS_COMPLETE_20260826.json"
+    }
+  ],
+  "current_scientific_status": {
+    "corrected_endpoint_model_ready_development_families": 0,
+    "current_analysis_eligible_comparable_development_families": 0,
+    "existing_unseen_holdout_families": 0,
+    "external_or_blinded_holdout_families": 0,
+    "historical_analysis_eligible_comparable_development_families": 3,
+    "interval_internal_holdout_families": 1,
+    "jcr_q1_readiness": "not_reached",
+    "rwth_truth_scored": true,
+    "source_specific_pairwise_development_model_families": 4,
+    "strong_baseline_results_available": true,
+    "tongji_individual_truth_opened": true,
+    "tongji_role": "consumed_failed_holdout",
+    "v2_model_results_available": true
+  },
+  "fact_correction_increment": 1,
+  "forbidden_current_shortcuts": [
+    "RWTH score as external/blinded validation",
+    "observation ordinal as physical cycle 100",
+    "A72R2 score as proof of absolute-L80 cross-source comparability",
+    "Tongji reuse as unseen holdout"
+  ],
+  "generated_at": "2026-08-28T12:19:59.159370+08:00",
+  "holdout_inventory": {
+    "RWTH_NMC": "consumed_scored_A72R2_process_sealed_internal_not_external_or_blinded",
+    "TONGJI_COMMERCIAL_18650": "consumed_failed_A64_truth_accessed_never_reuse",
+    "available_unseen_existing_families": []
+  },
+  "map_id": "CURRENT_EVIDENCE_MAP_A72R2_ROUTE_CORRECTION1_20260828",
+  "next_step": "wait_for_user_confirmation_before_correction_three_attribution_ablation",
+  "schema_version": "lifetwin.current_evidence_map.v2.a72r2",
+  "scientific_evidence_increased_by_map": false,
+  "status": "current_A72R2_route_reconciled_waiting_before_attribution",
+  "supersedes": "CURRENT_EVIDENCE_MAP_A72R2_RWTH_HOLDOUT_SCORE_20260828"
+}

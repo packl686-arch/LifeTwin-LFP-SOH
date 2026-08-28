@@ -1,0 +1,8 @@
+{
+  "completion_marker_written_last": true,
+  "payload_manifest_sha256": "f1156bc70c94bdc57ca1f1c49cda6ba5320341e0d969036d7ff085b0163ca188",
+  "protocol_sha256": "696d2dec008444305eebbe7b899a189f8f9e0f17b2bc0292a4acc157845ae10d",
+  "run_id": "NASA_AMES_ORDINARY_AGEING_OBSERVATION_DIAGNOSTIC_A43R2_V2_1_A1",
+  "schema_version": "lifetwin.run_complete.v1.a43r2",
+  "scientific_gate_status": "observation_diagnostic_complete_no_support_increment"
+}

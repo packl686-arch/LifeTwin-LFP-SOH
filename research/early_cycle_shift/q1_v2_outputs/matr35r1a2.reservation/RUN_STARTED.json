@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "scripts/recertify_matr_p100_a35r1_nominal_a2_candidate.py",
+    "--workspace-root",
+    ".",
+    "--stdout-path",
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a2.stdout.log",
+    "--stderr-path",
+    "research/early_cycle_shift/q1_v2_outputs/matr35r1a2.stderr.log"
+  ],
+  "command": "scripts/recertify_matr_p100_a35r1_nominal_a2_candidate.py --workspace-root . --stdout-path research/early_cycle_shift/q1_v2_outputs/matr35r1a2.stdout.log --stderr-path research/early_cycle_shift/q1_v2_outputs/matr35r1a2.stderr.log",
+  "command_format": "windows_list2cmdline",
+  "event": "RUN_STARTED",
+  "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\matr35r1a2",
+  "implementation_sha256": "e7b9cca1360d21fa86e9389be5a235eafefbbb419a61957ccb07be7e672d09a4",
+  "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\matr35r1a2.inprogress-684df99bf2fb420bba75b332c12bd595",
+  "local_timezone": "中国标准时间",
+  "log_capture_performed_by_reservation_tool": false,
+  "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+  "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+  "pid": 281324,
+  "protocol_sha256": "e630317c20d3acb90dfb936791a4f652be7eb8eef25998f2fe6121c185251180",
+  "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\matr35r1a2.reservation",
+  "reservation_id": "684df99bf2fb420bba75b332c12bd595",
+  "run_basename": "matr35r1a2",
+  "run_id": "MATR_P100_DELAYED_ENTRY_RECERTIFICATION_V2_1_A35R1_A2",
+  "schema_version": 1,
+  "started_at_local": "2026-08-26T01:10:56.978579+08:00",
+  "started_at_utc": "2026-08-25T17:10:56.978579Z",
+  "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\matr35r1a2.stderr.log",
+  "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\matr35r1a2.stdout.log",
+  "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+}

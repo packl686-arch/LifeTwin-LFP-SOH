@@ -1,0 +1,48 @@
+{
+  "schema_version": "lifetwin.xjtu_a5_postclose_aggregate_rule.v1",
+  "rule_id": "XJTU_A5_POSTCLOSE_AGGREGATE_20260824",
+  "analysis_timing": "post_A4_and_post_A5_support_result_descriptive_only",
+  "known_before_rule_freeze": {
+    "A4_54_cell_p100_at_risk": 0,
+    "A4_54_cell_interval_events": 0,
+    "A5_55_cell_p100_at_risk": 0,
+    "A5_55_cell_interval_events": 0,
+    "A5_scientific_gate_status": "failed_support_gate"
+  },
+  "input_custody": {
+    "directory": "D:/LFPData/_lifetwin_custody/XJTU_INTERVAL_QUALIFICATION_V2_1_A5_A2",
+    "custody_manifest_sha256": "6addb2ad2b7cbe1350a88fce0e9961fcf3a2fa48e486b76cb191d4b076ac7694",
+    "restricted_truth_vault_sha256": "b8ed59e94946472fd11d487bd6ec702fcf749401e9ea8b0600f2735dd2065213",
+    "row_count": 55,
+    "source_rule_bundle_sha256": "4049934097eace533854e236736a6578bc1269e2038722a11f1d591cdbd278b6"
+  },
+  "allowed_aggregate_outputs": [
+    "qualification_state_counts",
+    "structural_or_measurement_ineligible_count",
+    "endpoint_dependent_not_at_risk_count",
+    "eligible_event_or_censor_count",
+    "threshold_risk_set_overlap_counts",
+    "fixed_primary80_risk_set_endpoint_state_counts",
+    "paired_interval_shift_distributions",
+    "count_conservation"
+  ],
+  "forbidden_outputs": [
+    "member_name",
+    "opaque_cell_id",
+    "individual_reference_capacity",
+    "individual_p100_capacity",
+    "individual_endpoint_bounds",
+    "imported_cycle_life",
+    "batch_level_truth"
+  ],
+  "implementation_sha256": {
+    "src/lifetwin/data/xjtu_a5_postclose_aggregate.py": "d84214a360b5a13b7a9e2b87b0d8c84fe5d44183547f8fca9d4c4a9e87cb5379",
+    "scripts/audit_xjtu_a5_postclose_aggregate.py": "39dc20ceffaa43cb2578e2a25607f5313099088057de7ae83f8e77cf6855ea9a",
+    "tests/test_xjtu_a5_postclose_aggregate.py": "efb88363713804113b2232237669fd7acfabbdb26422d3a45c9c1a77e8235d5e"
+  },
+  "scientific_gate_may_change": false,
+  "holdout_family_count_may_change": false,
+  "same_run_retry_allowed": false,
+  "training_authorized": false,
+  "scoring_authorized": false
+}

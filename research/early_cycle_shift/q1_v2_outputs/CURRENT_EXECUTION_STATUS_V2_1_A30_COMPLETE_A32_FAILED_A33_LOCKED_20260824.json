@@ -1,0 +1,64 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a33.locked.a30.complete.a32.failed",
+  "status_time": "2026-08-24T14:35:19+08:00",
+  "current_effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A33_20260824",
+    "effective_protocol_chain_sha256": "bc79e4744e8fcc100e6029dcfdf3c51dbf2dc3da576f82117683641d0523a6a8",
+    "execution_status": "locked_engineering_validated_ready_not_started",
+    "receipt_sha256": "16dba64c5a2d80baf6eb329be9dd8ef348d4f04cc3ad6ab44be38bfcef9b4f3f",
+    "effective_manifest_sha256": "cd5a2ac8e353ac2554eec6e00a396b58be189b056968f99ca75f581b81e0b7d6",
+    "implementation_lock_sha256": "c93c5125fc64d7a5ac50ca85f5a89baefd0a2522087b7bb3696af1019fde0a1c",
+    "engineering_validation_receipt_sha256": "1b05d0964c111a0e9a713736e0924446dff82b4cfeae950582edc326bddbb9eb",
+    "module_entrypoint_smoke_passed": true,
+    "real_archive_access_started_under_A33": false
+  },
+  "latest_completed_execution": {
+    "run_id": "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A30_A1",
+    "execution_status": "completed_diagnostic_only",
+    "complete_sha256": "fdf82627a40cff8c9d7a0dc07cd614f89a451c761b4e2ed688f894e2e74859f0",
+    "manifest_sha256": "73c89e9d10ccdc7df1dfd25d059a3b65aaf41dfe4b15fa14493831310cce3e3a",
+    "result_sha256": "f6d37f5778645609d0f94b25c8e66b5763199ef1ba3107f119bdc45968d60e3a",
+    "processed_members": 181,
+    "prefix_row_count": 0,
+    "endpoint_row_count": 181,
+    "semantic_QC_pass_member_count": 0,
+    "semantic_QC_failure_member_count": 181,
+    "scientific_support_gate_status": "failed",
+    "measurement_comparability_status": "not_evaluated_blocked",
+    "prefix_is_model_eligible": false,
+    "source_count_increment": 0,
+    "interpretation": "whole_sequence_semantic_QC_failure_not_zero_event_battery_result"
+  },
+  "latest_terminal_attempt": {
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A32_A1",
+    "execution_status": "failed_before_main",
+    "failure_sha256": "acdf29204fb43eb898e6902ec524a87d705625a7e995bcac5a78ce9486ff245e",
+    "failure_class": "entrypoint_import_resolution_failure",
+    "archive_or_member_bytes_read": false,
+    "scientific_gate_status": "not_evaluated",
+    "same_run_id_will_not_be_retried": true,
+    "source_count_increment": 0
+  },
+  "next_execution": {
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A33_A1",
+    "status": "ready_not_started",
+    "required_entrypoint": "python -m scripts.audit_stanford_positional_prefix_suffix_firewall_a33",
+    "reuses_immutable_A32_scientific_engine": true,
+    "A32_failed_run_retried": false
+  },
+  "in_flight_execution": null,
+  "retired_without_execution": [
+    "STANFORD_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A31_A1",
+    "STANFORD_NUMERIC_QC_INTERVAL_SUPPORT_V2_1_A29_A1"
+  ],
+  "scientific_status": {
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "V2_interval_model_results_exist": false,
+    "strong_baseline_results_under_current_protocol_exist": false,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached",
+    "tests_hashes_or_completion_equal_scientific_support": false
+  }
+}

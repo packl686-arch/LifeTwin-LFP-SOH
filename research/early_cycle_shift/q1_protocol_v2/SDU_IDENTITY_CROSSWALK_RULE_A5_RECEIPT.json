@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "SDU_A1_not_retried": true,
+    "identity_fields_only": true,
+    "one_record_per_86_members": true,
+    "scientific_gate_not_evaluated": true,
+    "training_authorized": false
+  },
+  "decision": "SDU_identity_crosswalk_may_run_once_outcome_free_only",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/SDU_IDENTITY_CROSSWALK_RULE_A5_20260824.json": "7dd7668b270cf9cc8277f7af5e3200f05706deaa88419829d0462b7514ea98c1",
+    "research/early_cycle_shift/q1_protocol_v2/SDU_IDENTITY_CROSSWALK_RULE_A5_20260824.md": "598072b3d77ef9fca7ba44e63f08fff349c9c4054cde77ac0979c52b4d2b0c0d",
+    "scripts/audit_sdu_identity_crosswalk_a5.py": "3f64c31d66314048a8a0a368dab317ed1d7c7ffc992f3d6a0a45132a7862e532",
+    "src/lifetwin/data/sdu_identity_crosswalk_a5.py": "ecbda352763e4401d471d31fa075213f54b3473cbc8f75f28c404dd2581c5f7d",
+    "tests/test_sdu_identity_crosswalk_a5.py": "a741c913317678fd0a776848338457ebc664bdad579a745c35f5fb1055db2426"
+  },
+  "rule_bundle_sha256": "696359ef2e5c607aae1e40b7014d2a4ebf4b34f3b411516b12056cda56d1c0e9"
+}

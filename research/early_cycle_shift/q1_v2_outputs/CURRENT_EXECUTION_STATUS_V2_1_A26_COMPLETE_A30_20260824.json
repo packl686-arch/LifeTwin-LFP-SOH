@@ -1,0 +1,34 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a26.complete.a30",
+  "status_time": "2026-08-24T12:53:00+08:00",
+  "latest_completed_execution": {
+    "run_id": "STANFORD_EDGE_PATH_ALIAS_AND_CALLSITE_AUDIT_V2_1_A26_A1",
+    "execution_status": "completed_181_of_181",
+    "result_sha256": "f55de41202cf0c14330ec89febd40075b42989673e718009f78441cdf78ac066",
+    "manifest_sha256": "40429eb7cb4097b5ab1a0018dcaabc02b04db9463b55007e2f4222c7d62d69c4",
+    "completion_marker_sha256": "9f56a595745f715f390b8322b327a2b8466eb4d970d652b772cb1be45b13c3a4",
+    "evidence_role": "completed_static_edge_path_schema_pass_only",
+    "source_count_increment": 0
+  },
+  "current_effective_protocol": {
+    "protocol_id": "LIFETWIN_Q1_V2_1_A30_20260824",
+    "effective_protocol_chain_sha256": "3bee706436a5bc689faebd81a880bc44fa6026dd0dbf4163a1b64062bf35a543",
+    "execution_status": "preimplementation",
+    "implementation_lock_exists": false,
+    "numeric_access_started": false,
+    "canonical_archive_path": "D:/LFPData/_lifetwin_custody/STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1/Stanford_2.zip"
+  },
+  "A29_status": {
+    "flow_and_processed_sequence_rules_remain_in_force": true,
+    "run_id_retired_without_execution": true,
+    "superseded_only_for": "archive_path_to_byte_identity_binding"
+  },
+  "scientific_status": {
+    "Stanford_numeric_endpoint_or_support_evaluated": false,
+    "corrected_endpoint_model_ready_development_families": 0,
+    "interval_internal_holdout_families": 0,
+    "training_authorized": false,
+    "holdout_scoring_authorized": false,
+    "JCR_Q1_readiness": "not_reached"
+  }
+}

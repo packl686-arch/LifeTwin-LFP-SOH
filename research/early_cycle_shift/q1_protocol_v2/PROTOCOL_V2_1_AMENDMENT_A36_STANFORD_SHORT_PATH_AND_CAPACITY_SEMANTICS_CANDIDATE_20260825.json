@@ -1,0 +1,181 @@
+{
+  "schema_version": "lifetwin.q1_protocol_v2_1.a36_candidate.v0.1",
+  "protocol_candidate_id": "LIFETWIN_Q1_V2_1_A36_CANDIDATE_20260825",
+  "candidate_created_at": "2026-08-25T01:22:10+08:00",
+  "classification": "post_A34_terminal_failure_forward_candidate_for_short_path_and_Stanford_capacity_semantics",
+  "status": "candidate_only_not_effective_no_receipt_no_implementation_no_execution",
+  "timing_and_access_boundary": {
+    "A34_terminal_FAILED_seen_before_candidate_creation": true,
+    "A34_FAILED_only_terminal_file_read": true,
+    "A34_runner_read": true,
+    "pinned_processor_semantic_evidence_read": true,
+    "A34_prefix_ledger_or_endpoint_JSONL_content_read": false,
+    "Stanford_archive_or_member_payload_read_by_candidate_creation": false,
+    "A34_same_run_id_retried_resumed_or_modified": false,
+    "A34_historical_files_overwritten": false,
+    "candidate_is_post_result_development_only": true
+  },
+  "bound_read_only_evidence": {
+    "A34_FAILED_path": "research/early_cycle_shift/q1_v2_outputs/stanford_positional_prefix_suffix_firewall_interval_support_v2_1_a34_a1/FAILED.json",
+    "A34_FAILED_sha256": "f36697a8c05ad3927ab3146fa8a5a7b8503d00a45d1b75bb5cb822d6e7b6e9c8",
+    "A34_runner_path": "scripts/audit_stanford_positional_prefix_suffix_firewall_a34.py",
+    "A34_runner_sha256": "3b15836ab6a223c39fd30a38d485ea94502e211d47b3f5dbade71bbc16cbb068",
+    "pinned_semantic_json_path": "research/early_cycle_shift/q1_protocol_v2/STANFORD_PINNED_PROCESSOR_SEMANTIC_EVIDENCE_POST_A30_PRE_A33_CLOSE_20260824.json",
+    "pinned_semantic_json_sha256": "f3d8b0f345414b56c8f3734d4a672cddab34f39dfe36786421deec8dd435eb42",
+    "pinned_semantic_md_path": "research/early_cycle_shift/q1_protocol_v2/STANFORD_PINNED_PROCESSOR_SEMANTIC_EVIDENCE_POST_A30_PRE_A33_CLOSE_20260824.md",
+    "pinned_semantic_md_sha256": "cfdb43bedc87447cd8c216f19b8b49f6581f747ea968e748499b3ba66ad11903",
+    "evidence_binding_is_not_an_implementation_lock_or_execution_authorization": true
+  },
+  "A34_terminal_interpretation": {
+    "run_id": "STANFORD_POSITIONAL_PREFIX_SUFFIX_FIREWALL_INTERVAL_SUPPORT_V2_1_A34_A1",
+    "computation_status": "failed",
+    "scientific_gate_status": "not_evaluated",
+    "failure_stage": "result_JSON_write_before_manifest_and_COMPLETE",
+    "exception_type": "FileNotFoundError",
+    "failed_absolute_path_character_count_after_unescaping": 268,
+    "traditional_Windows_MAX_PATH_character_count": 260,
+    "path_length_excess_character_count": 8,
+    "mechanical_failure_hypothesis": "consistent_with_and_most_likely_traditional_Windows_path_length_failure_at_long_intermediate_result_filename_not_uniquely_proven",
+    "mechanical_causal_status": "plausible_not_uniquely_proven_by_FileNotFoundError_and_path_length_alone",
+    "prefix_payload_metadata_fact": {
+      "relative_path": "prefix_position_100_development_only.jsonl",
+      "size_bytes": 0,
+      "contents_read_by_candidate_creation": false,
+      "interpretation": "failed_payload_fact_only_not_prefix_eligibility_support_endpoint_or_model_result"
+    },
+    "partial_ledger_or_endpoint_payload_may_be_used_as_scientific_result": false,
+    "partial_payload_may_be_loaded_or_reused_by_future_run": false,
+    "source_support_increment": 0,
+    "analysis_eligible_comparable_increment": 0,
+    "model_ready_increment": 0,
+    "A34_may_be_described_as_zero_events_or_zero_support": false
+  },
+  "short_path_and_run_reservation_contract": {
+    "future_run_id": "STANFORD_SHORT_PATH_CAPACITY_SEMANTICS_V2_1_A36_A1",
+    "future_run_id_differs_from_A34": true,
+    "A34_run_id_retry_resume_or_reuse_forbidden": true,
+    "relative_output_directory": "research/early_cycle_shift/q1_v2_outputs/s36a1",
+    "PID_suffixed_or_result_named_long_staging_directory_forbidden": true,
+    "allowed_payload_filenames": [
+      "RUN_STARTED.json",
+      "pfx.jsonl",
+      "ep.jsonl",
+      "flow.json",
+      "report.md",
+      "payload.json",
+      "COMPLETE.json",
+      "FAILED.json"
+    ],
+    "maximum_allowed_absolute_payload_path_characters": 240,
+    "maximum_planned_absolute_payload_path_characters_in_candidate_workspace": 139,
+    "absolute_path_preflight_required_before_run_reservation": true,
+    "path_preflight_failure_must_occur_before_source_or_member_payload_access": true,
+    "run_reservation_implementation_must_be_hash_locked_before_effective_protocol": true,
+    "RUN_STARTED_reservation_must_be_created_atomically_before_source_access": true,
+    "reservation_must_reject_existing_same_run_ID_reservation_staging_final_FAILED_or_COMPLETE": true,
+    "reservation_and_terminal_payload_manifest_tests_required_before_effective_protocol": true,
+    "terminal_marker_must_bind_payload_manifest_and_be_written_last": true,
+    "adding_deleting_or_modifying_payload_after_terminal_must_fail_verification": true
+  },
+  "Stanford_ITT_and_identity_contract": {
+    "source_family_id": "STANFORD_BATTERY_LAB_PROCESSED_SELECTED_181",
+    "evidence_role": "post_result_development_only_representation_and_endpoint_recertification_not_confirmation",
+    "ITT_physical_cell_count": 181,
+    "all_181_members_retained_in_flow_ledger": true,
+    "one_mutually_exclusive_terminal_reason_per_member_per_variant": true,
+    "third_party_BatteryLife_train_validation_test_split_used": false,
+    "plain_cell_identity_exported": false,
+    "anonymous_identity_contract_must_be_locked_before_execution": true,
+    "first_party_186_to_processed_181_selection_boundary": "unresolved",
+    "processed_181_may_be_claimed_representative_of_first_party_186": false,
+    "member_selection_based_on_A34_partial_payload_forbidden": true
+  },
+  "capacity_semantics_contract": {
+    "temperature_in_C": {
+      "role": "optional_covariate_not_required_capacity_endpoint_field",
+      "missing_nonfinite_or_nonnumeric_temperature_invalidates_cell_or_capacity_endpoint": false,
+      "temperature_imputation_under_A36": "none",
+      "temperature_may_be_used_as_prefix_model_feature_under_A36": false,
+      "aggregate_missingness_counts_required": true
+    },
+    "discharge_capacity_in_Ah": {
+      "zero_values_on_charge_or_rest_rows_are_expected": true,
+      "any_zero_value_invalidates_cycle": false,
+      "qualified_cycle_capacity_rule": "maximum_of_all_finite_nonnegative_values_at_original_stored_position",
+      "capacity_producing_cycle_requires_strictly_positive_maximum": true,
+      "negative_or_nonfinite_array_value_action": "position_semantic_QC_fail_without_backward_fill",
+      "empty_array_or_nonpositive_maximum_action": "position_not_a_qualified_capacity_observation",
+      "one_invalid_position_may_delete_the_entire_181_member_ITT_row": false,
+      "original_sequence_position_must_be_preserved": true,
+      "dropping_invalid_positions_and_compacting_coordinate_forbidden": true
+    },
+    "reference_and_endpoint_rules": {
+      "landmark_coordinate": 100,
+      "reference_positions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "reference_requires_10_of_10_qualified_capacity_positions": true,
+      "reference_statistic": "median",
+      "prefix_requires_qualified_capacity_at_all_original_positions_1_through_100": true,
+      "post_p100_non_capacity_position_is_a_missing_inspection_not_a_zero_capacity_event": true,
+      "event_bounds_use_original_positions_of_qualified_capacity_observations": true,
+      "interpolation_extrapolation_smoothing_monotonic_repair_or_backward_fill_allowed": false,
+      "BatteryLife_imported_lifetime_label_allowed": false
+    }
+  },
+  "prefix_endpoint_firewall_contract": {
+    "prefix_eligibility_depends_only_on_identity_static_structure_and_positions_1_through_100": true,
+    "suffix_position_or_endpoint_QC_may_delete_or_change_prefix_bytes": false,
+    "prefix_and_endpoint_payloads_physically_separate": true,
+    "suffix_none_scalar_list_or_invalid_capacity_attack_tests_required": true,
+    "changing_temperature_missingness_anywhere_may_change_capacity_endpoint_or_prefix_membership": false,
+    "changing_post_p100_capacity_crossing_recovery_or_followup_may_change_prefix_bytes": false,
+    "prefix_member_set_row_order_row_bytes_and_hash_must_be_suffix_invariant": true,
+    "A34_partial_prefix_loaded_or_reused": false
+  },
+  "future_execution_and_output_contract": {
+    "implementation_or_source_adapter_created_by_A36_candidate": false,
+    "future_implementation_must_bind_exact_short_paths_semantics_and_181_ITT_rules": true,
+    "A34_landmark_threshold_variant_and_flow_rules_inherited_unless_a_later_forward_erratum_explicitly_says_otherwise": true,
+    "allowed_change_scope": [
+      "short_path_and_filename_mechanics",
+      "atomic_nonreusable_run_reservation_and_payload_seal",
+      "optional_temperature_missingness_separation",
+      "capacity_producing_cycle_semantics",
+      "prefix_suffix_position_specific_failure_accounting"
+    ],
+    "minimum_aggregate_failure_domains": [
+      "prefix_positions_1_to_10_reference",
+      "prefix_positions_11_to_100",
+      "suffix_positions_greater_than_100",
+      "optional_temperature_missingness",
+      "nonpositive_capacity_maximum",
+      "negative_or_nonfinite_capacity_value"
+    ],
+    "flow_conservation_total": 181,
+    "result_manifest_payload_or_terminal_file_written_by_candidate": false,
+    "source_archive_or_member_access_authorized_by_candidate": false
+  },
+  "support_comparability_and_claim_boundary": {
+    "A34_scientific_gate_remains_not_evaluated": true,
+    "A34_source_support_increment": 0,
+    "A36_candidate_source_support_increment": 0,
+    "future_A36_support_pass_would_require_a_complete_frozen_scientific_run": true,
+    "future_support_pass_would_not_equal_measurement_comparability": true,
+    "analysis_eligible_comparable_development_increment_under_A36": 0,
+    "training_prediction_commitment_and_holdout_scoring_No_Go_under_A36": true,
+    "current_corrected_endpoint_model_ready_development_family_count": 0,
+    "current_interval_holdout_family_count": 0,
+    "external_blinded_independent_validation_created": false,
+    "JCR_Q1_readiness_reached": false
+  },
+  "candidate_only_boundary": {
+    "effective_protocol_created": false,
+    "protocol_receipt_created": false,
+    "effective_manifest_created": false,
+    "implementation_lock_created": false,
+    "implementation_or_runner_modified": false,
+    "data_or_payload_access_executed": false,
+    "current_state_protocol_execution_endpoint_or_source_pointer_changed": false,
+    "training_model_selection_prediction_commitment_or_scoring_authorized": false,
+    "candidate_validation_is_scientific_evidence": false
+  }
+}

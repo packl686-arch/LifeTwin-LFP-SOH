@@ -1,0 +1,78 @@
+{
+  "computation_status": "completed",
+  "execution_status": "completed",
+  "physical_cell_count": 135,
+  "post_result_mechanical_recertification": true,
+  "role": "development_only",
+  "run_id": "MATR_INTERVAL_RECERTIFICATION_A6_A1",
+  "scientific_gate_status": "passed_support_gate",
+  "source_family_id": "MATR_A123_FASTCHARGE",
+  "support_status": "sufficient_25_25",
+  "training_authorized": false,
+  "variants": {
+    "persistence_80": {
+      "first_crossing_recovery_count": 1,
+      "interval_width_max": 1.0,
+      "interval_width_median": 1.0,
+      "interval_width_q90": 1.0,
+      "p100_at_risk_count": 134,
+      "p100_interval_event_count": 43,
+      "p100_right_censor_count": 91,
+      "qualification_state_count_sum": 135,
+      "qualification_state_counts": {
+        "exact_landmark_missing": 1,
+        "persistence_confirmed_interval_event": 43,
+        "right_censored_no_persistent_event": 91
+      },
+      "support_status": "sufficient_25_25"
+    },
+    "primary_80": {
+      "first_crossing_recovery_count": 1,
+      "interval_width_max": 1.0,
+      "interval_width_median": 1.0,
+      "interval_width_q90": 1.0,
+      "p100_at_risk_count": 134,
+      "p100_interval_event_count": 83,
+      "p100_right_censor_count": 51,
+      "qualification_state_count_sum": 135,
+      "qualification_state_counts": {
+        "exact_landmark_missing": 1,
+        "interval_event_observed": 83,
+        "right_censored": 51
+      },
+      "support_status": "sufficient_25_25"
+    },
+    "threshold_79": {
+      "first_crossing_recovery_count": 0,
+      "interval_width_max": 1.0,
+      "interval_width_median": 1.0,
+      "interval_width_q90": 1.0,
+      "p100_at_risk_count": 134,
+      "p100_interval_event_count": 43,
+      "p100_right_censor_count": 91,
+      "qualification_state_count_sum": 135,
+      "qualification_state_counts": {
+        "exact_landmark_missing": 1,
+        "interval_event_observed": 43,
+        "right_censored": 91
+      },
+      "support_status": "sufficient_25_25"
+    },
+    "threshold_81": {
+      "first_crossing_recovery_count": 44,
+      "interval_width_max": 1.0,
+      "interval_width_median": 1.0,
+      "interval_width_q90": 1.0,
+      "p100_at_risk_count": 134,
+      "p100_interval_event_count": 127,
+      "p100_right_censor_count": 7,
+      "qualification_state_count_sum": 135,
+      "qualification_state_counts": {
+        "exact_landmark_missing": 1,
+        "interval_event_observed": 127,
+        "right_censored": 7
+      },
+      "support_status": "sufficient_25_25"
+    }
+  }
+}

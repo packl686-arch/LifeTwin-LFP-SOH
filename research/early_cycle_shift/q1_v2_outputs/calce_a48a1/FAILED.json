@@ -1,0 +1,16 @@
+{
+  "schema_version": "lifetwin.a48.failed.v0.1",
+  "run_id": "A48_CALCE_IDENTITY_COVERAGE_AUDIT_A1",
+  "terminal_status": "FAILED_OUTCOME_FREE_IDENTITY_CONTRACT",
+  "error_type": "A48AuditError",
+  "error": "unexpected identity token in filename: ~$A1-007-DST-US06-FUDS-0-20120813.xlsx",
+  "payload_bytes_opened": false,
+  "numeric_values_opened": false,
+  "individual_truth_opened": false,
+  "scientific_evidence_increment": 0,
+  "support_increment": 0,
+  "analysis_eligible_increment": 0,
+  "model_ready_increment": 0,
+  "holdout_increment": 0,
+  "superseded_by": "A48R1_CALCE_IDENTITY_COVERAGE_AUDIT_20260826"
+}

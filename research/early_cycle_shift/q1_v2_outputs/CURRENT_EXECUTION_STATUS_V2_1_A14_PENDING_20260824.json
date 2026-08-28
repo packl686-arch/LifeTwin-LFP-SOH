@@ -1,0 +1,60 @@
+{
+  "schema_version": "lifetwin.current_execution_status.v2.1.a14.pending",
+  "status_time": "2026-08-24T05:22:30+08:00",
+  "effective_protocol_id": "LIFETWIN_Q1_V2_1_A14_20260824",
+  "effective_protocol_chain_sha256": "100e40b6e77a94af130b92729eed648d4a38a1f7cfe226d684ed85ee86e1a4dd",
+  "source_gate_snapshot": {
+    "path": "CURRENT_SOURCE_GATE_STATUS_V2_1_A8_R2_20260824.json",
+    "sha256": "758f5bd87fe10a3372280348d4681765ac0435f8b9294906357250195ecc0298",
+    "counts": {
+      "support_qualified_development": 4,
+      "analysis_eligible_comparable_development": 3,
+      "interval_internal_holdout": 0
+    }
+  },
+  "Stanford": {
+    "canonical_role": "development candidate; all 41/181/186 representations are one source family",
+    "Stanford_41_representation_status": "failed_before_numeric_access",
+    "A14_run_id": "STANFORD_181_PROCESSED_ACQUISITION_V2_1_A14_A1",
+    "A14_execution_status": "pending_first_fresh_download_request",
+    "official_archive_size_bytes": 6534047028,
+    "official_archive_md5": "3484565dc7c1dd2baa3df02352bbe8a5",
+    "protocol_receipt_sha256": "01af2a62824023b9cbac2756191dfce28fb3bb77ec9baceb6fb5cfd332d001b9",
+    "protocol_manifest_sha256": "86eebee8783eeebdd9eccc5b6b263db7120c2a459e4d4fdc175ca04914438d7c",
+    "implementation_lock_sha256": "8095152a03051fd382a72ec2e22ef1ea74fec1f22fd838c870b934c6b0286ed5",
+    "historical_partial": {
+      "size_bytes": 5890048,
+      "sha256": "3cdd7b2d80f023cf65cde6d05849fd7bfc2c073dac19d267453f2b53c7b7cabf",
+      "preserved": true,
+      "resume_or_seed_authorized": false
+    },
+    "fresh_target_exists": false,
+    "member_names_seen_from_181_wrapper": false,
+    "pickle_payload_or_static_opcodes_seen_from_181_wrapper": false,
+    "numeric_or_outcome_values_seen_from_181_wrapper": false,
+    "aggregate_qualification_seen_from_181_wrapper": false,
+    "development_family_count_increment": 0,
+    "next_action": "execute the fresh A14 byte-custody download without opening members"
+  },
+  "Farasis": {
+    "canonical_role": "development candidate with exact raw-byte custody and outcome-free aggregate member structure only",
+    "A13_execution_status": "completed",
+    "Parquet_file_count": 123,
+    "member_payloads_or_numeric_values_seen": false,
+    "scientific_support_status": "not_evaluated",
+    "measurement_comparability_status": "not_established",
+    "development_family_count_increment": 0
+  },
+  "RWTH": {
+    "canonical_role": "process-sealed internal holdout candidate with validated byte custody; not qualified or scored",
+    "container_metadata_scope": "ZIP64 trailer and central-directory metadata structure internally consistent",
+    "member_payload_CRC_verified": false,
+    "local_header_consistency_verified": false,
+    "source_count_increment": 0
+  },
+  "source_gate_passed": false,
+  "training_authorized": false,
+  "holdout_prediction_commitment_authorized": false,
+  "holdout_scoring_authorized": false,
+  "JCR_Q1_readiness": "not_reached"
+}

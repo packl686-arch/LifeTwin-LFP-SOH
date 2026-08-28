@@ -1,0 +1,54 @@
+{
+  "details": {
+    "computation_status": "failed_closed",
+    "endpoint_or_truth_accessed": true,
+    "qualification_counts_computed": false,
+    "scientific_evidence_increment": 0
+  },
+  "event": "FAILED",
+  "finalized_at_local": "2026-08-28T10:51:18.499751+08:00",
+  "finalized_at_utc": "2026-08-28T02:51:18.499751Z",
+  "local_timezone": "中国标准时间",
+  "payload_file_count": 4,
+  "payload_manifest": "PAYLOAD_MANIFEST.json",
+  "payload_manifest_sha256": "720d30644ebb331fdf8ba0faed9d67f6c93aa2f7d92ffc6c68353783910b8c6d",
+  "reservation": {
+    "directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a72r1_rwth_endpoint_qualification_and_holdout_score_a1.reservation",
+    "reservation_id": "3ee38b7baf7145bf83104d52d849d202",
+    "run_started": {
+      "argv": [
+        "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\run_a72r1_rwth_endpoint_qualification_score.py"
+      ],
+      "command": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\scripts\\run_a72r1_rwth_endpoint_qualification_score.py",
+      "command_format": "windows_list2cmdline",
+      "event": "RUN_STARTED",
+      "final_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a72r1_rwth_endpoint_qualification_and_holdout_score_a1",
+      "implementation_sha256": "f5f7d63732dfaf88c46ee47f284c11bd02988b6de97ae4cf53432f498bcf6d65",
+      "inprogress_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a72r1_rwth_endpoint_qualification_and_holdout_score_a1.inprogress-3ee38b7baf7145bf83104d52d849d202",
+      "local_timezone": "中国标准时间",
+      "log_capture_performed_by_reservation_tool": false,
+      "log_target_semantics": "immutable_metadata_targets_only_future_runner_or_wrapper_must_create_and_write",
+      "output_root": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs",
+      "pid": 67820,
+      "protocol_sha256": "51789e1a23786d925cd701aa9b39bd69cfab07036ec1e8b8204047ebeff0dabb",
+      "reservation_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a72r1_rwth_endpoint_qualification_and_holdout_score_a1.reservation",
+      "reservation_id": "3ee38b7baf7145bf83104d52d849d202",
+      "run_basename": "a72r1_rwth_endpoint_qualification_and_holdout_score_a1",
+      "run_id": "A72R1_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_A1_20260828",
+      "schema_version": 1,
+      "started_at_local": "2026-08-28T10:50:14.785578+08:00",
+      "started_at_utc": "2026-08-28T02:50:14.785578Z",
+      "stderr_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a72_stderr.log",
+      "stdout_path": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a72_stdout.log",
+      "working_directory": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace"
+    },
+    "run_started_record": "C:\\Users\\76827\\Documents\\Codex\\2026-07-19\\ai\\LifeTwin-Competition-Workspace\\research\\early_cycle_shift\\q1_v2_outputs\\a72r1_rwth_endpoint_qualification_and_holdout_score_a1.reservation\\RUN_STARTED.json",
+    "sha256": "22bcab28cc4c3a2d4c0b6759c040262af6328b1ba9f80c4ffbaf00248ff06619"
+  },
+  "reservation_id": "3ee38b7baf7145bf83104d52d849d202",
+  "reservation_integrity_verified": true,
+  "run_basename": "a72r1_rwth_endpoint_qualification_and_holdout_score_a1",
+  "run_id": "A72R1_RWTH_ENDPOINT_QUALIFICATION_AND_HOLDOUT_SCORE_A1_20260828",
+  "schema_version": 2,
+  "terminal_status_scope": "engineering_run_lifecycle_only_not_scientific_success"
+}

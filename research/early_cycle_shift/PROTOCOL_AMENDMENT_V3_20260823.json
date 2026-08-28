@@ -1,0 +1,108 @@
+{
+  "schema_version": "lifetwin.early_cycle_protocol_amendment.v0.3",
+  "amendment_id": "EARLY_CYCLE_H2_FOLD_SPECIFIC_SOURCE_THRESHOLD_AMENDMENT_V3_20260823",
+  "generated_at_utc": "2026-08-23T06:05:53.045Z",
+  "status": "result_free_post_freeze_leakage_closure_training_no_go",
+  "upstream_protocol_freeze_record_file": "PROTOCOL_FREEZE_RECORD_V1_20260823.json",
+  "upstream_protocol_freeze_record_file_sha256": "aa96bd817a2419fe69908b60d712ccddb0e6e59f6a8948163e212012faac829f",
+  "upstream_result_free_amendment_file": "PROTOCOL_AMENDMENT_V2_20260823.json",
+  "upstream_result_free_amendment_file_sha256": "c8da892d712add1462542a2f09475f2dd898bfa875c40e8c817f7cec500a19bd",
+  "upstream_result_free_amendment_content_sha256": "be10b14044a3a93d6f54864bb836108452bee690053d1921a0ae2255501beec7",
+  "reason_for_amendment": "prevent_cross_fold_target_family_label_reentry_when_exporting_source_only_H2_thresholds_before_any_real_training_or_analysis",
+  "result_exposure_state_at_amendment": {
+    "train_authorization_artifact_exists": false,
+    "real_development_labels_released": false,
+    "real_model_fit_performed": false,
+    "formal_lodo_performed": false,
+    "formal_h1_performed": false,
+    "formal_h2_performed": false,
+    "real_robustness_performed": false,
+    "process_sealed_input_opened": false,
+    "process_sealed_truth_opened": false,
+    "process_sealed_scoring_performed": false,
+    "scientific_result_used_to_choose_this_amendment": false
+  },
+  "identified_failure_mode": {
+    "unsafe_design": "one_source_threshold_per_prefix_or_a_threshold_pooled_across_all_LODO_target_folds",
+    "why_unsafe": "a_family_held_out_in_one_fold_is_a_labeled_source_in_another_fold_so_pooled_source_scores_can_reintroduce_that_family_labels_into_its_own_action_threshold",
+    "observed_real_result_triggered_fix": false,
+    "threshold_or_success_rule_tuned_after_results": false
+  },
+  "h2_source_threshold_closure": {
+    "threshold_identity": [
+      "held_out_source_family_id",
+      "prefix_p",
+      "model_seed",
+      "method_id"
+    ],
+    "threshold_table_physically_separate_from_target_score_table": true,
+    "threshold_table_physically_separate_from_target_outcome_table": true,
+    "target_score_and_threshold_unit_sets_must_match_exactly": true,
+    "threshold_table_hash_validated_before_target_outcome_validation_or_join": true,
+    "source_score_builder_accepts_held_out_feature_rows": false,
+    "source_score_builder_accepts_held_out_label_rows": false,
+    "source_cross_fitted_prediction_receipt_required": true,
+    "source_cross_fitted_receipt_requires_target_data_received_false": true,
+    "source_cross_fitted_receipt_requires_target_labels_received_false": true,
+    "source_feature_scaler_fit_on_source_rows_only": true,
+    "observed_source_cell_excluded_from_its_own_ambiguity_neighbors": true,
+    "source_cell_excluded_from_its_own_domain_neighbors": true,
+    "right_censored_L80_used_as_neighbor_lifetime": false,
+    "source_score_minimum_per_fold_prefix_seed": 25,
+    "target_selective_coverage": 0.8,
+    "source_threshold_index_rule": "sorted_index_floor_0.8_times_n_minus_one",
+    "ties_at_threshold_action": "accept_all_scores_less_than_or_equal_to_threshold_and_report_realized_coverage",
+    "method_ids": [
+      "ambiguity_only",
+      "domain_only",
+      "uncertainty_only",
+      "joint_ambiguity_domain_uncertainty"
+    ],
+    "joint_formula_and_simplex_weights_unchanged": true
+  },
+  "interpretation_boundary": {
+    "source_threshold_action": "executable_target_action_frozen_without_target_labels_for_each_held_out_family_prefix_seed_method",
+    "target_unlabeled_batch_ranking": "separate_transductive_action_or_post_outcome_complete_case_ranked_diagnostic_as_already_declared",
+    "development_H2_role": "configuration_evidence_only_not_confirmatory",
+    "existing_V1_sealed_commitment_limitation_unchanged": "missing_single_method_source_threshold_actions_remain_not_estimable_and_cannot_be_backfilled_after_truth_open"
+  },
+  "unchanged_frozen_elements": {
+    "primary_landmarks": [
+      50,
+      100
+    ],
+    "model_seed_count": 5,
+    "target_selective_coverage": 0.8,
+    "primary_error": "absolute_natural_log_L80_error",
+    "bootstrap_resamples": 2000,
+    "random_rejection_permutations": 1000,
+    "model_grid_changed": false,
+    "family_LODO_split_changed": false,
+    "source_family_roles_changed": false,
+    "Tongji_process_sealed_role_changed": false,
+    "H1_support_rule_changed": false,
+    "H2_support_rule_changed": false,
+    "H3_readiness_changed": false
+  },
+  "new_analysis_code_at_amendment": {
+    "h1_file_sha256": "d78fd2d47fac98b52b2b7f6e2d86e3401020a9fd97c4bb572be905dc44e02fd2",
+    "h1_test_file_sha256": "9789020d95f949aa0cd951b2f57c8bcb6253ef1786c6b66bcff941a331aaece2",
+    "h2_development_file_sha256": "479c6ce5efa3ed548f8eb0796e3bf84d2022e9927cc55e83bec0ccf8add26c73",
+    "h2_development_test_file_sha256": "86f9e29f837d5e2546b26b18806d73013fe0502d20c9257f9f5936bd38c81d16",
+    "h2_source_scores_file_sha256": "e596f0b1ae9c8002625e43c84376eec4c326dbd6b1b3d9e1e19bcb72b9d5967e",
+    "h2_source_scores_test_file_sha256": "69480b3fb04ff526c9fb95c336bf0aa5a27d3d016006a936c24b233a4afcd3e3",
+    "h2_sealed_scoring_file_sha256": "2cf6b12c85717682691f39c13716a00e76201f9a646d20bb190f2e841a10be58",
+    "h2_sealed_scoring_test_file_sha256": "026bde5f9a8bcba036c7fd0c7ae357df7286bfbc408847975b831b6333ba75c6"
+  },
+  "authorization_boundary": {
+    "this_amendment_authorizes_training": false,
+    "this_amendment_authorizes_real_h1_or_h2": false,
+    "this_amendment_authorizes_real_robustness": false,
+    "this_amendment_authorizes_holdout_input_open": false,
+    "this_amendment_authorizes_truth_release_or_scoring": false,
+    "analysis_code_supplement_lock_v2_required_before_real_execution": true,
+    "exact_train_authorization_still_required": true,
+    "separate_one_time_scoring_authorization_still_required": true
+  },
+  "amendment_content_sha256": "160710e5beb25581ca3b6671bd873c9ed1d244f976f59ecd7af8b3964fab5b6c"
+}

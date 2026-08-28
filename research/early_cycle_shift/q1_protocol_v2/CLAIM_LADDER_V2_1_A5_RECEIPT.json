@@ -1,0 +1,19 @@
+{
+  "analysis_role": "planning_only_not_empirical_battery_evidence",
+  "combined_transport_scenarios": 192,
+  "decision": "claim_ladder_and_transport_planning_outputs_consistent",
+  "extension_manifest_sha256": "8a1da2e9b65cf53ab773be51cd2daa0d9ba08803897fbf124d532e17e5302d0b",
+  "extension_transport_scenarios": 64,
+  "family_counts": [
+    5,
+    8,
+    10,
+    20,
+    30,
+    40
+  ],
+  "nested_selection_scenarios": 32,
+  "original_manifest_sha256": "b9e6dfdb7ad1ce37813ad2b6943a5bdb1023a7cb202b60835047b5e00b1ef07c",
+  "original_transport_scenarios": 128,
+  "report_sha256": "57864a2f9a9dedbe82d6813d17ba5be6bbb988b5b6c758307d267fe03af53a59"
+}

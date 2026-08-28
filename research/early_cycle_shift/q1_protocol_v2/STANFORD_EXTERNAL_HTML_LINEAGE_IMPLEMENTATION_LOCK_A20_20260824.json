@@ -1,0 +1,17 @@
+{
+  "archive_PDF_or_nested_link_access_authorized": false,
+  "freeze_time": "2026-08-24T09:01:43+08:00",
+  "implementation_sha256": {
+    "scripts/audit_stanford_external_html_lineage_a20.py": "00ac36ad64ae05753d95994733a21f957b1ef2c37a14f89af2a270f8fe742b5f",
+    "src/lifetwin/data/stanford_external_html_lineage_a20.py": "97e3078c2382a9cfb20e058a92050f62bd8e62d27bb03aa7c49ad1c8b64df2b3",
+    "src/lifetwin/data/stanford_publication_lineage_a19.py": "3e8eb0c9920fee91b9cc67bffd341451f98d4493ac7844db92c5a7cbac011882",
+    "tests/test_stanford_external_html_lineage_a20.py": "f34469319a6314dd76dc192f5c520fc0c5e90640dfb06a3e266f818ff23ec1b0"
+  },
+  "local_payload_or_numeric_access_authorized": false,
+  "maximum_candidate_count": 3,
+  "protocol_effective_sha256": "6b72f2898a4b185228b7eb7677c42e34d99fe9472e38f0db01e75bfad59c8323",
+  "run_id": "STANFORD_EXTERNAL_HTML_LINEAGE_V2_1_A20_A1",
+  "source_count_increment": 0,
+  "timing_class": "post_A20_receipt_pre_external_candidate_GET",
+  "training_authorized": false
+}

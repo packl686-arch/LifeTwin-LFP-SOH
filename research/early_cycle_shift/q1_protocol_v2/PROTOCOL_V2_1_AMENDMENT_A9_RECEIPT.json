@@ -1,0 +1,20 @@
+{
+  "amendment_a9_bundle_sha256": "7e7dd08d9bb996a0564792aa7b8d2cf15f616206268b33007f7d2f63e9d5d7ba",
+  "assertions": {
+    "A8_and_SDU_failure_preserved": true,
+    "RWTH_holdout_role_frozen": true,
+    "byte_custody_only": true,
+    "holdout_scoring_authorized": false,
+    "numeric_access_authorized": false,
+    "pre_acquisition_timing_disclosed": true,
+    "training_authorized": false
+  },
+  "decision": "RWTH_first_party_raw_bytes_may_be_acquired_into_custody_only",
+  "effective_protocol_chain_sha256": "133f71a053c2c7537c08dd1f358ba38b6aa91bd39c2e85eac2402ed6cfa28a6a",
+  "files": {
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A9_RWTH_CUSTODY_20260824.json": "94eb50c91370e646011d474adf69316a9dd80ff0a74dd308d1cef1c73d28d80b",
+    "research/early_cycle_shift/q1_protocol_v2/PROTOCOL_V2_1_AMENDMENT_A9_RWTH_CUSTODY_20260824.md": "32f9085d57552ac4f1a7a1ad77e9b5243b067b6d4679c8fa726dbaa85b4b2f48"
+  },
+  "parent_effective_protocol_chain_sha256": "7efd3a15695ab18d817fc5f33e1b7c10965076a82ed6f472bf0f8fa06394498e",
+  "protocol_id": "LIFETWIN_Q1_V2_1_A9_20260824"
+}
