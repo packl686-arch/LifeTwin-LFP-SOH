@@ -1,0 +1,11 @@
+{
+  "outputs": {
+    "fig1_data_flow_a74r8.png": "1df0a2ee9eb2f5b40ae73af9d4ae2eb25ceb4e091f34440b4dcba1bba3a2b145",
+    "fig1_data_flow_a74r8.svg": "d19859297a3699ffd2324ac1277b076361679269e41f3064c1e8729e030d6b90"
+  },
+  "schema_version": "lifetwin.a74r8.figure_asset_manifest.v1",
+  "scientific_increment": 0,
+  "source_path": "research/early_cycle_shift/q1_v2_outputs/a74_attribution_ablation_a1/attribution_ablation.json",
+  "source_sha256": "023e69dbf4f282e581e84eac9c70429dccb28feec98f95d8286a60d2cc0ab308",
+  "transformation": "A74R2 figure-1 nodes and frozen values preserved; only the footer statement was corrected to separate A65 source-support diagnosis from A66/A67 issuance."
+}

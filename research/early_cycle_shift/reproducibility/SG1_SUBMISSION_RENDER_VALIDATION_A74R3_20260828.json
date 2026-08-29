@@ -1,0 +1,89 @@
+{
+  "validation_id": "SG1_SUBMISSION_RENDER_VALIDATION_A74R3_20260828",
+  "validated_at_utc": "2026-08-28T11:12:06.038697+00:00",
+  "status": "passed",
+  "checks": {
+    "frozen_main_sha256": true,
+    "frozen_supplement_sha256": true,
+    "main_exact_after_declared_submission_removals": true,
+    "supplement_exact_after_declared_submission_removals": true,
+    "main_internal_markers_absent": true,
+    "supplement_internal_sections_absent": true,
+    "submission_cross_references_current": true,
+    "manifest_hash::research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_SUBMISSION_A74R3_20260828.md": true,
+    "manifest_hash::research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_SUPPLEMENT_SUBMISSION_A74R3_20260828.md": true,
+    "manifest_hash::research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_TITLE_PAGE_AND_DECLARATIONS_A74R3_20260828.md": true,
+    "manifest_hash::research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_COVER_LETTER_A74R3_20260828.md": true,
+    "manifest_hash::research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_HIGHLIGHTS_A74R3_20260828.md": true,
+    "all_citation_keys_resolve": true,
+    "citation_key_count": 12,
+    "highlights_count_3_to_5": true,
+    "highlights_each_at_most_85_characters": true,
+    "highlight_lengths": [
+      63,
+      59,
+      59,
+      58,
+      67
+    ],
+    "docx_contracts": {
+      "LIFETWIN_JES_COVER_LETTER_A74R3_20260828.docx": {
+        "line_numbering_present": true,
+        "letter_page_size": true,
+        "internal_evidence_marker_absent": true,
+        "internal_status_heading_absent": true,
+        "zip_members": 16
+      },
+      "LIFETWIN_JES_HIGHLIGHTS_A74R3_20260828.docx": {
+        "line_numbering_present": true,
+        "letter_page_size": true,
+        "internal_evidence_marker_absent": true,
+        "internal_status_heading_absent": true,
+        "zip_members": 16
+      },
+      "LIFETWIN_JES_SUBMISSION_A74R3_20260828.docx": {
+        "line_numbering_present": true,
+        "letter_page_size": true,
+        "internal_evidence_marker_absent": true,
+        "internal_status_heading_absent": true,
+        "zip_members": 20
+      },
+      "LIFETWIN_JES_SUPPLEMENT_SUBMISSION_A74R3_20260828.docx": {
+        "line_numbering_present": true,
+        "letter_page_size": true,
+        "internal_evidence_marker_absent": true,
+        "internal_status_heading_absent": true,
+        "zip_members": 16
+      },
+      "LIFETWIN_JES_TITLE_PAGE_AND_DECLARATIONS_A74R3_20260828.docx": {
+        "line_numbering_present": true,
+        "letter_page_size": true,
+        "internal_evidence_marker_absent": true,
+        "internal_status_heading_absent": true,
+        "zip_members": 16
+      }
+    },
+    "all_docx_nonempty": true,
+    "all_docx_letter_and_line_numbered": true,
+    "pdf_page_counts": {
+      "LIFETWIN_JES_COVER_LETTER_A74R3_20260828.pdf": 1,
+      "LIFETWIN_JES_HIGHLIGHTS_A74R3_20260828.pdf": 1,
+      "LIFETWIN_JES_SUBMISSION_A74R3_20260828.pdf": 18,
+      "LIFETWIN_JES_SUPPLEMENT_SUBMISSION_A74R3_20260828.pdf": 13,
+      "LIFETWIN_JES_TITLE_PAGE_AND_DECLARATIONS_A74R3_20260828.pdf": 1
+    },
+    "all_five_pdfs_rendered": true,
+    "separate_asset_hashes_match_frozen_a74r2": true,
+    "separate_asset_count": 10
+  },
+  "boolean_check_count": 19,
+  "scientific_boundary": "submission rendering and packaging only; no new science computation",
+  "visual_qa": {
+    "renderer": "Microsoft Word COM ExportAsFixedFormat",
+    "rasterizer": "Poppler pdftoppm at 120 dpi",
+    "all_pages_contact_sheet_reviewed": true,
+    "review_scope": "18 manuscript pages, 13 supplement pages, title page, highlights, and cover letter",
+    "result": "no clipping or overflow observed; wide tables remain small but legible at original resolution",
+    "libreoffice_renderer": "not_available_in_environment; Word renderer used and disclosed"
+  }
+}

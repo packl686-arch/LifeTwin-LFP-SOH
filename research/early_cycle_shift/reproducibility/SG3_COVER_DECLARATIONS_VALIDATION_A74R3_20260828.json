@@ -1,0 +1,40 @@
+{
+  "check_id": "SG3_COVER_DECLARATIONS_VALIDATION_A74R3_20260828",
+  "validated_at_utc": "2026-08-28T11:15:58.562519+00:00",
+  "status": "passed_waiting_author_information",
+  "checks": {
+    "title_consistent_across_main_title_page_cover": true,
+    "cover_article_type_is_original_research": true,
+    "cover_is_one_page": true,
+    "title_page_is_one_page": true,
+    "cover_contains_no_superiority_claim": true,
+    "cover_preserves_rwth_boundary": true,
+    "cover_has_four_author_confirmations": true,
+    "title_page_has_credit_funding_coi_ai_ack_sections": true,
+    "no_author_identity_invented": true,
+    "ai_disclosure_requires_author_confirmation": true,
+    "no_unverified_funding_or_coi_statement": true,
+    "cover_does_not_claim_external_validation": true
+  },
+  "author_gate": {
+    "status": "waiting_for_user_author_information",
+    "required_fields": [
+      "每位作者的姓名、单位与排序",
+      "通讯作者姓名、邮箱、完整邮寄地址、ORCID（如有）",
+      "逐作者 CRediT 角色",
+      "基金/资助声明",
+      "利益冲突声明",
+      "致谢内容（如有）",
+      "所有作者对 AI 辅助披露的最终确认",
+      "第三方图表/数据材料许可确认"
+    ],
+    "no_external_action_taken": true
+  },
+  "boundary": "SG3 cover/declarations scaffolding only; no scientific claim or result changed.",
+  "file_hashes": {
+    "cover_markdown": "c46655589a241700a3174b59031802e396f0126283bc414b6baf7ab8ca9d9139",
+    "title_page_markdown": "e62be8cc579667777a2ecfdb681f7c8d41033c16d8a6938fd962ac399ed9b149",
+    "cover_pdf": "4e5de1eb44b5b55c47b40c3baa3aafb960b062685628581885e68380b7d5e1bc",
+    "title_page_pdf": "55844352d00ecb08e8035862ef90e0c568f1f49ea81e315b1d78ca837bacf4af"
+  }
+}

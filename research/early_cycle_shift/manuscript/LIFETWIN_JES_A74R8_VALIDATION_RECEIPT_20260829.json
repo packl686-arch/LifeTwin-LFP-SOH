@@ -1,0 +1,99 @@
+{
+  "schema_version": "lifetwin.jes.a74r8_validation.v1",
+  "validation_id": "LIFETWIN_JES_A74R8_VALIDATION_RECEIPT_20260829",
+  "status": "passed",
+  "validated_at_utc": "2026-08-29T11:55:59.688959+00:00",
+  "scientific_evidence_increment": 0,
+  "new_model_fit_or_statistical_test": false,
+  "files": {
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_FULL_MANUSCRIPT_A74R8_20260829.md": {
+      "sha256": "155c0fd85a04f3f61742a09a2b4c4bc0623a101497063f0bbef2bb56a6b56c83",
+      "bytes": 51284
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_SUBMISSION_A74R8_20260829.md": {
+      "sha256": "d596b3c267283073581e36dab26ab9e9e75c09b3452cc1b6f6252c39c2bcced9",
+      "bytes": 50068
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_SUPPLEMENT_A74R8_20260829.md": {
+      "sha256": "13bdb027a7c7d693bc89cdd51d06557c480b878b15ecca83acd6908a4dfcccc5",
+      "bytes": 28960
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_SUPPLEMENT_SUBMISSION_A74R8_20260829.md": {
+      "sha256": "57372ae4a366f33a423aaaf77c840fcfddc854026dd8af5b8355c679fef27be0",
+      "bytes": 26764
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_CLAIM_EVIDENCE_MAP_A74R2_20260828.json": {
+      "sha256": "f62eb190f9b5fb3b67667e060767b9af007b8f82df6998f5e4d221d9419c67f9",
+      "bytes": 18860
+    },
+    "output/pdf_a74r8/LIFETWIN_JES_A74R8_20260829.pdf": {
+      "sha256": "61f65bb8b6d17066be09c122e77dfc9fb53e5a681350281a27c0325abab93166",
+      "bytes": 1322145
+    }
+  },
+  "checks": {
+    "jes_format": {
+      "highlights": [
+        {
+          "text": "Early-life rankings reverse across battery ageing-test source families.",
+          "characters": 71
+        },
+        {
+          "text": "Pooled scores are favored on MATR; Farasis favors direct position-5.",
+          "characters": 68
+        },
+        {
+          "text": "ISU is near-tied; Michigan is rejected at the retained margin.",
+          "characters": 62
+        },
+        {
+          "text": "Interval-order rules block labels when pair order is not identifiable.",
+          "characters": 70
+        },
+        {
+          "text": "Pre-truth commitments separate issuance from post-result selection.",
+          "characters": 67
+        }
+      ],
+      "abstract_words": 200,
+      "keyword_count": 6,
+      "keywords": [
+        "battery ageing",
+        "energy-storage testing",
+        "early-life ranking",
+        "source shift",
+        "selective prediction",
+        "interval censoring"
+      ]
+    },
+    "body_sync": {
+      "main": "passed",
+      "supplement": "passed"
+    },
+    "claim_map": {
+      "marker_count": 23,
+      "claim_count": 23,
+      "evidence_hash_checks": 46
+    },
+    "frozen_numbers": {
+      "old_numeric_token_types": 258,
+      "unexpected_removed_tokens": {},
+      "required_frozen_result_strings": 12
+    },
+    "claim_boundaries": {
+      "required_boundary_count": 8,
+      "forbidden_hits": {}
+    },
+    "references": {
+      "numbered_reference_count": 16,
+      "cited_numbered_reference_count": 16,
+      "supplement_citation_key_count": 8,
+      "unresolved_supplement_keys": []
+    },
+    "pdf_text": {
+      "page_count": 15,
+      "required_text_checks": 10
+    }
+  },
+  "interpretation_boundary": "Passing certifies textual consistency, frozen-evidence provenance, and PDF rendering only. It adds no model fit, external validation, blinded validation, or scientific result."
+}

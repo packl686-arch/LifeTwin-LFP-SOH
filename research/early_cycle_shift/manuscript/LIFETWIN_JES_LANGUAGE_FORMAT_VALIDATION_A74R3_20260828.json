@@ -1,0 +1,389 @@
+{
+  "schema_version": "lifetwin.jes.language_format_validation.v1",
+  "validation_id": "LIFETWIN_JES_LANGUAGE_FORMAT_VALIDATION_A74R3_20260828",
+  "validated_at": "2026-08-28T19:49:22.282211+08:00",
+  "status": "passed",
+  "scope": "pure-text A74R2 to A74R3 manuscript/supplement revision; no reproducibility outputs written",
+  "skills_used": [
+    {
+      "skill": "writing-anti-ai",
+      "reason": "去除模板化连接词、机械对照和重复句式，同时保持学术语气与证据边界。"
+    },
+    {
+      "skill": "research-writing-skill",
+      "reason": "按摘要—方法—结果—讨论—结论结构润色，保留公式、术语、引用、数值和可核验主张。"
+    }
+  ],
+  "source_hashes": {
+    "main_A74R2": "8cac436562fff0de55704fec71fbc3ee89d7c0ded4f5202b222a59190930fcc8",
+    "supplement_A74R2": "95d976ae0b4f8332660a9f190712db640b0b7760595b38fecbc97eaf698f667d"
+  },
+  "target_hashes": {
+    "main_A74R3": "5fefafa8110be36d6e97abff2928426e9db00e2b0cc2037eec9a2ead0d5472ea",
+    "supplement_A74R3": "7ad7190b17647b50d752d25191a3533b202c1d67b1dfd60df7d6b3e4e9dc1d14"
+  },
+  "format_checks": {
+    "highlights": {
+      "before": [
+        {
+          "text": "One frozen early-life score reversed relative to a fair direct capacity baseline across source families.",
+          "characters": 104
+        },
+        {
+          "text": "MATR favored the pooled score, Farasis favored direct position-5, ISU was nearly tied, and Michigan was rejected.",
+          "characters": 113
+        },
+        {
+          "text": "RWTH was highly predictable, but the pooled score showed no clear general value beyond direct position-5.",
+          "characters": 105
+        },
+        {
+          "text": "Interval-order identifiability prevents overlapping outcomes from being converted into artificial labels.",
+          "characters": 105
+        },
+        {
+          "text": "Prediction-before-truth commitments distinguish prospective issuance from post-result model selection.",
+          "characters": 102
+        }
+      ],
+      "after": [
+        {
+          "text": "Early-life rankings reverse across battery ageing-test source families.",
+          "characters": 71
+        },
+        {
+          "text": "Pooled scores are favored on MATR; Farasis favors direct position-5.",
+          "characters": 68
+        },
+        {
+          "text": "ISU is near-tied; Michigan is rejected at the retained margin.",
+          "characters": 62
+        },
+        {
+          "text": "Interval-order rules block labels when pair order is not identifiable.",
+          "characters": 70
+        },
+        {
+          "text": "Pre-truth commitments separate issuance from post-result selection.",
+          "characters": 67
+        }
+      ],
+      "count": 5,
+      "max_characters": 71,
+      "passed": true
+    },
+    "abstract": {
+      "before_word_count": {
+        "whitespace": 355,
+        "alphanumeric_token": 379
+      },
+      "after_word_count": {
+        "whitespace": 189,
+        "alphanumeric_token": 193
+      },
+      "limit": 200,
+      "passed": true
+    },
+    "keywords": {
+      "before": [
+        "battery ageing",
+        "energy-storage testing",
+        "early-life ranking",
+        "source shift",
+        "selective prediction",
+        "interval censoring",
+        "rejection",
+        "reproducible evaluation"
+      ],
+      "after": [
+        "battery ageing",
+        "energy-storage testing",
+        "early-life ranking",
+        "source shift",
+        "selective prediction",
+        "interval censoring"
+      ],
+      "after_count": 6,
+      "limit": 6,
+      "passed": true
+    }
+  },
+  "red_line_scan": {
+    "terms": [
+      "SOTA",
+      "superiority",
+      "external validation",
+      "blinded",
+      "physical cycle 100",
+      "absolute L80"
+    ],
+    "hits": [
+      {
+        "file": "main",
+        "term": "superiority",
+        "context": "observation-defined pairwise threshold-crossing order. It does not establish a shared physical-cycle L80 endpoint, external or blinded validation, or superiority over other models. “Primary” and pooled-logistic probabilities are numerically identical; the primary *procedure* adds an issuance/rejection rule. <!",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "superiority",
+        "context": "ry AUC edge was small, while log loss and Brier were worse. Coverage ranged from 100% at 0.00 to 49.8% at 0.30. These findings do not establish model superiority or general transfer. RWTH is a process-sealed internal holdout, not external, blinded, or independent validation; no external validation was performe",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "superiority",
+        "context": "generations. Together, these elements form an engineering evaluation framework for heterogeneous battery ageing tests; they are not a claim of model superiority. ## 2. Materials and methods ### 2.1 Study questions and evidence roles Four research questions were fixed by the approved manuscript skeleton. **",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "superiority",
+        "context": "ithout inventing a field cost matrix. ### 4.3 Relationship to prior work The present task differs from point lifetime prediction and does not claim superiority to Delta-Q(V), BatteryLife/CyclePatch, BatLiNet, retrieval, conformal, meta-learning, foundation-model, or discovery-learning systems. Severson's ear",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "superiority",
+        "context": "ns were not met, this manuscript labels such methods “not executed under the same estimand” instead of ranking them. ### 4.4 Why this is not a model-superiority study Four results rule out a model-superiority interpretation. First, the primary probability equals the pooled-logistic probability; only the issu",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "superiority",
+        "context": "ods “not executed under the same estimand” instead of ranking them. ### 4.4 Why this is not a model-superiority study Four results rule out a model-superiority interpretation. First, the primary probability equals the pooled-logistic probability; only the issuance procedure differs. Second, direct position-5",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "superiority",
+        "context": "before truth is opened. Tongji shows that a failed commitment remains failed, whereas RWTH shows that passing the task gate does not establish model superiority. For heterogeneous ageing tests, the decision is whether source, outcome, and chronology justify issuing a ranking—not which score wins after pooling",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "external validation",
+        "context": "not establish model superiority or general transfer. RWTH is a process-sealed internal holdout, not external, blinded, or independent validation; no external validation was performed. This is not a physical cycle 100 or absolute L80 validation. Primary and pooled probabilities are identical; only issuance procedure d",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "blinded",
+        "context": "cerns source-specific, observation-defined pairwise threshold-crossing order. It does not establish a shared physical-cycle L80 endpoint, external or blinded validation, or superiority over other models. “Primary” and pooled-logistic probabilities are numerically identical; the primary *procedure* adds an",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "blinded",
+        "context": ".00 to 49.8% at 0.30. These findings do not establish model superiority or general transfer. RWTH is a process-sealed internal holdout, not external, blinded, or independent validation; no external validation was performed. This is not a physical cycle 100 or absolute L80 validation. Primary and pooled pro",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "blinded",
+        "context": "2 opened the permitted later capacity-check records. RWTH is a scored process-sealed internal holdout, not an external, independent-institutional, or blinded validation source. No existing source was reassigned as a new holdout. <!-- EVIDENCE:C04 --> ### 2.2 Source-specific measurement constructs Table 1",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "blinded",
+        "context": "al limitations define the reach of the conclusions. Only one process-sealed internal holdout passed the task gate, and no external or institutionally blinded validation was performed. Tongji and RWTH used different model generations. Margin 0.10 was selected after development results were seen, and A74 its",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "physical cycle 100",
+        "context": "fer. RWTH is a process-sealed internal holdout, not external, blinded, or independent validation; no external validation was performed. This is not a physical cycle 100 or absolute L80 validation. Primary and pooled probabilities are identical; only issuance procedure differs. `no_clear_general_holdout_value_add_over",
+        "negative_context": true
+      },
+      {
+        "file": "main",
+        "term": "absolute L80",
+        "context": "-sealed internal holdout, not external, blinded, or independent validation; no external validation was performed. This is not a physical cycle 100 or absolute L80 validation. Primary and pooled probabilities are identical; only issuance procedure differs. `no_clear_general_holdout_value_add_over_direct_pos5`. <",
+        "negative_context": true
+      },
+      {
+        "file": "supplement",
+        "term": "SOTA",
+        "context": "labelled as different model generations. 9. RWTH capacity-check ordinal is not renamed physical cycle 100 or absolute L80. 10. No model-superiority, SOTA, external-validation, or blinded-validation claim appears. 11. Every citation key resolves and every literature comparison retains its execution boun",
+        "negative_context": true
+      },
+      {
+        "file": "supplement",
+        "term": "superiority",
+        "context": "and RWTH are labelled as different model generations. 9. RWTH capacity-check ordinal is not renamed physical cycle 100 or absolute L80. 10. No model-superiority, SOTA, external-validation, or blinded-validation claim appears. 11. Every citation key resolves and every literature comparison retains its executio",
+        "negative_context": true
+      },
+      {
+        "file": "supplement",
+        "term": "blinded",
+        "context": "UT_SCORE_A1_20260828` | Passed process-sealed internal holdout task gate | Truth access began 02:53:17Z | 603 issued identifiable pairs; not external/blinded validation | | Conditional uncertainty | A73 protocol/result | Fixed-prediction cell bootstrap | Performed after A72R2 | Supplementary conditional in",
+        "negative_context": true
+      },
+      {
+        "file": "supplement",
+        "term": "blinded",
+        "context": "enerations. 9. RWTH capacity-check ordinal is not renamed physical cycle 100 or absolute L80. 10. No model-superiority, SOTA, external-validation, or blinded-validation claim appears. 11. Every citation key resolves and every literature comparison retains its execution boundary. 12. The public-release arch",
+        "negative_context": true
+      },
+      {
+        "file": "supplement",
+        "term": "physical cycle 100",
+        "context": "is an internal process-sealed holdout. 8. Tongji and RWTH are labelled as different model generations. 9. RWTH capacity-check ordinal is not renamed physical cycle 100 or absolute L80. 10. No model-superiority, SOTA, external-validation, or blinded-validation claim appears. 11. Every citation key resolves and every",
+        "negative_context": true
+      },
+      {
+        "file": "supplement",
+        "term": "absolute L80",
+        "context": "s-sealed holdout. 8. Tongji and RWTH are labelled as different model generations. 9. RWTH capacity-check ordinal is not renamed physical cycle 100 or absolute L80. 10. No model-superiority, SOTA, external-validation, or blinded-validation claim appears. 11. Every citation key resolves and every literature compa",
+        "negative_context": true
+      }
+    ],
+    "passed": true
+  },
+  "evidence_marker_check": {
+    "expected": [
+      "EVIDENCE:C01",
+      "EVIDENCE:C02",
+      "EVIDENCE:C03",
+      "EVIDENCE:C04",
+      "EVIDENCE:C05",
+      "EVIDENCE:C06",
+      "EVIDENCE:C07",
+      "EVIDENCE:C08",
+      "EVIDENCE:C09",
+      "EVIDENCE:C10",
+      "EVIDENCE:C11",
+      "EVIDENCE:C12",
+      "EVIDENCE:C13",
+      "EVIDENCE:C14",
+      "EVIDENCE:C15",
+      "EVIDENCE:C16",
+      "EVIDENCE:C17",
+      "EVIDENCE:C18",
+      "EVIDENCE:C19",
+      "EVIDENCE:C20",
+      "EVIDENCE:C21",
+      "EVIDENCE:C22",
+      "EVIDENCE:C23"
+    ],
+    "observed_counts": {
+      "EVIDENCE:C01": 1,
+      "EVIDENCE:C02": 1,
+      "EVIDENCE:C03": 1,
+      "EVIDENCE:C04": 1,
+      "EVIDENCE:C05": 1,
+      "EVIDENCE:C06": 1,
+      "EVIDENCE:C07": 1,
+      "EVIDENCE:C08": 1,
+      "EVIDENCE:C09": 1,
+      "EVIDENCE:C10": 1,
+      "EVIDENCE:C11": 1,
+      "EVIDENCE:C12": 1,
+      "EVIDENCE:C13": 1,
+      "EVIDENCE:C14": 1,
+      "EVIDENCE:C15": 1,
+      "EVIDENCE:C16": 1,
+      "EVIDENCE:C17": 1,
+      "EVIDENCE:C18": 1,
+      "EVIDENCE:C19": 1,
+      "EVIDENCE:C20": 1,
+      "EVIDENCE:C21": 1,
+      "EVIDENCE:C22": 1,
+      "EVIDENCE:C23": 1
+    },
+    "map_id": "LIFETWIN_JES_CLAIM_EVIDENCE_MAP_A74R2_20260828",
+    "map_claim_count": 23,
+    "passed": true
+  },
+  "citation_check": {
+    "distinct_main_keys": [
+      "Attia2021Statistical",
+      "Geifman2019SelectiveNet",
+      "Hendrickx2024RejectSurvey",
+      "Liu2026BatteryConformal",
+      "Severson2019DataDriven",
+      "Tan2025BatteryLife",
+      "Zhang2024BatteryML",
+      "Zhang2025BatLiNet",
+      "Zhang2026DiscoveryLearning",
+      "Zhang2026FoundationCrossDataset",
+      "Zhang2026MetaLearning",
+      "Zou2026Retrieval"
+    ],
+    "count": 12,
+    "all_resolve_in_bib": true,
+    "bib_path": "research\\early_cycle_shift\\literature\\references.bib"
+  },
+  "numeric_zero_drift": {
+    "results_block_metric_counters_equal": true,
+    "results_block_metric_value_sets_equal": true,
+    "pair_count_tokens_before": {
+      "1,128": 2,
+      "818": 1,
+      "749": 3,
+      "603": 11
+    },
+    "pair_count_tokens_after": {
+      "1,128": 2,
+      "818": 1,
+      "749": 3,
+      "603": 11
+    },
+    "pair_count_chain_equal": true,
+    "required_pair_chain": [
+      "1,128",
+      "818",
+      "749",
+      "603"
+    ]
+  },
+  "locked_boundary_checks": {
+    "tongji_exact": true,
+    "rwth_process_sealed": true,
+    "machine_conclusion": true,
+    "margin_result_informed": true,
+    "rwth_log_loss_brier_worse": true,
+    "farasis_direct_pos5": true,
+    "michigan_rejected": true,
+    "primary_pooled_identity": true
+  },
+  "s2_semantic_validation": {
+    "status": "passed",
+    "checks": [
+      "JES highlights/abstract/keywords limits",
+      "negative red-line boundary scan",
+      "EVIDENCE:C01-C23 resolution",
+      "12 citation-key resolution",
+      "Results-block metric numeric equality",
+      "1128→818→749→603 pair-token equality",
+      "locked terminology and boundary statements",
+      "A74R2 source hash immutability"
+    ],
+    "passed": true
+  },
+  "write_scope": {
+    "new_files": [
+      "research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_FULL_MANUSCRIPT_A74R3_20260828.md",
+      "research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_SUPPLEMENT_A74R3_20260828.md",
+      "research\\early_cycle_shift\\manuscript\\LIFETWIN_JES_LANGUAGE_FORMAT_VALIDATION_A74R3_20260828.json"
+    ],
+    "reproducibility_paths_written": [],
+    "frozen_experiment_artifacts_modified": false,
+    "external_publish_or_doi_action": false
+  },
+  "notes": [
+    "A74R3 retains the frozen evidence comments and quantitative Results block; reduced repetition is concentrated in abstract, conclusions, and explanatory prose.",
+    "A74R2 originals and all reproducibility artifacts are preserved.",
+    "Author contribution, Funding, competing-interest, and AI-use declarations remain the existing To be completed placeholders."
+  ],
+  "s2_baseline_readonly_rerun": {
+    "command": ".venv/Scripts/python.exe scripts/validate_lifetwin_s2_manuscript.py --no-write",
+    "status": "passed",
+    "validation_id": "S2_MANUSCRIPT_AND_SUPPLEMENT_VALIDATION_A74R2_20260828",
+    "scientific_evidence_increment": 0,
+    "new_model_fit_or_statistical_test": false,
+    "write_mode": "no-write",
+    "scope": "read-only baseline validation of frozen A74R2 manuscript, supplement, claim map, citations, and assets"
+  }
+}

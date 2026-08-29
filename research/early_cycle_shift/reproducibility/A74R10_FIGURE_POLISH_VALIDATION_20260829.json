@@ -1,0 +1,105 @@
+{
+  "asset_outputs": {
+    "asset_manifest.json": {
+      "bytes": 3901,
+      "sha256": "ae237ed66be77160c9467884a02afaefc6d27e188495fa03f0d24ea248481ffe"
+    },
+    "fig1_data_flow_a74r10.pdf": {
+      "bytes": 18732,
+      "sha256": "86e11b1915ff3251955fa97eb03ce71db3567c1ae4c7e2277a961d3ef8cb4f46"
+    },
+    "fig1_data_flow_a74r10.png": {
+      "bytes": 120338,
+      "sha256": "0dd72b5d0816cd36b482b514ba438745175c9f65a58c78fdb98611d69b6228d4"
+    },
+    "fig1_data_flow_a74r10.svg": {
+      "bytes": 43184,
+      "sha256": "e1b87befee4154ac2894a0b2debeeacee283b7fa6b69878a2e2ed082af02607b"
+    },
+    "fig2_source_reversal_a74r10.pdf": {
+      "bytes": 22148,
+      "sha256": "59d7a99913681b0761c48a872d16d3b880a891399087a031ffcce79c4ad5e911"
+    },
+    "fig2_source_reversal_a74r10.png": {
+      "bytes": 264169,
+      "sha256": "e6101e3061dd1f4397d30d5d6f54104dc10e0a0c5538ca1bc06c53b5b0a1752c"
+    },
+    "fig2_source_reversal_a74r10.svg": {
+      "bytes": 90653,
+      "sha256": "2b055dc823f99b40ec81201be87368181299a77b0b202e76aef9717a223f2631"
+    },
+    "fig3_rwth_margin_sensitivity_a74r10.pdf": {
+      "bytes": 27893,
+      "sha256": "847579141fc7215f3f38d47d515350c4f9f4983b5c4e3d5217477715cd46b195"
+    },
+    "fig3_rwth_margin_sensitivity_a74r10.png": {
+      "bytes": 606258,
+      "sha256": "4d2e2356db46061e8740f6ebc8f31aff99c22c7cb289c0af995dde41aeeaa37c"
+    },
+    "fig3_rwth_margin_sensitivity_a74r10.svg": {
+      "bytes": 165372,
+      "sha256": "139607827426b58fd3a928caf3a39baa2bac60b3f74e81d0c4c3966034bae536"
+    },
+    "fig4_pretruth_commitment_chronology_a74r10.pdf": {
+      "bytes": 15397,
+      "sha256": "d185096c5f1b1ef2478fa82a9c0430e0513d187b1b37814a8d4cf53f39805ccb"
+    },
+    "fig4_pretruth_commitment_chronology_a74r10.png": {
+      "bytes": 102411,
+      "sha256": "2eed611e2995776320d2f31d1ff0319bc5c52ce8bc7e58bc1404fd502fa21825"
+    },
+    "fig4_pretruth_commitment_chronology_a74r10.svg": {
+      "bytes": 42316,
+      "sha256": "db13e7a639bd2789541f3dfc09a639d06a2127a1a81533cba7b4d5d0fac855cb"
+    }
+  },
+  "checks": {
+    "diff_scope": "four figure caption lines only; all other bytes identical",
+    "figure_replacement_counts_each": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "mandatory_facts_present": [
+      "no_clear_general_holdout_value_add_over_direct_pos5",
+      "Michigan reject",
+      "log loss/Brier favor direct",
+      "Tongji consumed",
+      "not external or blinded"
+    ],
+    "note_release_archive": "S3 release candidate archive still binds a74r2/r8/r9 assets; rebuild required via the S3 pipeline before any publication",
+    "r9_to_r10_submission_diff_lines": 8,
+    "source_payload_matches_a74r8_manifest": true,
+    "supplement_unchanged_at_r9": true
+  },
+  "executed_by": "ZCode session (user-directed figure polish)",
+  "files": {
+    "output/pdf_a74r10/LIFETWIN_JES_A74R10_20260829.pdf": {
+      "bytes": 1210008,
+      "sha256": "6f4eb4d1a786bbef9ddc075e2dfef9f034aed6b617014c0ca36bc83dfdc0eaa3"
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_FULL_MANUSCRIPT_A74R10_20260829.md": {
+      "bytes": 50393,
+      "sha256": "63ad2aa7f9d3e28af58205a949b84baeb73f799232213e26eb92d6b4dcd32b38"
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_SUBMISSION_A74R10_20260829.md": {
+      "bytes": 49177,
+      "sha256": "d2fad2368ef09af80c95c8eb3a02de8a17beccc3834fb420eb950c7bd828562e"
+    },
+    "scripts/build_lifetwin_a74r10_manuscript_assets.py": {
+      "bytes": 13388,
+      "sha256": "dc9a23b521ccb992868d377f8769abf75f23e7cc56c610e6b5e624697d7c8304"
+    },
+    "scripts/make_a74r10_manuscript_from_a74r9.py": {
+      "bytes": 3075,
+      "sha256": "932504be4359bd102dd8f5dc0ccb188235e7d62c647352194764645a534403c5"
+    }
+  },
+  "new_model_fit_or_statistical_test": false,
+  "schema_version": "lifetwin.a74r10_presentation_polish.v1",
+  "scientific_evidence_increment": 0,
+  "scope": "presentation-only: serif figure fonts, in-figure titles/prose removed to captions, fig2 selective labels, fig3 sixth substantive panel (coverage-accuracy re-plot of frozen values), fig4 tick artifact fix",
+  "status": "passed",
+  "validation_id": "A74R10_FIGURE_POLISH_VALIDATION_20260829"
+}

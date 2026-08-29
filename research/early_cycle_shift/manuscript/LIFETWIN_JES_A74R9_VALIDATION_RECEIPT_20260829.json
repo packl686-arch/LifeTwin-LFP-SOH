@@ -1,0 +1,155 @@
+{
+  "schema_version": "lifetwin.jes.a74r9_validation.v1",
+  "validation_id": "LIFETWIN_JES_A74R9_VALIDATION_RECEIPT_20260829",
+  "status": "passed",
+  "validated_at_utc": "2026-08-29T12:38:22.067961+00:00",
+  "scientific_evidence_increment": 0,
+  "new_model_fit_or_statistical_test": false,
+  "files": {
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_FULL_MANUSCRIPT_A74R9_20260829.md": {
+      "sha256": "1842377d01b5945db11b1a7a6e0a02dbd1645fdaf428006ef40e4bb77923ba07",
+      "bytes": 50043
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_SUBMISSION_A74R9_20260829.md": {
+      "sha256": "8c3cf329657502df618f5df42ff4cbf9ba771fe22a1335584d91ae49dca40b06",
+      "bytes": 48827
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_SUPPLEMENT_A74R9_20260829.md": {
+      "sha256": "b5b6ab148a58d46be54a7e44d237fe0ce155d0028636c0e0bd57a446c9dd6d52",
+      "bytes": 28939
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_SUPPLEMENT_SUBMISSION_A74R9_20260829.md": {
+      "sha256": "6b60b5c51b7f1b5b77ad8178cfaac4763fa761b68ee2dddbf619a152f732e68b",
+      "bytes": 26743
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_HIGHLIGHTS_A74R9_20260829.md": {
+      "sha256": "2be3211a7ea4956bfdef9e20c874497eec043d4ba7e6c2b104590c010abbba17",
+      "bytes": 446
+    },
+    "research/early_cycle_shift/manuscript/LIFETWIN_JES_CLAIM_EVIDENCE_MAP_A74R2_20260828.json": {
+      "sha256": "f62eb190f9b5fb3b67667e060767b9af007b8f82df6998f5e4d221d9419c67f9",
+      "bytes": 18860
+    },
+    "research/early_cycle_shift/manuscript/a74r9_assets/fig4_pretruth_commitment_chronology_a74r9.png": {
+      "sha256": "3b5309083df25cc2ec85a14c6b13932d144f2bd4ea7215dba292127ff4992a73",
+      "bytes": 321987
+    },
+    "research/early_cycle_shift/manuscript/a74r9_assets/fig4_pretruth_commitment_chronology_a74r9.pdf": {
+      "sha256": "cc6c8159858d9bed98b979ad94e5a86fb204ca20b03cdc6c9909f058b62821b5",
+      "bytes": 22165
+    },
+    "research/early_cycle_shift/manuscript/a74r9_assets/fig4_pretruth_commitment_chronology_a74r9.svg": {
+      "sha256": "78282fd09d0dd148ebe569bada753085519821d91189f8ff17aaee8e0ac8dad6",
+      "bytes": 8255
+    },
+    "output/pdf_a74r9/LIFETWIN_JES_A74R9_20260829.pdf": {
+      "sha256": "0a706921c8f8d95c6711a3b7a93296ceb89bad3c6fa7f84213fdbb2250e27f2c",
+      "bytes": 1483087
+    }
+  },
+  "checks": {
+    "jes_format": {
+      "highlights": [
+        {
+          "text": "Source-family tests expose reversals hidden by pooled battery rankings.",
+          "characters": 71
+        },
+        {
+          "text": "Same-pair evaluation separates trajectory value from direct capacity.",
+          "characters": 69
+        },
+        {
+          "text": "Identifiability rules prevent labels for overlapping outcome bounds.",
+          "characters": 68
+        },
+        {
+          "text": "Confidence gates turn uncertain rankings into auditable refusals.",
+          "characters": 65
+        },
+        {
+          "text": "Pre-truth commitments bind favorable and unfavorable holdout outcomes.",
+          "characters": 70
+        }
+      ],
+      "abstract_words": 191,
+      "keyword_count": 6,
+      "keywords": [
+        "battery ageing",
+        "energy-storage testing",
+        "early-life ranking",
+        "source shift",
+        "selective prediction",
+        "interval censoring"
+      ]
+    },
+    "body_sync": {
+      "main": "passed",
+      "supplement": "passed"
+    },
+    "claim_map": {
+      "marker_count": 23,
+      "claim_count": 23,
+      "evidence_hash_checks": 46
+    },
+    "frozen_numbers": {
+      "table_numeric_token_types": 68,
+      "table_numeric_tokens_unchanged": true,
+      "required_frozen_result_strings": 14
+    },
+    "claim_boundaries": {
+      "required_boundary_count": 8,
+      "forbidden_hits": {}
+    },
+    "anti_defensive_structure": {
+      "status": "passed",
+      "tracked_term_counts": {
+        "not": {
+          "a74r8": 63,
+          "a74r9": 34
+        },
+        "no": {
+          "a74r8": 24,
+          "a74r9": 15
+        },
+        "only": {
+          "a74r8": 21,
+          "a74r9": 13
+        },
+        "does not": {
+          "a74r8": 6,
+          "a74r9": 2
+        },
+        "failed": {
+          "a74r8": 9,
+          "a74r9": 7
+        },
+        "failure": {
+          "a74r8": 6,
+          "a74r9": 4
+        },
+        "worse": {
+          "a74r8": 3,
+          "a74r9": 0
+        },
+        "superiority": {
+          "a74r8": 7,
+          "a74r9": 2
+        }
+      },
+      "required_contribution_anchors": 4,
+      "removed_self_undermining_anchors": 5,
+      "integrity_boundary": "This check evaluates narrative placement and repetition only; unfavorable results and scientific boundaries remain mandatory."
+    },
+    "references": {
+      "numbered_reference_count": 16,
+      "cited_numbered_reference_count": 16,
+      "supplement_citation_key_count": 8,
+      "unresolved_supplement_keys": []
+    },
+    "pdf_text": {
+      "page_count": 15,
+      "required_text_checks": 11
+    }
+  },
+  "interpretation_boundary": "Passing certifies textual consistency, frozen-evidence provenance, and PDF rendering only. It adds no model fit, external validation, blinded validation, or scientific result."
+}

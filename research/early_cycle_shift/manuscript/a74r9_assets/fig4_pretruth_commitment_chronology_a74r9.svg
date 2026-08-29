@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="345.6pt" viewBox="0 0 864 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-08-29T20:31:42.937931</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6 
+L 864 345.6 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 121.447115 342.59976 
+L 860.99976 342.59976 
+L 860.99976 24.878209 
+L 121.447115 24.878209 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 195.402379 244.839283 
+L 661.320546 244.839283 
+" clip-path="url(#p814f5d55b0)" style="fill: none; stroke: #d9d9d9; stroke-width: 4"/>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 195.402379 122.638686 
+L 750.066863 122.638686 
+" clip-path="url(#p814f5d55b0)" style="fill: none; stroke: #d9d9d9; stroke-width: 4"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mcacaa6e503" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mcacaa6e503" x="121.447115" y="244.839283" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(85.676803 243.137623)">Tongji</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(3.00024 255.140357)">model generation A63</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mcacaa6e503" x="121.447115" y="122.638686" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(84.38774 120.936635)">RWTH</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(3.00024 132.93937)">model generation A67</text>
+     </g>
+    </g>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mdfb5e89d62" d="M 0 5.123475 
+C 1.358762 5.123475 2.662055 4.583634 3.622844 3.622844 
+C 4.583634 2.662055 5.123475 1.358762 5.123475 0 
+C 5.123475 -1.358762 4.583634 -2.662055 3.622844 -3.622844 
+C 2.662055 -4.583634 1.358762 -5.123475 0 -5.123475 
+C -1.358762 -5.123475 -2.662055 -4.583634 -3.622844 -3.622844 
+C -4.583634 -2.662055 -5.123475 -1.358762 -5.123475 0 
+C -5.123475 1.358762 -4.583634 2.662055 -3.622844 3.622844 
+C -2.662055 4.583634 -1.358762 5.123475 0 5.123475 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p814f5d55b0)">
+     <use xlink:href="#mdfb5e89d62" x="195.402379" y="244.839283" style="fill: #2166ac; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m1a916aa7c8" d="M -5.123475 5.123475 
+L 5.123475 5.123475 
+L 5.123475 -5.123475 
+L -5.123475 -5.123475 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p814f5d55b0)">
+     <use xlink:href="#m1a916aa7c8" x="417.268173" y="244.839283" style="fill: #4d4d4d; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m62430c1b08" d="M 0 7.245688 
+L 7.245688 0 
+L 0 -7.245688 
+L -7.245688 0 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p814f5d55b0)">
+     <use xlink:href="#m62430c1b08" x="661.320546" y="244.839283" style="fill: #762a83; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p814f5d55b0)">
+     <use xlink:href="#mdfb5e89d62" x="195.402379" y="122.638686" style="fill: #2166ac; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p814f5d55b0)">
+     <use xlink:href="#mdfb5e89d62" x="372.895014" y="122.638686" style="fill: #2166ac; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p814f5d55b0)">
+     <use xlink:href="#m1a916aa7c8" x="572.574228" y="122.638686" style="fill: #4d4d4d; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_7">
+    <defs>
+     <path id="mb54098017f" d="M 0 7.245688 
+L 7.245688 0 
+L 0 -7.245688 
+L -7.245688 0 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p814f5d55b0)">
+     <use xlink:href="#mb54098017f" x="750.066863" y="122.638686" style="fill: #1b7837; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(186.597848 208.977726)">A63</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(144.652223 219.780187)">predictions committed</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(408.463642 208.977726)">A64</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(387.899345 219.780187)">truth opened</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(594.875233 208.977726)">Committed outcome retained</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(592.532421 219.780187)">gate failed; holdout consumed</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(186.597848 86.777129)">A67</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(165.888708 97.57959)">model frozen</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(358.100561 86.777129)">A71R3</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(322.144858 97.57959)">predictions committed</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(557.779775 86.777129)">A72R2</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(543.2054 97.57959)">truth opened</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(683.621551 86.777129)">Committed outcome retained</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(711.65866 97.57959)">task gate passed</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d4d4d" x="491.223437" y="314.493623" transform="rotate(-0 491.223437 314.493623)">Predictions preceded truth in both sequences; distinct model generations keep the outcomes procedurally paired, not head-to-head.</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle" x="491.223437" y="12.878209" transform="rotate(-0 491.223437 12.878209)">Pre-truth commitments keep favorable and unfavorable holdout outcomes binding</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p814f5d55b0">
+   <rect x="121.447115" y="24.878209" width="739.552645" height="317.721551"/>
+  </clipPath>
+ </defs>
+</svg>

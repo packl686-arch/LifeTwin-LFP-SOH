@@ -1,0 +1,67 @@
+{
+  "check_id": "SG2_JES_FORMAT_CHECK_A74R3_20260828",
+  "validated_at_utc": "2026-08-28T11:14:16.222727+00:00",
+  "status": "passed_pre_author_information",
+  "target_journal": "Journal of Energy Storage",
+  "article_type": "Original Research Article",
+  "official_source_basis": [
+    {
+      "url": "https://www.elsevier.com/journals/journal-of-energy-storage/2352-152X/guide-for-authors",
+      "access": "HTTP 403 from automated environment on 2026-08-28",
+      "use": "Journal-specific guide URL recorded; portal/manual verification remains required at submission."
+    },
+    {
+      "url": "https://www.elsevier.com/about/policies-and-standards/author/your-paper-your-way",
+      "access": "official Elsevier page consulted",
+      "use": "Original Research Article and simple single-column submission conventions."
+    },
+    {
+      "url": "https://www.elsevier.com/authors/policies-and-guidelines/highlights",
+      "access": "official Elsevier page consulted",
+      "use": "Three to five highlights, each no more than 85 characters; supplied separately."
+    },
+    {
+      "url": "https://www.elsevier.com/authors/policies-and-guidelines/artwork-and-media-instructions/graphical-abstract",
+      "access": "official Elsevier page consulted",
+      "use": "Graphical abstract is optional and is not asserted as supplied in this package."
+    }
+  ],
+  "checks": {
+    "article_type_original_research_article": true,
+    "required_article_structure_present": true,
+    "abstract_has_no_citation_tokens": true,
+    "abstract_word_count": 379,
+    "keywords_count": 6,
+    "keywords_at_most_six": true,
+    "highlights_count": 5,
+    "highlights_at_most_85_characters": true,
+    "line_numbering_and_letter_geometry": true,
+    "all_five_rendered_pdfs": true,
+    "four_separate_figure_pdfs": true,
+    "four_separate_figure_pngs": true,
+    "two_machine_readable_supplement_tables": true,
+    "all_citations_resolve": true,
+    "no_journal_logo_or_impact_factor_claim": true,
+    "scientific_result_boundary_preserved": true
+  },
+  "observed_submission_components": {
+    "main_docx": "LIFETWIN_JES_SUBMISSION_A74R3_20260828.docx",
+    "supplement_docx": "LIFETWIN_JES_SUPPLEMENT_SUBMISSION_A74R3_20260828.docx",
+    "title_page_and_declarations": "LIFETWIN_JES_TITLE_PAGE_AND_DECLARATIONS_A74R3_20260828.docx",
+    "cover_letter": "LIFETWIN_JES_COVER_LETTER_A74R3_20260828.docx",
+    "highlights": "LIFETWIN_JES_HIGHLIGHTS_A74R3_20260828.docx",
+    "separate_figures_and_tables": "figures_and_tables/"
+  },
+  "open_before_SG5": [
+    "Author names, affiliations, corresponding-author email/address/ORCID",
+    "CRediT roles, funding, competing interests, acknowledgements",
+    "Final author confirmation of the generative-AI disclosure",
+    "Third-party permissions confirmation",
+    "Manual journal-portal check of any journal-specific fields and current WoS/JCR classification on the intended submission date"
+  ],
+  "boundary": "Format and submission-component check only; no new scientific computation or claim upgrade.",
+  "file_hashes": {
+    "format_check_script_sha256": "65cb80a1aeb38727b839d0229a046e41927ca4204fd8a880d7e45832240440f4",
+    "sg1_validation_sha256": "2d2802092e74d991deaee140b26314022aaf759c2e4aba0ebf4ada28d841f456"
+  }
+}
