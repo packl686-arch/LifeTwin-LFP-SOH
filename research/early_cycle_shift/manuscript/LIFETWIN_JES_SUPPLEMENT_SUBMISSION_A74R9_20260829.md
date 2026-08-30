@@ -181,22 +181,8 @@ Table S2 contains all 40 A74 margin records: eight margins for each of Farasis, 
 
 **Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
 
-**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
-
-**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
-
-**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
-
-**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
-
-**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
 
 
-**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
-
-
-
-**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
 
 
 Margin 0.10 is the result-informed development choice; the complete grid prevents a single favorable threshold from replacing the frozen conclusion. Issued counts are issued pairs whose later bounds identify an order, consistent with the main-text coverage definition.
