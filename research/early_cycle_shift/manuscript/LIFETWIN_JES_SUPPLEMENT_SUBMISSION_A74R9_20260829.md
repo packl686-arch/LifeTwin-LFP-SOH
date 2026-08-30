@@ -3,7 +3,7 @@
 ## Identifiability-gated early-life battery ranking exposes source-dependent reversals across heterogeneous ageing tests
 
 **Evidence cut-off:** 28 August 2026  
-**Companion manuscript:** `LIFETWIN_JES_SUBMISSION_A74R9_20260829.md`
+**Companion manuscript:** `LIFETWIN_JES_SUBMISSION_A74R10_20260829.md`
 **Scientific boundary:** all analyses below are frozen or post-result descriptive evidence from A64--A74. This supplement does not introduce a new model fit, statistical test, source role, endpoint, or holdout.
 
 ## S1. Evidence roles and chronology
@@ -15,7 +15,7 @@ The current study separates model development, internal process-sealed holdout s
 | Evidence unit | Run ID | Role in paper | Truth chronology | Scientific interpretation |
 |---|---|---|---|---|
 | Tongji score | `A64_TONGJI_CUSTODY_PAIRWISE_SCORE_A1_20260827` | Consumed failed internal holdout | A63 predictions committed before A64 truth | Frozen gate failed; never reopened or used for training |
-| Four-source OOD diagnostic | `A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_A1_20260828` | Development diagnostic | Development truth already available | Conservative source gate rejected all four held-out families; not positive LODO evidence |
+| Four-source leave-one-development-out (LODO) diagnostic | `A65_FOUR_SOURCE_PAIRWISE_OOD_LODO_A1_20260828` | Development diagnostic | Development truth already available | Conservative source gate rejected all four held-out families; not positive LODO evidence |
 | Confidence selector | `A66_POOLED_CONFIDENCE_SELECTOR_A1_20260828` | Result-informed development selection | Derived from immutable A65 OOF rows | Margin 0.10 selected after results; not prospective |
 | Final model commitment | `A67_FINAL_FOUR_SOURCE_MODEL_A1_20260828` | Final four-family development model | No RWTH listing, payload, endpoint, or truth access | 25,943 pairs; logistic and RF frozen |
 | RWTH prediction commitment | `A71R3_RWTH_PREFIX_PREDICTION_COMMITMENT_A1_20260828` | Prediction-before-truth commitment | Completed 02:39:36Z | 48 cells and 1,128 pair predictions committed |
@@ -125,7 +125,7 @@ The scale is the `ddof=0` population standard deviation of position-5 capacity o
 
 ### S3.1 A65 conservative support diagnostic and fold boundary
 
-**Predictor identity.** The A65 diagnostic used its own deliberately conservative predictor: a support-gated per-source-expert ensemble computed from standardized expert distances. It is not the A66/A67 family-equal pooled logistic score whose results appear in Tables 2 and 3 of the main text. Its per-source unselective accuracy/AUC values below therefore cannot be compared arithmetically with the main-text issued-subset metrics, and no A65 quantity enters any main-text results table.
+**Predictor identity.** The A65 diagnostic used its own deliberately conservative predictor: a support-gated per-source-expert ensemble computed from standardized expert distances. It is not the A66/A67 family-equal pooled logistic score whose results appear in Tables 2 and 3 of the main text. Its per-source unselective accuracy/AUC values below therefore cannot be compared arithmetically with the main-text issued-subset metrics, and no A65 quantity enters any main-text results table. The likelihood forms quoted in S2.3 for delayed entry document source-level recertification constructs and do not enter the reported pairwise label construction or the A67 score.
 
 For each source expert $e$, A65 standardized a cell using that expert's training-cell mean and scale and computed
 
@@ -320,4 +320,4 @@ The frozen A67 family-equal pooled logistic model was sealed before any RWTH acc
 | capacity_norm_first5_iqr_01_to_05 | -0.122617 |
 | capacity_valid_count_first5 | 0.0 |
 
-The largest standardized coefficients are position-5 capacity (+0.811), the position-1-to-5 slope (+0.625), and the position-1-to-5 difference (+0.621); position-1 capacity carries a negative weight (-0.585), and the valid-observation count has exactly zero weight (a constant feature). These are global coefficients shared across all source families: family-equal weights change each family's loss contribution, not the coefficient structure. The source-dependent reversal therefore reflects distribution shift of one linear direction across families, not per-family refitting, and no mechanistic attribution is implied by the signs alone. Model digest: `c996e42f11c15f1e69d98c0ed5f297ed4680e31c6c2bcbc56353704dc5f6ddeb`.
+The largest standardized coefficients are position-5 capacity (+0.811), the position-1-to-5 slope (+0.625), and the position-1-to-5 difference (+0.621); position-1 capacity carries a negative weight (-0.585), and the valid-observation count has exactly zero weight (a constant feature). The raw slope and difference features are exactly collinear (the frozen slope is the difference divided by four), so their two standardized coefficients express one redundant direction on two scales. These are global coefficients shared across all source families: family-equal weights change each family's loss contribution, not the coefficient structure. The source-dependent reversal therefore reflects distribution shift of one linear direction across families, not per-family refitting, and no mechanistic attribution is implied by the signs alone. Model digest: `c996e42f11c15f1e69d98c0ed5f297ed4680e31c6c2bcbc56353704dc5f6ddeb`.
