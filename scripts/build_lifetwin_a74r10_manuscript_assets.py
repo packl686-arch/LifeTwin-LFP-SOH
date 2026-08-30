@@ -27,6 +27,7 @@ from typing import Any
 
 import matplotlib.pyplot as plt
 import numpy as np
+from PIL import Image
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -78,9 +79,18 @@ def _save_figure(fig: plt.Figure, stem: str) -> list[Path]:
         path = OUT_DIR / f"{stem}.{suffix}"
         kwargs: dict[str, Any] = {"bbox_inches": "tight"}
         if suffix == "png":
-            kwargs["dpi"] = 320
+            # Opaque RGB at 600 dpi metadata, matching the A74R9 validator
+            # convention (RGBA transparency is flattened onto white).
+            kwargs["dpi"] = 600
+            kwargs["facecolor"] = "white"
         fig.savefig(path, **kwargs)
         paths.append(path)
+        if suffix == "png":
+            with Image.open(path) as img:
+                if img.mode != "RGB":
+                    background = Image.new("RGB", img.size, (255, 255, 255))
+                    background.paste(img, mask=img.split()[-1] if img.mode == "RGBA" else None)
+                    background.save(path, dpi=(600, 600))
     plt.close(fig)
     return paths
 
@@ -245,11 +255,13 @@ def _fig3_margin_sensitivity(data: dict[str, Any]) -> list[Path]:
         )
     for annotate_at in (0.00, 0.05, 0.10, 0.20, 0.40):
         index = int(np.where(np.isclose(margins, annotate_at))[0][0])
+        at_right_edge = np.isclose(coverage[index], 1.0)
         tradeoff_ax.annotate(
             f"{annotate_at:.2f}",
             (coverage[index], records[index]["models"]["primary"]["accuracy"]),
-            xytext=(4, -10),
+            xytext=(-4 if at_right_edge else 4, -10 if not at_right_edge else 6),
             textcoords="offset points",
+            ha="right" if at_right_edge else "left",
             fontsize=8.0,
             color=NEUTRAL,
         )

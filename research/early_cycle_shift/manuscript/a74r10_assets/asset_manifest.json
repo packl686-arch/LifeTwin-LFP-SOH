@@ -2,64 +2,64 @@
   "new_model_fit_or_statistical_test": false,
   "outputs": [
     {
-      "bytes": 120338,
+      "bytes": 237020,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig1_data_flow_a74r10.png",
-      "sha256": "0dd72b5d0816cd36b482b514ba438745175c9f65a58c78fdb98611d69b6228d4"
+      "sha256": "c011280529d94d9c2d777feeeb29f4fb0f753350816d16ac661df332fcb50933"
     },
     {
       "bytes": 18732,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig1_data_flow_a74r10.pdf",
-      "sha256": "86e11b1915ff3251955fa97eb03ce71db3567c1ae4c7e2277a961d3ef8cb4f46"
+      "sha256": "77a21f832a55c81c9beb91f3e843b3acce5f8e8d2c4e938c944c2c37785b4052"
     },
     {
       "bytes": 43184,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig1_data_flow_a74r10.svg",
-      "sha256": "e1b87befee4154ac2894a0b2debeeacee283b7fa6b69878a2e2ed082af02607b"
+      "sha256": "7df71add93c778766ff28a77ba5ec9c706090e14eea9dcd3bde591756c75f232"
     },
     {
-      "bytes": 264169,
+      "bytes": 547729,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig2_source_reversal_a74r10.png",
-      "sha256": "e6101e3061dd1f4397d30d5d6f54104dc10e0a0c5538ca1bc06c53b5b0a1752c"
+      "sha256": "710b63673908e1d0b9ae110d35d20a8cfbf9c20c84313b7373802f4cc59e3bd5"
     },
     {
       "bytes": 22148,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig2_source_reversal_a74r10.pdf",
-      "sha256": "59d7a99913681b0761c48a872d16d3b880a891399087a031ffcce79c4ad5e911"
+      "sha256": "3a008674c58df2d2b94ecfb4ce4756f1021e1fb78d5f3193cb6f71f1aa7ffa8b"
     },
     {
       "bytes": 90653,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig2_source_reversal_a74r10.svg",
-      "sha256": "2b055dc823f99b40ec81201be87368181299a77b0b202e76aef9717a223f2631"
+      "sha256": "b2c85e5e0676f011e2bde4d388df9d1138000ba2d9472e66d8b983984a077f42"
     },
     {
-      "bytes": 606258,
+      "bytes": 1164287,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig3_rwth_margin_sensitivity_a74r10.png",
-      "sha256": "4d2e2356db46061e8740f6ebc8f31aff99c22c7cb289c0af995dde41aeeaa37c"
+      "sha256": "5a911d6a7d4cac49bce9d634ede29fde735948f15e0e797a5fdee90754855d83"
     },
     {
-      "bytes": 27893,
+      "bytes": 27771,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig3_rwth_margin_sensitivity_a74r10.pdf",
-      "sha256": "847579141fc7215f3f38d47d515350c4f9f4983b5c4e3d5217477715cd46b195"
+      "sha256": "afb20289098484af9c80180f5e9e72659ebaaf4a20b389db3fde95f223742be9"
     },
     {
-      "bytes": 165372,
+      "bytes": 165328,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig3_rwth_margin_sensitivity_a74r10.svg",
-      "sha256": "139607827426b58fd3a928caf3a39baa2bac60b3f74e81d0c4c3966034bae536"
+      "sha256": "62c1442a501cf52955526b2181838755a54e64c7f1dd74605a594dae6a91221f"
     },
     {
-      "bytes": 102411,
+      "bytes": 196802,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig4_pretruth_commitment_chronology_a74r10.png",
-      "sha256": "2eed611e2995776320d2f31d1ff0319bc5c52ce8bc7e58bc1404fd502fa21825"
+      "sha256": "ac1967df83ab1769ca78d01d1ba019d87ea8f7a410352a331f52432650a66541"
     },
     {
       "bytes": 15397,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig4_pretruth_commitment_chronology_a74r10.pdf",
-      "sha256": "d185096c5f1b1ef2478fa82a9c0430e0513d187b1b37814a8d4cf53f39805ccb"
+      "sha256": "4e447144c4335e1e7910da0b3ccd3833b06809b0211fb8580029034e072d5d24"
     },
     {
       "bytes": 42316,
       "path": "research/early_cycle_shift/manuscript/a74r10_assets/fig4_pretruth_commitment_chronology_a74r10.svg",
-      "sha256": "db13e7a639bd2789541f3dfc09a639d06a2127a1a81533cba7b4d5d0fac855cb"
+      "sha256": "24cafa6eb77364e5d72223f970b552c1ab496d299498322b776bea308c289c76"
     }
   ],
   "presentation_changes": [

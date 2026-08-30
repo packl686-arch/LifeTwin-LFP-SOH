@@ -1,92 +1,94 @@
 {
   "asset_outputs": {
     "asset_manifest.json": {
-      "bytes": 3901,
-      "sha256": "ae237ed66be77160c9467884a02afaefc6d27e188495fa03f0d24ea248481ffe"
+      "bytes": 3902,
+      "sha256": "95361ffb7641256aeef45ce4cc1a95a1a7b9721e70e766181cf81aabefe55904"
     },
     "fig1_data_flow_a74r10.pdf": {
       "bytes": 18732,
-      "sha256": "86e11b1915ff3251955fa97eb03ce71db3567c1ae4c7e2277a961d3ef8cb4f46"
+      "sha256": "77a21f832a55c81c9beb91f3e843b3acce5f8e8d2c4e938c944c2c37785b4052"
     },
     "fig1_data_flow_a74r10.png": {
-      "bytes": 120338,
-      "sha256": "0dd72b5d0816cd36b482b514ba438745175c9f65a58c78fdb98611d69b6228d4"
+      "bytes": 237020,
+      "sha256": "c011280529d94d9c2d777feeeb29f4fb0f753350816d16ac661df332fcb50933"
     },
     "fig1_data_flow_a74r10.svg": {
       "bytes": 43184,
-      "sha256": "e1b87befee4154ac2894a0b2debeeacee283b7fa6b69878a2e2ed082af02607b"
+      "sha256": "7df71add93c778766ff28a77ba5ec9c706090e14eea9dcd3bde591756c75f232"
     },
     "fig2_source_reversal_a74r10.pdf": {
       "bytes": 22148,
-      "sha256": "59d7a99913681b0761c48a872d16d3b880a891399087a031ffcce79c4ad5e911"
+      "sha256": "3a008674c58df2d2b94ecfb4ce4756f1021e1fb78d5f3193cb6f71f1aa7ffa8b"
     },
     "fig2_source_reversal_a74r10.png": {
-      "bytes": 264169,
-      "sha256": "e6101e3061dd1f4397d30d5d6f54104dc10e0a0c5538ca1bc06c53b5b0a1752c"
+      "bytes": 547729,
+      "sha256": "710b63673908e1d0b9ae110d35d20a8cfbf9c20c84313b7373802f4cc59e3bd5"
     },
     "fig2_source_reversal_a74r10.svg": {
       "bytes": 90653,
-      "sha256": "2b055dc823f99b40ec81201be87368181299a77b0b202e76aef9717a223f2631"
+      "sha256": "b2c85e5e0676f011e2bde4d388df9d1138000ba2d9472e66d8b983984a077f42"
     },
     "fig3_rwth_margin_sensitivity_a74r10.pdf": {
-      "bytes": 27893,
-      "sha256": "847579141fc7215f3f38d47d515350c4f9f4983b5c4e3d5217477715cd46b195"
+      "bytes": 27771,
+      "sha256": "afb20289098484af9c80180f5e9e72659ebaaf4a20b389db3fde95f223742be9"
     },
     "fig3_rwth_margin_sensitivity_a74r10.png": {
-      "bytes": 606258,
-      "sha256": "4d2e2356db46061e8740f6ebc8f31aff99c22c7cb289c0af995dde41aeeaa37c"
+      "bytes": 1164287,
+      "sha256": "5a911d6a7d4cac49bce9d634ede29fde735948f15e0e797a5fdee90754855d83"
     },
     "fig3_rwth_margin_sensitivity_a74r10.svg": {
-      "bytes": 165372,
-      "sha256": "139607827426b58fd3a928caf3a39baa2bac60b3f74e81d0c4c3966034bae536"
+      "bytes": 165328,
+      "sha256": "62c1442a501cf52955526b2181838755a54e64c7f1dd74605a594dae6a91221f"
     },
     "fig4_pretruth_commitment_chronology_a74r10.pdf": {
       "bytes": 15397,
-      "sha256": "d185096c5f1b1ef2478fa82a9c0430e0513d187b1b37814a8d4cf53f39805ccb"
+      "sha256": "4e447144c4335e1e7910da0b3ccd3833b06809b0211fb8580029034e072d5d24"
     },
     "fig4_pretruth_commitment_chronology_a74r10.png": {
-      "bytes": 102411,
-      "sha256": "2eed611e2995776320d2f31d1ff0319bc5c52ce8bc7e58bc1404fd502fa21825"
+      "bytes": 196802,
+      "sha256": "ac1967df83ab1769ca78d01d1ba019d87ea8f7a410352a331f52432650a66541"
     },
     "fig4_pretruth_commitment_chronology_a74r10.svg": {
       "bytes": 42316,
-      "sha256": "db13e7a639bd2789541f3dfc09a639d06a2127a1a81533cba7b4d5d0fac855cb"
+      "sha256": "24cafa6eb77364e5d72223f970b552c1ab496d299498322b776bea308c289c76"
     }
   },
-  "audit_note": "Second-pass audit found and fixed a pre-existing R9 text-figure gap (uncited Figures 1/4) and confirmed R9 body already referenced an accuracy-coverage curve that the R9 figure did not show; the new fig3 sixth panel supplies that curve from frozen values.",
+  "audit_note": "Two-pass audit: pass 2 found pre-existing R9 gaps fixed here (uncited Figures 1/4; body referenced an accuracy-coverage curve the R9 figure lacked - the new fig3 panel supplies it from frozen values). Pass 3 enforced opaque RGB 600dpi PNG convention and fixed a clipped margin annotation.",
   "checks": {
     "all_four_figures_cited_in_text": true,
-    "diff_scope": "four figure caption lines + two added in-text figure citations (Figure 1, Figure 4); all other bytes identical",
+    "diff_scope": "four figure caption lines + two added in-text figure citations; all other bytes identical",
     "figure_replacement_counts_each": [
       1,
       1,
       1,
       1
     ],
-    "fixed_preexisting_r9_gap": "R9 body never cited Figure 1 or Figure 4; citations added at first natural mention, each at or before the figure's appearance",
-    "mandatory_facts_present": [
-      "no_clear_general_holdout_value_add_over_direct_pos5",
-      "Michigan reject",
-      "log loss/Brier favor direct",
-      "Tongji consumed",
-      "not external or blinded"
-    ],
+    "line_endings": "LF-only, matching R9",
+    "mandatory_facts_present": true,
     "note_release_archive": "S3 release candidate archive still binds a74r2/r8/r9 assets; rebuild required via the S3 pipeline before any publication",
+    "numeric_spot_checks": {
+      "fig2_farasis_accuracy_delta": -0.0571,
+      "fig2_matr_accuracy_delta": 0.7871,
+      "fig3_panel_margin000": "coverage 1.0000 / accuracy 0.8999",
+      "fig3_panel_margin040": "coverage 0.3632 / accuracy 1.0000"
+    },
     "pdf_figure_reference_counts": {
       "Figure 1": 2,
       "Figure 2": 2,
       "Figure 3": 2,
       "Figure 4": 2
     },
+    "pdf_pages": 16,
+    "png_format": "opaque RGB, 600 dpi metadata",
     "r9_to_r10_submission_diff_lines": 12,
-    "source_payload_matches_a74r8_manifest": true,
+    "source_payload_sha256_matches_a74r8_manifest": true,
     "supplement_unchanged_at_r9": true
   },
-  "executed_by": "ZCode session (user-directed figure polish)",
+  "executed_by": "ZCode session (user-directed figure polish + two-pass audit)",
   "files": {
     "output/pdf_a74r10/LIFETWIN_JES_A74R10_20260829.pdf": {
-      "bytes": 1210025,
-      "sha256": "0b6072edb583c664ee3bbed65363f804d77acafeeb6e593154cc2a4ad8eb2686"
+      "bytes": 2244901,
+      "sha256": "89243555aff94e9f1fbe9ce69145dec87a20087db466b87c9acb500771c395bc"
     },
     "research/early_cycle_shift/manuscript/LIFETWIN_JES_FULL_MANUSCRIPT_A74R10_20260829.md": {
       "bytes": 50415,
@@ -97,8 +99,8 @@
       "sha256": "344fb283b2a1e3e9f7b793e1d55e2dd5368a1a7c684e4fe4f3c80d3a93b78d23"
     },
     "scripts/build_lifetwin_a74r10_manuscript_assets.py": {
-      "bytes": 13388,
-      "sha256": "dc9a23b521ccb992868d377f8769abf75f23e7cc56c610e6b5e624697d7c8304"
+      "bytes": 14099,
+      "sha256": "87b58da8bbee6a0e43af52b2afd1e2e083898724dba873d8865a6fb073ab65ae"
     },
     "scripts/make_a74r10_manuscript_from_a74r9.py": {
       "bytes": 3075,
@@ -106,9 +108,9 @@
     }
   },
   "new_model_fit_or_statistical_test": false,
-  "schema_version": "lifetwin.a74r10_presentation_polish.v1",
+  "schema_version": "lifetwin.a74r10_presentation_polish.v2",
   "scientific_evidence_increment": 0,
-  "scope": "presentation-only: serif figure fonts, in-figure titles/prose removed to captions, fig2 selective labels, fig3 sixth substantive panel (coverage-accuracy re-plot of frozen values), fig4 tick artifact fix",
+  "scope": "presentation-only: serif figure fonts, in-figure titles/prose moved to captions, fig2 selective labels, fig3 sixth panel (coverage-accuracy re-plot of frozen values, fixing a pre-existing R9 text-figure gap), fig4 tick artifact fix, opaque RGB 600dpi PNGs, Figure 1/4 in-text citations added (pre-existing R9 compliance gap)",
   "status": "passed",
   "validation_id": "A74R10_FIGURE_POLISH_VALIDATION_20260829"
 }
