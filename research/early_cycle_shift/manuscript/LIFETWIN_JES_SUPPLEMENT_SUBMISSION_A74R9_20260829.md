@@ -125,6 +125,8 @@ The scale is the `ddof=0` population standard deviation of position-5 capacity o
 
 ### S3.1 A65 conservative support diagnostic and fold boundary
 
+**Predictor identity.** The A65 diagnostic used its own deliberately conservative predictor: a support-gated per-source-expert ensemble computed from standardized expert distances. It is not the A66/A67 family-equal pooled logistic score whose results appear in Tables 2 and 3 of the main text. Its per-source unselective accuracy/AUC values below therefore cannot be compared arithmetically with the main-text issued-subset metrics, and no A65 quantity enters any main-text results table.
+
 For each source expert $e$, A65 standardized a cell using that expert's training-cell mean and scale and computed
 
 \[
@@ -141,6 +143,8 @@ Pair distance was $\max(d_e(x_i),d_e(x_j))$. Expert support required the pair di
 | ISU | 189 | 14,813 | 0 | 0 | 0.3192 | 0.2405 |
 
 A65 held out one complete source family in each outer fold; its inner evaluation held out one of the remaining development families. Campaign, protocol, and batch identifiers were not consistently available across sources, so the analysis could not impose a higher-level group split. Pair rows also share physical cells. A65 is consequently a source-family-isolated development diagnostic, not an independent group-aware generalization estimate.
+
+**Metric-to-predictor inventory.** Main-text Table 2 (development-family rows): the A66/A67 pooled first-five-check logistic score on A65 out-of-fold rows, margin-0.10 issued subset, issuance defined by the primary score. Main-text Table 3 (RWTH): the A67 pooled logistic, the direct position-5 comparator, and the random forest on identical issued, truth-identifiable pairs, with the issued set defined by the primary score's margin. This section (S3.1): the separate A65 conservative support-gated expert ensemble on the same out-of-fold rows over full unselective sets, with no margin applied. S5: the pooled score and comparators across all eight margins. S7: same-pair probability metrics by source for the pooled score.
 
 ## S4. Pair-truth decision table
 
@@ -299,3 +303,21 @@ Before release, the public archive must contain a licence record for each source
 - **At risk:** the source-specific reference and landmark are evaluable and the threshold crossing was not already established at or before entry.
 - **Issued:** the frozen score cleared the applicable confidence margin; a family-level result additionally had to meet its frozen count and coverage requirements. Issuance does not itself imply that later bounds identify an order.
 - **Evidence run:** a versioned protocol/execution unit used to preserve role, chronology, payload identity, and interpretation boundary. A run identifier is provenance, not a scientific result by itself.
+
+## S12. Sealed A67 model parameters
+
+The frozen A67 family-equal pooled logistic model was sealed before any RWTH access; its committed parameters are reproduced here from the frozen payload without modification. The pairwise probability is sigmoid((x_first - x_second) dot beta) with zero intercept, applied to z-score-standardized features (population mean and scale over the four development families' training rows).
+
+| Feature (standardized) | Coefficient beta |
+|---|---:|
+| capacity_norm_first5_pos_01 | -0.585465 |
+| capacity_norm_first5_pos_02 | -0.006626 |
+| capacity_norm_first5_pos_03 | +0.212552 |
+| capacity_norm_first5_pos_04 | -0.079757 |
+| capacity_norm_first5_pos_05 | +0.811194 |
+| capacity_norm_first5_delta_01_to_05 | +0.621427 |
+| capacity_norm_first5_slope_01_to_05 | +0.625193 |
+| capacity_norm_first5_iqr_01_to_05 | -0.122617 |
+| capacity_valid_count_first5 | 0.0 |
+
+The largest standardized coefficients are position-5 capacity (+0.811), the position-1-to-5 slope (+0.625), and the position-1-to-5 difference (+0.621); position-1 capacity carries a negative weight (-0.585), and the valid-observation count has exactly zero weight (a constant feature). These are global coefficients shared across all source families: family-equal weights change each family's loss contribution, not the coefficient structure. The source-dependent reversal therefore reflects distribution shift of one linear direction across families, not per-family refitting, and no mechanistic attribution is implied by the signs alone. Model digest: `c996e42f11c15f1e69d98c0ed5f297ed4680e31c6c2bcbc56353704dc5f6ddeb`.
