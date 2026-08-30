@@ -179,6 +179,18 @@ Table S2 contains all 40 A74 margin records: eight margins for each of Farasis, 
 | 0.30 | 373 | 0.4980 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 0.0641 | 0.0479 | 0.0071 | 0.0046 |
 | 0.40 | 272 | 0.3632 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 0.0293 | 0.0194 | 0.0016 | 0.0008 |
 
+**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
+
+**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
+
+**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
+
+**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
+
+**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
+
+**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
+
 
 **Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
 
