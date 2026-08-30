@@ -31,7 +31,7 @@ For RWTH, A71R3 finalized the 48-cell, 1,128-pair commitment at `2026-08-28T02:3
 
 ### S1.2 Material failed/superseded attempts retained
 
-Failed engineering attempts remain part of the reproducibility history and are not presented as scientific null results. A71, A71R1, and A71R2 each terminated `failed_closed` before endpoint/truth access, before qualification counts, and before a prediction commitment. A71R3 is the first successful RWTH commitment in that lineage. Earlier endpoint, source-access, and model-build failures (including A55/A55R1, A59R1/R2, A61, A71/A71R1/R2, and A72/A72R1) remain immutable in their original directories and result indices. The paper does not remove them; it excludes them from performance evidence because no relevant formal score was produced.
+Failed engineering attempts remain part of the reproducibility history and are not presented as scientific null results. A71, A71R1, and A71R2 each terminated `failed_closed` before endpoint/truth access, before qualification counts, and before a prediction commitment. A71R3 is the first successful RWTH commitment in that lineage. Earlier endpoint, source-access, and model-build failures (including A55/A55R1, A59R1/R2, A61, A71/A71R1/R2, and A72/A72R1) remain immutable in their original directories and result indices. The paper does not remove them; it excludes them from performance evidence because no relevant formal score was produced. Post-scoring bookkeeping revisions are also retained and disclosed: after permitted truth access began at 02:53:17Z and the score completed, the A72R2 result record passed through pointer/hash state-transaction revisions (03:44--04:20 UTC on 2026-08-28) and one route-correction reconciliation. These transactions record current-state file hashes and locations only; the scored pair rows, metrics, and gate inputs were not modified, and the read-only semantic validator reproduces the main-text Table 3 metrics exactly from the sealed payload (`A72R2_RWTH_HOLDOUT_SCORE_SEMANTIC_VALIDATION_20260828.json`).
 
 ## S2. Source flows and observation processes
 
@@ -168,16 +168,24 @@ Table S2 contains all 40 A74 margin records: eight margins for each of Farasis, 
 
 ### Table S2a. All eight RWTH margins
 
-| Margin | Issued and identifiable | Coverage | Primary accuracy | Direct accuracy | Primary AUC | Direct AUC | Primary log loss | Direct log loss | Primary Brier | Direct Brier |
+| Margin | Issued, order-identifiable | Coverage | Primary accuracy | Direct accuracy | Primary AUC | Direct AUC | Primary log loss | Direct log loss | Primary Brier | Direct Brier |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 0.00 | 749 | 1.0000 | 0.8999 | 0.9039 | 0.9725 | 0.9715 | 0.3021 | 0.2906 | 0.0919 | 0.0890 |
-| 0.05 | 677 | 0.9039 | 0.9350 | 0.9350 | 0.9798 | 0.9782 | 0.2607 | 0.2490 | 0.0755 | 0.0729 |
+| 0.00 | 749 | 1.0000 | 0.8999 | 0.9039 | 0.9725 | 0.9715 | 0.3017 | 0.2901 | 0.0919 | 0.0892 |
+| 0.05 | 677 | 0.9039 | 0.9350 | 0.9350 | 0.9798 | 0.9782 | 0.2609 | 0.2492 | 0.0755 | 0.0730 |
 | 0.10 | 603 | 0.8051 | 0.9536 | 0.9536 | 0.9872 | 0.9849 | 0.2173 | 0.2052 | 0.0588 | 0.0565 |
-| 0.15 | 523 | 0.6983 | 0.9675 | 0.9675 | 0.9942 | 0.9923 | 0.1685 | 0.1559 | 0.0409 | 0.0384 |
-| 0.20 | 464 | 0.6195 | 0.9871 | 0.9871 | 0.9974 | 0.9971 | 0.1231 | 0.1071 | 0.0246 | 0.0217 |
-| 0.25 | 406 | 0.5421 | 0.9975 | 0.9975 | 1.0000 | 1.0000 | 0.0827 | 0.0649 | 0.0117 | 0.0086 |
-| 0.30 | 373 | 0.4980 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 0.0626 | 0.0475 | 0.0069 | 0.0044 |
+| 0.15 | 523 | 0.6983 | 0.9675 | 0.9675 | 0.9942 | 0.9923 | 0.1681 | 0.1542 | 0.0410 | 0.0385 |
+| 0.20 | 464 | 0.6195 | 0.9871 | 0.9871 | 0.9974 | 0.9971 | 0.1227 | 0.1066 | 0.0248 | 0.0217 |
+| 0.25 | 406 | 0.5421 | 0.9975 | 0.9975 | 1.0000 | 1.0000 | 0.0820 | 0.0649 | 0.0118 | 0.0087 |
+| 0.30 | 373 | 0.4980 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 0.0641 | 0.0479 | 0.0071 | 0.0046 |
 | 0.40 | 272 | 0.3632 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 0.0293 | 0.0194 | 0.0016 | 0.0008 |
+
+
+**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
+
+
+
+**Provenance note.** This table was regenerated in revision directly from the frozen A74 payload (run `A74_ATTRIBUTION_ABLATION_A1_20260828`); an earlier print of the log-loss and Brier columns carried pre-A74 values and has been corrected here. Accuracy and AUC cells were already consistent with the payload. Values are rounded to four decimals. The probability-metric comparison is scale-conditioned in both directions, as stated in the main text (Section 3.3).
+
 
 Margin 0.10 is the result-informed development choice; the complete grid prevents a single favorable threshold from replacing the frozen conclusion. Issued counts are issued pairs whose later bounds identify an order, consistent with the main-text coverage definition.
 
@@ -230,7 +238,7 @@ This table prevents the small AUC difference on RWTH from obscuring worse primar
 
 ## S8. Conditional fixed-prediction cell bootstrap
 
-A73 drew 5,000 non-degenerate bootstrap replicates over 48 physical cells. Pair weights were the product of resampled multiplicities for their two cells. Predictions and model parameters remained fixed. Original-sample estimates are the Table 3 values; bootstrap medians need not equal them.
+A73 drew 5,000 non-degenerate bootstrap replicates over 48 physical cells. Pair weights were the product of resampled multiplicities for their two cells. Predictions and model parameters remained fixed. Original-sample estimates are the Table 3 values; bootstrap medians (the archived JSON's estimate fields hold bootstrap medians; the original-sample values appear in main-text Table 3) need not equal them.
 
 | Quantity | Original-sample estimate | Bootstrap median | 2.5th percentile | 97.5th percentile |
 |---|---:|---:|---:|---:|
