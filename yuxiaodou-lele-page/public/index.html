@@ -1,0 +1,1890 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf7f2">
+<meta name="description" content="鱼小豆你个乐乐——人类乐学文化遗产第 0001 号。">
+<title>鱼小豆你个乐乐 · 乐学研究院</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐟</text></svg>">
+<style>
+  :root{
+    --paper:#faf7f2;
+    --ink:#141414;
+    --red:#e34234;
+    --red-deep:#c73028;
+    --blue:#2b50c8;
+    --yellow:#ffd23f;
+    --shadow:6px 6px 0 var(--ink);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--yellow);color:var(--ink)}
+  :focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:6px}
+  body::before{
+    content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  /* 彩虹模式：只作用于正文包裹层，不影响 fixed 覆盖层 */
+  #pageWrap.rainbow{animation:hue 5s linear}
+  @keyframes hue{from{filter:hue-rotate(0deg)}to{filter:hue-rotate(360deg)}}
+
+  /* ============ 开机动画 ============ */
+  #splash{
+    position:fixed;inset:0;z-index:200;background:var(--paper);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+    transition:opacity .4s ease;cursor:pointer;
+  }
+  #splash.gone{opacity:0;pointer-events:none}
+  #splash .sfish{font-size:52px;animation:bob 1.1s ease-in-out infinite}
+  #splash .stext{font-size:14px;color:#6b6459;letter-spacing:.18em;min-height:20px}
+  #splash .sbar{width:min(240px,64vw);height:10px;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:#fff}
+  #splash .sbar i{display:block;height:100%;width:0%;background:var(--red);transition:width .25s ease}
+  #splash .sskip{font-size:11px;color:#b9b2a8;letter-spacing:.2em}
+
+  /* ============ 进度条 & 回顶 ============ */
+  #progress{position:fixed;top:0;left:0;height:4px;width:0%;z-index:120;background:linear-gradient(90deg,var(--red),var(--yellow));border-radius:0 4px 4px 0}
+  #toTop{
+    position:fixed;right:16px;bottom:max(18px,env(safe-area-inset-bottom));z-index:110;
+    width:46px;height:46px;border-radius:50%;
+    background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);
+    font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);
+    transition:opacity .3s ease,transform .3s ease;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;transform:none}
+
+  /* ============ 首屏 ============ */
+  .hero{
+    position:relative;min-height:100vh;min-height:100dvh;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent;
+    user-select:none;-webkit-user-select:none;padding-bottom:84px;
+  }
+  .blob{position:absolute;border-radius:50%;pointer-events:none;animation:float 9s ease-in-out infinite}
+  .blob.b1{width:46vmax;height:46vmax;left:-14vmax;top:-12vmax;background:radial-gradient(circle,rgba(227,66,52,.09),transparent 65%)}
+  .blob.b2{width:40vmax;height:40vmax;right:-12vmax;bottom:-10vmax;background:radial-gradient(circle,rgba(43,80,200,.08),transparent 65%);animation-delay:-4.5s}
+  @keyframes float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(3vmin) scale(1.04)}}
+  .drift{position:absolute;opacity:.14;pointer-events:none;animation:drift 16s linear infinite;will-change:translate,rotate}
+  .drift svg{display:block}
+  .drift.d1{top:12%;left:6%;animation-duration:17s}
+  .drift.d2{top:68%;left:12%;animation-duration:21s;animation-delay:-6s}
+  .drift.d3{top:22%;right:8%;animation-duration:19s;animation-delay:-3s;transform:scaleX(-1)}
+  .drift.d4{top:74%;right:14%;animation-duration:24s;animation-delay:-11s;transform:scaleX(-1)}
+  @keyframes drift{0%{translate:0 0;rotate:0deg}50%{translate:6vmin -4vmin;rotate:6deg}100%{translate:0 0;rotate:0deg}}
+  #big{color:var(--ink);font-weight:900;line-height:1;white-space:nowrap;z-index:2;letter-spacing:.01em;position:relative}
+  #big .underline{position:absolute;left:2%;right:2%;bottom:-.12em;height:.14em;z-index:-1}
+  #big.wobble{animation:wobble .5s ease}
+  @keyframes wobble{0%{transform:rotate(0) scale(1)}25%{transform:rotate(-1.6deg) scale(1.02)}55%{transform:rotate(1.4deg) scale(.99)}100%{transform:rotate(0) scale(1)}}
+  .seal{
+    position:absolute;z-index:3;width:clamp(52px,9vw,88px);height:clamp(52px,9vw,88px);
+    background:var(--red);color:#fff;display:grid;place-items:center;
+    font-weight:900;font-size:clamp(30px,5.4vw,54px);border-radius:12px;transform:rotate(7deg);
+    box-shadow:0 4px 0 var(--red-deep),inset 0 0 0 3px rgba(255,255,255,.55),inset 0 0 0 6px var(--red);
+    right:min(4vw,18px);bottom:12%;pointer-events:none;
+  }
+  .hero-sub{z-index:2;margin-top:clamp(14px,3vh,28px);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:0 20px}
+  #tagline{font-size:clamp(13px,2.4vw,17px);color:#6b6459;letter-spacing:.14em;transition:opacity .45s ease}
+  #tagline.fade{opacity:0}
+  .scroll-hint{margin-top:6px;font-size:13px;letter-spacing:.3em;color:#98918a;animation:bob 1.6s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+  .hud{position:absolute;top:max(14px,env(safe-area-inset-top));right:16px;z-index:6;display:flex;align-items:center;gap:8px}
+  .meter{background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:999px;padding:7px 15px;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.05em}
+  .meter b{color:var(--red);font-size:15px}
+  .hud-btn{
+    width:36px;height:36px;border-radius:50%;background:#fff;border:2px solid var(--ink);
+    box-shadow:3px 3px 0 var(--ink);font-size:15px;cursor:pointer;display:grid;place-items:center;
+    font-family:inherit;font-weight:700;transition:transform .12s ease,box-shadow .12s ease;
+  }
+  .hud-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+
+  #danmakuLayer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+  .dan{
+    position:absolute;left:100%;white-space:nowrap;font-size:14px;font-weight:700;letter-spacing:.08em;
+    background:rgba(255,255,255,.92);border:2px solid var(--ink);border-radius:999px;
+    padding:5px 14px;color:var(--ink);will-change:transform;
+  }
+  .dan.mine{background:var(--yellow);box-shadow:3px 3px 0 var(--ink)}
+  #danmakuBar{position:absolute;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));z-index:7;display:flex;gap:8px;align-items:center}
+  #danmakuBar input{
+    width:min(46vw,220px);height:40px;border-radius:999px;border:2px solid var(--ink);
+    background:rgba(255,255,255,.92);padding:0 16px;font-size:16px;font-family:inherit;color:var(--ink);box-shadow:3px 3px 0 var(--ink);
+  }
+  #danmakuBar input::placeholder{color:#b9b2a8}
+  #danmakuBar button{
+    height:40px;padding:0 18px;border-radius:999px;white-space:nowrap;
+    background:var(--red);color:#fff;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);
+    font-size:14px;font-weight:900;letter-spacing:.1em;cursor:pointer;font-family:inherit;
+  }
+  #danmakuBar button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+  .burst{position:absolute;z-index:5;pointer-events:none;font-size:26px;will-change:transform,opacity}
+  .plus1{position:absolute;z-index:5;pointer-events:none;font-weight:900;color:var(--red);font-size:18px;letter-spacing:.05em;will-change:transform,opacity}
+
+  /* ============ 跑马灯 ============ */
+  .marquee{overflow:hidden;white-space:nowrap;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:12px 0;position:relative;z-index:2}
+  .marquee.red{background:var(--red);color:#fff}
+  .marquee.ink{background:var(--ink);color:var(--paper)}
+  .marquee-track{display:inline-flex;gap:0;animation:scroll 22s linear infinite;will-change:transform}
+  .marquee.rev .marquee-track{animation-direction:reverse;animation-duration:26s}
+  .marquee span{font-weight:900;font-size:clamp(16px,3vw,24px);letter-spacing:.12em;padding:0 .6em}
+  .marquee i{font-style:normal;opacity:.7}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ============ 通用版式 ============ */
+  .wrap{max-width:1060px;margin:0 auto;padding:0 clamp(18px,4vw,32px)}
+  section{padding:clamp(56px,9vh,96px) 0}
+  .kicker{display:inline-block;background:var(--ink);color:var(--paper);font-size:12px;font-weight:700;letter-spacing:.32em;padding:6px 14px 6px 16px;border-radius:4px;margin-bottom:16px}
+  .kicker.red{background:var(--red)}
+  h2{font-size:clamp(30px,5.6vw,52px);font-weight:900;letter-spacing:.04em;line-height:1.15}
+  .sub{margin-top:12px;color:#6b6459;font-size:clamp(14px,2.2vw,16px);letter-spacing:.06em}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.on{opacity:1;transform:none}
+
+  /* ============ 语录馆 ============ */
+  .quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:40px}
+  .qcard{
+    background:#fff;border:2px solid var(--ink);box-shadow:var(--shadow);border-radius:14px;
+    padding:26px 24px 18px;position:relative;transition:transform .25s ease,box-shadow .25s ease;
+    display:flex;flex-direction:column;
+  }
+  .qcard:nth-child(3n){transform:rotate(-1.3deg)}
+  .qcard:nth-child(3n+1){transform:rotate(.9deg)}
+  .qcard:nth-child(3n+2){transform:rotate(-.5deg)}
+  .qcard:hover{transform:rotate(0) translateY(-6px);box-shadow:8px 10px 0 var(--ink)}
+  .qcard .mark{font-size:34px;font-weight:900;color:var(--red);line-height:1;display:block;margin-bottom:8px}
+  .qcard p{font-size:clamp(15px,2.4vw,17.5px);line-height:1.75;font-weight:600;flex:1}
+  .qcard .no{position:absolute;top:-12px;right:14px;background:var(--yellow);border:2px solid var(--ink);border-radius:6px;font-size:11px;font-weight:900;letter-spacing:.14em;padding:3px 9px;transform:rotate(3deg)}
+  .qcard .save{margin-top:14px;align-self:flex-start;background:none;border:none;cursor:pointer;font-family:inherit;font-size:12px;font-weight:700;color:#98918a;letter-spacing:.08em;border-bottom:2px dotted #d8d2c8;padding:2px 0}
+  .qcard .save:hover{color:var(--red);border-color:var(--red)}
+  .qcard.featured{background:var(--red);border-color:var(--ink)}
+  .qcard.featured p{color:#fff}
+  .qcard.featured .mark{color:var(--yellow)}
+  .qcard.featured .no{background:#fff}
+  .qcard.featured .save{color:rgba(255,255,255,.75);border-color:rgba(255,255,255,.4)}
+  .qcard.featured .save:hover{color:#fff;border-color:#fff}
+  .quote-actions{margin-top:36px;display:flex;justify-content:center}
+  .btn{
+    cursor:pointer;background:#fff;color:var(--ink);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);
+    border-radius:10px;padding:12px 26px;font-size:15px;font-weight:900;letter-spacing:.12em;
+    font-family:inherit;transition:transform .12s ease,box-shadow .12s ease;
+  }
+  .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+  .btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+  .btn.red{background:var(--red);color:#fff}
+
+  /* ============ 图鉴 ============ */
+  .dex-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;margin-top:40px}
+  .dex{background:#fff;border:2px solid var(--ink);box-shadow:var(--shadow);border-radius:16px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+  .dex:nth-child(even){transform:rotate(1.1deg)}
+  .dex:nth-child(odd){transform:rotate(-1.1deg)}
+  .dex:hover{transform:rotate(0) translateY(-6px);box-shadow:8px 10px 0 var(--ink)}
+  .dex .art{display:block;width:100%;height:auto;border-bottom:2px solid var(--ink)}
+  .dex .info{padding:16px 18px 18px}
+  .dex h3{font-size:18px;font-weight:900;letter-spacing:.06em}
+  .dex .latin{font-size:11.5px;color:#98918a;font-style:italic;margin-top:2px;letter-spacing:.04em}
+  .dex p{font-size:13.5px;line-height:1.7;color:#4c463f;margin-top:9px}
+
+  /* ============ 鱼塘 ============ */
+  #pond{text-align:center}
+  .tank{
+    position:relative;height:min(46vh,380px);min-height:280px;margin:36px auto 0;
+    max-width:760px;border:3px solid var(--ink);border-radius:20px;overflow:hidden;
+    background:linear-gradient(180deg,#cfe9ff 0%,#e8f6ff 70%,#d8efff 100%);
+    box-shadow:var(--shadow);cursor:crosshair;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .tank .weed{position:absolute;bottom:-4px;opacity:.5;pointer-events:none}
+  .tank .bub{position:absolute;bottom:12px;border:2px solid rgba(255,255,255,.9);border-radius:50%;pointer-events:none;animation:rise 5s linear infinite}
+  @keyframes rise{from{transform:translateY(0);opacity:.9}to{transform:translateY(-260px);opacity:0}}
+  #pondFish{
+    position:absolute;bottom:26px;left:40%;width:92px;height:auto;
+    transition:left .8s cubic-bezier(.3,.7,.3,1);pointer-events:none;z-index:3;
+    filter:drop-shadow(0 4px 0 rgba(20,20,20,.15));
+  }
+  .bean{position:absolute;z-index:4;font-size:22px;pointer-events:none;will-change:transform}
+  .beanChips{margin-top:18px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
+  .chip{
+    background:#fff;border:2px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink);
+    padding:8px 16px;font-size:13px;font-weight:700;letter-spacing:.06em;font-variant-numeric:tabular-nums;
+  }
+  .chip b{color:var(--red)}
+  .pond-tip{margin-top:12px;font-size:12px;color:#98918a;letter-spacing:.08em}
+  .heart{position:absolute;z-index:5;pointer-events:none;font-size:18px;will-change:transform,opacity}
+
+  /* ============ 乐乐签 ============ */
+  #fortune{text-align:center;background:#fff;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+  .cup{width:min(220px,60vw);margin:34px auto 8px;cursor:pointer;transition:transform .15s ease}
+  .cup:hover{transform:translateY(-4px)}
+  .cup.shaking{animation:shake .55s ease}
+  @keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-7deg)}40%{transform:rotate(6deg)}60%{transform:rotate(-5deg)}80%{transform:rotate(4deg)}}
+
+  /* ============ 打豆豆 ============ */
+  #whack{background:#fff;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);text-align:center}
+  .game-hud{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 18px}
+  .grid9{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:14px;
+    max-width:430px;margin:0 auto;
+  }
+  .hole{
+    position:relative;height:96px;border:2px solid var(--ink);border-radius:16px;
+    background:linear-gradient(180deg,#f3efe7 0%,#e9e2d4 100%);overflow:hidden;cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .hole::after{content:"";position:absolute;left:15%;right:15%;bottom:8px;height:14px;border-radius:50%;background:rgba(20,20,20,.14)}
+  .wbean{
+    position:absolute;left:50%;bottom:6px;font-size:38px;line-height:1;
+    transform:translate(-50%,130%);transition:transform .16s cubic-bezier(.2,.8,.3,1.2);
+    pointer-events:none;
+  }
+  .wbean.up{transform:translate(-50%,10%)}
+  .wbean.smash{transform:translate(-50%,60%) scale(.6) rotate(18deg);opacity:.4;transition:transform .12s ease,opacity .12s ease}
+  .game-note{margin-top:16px;font-size:12px;color:#98918a;letter-spacing:.08em}
+
+  /* ============ 测试 ============ */
+  #quiz .qwrap{max-width:560px;margin:40px auto 0;background:#fff;border:2px solid var(--ink);box-shadow:var(--shadow);border-radius:18px;padding:30px 26px}
+  #quiz .qstep{font-size:12px;font-weight:900;letter-spacing:.3em;color:#98918a}
+  #quiz h3{margin-top:12px;font-size:clamp(20px,4vw,26px);font-weight:900;line-height:1.5}
+  #quiz .opts{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+  #quiz .opt{
+    text-align:left;background:var(--paper);border:2px solid var(--ink);border-radius:12px;
+    padding:14px 16px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit;
+    transition:transform .12s ease,box-shadow .12s ease,background .12s ease;
+  }
+  #quiz .opt:hover{background:var(--yellow);transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+  #quiz .opt:active{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--ink)}
+  #quiz .qemoji{font-size:44px;margin-bottom:6px}
+  #quiz .qline{margin-top:12px;font-size:15px;line-height:1.9;color:#4c463f;font-weight:600}
+
+	/* ============ 灵魂进化论 ============ */
+	.evolution-content{max-width:900px;margin:0 auto}
+	.theory-card{
+		background:#fff;border:2px solid var(--ink);box-shadow:var(--shadow);border-radius:16px;
+		padding:28px 24px;margin-bottom:32px;position:relative;transition:transform .25s ease,box-shadow .25s ease
+	}
+	.theory-card:hover{transform:translateY(-4px);box-shadow:8px 10px 0 var(--ink)}
+	.theory-card h3{font-size:clamp(22px,4vw,28px);font-weight:900;margin-bottom:16px;color:var(--red)}
+	.theory-card p{font-size:clamp(15px,2.2vw,17px);line-height:1.8;color:#4c463f;margin-bottom:12px}
+	.evolution-stages h3,.evolution-principles h3{font-size:clamp(20px,3.8vw,26px);font-weight:900;margin-bottom:20px;color:#2b50c8}
+	.stages-grid{
+		display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:20px;margin-bottom:32px
+	}
+	.stage{
+		background:#fff;border:2px solid var(--ink);border-radius:14px;padding:20px 16px;text-align:center;
+		transition:transform .25s ease;position:relative
+	}
+	.stage:hover{transform:translateY(-3px)}
+	.stage .stage-icon{
+		font-size:32px;margin-bottom:12px;display:block;animation:float 3s ease-in-out infinite
+	}
+	@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+	.stage h4{font-size:16px;font-weight:900;margin-bottom:8px;color:#141414}
+	.stage p{font-size:13px;line-height:1.6;color:#6b6459}
+	.principles-list{
+		display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-bottom:32px
+	}
+	.principle{
+		background:#fff;border:2px solid var(--ink);border-radius:14px;padding:20px;
+		display:flex;gap:16px;align-items:flex-start;transition:transform .25s ease
+	}
+	.principle:hover{transform:translateY(-3px)}
+	.principle-icon{
+		font-size:24px;flex:0 0 auto;width:48px;height:48px;background:var(--yellow);
+		border-radius:12px;display:grid;place-items:center;font-weight:900
+	}
+	.principle h4{font-size:16px;font-weight:900;margin-bottom:8px;color:#141414}
+	.principle p{font-size:13px;line-height:1.6;color:#6b6459}
+	.evolution-quote{
+		background:linear-gradient(135deg,#fff8e6,#fff);border:2px solid var(--ink);border-radius:16px;
+		padding:28px 24px;position:relative
+	}
+	.evolution-quote:before{
+		content:'""';position:absolute;top:-15px;left:20px;font-size:80px;color:var(--red);opacity:.3;
+		font-family:Georgia,serif;line-height:1
+	}
+	.evolution-quote blockquote{
+		font-size:clamp(16px,2.6vw,19px);line-height:1.8;font-style:italic;color:#4c463f;
+		margin-bottom:16px;position:relative;padding-left:20px
+	}
+	.evolution-quote blockquote:before{
+		content:'"';position:absolute;left:-10px;top:-5px;font-size:60px;color:var(--red);
+		font-family:Georgia,serif;opacity:.3;line-height:1
+	}
+	.evolution-quote cite{
+		font-size:14px;font-weight:700;color:#2b50c8;display:block;text-align:right;
+		font-style:normal;letter-spacing:.08em
+	}
+
+	/* ============ 小剧场 ============ */
+  .comic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:40px}
+  .panel{background:#fff;border:2px solid var(--ink);box-shadow:var(--shadow);border-radius:12px;overflow:hidden}
+  .panel:nth-child(2){transform:rotate(.8deg)}
+  .panel:nth-child(1){transform:rotate(-.8deg)}
+  .panel:hover{transform:rotate(0) translateY(-4px)}
+  .panel svg{display:block;width:100%;height:auto;border-bottom:2px solid var(--ink)}
+  .panel .cap{padding:12px 14px;font-size:13px;color:#4c463f;letter-spacing:.1em;display:flex;justify-content:space-between;align-items:center}
+  .panel .cap i{font-style:normal;color:#c9c2b8;font-size:11px;letter-spacing:.2em}
+
+  /* ============ 编年史 ============ */
+  #history{background:#fff;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+  .timeline{margin:44px auto 0;max-width:640px;position:relative;padding-left:30px}
+  .timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:3px;background:var(--ink);border-radius:3px;opacity:.85}
+  .titem{position:relative;padding:0 0 30px 18px}
+  .titem::before{
+    content:"";position:absolute;left:-28px;top:6px;width:13px;height:13px;border-radius:50%;
+    background:var(--yellow);border:3px solid var(--ink);
+  }
+  .titem:nth-child(even)::before{background:var(--red)}
+  .titem .year{display:inline-block;background:var(--ink);color:var(--paper);font-weight:900;font-size:13px;letter-spacing:.14em;padding:4px 12px;border-radius:6px}
+  .titem h3{margin-top:10px;font-size:17px;font-weight:900;letter-spacing:.06em}
+  .titem p{margin-top:6px;font-size:14px;line-height:1.8;color:#4c463f}
+
+  /* ============ 数据报告 ============ */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:40px}
+  .stat{background:#fff;border:2px solid var(--ink);box-shadow:var(--shadow);border-radius:14px;padding:26px 22px;text-align:center;position:relative}
+  .stat::after{content:"";position:absolute;left:14px;right:14px;top:0;height:5px;background:var(--red);border-radius:0 0 4px 4px}
+  .stat .num{font-size:clamp(34px,6vw,46px);font-weight:900;color:var(--red);font-variant-numeric:tabular-nums;letter-spacing:.02em;line-height:1}
+  .stat .lab{margin-top:10px;font-size:14px;font-weight:700;letter-spacing:.08em}
+  .stat .note{margin-top:6px;font-size:11.5px;color:#98918a}
+  .fineprint{margin-top:30px;font-size:12px;color:#98918a;line-height:1.9;border-top:2px dashed #d8d2c8;padding-top:16px;letter-spacing:.04em}
+
+  /* ============ 留言墙 ============ */
+  .wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:40px}
+  .msg{
+    background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);
+    border-radius:14px;padding:16px;display:flex;gap:12px;align-items:flex-start;
+  }
+  .msg:nth-child(3n){transform:rotate(1.2deg)}
+  .msg:nth-child(3n+1){transform:rotate(-.9deg)}
+  .msg:hover{transform:rotate(0) translateY(-4px)}
+  .msg .av{
+    flex:0 0 40px;width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);
+    display:grid;place-items:center;font-size:20px;background:var(--yellow);
+  }
+  .msg .mt{font-size:14px;font-weight:600;line-height:1.7;word-break:break-all}
+  .msg .mt small{display:block;color:#98918a;font-weight:400;font-size:11px;margin-top:5px;letter-spacing:.06em}
+  .msg.pinned{background:#ffe9f0;border-color:var(--red);box-shadow:5px 5px 0 var(--red)}
+  .msg.pinned .av{background:#ff8fab;font-size:26px;width:48px;height:48px;flex:0 0 48px}
+  .msg.pinned .mt small{color:#e56b8f}
+  .msg.pinned .mt{font-size:16px;font-weight:800}
+  .wall-form{display:flex;gap:10px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+  .wall-form input{
+    width:min(70vw,320px);height:44px;border-radius:12px;border:2px solid var(--ink);
+    padding:0 16px;font-size:16px;font-family:inherit;background:#fff;box-shadow:3px 3px 0 var(--ink);
+  }
+  #wallNick{width:min(44vw,170px)}
+  .wall-form input::placeholder{color:#b9b2a8}
+
+  /* ============ 页脚 ============ */
+  footer{background:var(--ink);color:var(--paper);padding:56px 0 44px;text-align:center;position:relative}
+  footer .seal-f{
+    width:64px;height:64px;margin:0 auto 18px;background:var(--red);color:#fff;display:grid;place-items:center;
+    font-weight:900;font-size:34px;border-radius:10px;transform:rotate(-6deg);
+    box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),inset 0 0 0 6px var(--red);
+    cursor:pointer;transition:transform .15s ease;
+  }
+  footer .seal-f:active{transform:rotate(-6deg) scale(.94)}
+  footer .line1{font-weight:900;font-size:clamp(18px,3.4vw,24px);letter-spacing:.14em}
+  footer .line2{margin-top:12px;font-size:12.5px;color:#b9b2a8;letter-spacing:.1em;line-height:2}
+  footer .line3{margin-top:14px;font-size:12px;color:#8a8378;letter-spacing:.08em}
+  footer .no-egg{display:inline-block;margin-top:10px;font-size:11px;color:#6d675e;letter-spacing:.24em;border-bottom:1px dashed #55504a;padding-bottom:2px;cursor:pointer}
+  footer .share-btn{
+    margin-top:22px;background:var(--red);color:#fff;border:2px solid #fff;
+    box-shadow:4px 4px 0 rgba(255,255,255,.25);border-radius:999px;padding:11px 26px;
+    font-size:14px;font-weight:900;letter-spacing:.14em;cursor:pointer;font-family:inherit;
+  }
+  footer .share-btn:active{transform:scale(.97)}
+  footer .fishes{margin-top:16px;font-size:20px;letter-spacing:.6em;text-indent:.6em}
+
+  /* ============ 弹窗 & 提示 ============ */
+  #modal{position:fixed;inset:0;z-index:150;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,20,20,.45)}
+  #modal.open{display:flex}
+  .mcard{
+    background:var(--paper);border:3px solid var(--ink);box-shadow:10px 10px 0 rgba(20,20,20,.9);
+    border-radius:18px;max-width:430px;width:100%;max-height:82vh;overflow:auto;
+    padding:30px 26px 26px;position:relative;text-align:center;animation:popin .25s cubic-bezier(.2,.9,.3,1.2);
+  }
+  @keyframes popin{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+  .mclose{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);background:#fff;cursor:pointer;font-size:14px;font-weight:900;font-family:inherit}
+  .mcard .grade{font-size:clamp(30px,6vw,40px);font-weight:900;color:var(--red);letter-spacing:.1em}
+  .mcard .fno{margin-top:6px;font-size:12px;color:#98918a;letter-spacing:.2em}
+  .mcard .divider{height:2px;background:var(--ink);opacity:.12;margin:18px 10px;border-radius:2px}
+  .mcard .yj{display:flex;gap:12px;text-align:left}
+  .mcard .yj>div{flex:1;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:14px}
+  .mcard .yj h4{font-size:13px;letter-spacing:.2em;margin-bottom:8px}
+  .mcard .yj .yi h4{color:#2e8b57}
+  .mcard .yj .ji h4{color:var(--red)}
+  .mcard .yj p{font-size:14px;line-height:1.9;font-weight:600}
+  .mcard .luck{margin-top:14px;font-size:13px;color:#6b6459;letter-spacing:.08em;line-height:1.9}
+  .mcard .bless{margin-top:16px;font-weight:900;font-size:17px;letter-spacing:.2em}
+  .ach-row{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:12px 14px;margin-top:10px}
+  .ach-row.locked{opacity:.45;filter:grayscale(1)}
+  .ach-row .ai{font-size:24px}
+  .ach-row .at b{font-size:14px;letter-spacing:.06em}
+  .ach-row .at p{font-size:12px;color:#98918a;margin-top:2px}
+  #toasts{
+    position:fixed;top:max(14px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);
+    z-index:180;display:flex;flex-direction:column;gap:10px;align-items:center;pointer-events:none;
+  }
+  .toast{
+    display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--ink);
+    box-shadow:4px 4px 0 var(--ink);border-radius:999px;padding:10px 20px;
+    font-size:13.5px;font-weight:700;letter-spacing:.06em;animation:toastin .35s cubic-bezier(.2,.9,.3,1.2);white-space:nowrap;
+  }
+  .toast .te{font-size:20px}
+  .toast small{display:block;font-weight:400;color:#98918a;font-size:11px;margin-top:1px}
+  @keyframes toastin{from{transform:translateY(-24px);opacity:0}to{transform:none;opacity:1}}
+  .rain{position:fixed;top:-50px;z-index:140;pointer-events:none;will-change:transform}
+  #trailLayer{position:fixed;inset:0;z-index:130;pointer-events:none;overflow:hidden}
+  .trail{position:absolute;font-size:13px;will-change:transform,opacity}
+
+	@media (max-width:560px){
+		.qcard:nth-child(n),.dex:nth-child(n),.panel:nth-child(n),.msg:nth-child(n),.stage,.principle{transform:none}
+		.qcard:hover,.dex:hover,.stage:hover,.principle:hover{transform:translateY(-4px)}
+		.meter{padding:6px 12px;font-size:12px}
+		.hud-btn{width:32px;height:32px;font-size:13px}
+		.hole{height:84px}
+		.evolution-content{max-width:100%}
+		.theory-card{padding:20px 16px}
+		.stages-grid{grid-template-columns:repeat(2,1fr);gap:16px}
+		.principles-list{grid-template-columns:1fr;gap:16px}
+		.evolution-quote blockquote{font-size:15px;padding-left:15px}
+		.evolution-quote cite{font-size:13px}
+	}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none}
+    #splash{display:none}
+  }
+</style>
+<noscript><style>#big{font-size:13vw!important}#splash{display:none}</style></noscript>
+</head>
+<body>
+
+<div id="splash" aria-hidden="true">
+  <div class="sfish">🐟</div>
+  <div class="stext" id="splashText">正在从鱼塘拉取鱼小豆 …</div>
+  <div class="sbar"><i id="splashBar"></i></div>
+  <div class="sskip">点击任意处跳过</div>
+</div>
+
+<div id="progress" aria-hidden="true"></div>
+
+<div id="pageWrap">
+
+<!-- ================= 首屏 ================= -->
+<header class="hero" id="hero">
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div class="drift d1" aria-hidden="true">
+    <svg width="86" height="52" viewBox="0 0 86 52" fill="none"><path d="M4 26Q14 8 40 8T76 26Q66 44 40 44T4 26Z" stroke="#141414" stroke-width="3"/><path d="M76 26 84 14M76 26 84 38" stroke="#141414" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="22" r="3.4" fill="#141414"/></svg>
+  </div>
+  <div class="drift d2" aria-hidden="true">
+    <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="26" stroke="#141414" stroke-width="3"/><path d="M32 12v40M12 32h40M18 18l28 28M46 18 18 46" stroke="#141414" stroke-width="2.4"/></svg>
+  </div>
+  <div class="drift d3" aria-hidden="true">
+    <svg width="70" height="44" viewBox="0 0 86 52" fill="none"><path d="M4 26Q14 8 40 8T76 26Q66 44 40 44T4 26Z" stroke="#141414" stroke-width="3"/><path d="M76 26 84 14M76 26 84 38" stroke="#141414" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="22" r="3.4" fill="#141414"/></svg>
+  </div>
+  <div class="drift d4" aria-hidden="true">
+    <svg width="56" height="56" viewBox="0 0 64 64" fill="none"><path d="M32 4 39 25h21L43 38l7 22-18-14-18 14 7-22L4 25h21Z" stroke="#141414" stroke-width="3" stroke-linejoin="round"/></svg>
+  </div>
+
+  <div class="hud">
+    <button class="hud-btn" id="muteBtn" type="button" title="音效开关">🔊</button>
+    <button class="hud-btn" id="achBtn" type="button" title="成就">🏅<span id="achCount" style="font-size:11px">0</span></button>
+    <div class="meter" aria-live="polite">含乐量 <b id="meter">0</b></div>
+  </div>
+
+  <div id="danmakuLayer" aria-hidden="true"></div>
+
+  <div id="big">鱼小豆你个乐乐<svg class="underline" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path d="M4 8 Q60 2 120 7 T290 5" fill="none" stroke="#e34234" stroke-width="5" stroke-linecap="round" opacity=".85"/></svg></div>
+  <div class="seal" aria-hidden="true">乐</div>
+
+  <div class="hero-sub">
+    <p id="tagline">正在加载快乐 …</p>
+    <p class="scroll-hint">往下看 还有更乐的 ↓</p>
+  </div>
+
+  <form id="danmakuBar">
+    <input id="danInput" type="text" maxlength="20" placeholder="发一句弹幕…" autocomplete="off">
+    <button type="submit">发射</button>
+  </form>
+</header>
+
+<div class="marquee red" aria-hidden="true"><div class="marquee-track" id="mq1"></div></div>
+<div class="marquee ink rev" aria-hidden="true"><div class="marquee-track" id="mq2"></div></div>
+
+<!-- ================= 鱼言鱼语馆 ================= -->
+<section id="quotes">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker red">馆藏编号 0001</span>
+      <h2>鱼言鱼语馆</h2>
+      <p class="sub">本馆语录均由乐乐当日精神状态实时生成，谢绝考证。每张卡片都可以保存成图。</p>
+    </div>
+    <div class="quote-grid" id="quoteGrid"></div>
+    <div class="quote-actions reveal">
+      <button class="btn red" id="shuffleBtn" type="button">🎲 换一批快乐</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 鱼小豆图鉴 ================= -->
+<section id="dex" style="background:#f3efe7;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">观测站出品</span>
+      <h2>鱼小豆图鉴</h2>
+      <p class="sub">已收录 8 个公认亚种，其余仍在观察中，暂不具备命名条件。</p>
+    </div>
+    <div class="dex-grid">
+
+      <div class="dex reveal">
+        <svg class="art" viewBox="0 0 200 170" role="img" aria-label="普通鱼小豆插画">
+          <rect width="200" height="170" fill="#ffe9a8"/>
+          <path d="M52 88 Q57 54 97 52 Q137 50 145 84 Q137 118 97 116 Q59 114 52 88Z" fill="#5aa9e6" stroke="#141414" stroke-width="5"/>
+          <path d="M145 84 175 66 169 84 175 102Z" fill="#3d82c4" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="76" cy="78" r="7" fill="#141414"/><circle cx="78.5" cy="75.5" r="2.2" fill="#fff"/>
+          <path d="M68 98 Q78 106 90 101" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+          <path d="M118 62 Q126 84 120 108" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+          <circle cx="48" cy="52" r="5" fill="none" stroke="#141414" stroke-width="3"/>
+          <circle cx="38" cy="38" r="3.4" fill="none" stroke="#141414" stroke-width="3"/>
+        </svg>
+        <div class="info">
+          <h3>No.1 普通鱼小豆</h3>
+          <p class="latin">Yuus doubius normalis</p>
+          <p>最常见的亚种。白天假装自己是一颗豆，晚上假装自己是一条鱼，从不解释。</p>
+        </div>
+      </div>
+
+      <div class="dex reveal">
+        <svg class="art" viewBox="0 0 200 170" role="img" aria-label="发光鱼小豆插画">
+          <rect width="200" height="170" fill="#d9f1ff"/>
+          <g stroke="#e8a213" stroke-width="4" stroke-linecap="round">
+            <path d="M98 22v-14M62 34 52 22M134 34l10-12M40 62H24M156 62h16"/>
+          </g>
+          <path d="M52 88 Q57 54 97 52 Q137 50 145 84 Q137 118 97 116 Q59 114 52 88Z" fill="#ffd23f" stroke="#141414" stroke-width="5"/>
+          <path d="M145 84 175 66 169 84 175 102Z" fill="#e8a213" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="76" cy="78" r="7" fill="#141414"/><circle cx="78.5" cy="75.5" r="2.2" fill="#fff"/>
+          <path d="M68 98 Q78 106 90 101" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+          <path d="M112 70l3.4 8 8.6.6-6.6 5.6 2.2 8.4-7.6-4.6-7.6 4.6 2.2-8.4-6.6-5.6 8.6-.6Z" fill="#fff" stroke="#141414" stroke-width="2.6" stroke-linejoin="round"/>
+          <circle cx="44" cy="46" r="3.4" fill="none" stroke="#141414" stroke-width="2.6"/>
+        </svg>
+        <div class="info">
+          <h3>No.2 发光鱼小豆</h3>
+          <p class="latin">Yuus doubius lux</p>
+          <p>每当乐乐说出一个「乐」字，它就亮一下。据观测，它近年常亮。</p>
+        </div>
+      </div>
+
+      <div class="dex reveal">
+        <svg class="art" viewBox="0 0 200 170" role="img" aria-label="哲学鱼小豆插画">
+          <rect width="200" height="170" fill="#e7e0ff"/>
+          <path d="M52 88 Q57 54 97 52 Q137 50 145 84 Q137 118 97 116 Q59 114 52 88Z" fill="#9b8cff" stroke="#141414" stroke-width="5"/>
+          <path d="M145 84 175 66 169 84 175 102Z" fill="#7a68e0" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="76" cy="78" r="7" fill="#141414"/><circle cx="78.5" cy="75.5" r="2.2" fill="#fff"/>
+          <circle cx="76" cy="78" r="13" fill="none" stroke="#141414" stroke-width="3"/>
+          <path d="M89 86l10 6" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+          <path d="M70 98 Q78 103 87 100" fill="none" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/>
+          <text x="112" y="46" font-size="34" font-weight="900" fill="#141414" font-family="sans-serif">?</text>
+          <path d="M46 128h108" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8" opacity=".6"/>
+        </svg>
+        <div class="info">
+          <h3>No.3 哲学鱼小豆</h3>
+          <p class="latin">Yuus doubius philosophicus</p>
+          <p>毕生只研究一个问题：我到底是鱼、是豆，还是乐乐一时兴起？</p>
+        </div>
+      </div>
+
+      <div class="dex reveal">
+        <svg class="art" viewBox="0 0 200 170" role="img" aria-label="充电鱼小豆插画">
+          <rect width="200" height="170" fill="#ffe0d6"/>
+          <rect x="34" y="58" width="118" height="56" rx="10" fill="#fff" stroke="#141414" stroke-width="5"/>
+          <rect x="152" y="76" width="10" height="20" rx="3" fill="#141414"/>
+          <rect x="42" y="66" width="66" height="40" rx="5" fill="#7ed07e"/>
+          <path d="M120 68 104 92h11l-6 22 20-26h-11l8-20Z" fill="#ffd23f" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M8 74Q22 62 40 70 30 84 8 74Z" fill="#5aa9e6" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="24" cy="71" r="3" fill="#141414"/>
+          <path d="M62 132q38 14 76 0" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9" opacity=".6"/>
+        </svg>
+        <div class="info">
+          <h3>No.4 充电鱼小豆</h3>
+          <p class="latin">Yuus doubius charging</p>
+          <p>电量 100% 时最乐；电量耗尽时退化为普通豆子，需晒太阳或看乐乐一眼。</p>
+        </div>
+      </div>
+
+      <div class="dex reveal">
+        <svg class="art" viewBox="0 0 200 170" role="img" aria-label="彩虹鱼小豆插画">
+          <rect width="200" height="170" fill="#fff"/>
+          <g fill="none" stroke-width="7" stroke-linecap="round">
+            <path d="M30 78a70 70 0 0 1 140 0" stroke="#e34234"/>
+            <path d="M46 78a54 54 0 0 1 108 0" stroke="#f5a623"/>
+            <path d="M62 78a38 38 0 0 1 76 0" stroke="#7ed07e"/>
+          </g>
+          <path d="M58 106 Q62 84 92 82 Q124 80 131 102 Q124 126 92 124 Q64 122 58 106Z" fill="#ff8fab" stroke="#141414" stroke-width="5"/>
+          <path d="M131 102 156 88 151 102 156 116Z" fill="#e56b8f" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="78" cy="100" r="6" fill="#141414"/><circle cx="80" cy="98" r="2" fill="#fff"/>
+          <path d="M72 114 Q80 120 90 116" fill="none" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/>
+          <circle cx="30" cy="120" r="9" fill="none" stroke="#b9b2a8" stroke-width="3"/>
+          <circle cx="168" cy="128" r="7" fill="none" stroke="#b9b2a8" stroke-width="3"/>
+        </svg>
+        <div class="info">
+          <h3>No.5 彩虹鱼小豆</h3>
+          <p class="latin">Yuus doubius spectrum</p>
+          <p>一天换七种心情，每一种都很乐。雨后出没率提升 200%。</p>
+        </div>
+      </div>
+
+      <div class="dex reveal">
+        <svg class="art" viewBox="0 0 200 170" role="img" aria-label="咖啡鱼小豆插画">
+          <rect width="200" height="170" fill="#f5ead9"/>
+          <g fill="none" stroke="#b9b2a8" stroke-width="3.4" stroke-linecap="round">
+            <path d="M84 34q6-8 0-16M104 30q6-8 0-16"/>
+          </g>
+          <path d="M50 96 Q55 66 94 64 Q132 62 140 92 Q133 124 94 122 Q57 120 50 96Z" fill="#a9713f" stroke="#141414" stroke-width="5"/>
+          <path d="M66 74 Q80 62 100 66 Q118 70 124 84 Q104 76 86 80 Q72 84 66 74Z" fill="#fff7ec" stroke="#141414" stroke-width="3"/>
+          <path d="M140 92 168 76 162 92 168 108Z" fill="#7c4f2a" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="74" cy="90" r="6.5" fill="#141414"/><circle cx="76.5" cy="87.5" r="2" fill="#fff"/>
+          <path d="M68 106 Q77 113 88 108" fill="none" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/>
+          <ellipse cx="100" cy="146" rx="52" ry="8" fill="#e0d2b8"/>
+        </svg>
+        <div class="info">
+          <h3>No.6 咖啡鱼小豆</h3>
+          <p class="latin">Yuus doubius latte</p>
+          <p>每天早上必须泡在拿铁里才能变成鱼，否则只是一颗困豆。</p>
+        </div>
+      </div>
+
+      <div class="dex reveal">
+        <svg class="art" viewBox="0 0 200 170" role="img" aria-label="宇航鱼小豆插画">
+          <rect width="200" height="170" fill="#1d2440"/>
+          <g fill="#fff">
+            <circle cx="28" cy="30" r="2"/><circle cx="170" cy="24" r="1.6"/><circle cx="150" cy="140" r="2"/>
+            <circle cx="36" cy="132" r="1.6"/><circle cx="184" cy="86" r="1.4"/><circle cx="14" cy="84" r="1.4"/>
+          </g>
+          <circle cx="100" cy="88" r="44" fill="rgba(255,255,255,.14)" stroke="#dfe6ff" stroke-width="4"/>
+          <path d="M60 74 Q66 46 100 44 Q136 42 142 70 Q134 102 100 100 Q66 98 60 74Z" fill="#dfe6ff" stroke="#141414" stroke-width="4"/>
+          <path d="M142 70 166 56 161 70 166 84Z" fill="#aebdf0" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="82" cy="70" r="5.5" fill="#141414"/><circle cx="84" cy="68" r="1.8" fill="#fff"/>
+          <path d="M76 86 Q84 92 94 88" fill="none" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M118 52q10-6 18 2" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".8"/>
+          <path d="M58 120q42 16 84 0" fill="none" stroke="#8a96c8" stroke-width="3" stroke-dasharray="2 8"/>
+        </svg>
+        <div class="info">
+          <h3>No.7 宇航鱼小豆</h3>
+          <p class="latin">Yuus doubius cosmicus</p>
+          <p>第一个游出鱼缸的鱼小豆。回来后逢鱼就说：地球是圆的，缸也是。</p>
+        </div>
+      </div>
+
+      <div class="dex reveal">
+        <svg class="art" viewBox="0 0 200 170" role="img" aria-label="猫猫鱼小豆插画">
+          <rect width="200" height="170" fill="#ffe3ee"/>
+          <path d="M74 58 66 34 92 48Z" fill="#ff9eb5" stroke="#141414" stroke-width="4.4" stroke-linejoin="round"/>
+          <path d="M120 52 128 30 138 54Z" fill="#ff9eb5" stroke="#141414" stroke-width="4.4" stroke-linejoin="round"/>
+          <path d="M52 92 Q57 62 96 60 Q134 58 142 88 Q135 120 96 118 Q59 116 52 92Z" fill="#ff9eb5" stroke="#141414" stroke-width="5"/>
+          <path d="M142 88 170 72 165 88 170 104Z" fill="#e57a99" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="78" cy="84" r="6.5" fill="#141414"/><circle cx="80.5" cy="81.5" r="2" fill="#fff"/>
+          <path d="M112 84q8-2 14 2M112 90q8 2 14-1" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M40 82q-10-4-16 0M40 90q-10 4-16 2" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M70 102 Q80 108 92 104" fill="none" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M78 96q4 5 10 2" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+        </svg>
+        <div class="info">
+          <h3>No.8 猫猫鱼小豆</h3>
+          <p class="latin">Yuus doubius cattus</p>
+          <p>学猫叫学得最像的鱼小豆。但它坚持自己是鱼，只是比较前卫。</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= 鱼塘 ================= -->
+<section id="pond">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker red">院内有水</span>
+      <h2>鱼小豆池塘</h2>
+      <p class="sub">点水投食，鱼小豆会游过来吃。它认识你，但装不认识。</p>
+    </div>
+    <div class="tank reveal" id="tank" aria-label="鱼塘，点击投喂">
+      <svg class="weed" style="left:14px" width="64" height="110" viewBox="0 0 64 110" fill="none" aria-hidden="true">
+        <path d="M18 110Q8 70 22 40M34 110Q30 60 44 26M50 110Q56 76 46 48" stroke="#3f9d63" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+      <svg class="weed" style="right:14px" width="64" height="110" viewBox="0 0 64 110" fill="none" aria-hidden="true">
+        <path d="M18 110Q8 70 22 40M34 110Q30 60 44 26M50 110Q56 76 46 48" stroke="#357f52" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+      <span class="bub" style="left:20%;animation-delay:0s;width:10px;height:10px" aria-hidden="true"></span>
+      <span class="bub" style="left:55%;animation-delay:1.6s;width:7px;height:7px" aria-hidden="true"></span>
+      <span class="bub" style="left:80%;animation-delay:3.1s;width:12px;height:12px" aria-hidden="true"></span>
+      <svg id="pondFish" viewBox="0 0 92 56" aria-hidden="true">
+        <path d="M6 28Q12 8 40 7Q70 6 80 28Q70 50 40 49Q12 48 6 28Z" fill="#5aa9e6" stroke="#141414" stroke-width="4"/>
+        <path d="M80 28 90 16 86 28 90 40Z" fill="#3d82c4" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="24" cy="23" r="4.6" fill="#141414"/><circle cx="25.6" cy="21.4" r="1.5" fill="#fff"/>
+        <path d="M18 36q7 5 15 2" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+        <path d="M52 14q6 14 1 28" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round" opacity=".5"/>
+      </svg>
+    </div>
+    <div class="beanChips reveal">
+      <button class="btn" id="feedBtn" type="button">🫘 投一颗豆</button>
+      <span class="chip">累计投喂 <b id="feedCount">0</b> 颗</span>
+      <span class="chip">鱼小豆体重 <b id="fishWeight">1</b> 乐</span>
+    </div>
+    <p class="pond-tip reveal">投喂提示：豆子要落到水底它才捡。鱼小豆有自己的优雅 —— 只吃落定的豆。</p>
+  </div>
+</section>
+
+<!-- ================= 乐乐签 ================= -->
+<section id="fortune">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker red">每日限定 · 但你可以多抽</span>
+      <h2>乐乐签</h2>
+      <p class="sub">摇一摇签筒，鱼小豆亲自为你解签。签签保熟，不乐包退。</p>
+    </div>
+    <div class="cup reveal" id="cup" role="button" tabindex="0" aria-label="摇签筒抽一支乐乐签">
+      <svg viewBox="0 0 200 170" role="img" aria-label="签筒插画">
+        <rect width="200" height="170" fill="#fff3d6"/>
+        <ellipse cx="100" cy="150" rx="56" ry="9" fill="#f0e2bd"/>
+        <g stroke-linecap="round">
+          <path d="M82 34 82 72" stroke="#c98a3b" stroke-width="8"/>
+          <path d="M100 24 100 70" stroke="#b5762c" stroke-width="8"/>
+          <path d="M118 38 118 74" stroke="#c98a3b" stroke-width="8"/>
+          <circle cx="82" cy="32" r="5" fill="#e34234" stroke="#141414" stroke-width="2.6"/>
+          <circle cx="100" cy="22" r="5" fill="#2b50c8" stroke="#141414" stroke-width="2.6"/>
+          <circle cx="118" cy="36" r="5" fill="#ffd23f" stroke="#141414" stroke-width="2.6"/>
+        </g>
+        <rect x="60" y="66" width="80" height="76" rx="14" fill="#e34234" stroke="#141414" stroke-width="5"/>
+        <rect x="60" y="94" width="80" height="20" fill="#fff" opacity=".9"/>
+        <text x="100" y="109" text-anchor="middle" font-size="13" font-weight="900" fill="#e34234" font-family="sans-serif" letter-spacing="4">乐乐签</text>
+      </svg>
+    </div>
+    <div class="reveal">
+      <button class="btn red" id="fortuneBtn" type="button">🎋 抽一支乐乐签</button>
+      <p class="fineprint" style="max-width:520px;margin:26px auto 0">
+        * 签文由鱼小豆临时起意，解释权归签筒所有。若连抽十支都不乐，说明你该去休息了。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 打豆豆 ================= -->
+<section id="whack">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">手速鉴定中心</span>
+      <h2>打豆豆</h2>
+      <p class="sub">豆子会从洞里探头，手快有手慢无。30 秒，打出你的乐。</p>
+    </div>
+    <div class="game-hud reveal">
+      <span class="chip">得分 <b id="wScore">0</b></span>
+      <span class="chip">时间 <b id="wTime">30</b> s</span>
+      <span class="chip">最高纪录 <b id="wBest">0</b></span>
+    </div>
+    <div class="grid9 reveal" id="grid9"></div>
+    <div class="reveal" style="margin-top:26px">
+      <button class="btn red" id="whackStart" type="button">🎯 开始打豆</button>
+      <p class="game-note">* 打豆过程中无人受伤。豆子是橡皮做的，大概。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 测试 ================= -->
+<section id="quiz">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker red">研究院认证测试</span>
+      <h2>你是哪种鱼小豆？</h2>
+      <p class="sub">四道题，测出你的本命亚种。结果不可信，但很准。</p>
+    </div>
+    <div class="qwrap reveal" id="quizBox"></div>
+  </div>
+</section>
+
+<!-- ================= 小剧场 ================= -->
+<section id="comic" style="background:#f3efe7;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">缸中连载</span>
+      <h2>鱼小豆小剧场</h2>
+      <p class="sub">第 7 话 · 缸中问天。本话由鱼小豆亲口讲述，乐乐全程在场。</p>
+    </div>
+    <div class="comic-grid">
+      <div class="panel reveal">
+        <svg viewBox="0 0 240 170" role="img" aria-label="第一格：鱼小豆发问">
+          <rect width="240" height="170" fill="#eaf4ff"/>
+          <path d="M14 132q20-8 40 0t40 0 40 0 40 0 40 0" fill="none" stroke="#b9d6ee" stroke-width="4" stroke-linecap="round"/>
+          <path d="M30 92Q34 68 62 66Q90 64 96 88Q90 112 62 110Q36 108 30 92Z" fill="#5aa9e6" stroke="#141414" stroke-width="4.4"/>
+          <path d="M96 88 120 74 115 88 120 102Z" fill="#3d82c4" stroke="#141414" stroke-width="4.4" stroke-linejoin="round"/>
+          <circle cx="48" cy="84" r="5.5" fill="#141414"/>
+          <path d="M42 98q8 6 17 3" fill="none" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M114 46q0-22 30-22t30 22q0 22-30 22h-8l-10 12 2-12h-2q-9-5-10-22Z" fill="#fff" stroke="#141414" stroke-width="3.6" stroke-linejoin="round"/>
+          <text x="145" y="41" text-anchor="middle" font-size="15" font-weight="900" fill="#141414" font-family="sans-serif">我是谁？</text>
+          <circle cx="112" cy="70" r="3" fill="#141414"/><circle cx="104" cy="60" r="2.2" fill="#141414"/>
+        </svg>
+        <div class="cap"><span>凌晨三点的鱼缸</span><i>第 1 格</i></div>
+      </div>
+      <div class="panel reveal">
+        <svg viewBox="0 0 240 170" role="img" aria-label="第二格：沉默与气泡">
+          <rect width="240" height="170" fill="#eaf4ff"/>
+          <g fill="none" stroke="#9cc3e8" stroke-width="3.4">
+            <circle cx="70" cy="128" r="9"/><circle cx="94" cy="104" r="13"/><circle cx="122" cy="76" r="17"/>
+          </g>
+          <path d="M96 88Q100 64 128 62Q156 60 162 84Q156 108 128 106Q102 104 96 88Z" fill="#5aa9e6" stroke="#141414" stroke-width="4.4"/>
+          <path d="M162 84 186 70 181 84 186 98Z" fill="#3d82c4" stroke="#141414" stroke-width="4.4" stroke-linejoin="round"/>
+          <circle cx="114" cy="80" r="5.5" fill="#141414"/>
+          <path d="M108 94q8 6 17 3" fill="none" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M26 30q0-16 24-16t24 16q0 16-24 16h-6l-8 10 2-10h-2q-9-4-10-16Z" fill="#fff" stroke="#141414" stroke-width="3.6" stroke-linejoin="round"/>
+          <text x="50" y="28" text-anchor="middle" font-size="12" font-weight="900" fill="#141414" font-family="sans-serif">重要的</text>
+          <path d="M24 96q0-14 22-14t22 14q0 14-22 14h-5l-7 9 2-9h-1q-9-3-10-14Z" fill="#fff" stroke="#141414" stroke-width="3.2" stroke-linejoin="round"/>
+          <text x="46" y="100" text-anchor="middle" font-size="10" font-weight="900" fill="#141414" font-family="sans-serif">不是答案</text>
+        </svg>
+        <div class="cap"><span>沉默了很久之后</span><i>第 2 格</i></div>
+      </div>
+      <div class="panel reveal">
+        <svg viewBox="0 0 240 170" role="img" aria-label="第三格：重要的是乐">
+          <rect width="240" height="170" fill="#fff8e6"/>
+          <path d="M96 92Q100 68 128 66Q156 64 162 88Q156 112 128 110Q102 108 96 92Z" fill="#ffd23f" stroke="#141414" stroke-width="4.4"/>
+          <path d="M162 88 186 74 181 88 186 102Z" fill="#e8a213" stroke="#141414" stroke-width="4.4" stroke-linejoin="round"/>
+          <path d="M108 84q4-5 8 0M124 84q4-5 8 0" fill="none" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M112 96q8 7 18 3" fill="none" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/>
+          <g stroke="#e8a213" stroke-width="3.4" stroke-linecap="round">
+            <path d="M58 52l8 8M66 52l-8 8M176 44l8 8M184 44l-8 8M100 26l6 6M106 26l-6 6"/>
+          </g>
+          <path d="M120 34q0-16 22-16t22 16q0 16-22 16h-6l-8 10 2-10h-2q-8-4-8-16Z" fill="#fff" stroke="#141414" stroke-width="3.6" stroke-linejoin="round"/>
+          <text x="142" y="37" text-anchor="middle" font-size="14" font-weight="900" fill="#e34234" font-family="sans-serif">重要的是乐</text>
+        </svg>
+        <div class="cap"><span>从此它再没问过</span><i>第 3 格</i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 编年史 ================= -->
+<section id="history">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">档案科整理</span>
+      <h2>鱼小豆编年史</h2>
+      <p class="sub">以下历史均有一说，一说比一说离谱，但都很乐。</p>
+    </div>
+    <div class="timeline">
+      <div class="titem reveal"><span class="year">1998</span><h3>首次目击</h3><p>乐乐的梦边缘出现一颗会游泳的豆，未留下影像资料，留下一屋子问号。</p></div>
+      <div class="titem reveal"><span class="year">2009</span><h3>命名仪式</h3><p>名字曾被误写成「鱼小斗」，全体鱼类集体沉默三秒，当天推翻重来。</p></div>
+      <div class="titem reveal"><span class="year">2016</span><h3>缸中问天</h3><p>发生著名的哲学三连问，详见《小剧场》第 7 话，学界震动半天。</p></div>
+      <div class="titem reveal"><span class="year">2021</span><h3>第一次发光</h3><p>多名目击者称，发光瞬间空气中正好有人说了一个「乐」字。</p></div>
+      <div class="titem reveal"><span class="year">2024</span><h3>潜水纪录</h3><p>连续憋气三天刷新纪录，出水后接受采访只说了一个字：「不乐。」</p></div>
+      <div class="titem reveal"><span class="year">2026</span><h3>建院</h3><p>乐学研究院正式挂牌，含乐量成为院内法定计量单位，永不复现。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 数据报告 ================= -->
+<section id="report">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker red">乐学研究院 · 年度报告</span>
+      <h2>权威数据，从不复现</h2>
+      <p class="sub">以下数据由鱼小豆观测站独家发布，样本即真理。</p>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><div class="num">99.9%</div><div class="lab">乐乐浓度</div><div class="note">误差 ±0.1% 也是乐</div></div>
+      <div class="stat reveal"><div class="num">3.14s</div><div class="lab">鱼小豆平均出没周期</div><div class="note">π 秒，讲究</div></div>
+      <div class="stat reveal"><div class="num">n=1</div><div class="lab">样本量</div><div class="note">就乐乐一个，够了</div></div>
+      <div class="stat reveal"><div class="num">100%</div><div class="lab">纯乐认证</div><div class="note">95% CI: [100%, 100%]</div></div>
+    </div>
+    <p class="fineprint">
+      * 本报告经同行评审，评审人均为鱼小豆。数据不可复现、不可证伪、不可外传，如需引用请注明「鱼小豆说的」。
+     &nbsp;本页面不含真实鱼类、真实豆类与任何实验数据。
+    </p>
+  </div>
+</section>
+
+	<!-- ================= 灵魂进化论 ================= -->
+	<section id="soul-evolution" style="background:#f3efe7;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)">
+	  <div class="wrap">
+	    <div class="reveal">
+	      <span class="kicker red">乐学研究院 · 哲学研究</span>
+	      <h2>灵魂进化论</h2>
+	      <p class="sub">由鱼小豆本人提出的灵魂修行理论，探索生命从简单到复杂的进化旅程。</p>
+	    </div>
+	    <div class="evolution-content">
+	      <div class="evolution-intro reveal">
+	        <div class="theory-card">
+          <h3>🧬 理论核心</h3>
+          <p>我们的灵魂像是一种修行，我们从病毒这种小生物进化而来。控制不了自己欲望、欲望强烈的人，就是刚从狗、猴子、猪这种有点智慧的动物上来的。</p>
+          <p>最终我们会变成灵魂体，不会有肉体了。这是一个从物质到精神，从低级到高级的进化过程。</p>
+        </div>
+        <div class="evolution-stages reveal">
+          <h3>🔄 进化阶段</h3>
+          <div class="stages-grid">
+            <div class="stage">
+              <div class="stage-icon">🦠</div>
+              <h4>原始阶段</h4>
+              <p>病毒、细菌等简单生命形式，只有最基本的生存本能</p>
+            </div>
+            <div class="stage">
+              <div class="stage-icon">🐛</div>
+              <h4>初级阶段</h4>
+              <p>昆虫、鱼类等，开始有简单的神经系统，行为受本能驱动</p>
+            </div>
+            <div class="stage">
+              <div class="stage-icon">🐕</div>
+              <h4>中级阶段</h4>
+              <p>哺乳动物如狗、猴子，具有一定智慧和情感，但仍受欲望控制</p>
+            </div>
+            <div class="stage">
+              <div class="stage-icon">🧑</div>
+              <h4>高级阶段</h4>
+              <p>人类，拥有理性和自我意识，但仍在与欲望的斗争中修行</p>
+            </div>
+            <div class="stage">
+              <div class="stage-icon">✨</div>
+              <h4>终极阶段</h4>
+              <p>灵魂体，摆脱肉体束缚，达到完全的精神自由和智慧</p>
+            </div>
+          </div>
+        </div>
+        <div class="evolution-principles reveal">
+          <h3>🌟 修行原则</h3>
+          <div class="principles-list">
+            <div class="principle">
+              <span class="principle-icon">🎯</span>
+              <div>
+                <h4>认知欲望</h4>
+                <p>首先要认识到自己的欲望，理解它们从何而来，如何影响我们的行为</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="principle-icon">⚖️</span>
+              <div>
+                <h4>平衡控制</h4>
+                <p>不是消灭欲望，而是学会与欲望共处，保持理性判断</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="principle-icon">🌱</span>
+              <div>
+                <h4>持续进化</h4>
+                <p>每一次面对欲望的选择，都是灵魂进化的机会</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="principle-icon">🔮</span>
+              <div>
+                <h4>超越物质</h4>
+                <p>最终目标是摆脱对物质的依赖，达到纯粹的精神境界</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="evolution-quote reveal">
+          <blockquote>
+            <p>"我们不是在成为更好的动物，而是在成为更好的自己。灵魂的进化，就是从被欲望驱使，到成为欲望的主人。"</p>
+            <cite>—— 鱼小豆 · 灵魂进化论创始人</cite>
+          </blockquote>
+        </div>
+      </div>
+	  </div>
+	</section>
+
+	<!-- ================= 留言墙 ================= -->
+	<section id="wall" style="background:#f3efe7;border-top:3px solid var(--ink)">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">游客留言</span>
+      <h2>到此一游墙</h2>
+      <p class="sub">这面墙是全球共享的：你的留言公开可见，所有打开这页的人都能看到。请文明地乐。</p>
+    </div>
+    <div class="wall" id="wallBox"></div>
+    <form class="wall-form reveal">
+      <input id="wallNick" type="text" maxlength="10" placeholder="昵称（可不填）" autocomplete="off">
+      <input id="wallInput" type="text" maxlength="30" placeholder="留一句乐的…" autocomplete="off">
+      <button class="btn red" type="submit">盖上</button>
+    </form>
+    <p class="pond-tip reveal" id="wallStatus">正在同步全球留言…</p>
+  </div>
+</section>
+
+<!-- ================= 页脚 ================= -->
+<footer>
+  <div class="seal-f" id="footSeal" role="button" tabindex="0" aria-label="此处没有彩蛋">乐</div>
+  <p class="line1">鱼小豆你个乐乐</p>
+  <p class="line2">
+    人类乐学文化遗产 · 编号 0001&nbsp;&nbsp;|&nbsp;&nbsp;© 2026 乐学研究院 荣誉出品<br>
+    本页所有内容均为乐乐本人创作，不构成任何鱼类、豆类或情感建议
+  </p>
+  <p class="line3" id="witness"></p>
+  <span class="no-egg" id="noEgg">这 里 没 有 彩 蛋</span><br>
+  <button class="share-btn" id="shareBtn" type="button">📤 把这份乐发给朋友</button>
+  <p class="fishes" aria-hidden="true">🐟✨🫘🐟✨</p>
+</footer>
+
+</div><!-- /pageWrap -->
+
+<div id="modal" role="dialog" aria-modal="true">
+  <div class="mcard" id="mcard">
+    <button class="mclose" id="mclose" type="button" aria-label="关闭">✕</button>
+    <div id="mbody"></div>
+  </div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<div id="trailLayer" aria-hidden="true"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+  const $ = (s) => document.querySelector(s);
+  const store = {
+    get(k, d){ try{ const v = localStorage.getItem(k); return v === null ? d : v; }catch(e){ return d; } },
+    set(k, v){ try{ localStorage.setItem(k, v); }catch(e){} },
+  };
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+  /* ================= 开机动画 ================= */
+  const splash = $('#splash');
+  let splashed = false;
+  try { splashed = !!sessionStorage.getItem('yxd_splashed'); } catch (e) {}
+  if (splash && !reduced && !splashed) {
+    const texts = ['正在从鱼塘拉取鱼小豆 …', '正在给乐乐充电 …', '正在校准含乐量 …', '就绪！'];
+    const bar = $('#splashBar'), st = $('#splashText');
+    let p = 0, ti = 0;
+    const tick = setInterval(() => {
+      p = Math.min(100, p + 8 + Math.random() * 14);
+      bar.style.width = p + '%';
+      const idx = Math.min(texts.length - 1, Math.floor(p / 28));
+      if (idx !== ti) { ti = idx; st.textContent = texts[idx]; }
+      if (p >= 100) { clearInterval(tick); setTimeout(done, 260); }
+    }, 150);
+    function done(){ splash.classList.add('gone'); try { sessionStorage.setItem('yxd_splashed', '1'); } catch (e) {} setTimeout(() => splash.remove(), 500); }
+    splash.addEventListener('pointerdown', () => { clearInterval(tick); done(); });
+    setTimeout(() => { if (document.body.contains(splash)) { clearInterval(tick); done(); } }, 3200);
+  } else if (splash) { splash.remove(); }
+
+  /* ================= 首屏大字自适应 ================= */
+  const el = $('#big');
+  const text = el.textContent.trim();
+  function fit() {
+    el.style.fontSize = '100px';
+    const w100 = el.getBoundingClientRect().width || (text.length * 100);
+    const vw = document.documentElement.clientWidth;
+    const vh = document.documentElement.clientHeight;
+    const size = Math.min((vw * 100) / w100, vh * 0.62);
+    el.style.fontSize = Math.max(1, Math.floor(size)) + 'px';
+  }
+  fit();
+  addEventListener('resize', fit);
+  addEventListener('orientationchange', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+
+  /* ================= 跑马灯 ================= */
+  const mqText = '鱼小豆你个乐乐 <i>✦</i> 乐乐你个鱼小豆 <i>✦</i> 🐟 今天你乐了吗 <i>✦</i> 越乐越鱼 <i>✦</i> 越鱼越乐 <i>✦</i> ';
+  $('#mq1').innerHTML = `<span>${mqText.repeat(4)}</span><span>${mqText.repeat(4)}</span>`;
+  $('#mq2').innerHTML = `<span>${mqText.repeat(4)}</span><span>${mqText.repeat(4)}</span>`;
+
+  /* ================= 首屏标语轮换 ================= */
+  const taglines = [
+    '正在加载快乐 …',
+    '鱼小豆已就位，乐乐待命中',
+    '本页面不含真实鱼类',
+    '你已进入乐乐辐射范围',
+    '警告：继续浏览会越来越乐',
+    '今天也是被鱼小豆注视的一天',
+  ];
+  if (new Date().getHours() < 6) taglines.unshift('夜深了，鱼小豆陪你');
+  const tagEl = $('#tagline');
+  let ti2 = 0;
+  setInterval(() => {
+    tagEl.classList.add('fade');
+    setTimeout(() => {
+      ti2 = (ti2 + 1) % taglines.length;
+      tagEl.textContent = taglines[ti2];
+      tagEl.classList.remove('fade');
+    }, 450);
+  }, 3800);
+
+  /* ================= 音效 ================= */
+  let AC = null;
+  let muted = store.get('yxd_mute', '0') === '1';
+  const muteBtn = $('#muteBtn');
+  function drawMute(){ muteBtn.textContent = muted ? '🔇' : '🔊'; }
+  drawMute();
+  muteBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    muted = !muted; store.set('yxd_mute', muted ? '1' : '0'); drawMute();
+  });
+  function ac(){ if (!AC) { const C = window.AudioContext || window.webkitAudioContext; if (C) AC = new C(); } if (AC && AC.state === 'suspended') AC.resume(); return AC; }
+  function tone(f0, f1, dur, vol, type, when) {
+    if (muted) return; const c = ac(); if (!c) return;
+    const t = c.currentTime + (when || 0);
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = type || 'triangle';
+    o.frequency.setValueAtTime(f0, t);
+    o.frequency.exponentialRampToValueAtTime(Math.max(1, f1), t + dur);
+    g.gain.setValueAtTime(vol, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+    o.connect(g); g.connect(c.destination);
+    o.start(t); o.stop(t + dur + 0.02);
+  }
+  const sndPop  = () => tone(420, 880, 0.12, 0.16);
+  const sndTada = () => { tone(660, 660, 0.12, 0.14); tone(990, 990, 0.16, 0.14, 'triangle', 0.1); };
+  const sndShake = () => { tone(220, 180, 0.08, 0.12, 'square'); tone(220, 180, 0.08, 0.12, 'square', 0.12); };
+  const sndSplash = () => tone(300, 120, 0.18, 0.14, 'sine');
+
+  /* ================= 成就 ================= */
+  const ACH = [
+    { id:'first',      icon:'🐟', name:'初次见面',   desc:'第一次戳鱼小豆' },
+    { id:'c50',        icon:'⚡', name:'手速惊人',   desc:'含乐量达到 50' },
+    { id:'c100',       icon:'👑', name:'乐乐本体',   desc:'含乐量达到 100' },
+    { id:'feed10',     icon:'🫘', name:'投喂达人',   desc:'给池塘投喂 10 颗豆' },
+    { id:'feed50',     icon:'🌊', name:'塘主',       desc:'累计投喂 50 颗豆' },
+    { id:'shuffle5',   icon:'🎲', name:'博览群鱼',   desc:'换过 5 批快乐' },
+    { id:'fortune1',   icon:'🎋', name:'天选之人',   desc:'抽第一支乐乐签' },
+    { id:'fortune10',  icon:'🌀', name:'签签不离手', desc:'抽满 10 支乐乐签' },
+    { id:'whack20',    icon:'🎯', name:'一击必豆',   desc:'打豆豆单局拿到 20 分' },
+    { id:'quiz1',      icon:'🧬', name:'认清自己',   desc:'完成亚种鉴定测试' },
+    { id:'rainbow',    icon:'🌈', name:'看见彩虹',   desc:'念动了神秘口令' },
+    { id:'share1',     icon:'📤', name:'乐善好施',   desc:'把这份乐发给了朋友' },
+    { id:'msg1',       icon:'✍️', name:'一言为定',   desc:'在留言墙留下脚印' },
+    { id:'rain',       icon:'🌧️', name:'彩蛋猎人',  desc:'见证了一场鱼雨' },
+  ];
+  let unlocked = new Set(JSON.parse(store.get('yxd_ach', '[]')));
+  const achCount = $('#achCount');
+  function drawAch(){ achCount.textContent = unlocked.size; }
+  drawAch();
+  function unlock(id) {
+    if (unlocked.has(id)) return;
+    const a = ACH.find((x) => x.id === id);
+    if (!a) return;
+    unlocked.add(id);
+    store.set('yxd_ach', JSON.stringify([...unlocked]));
+    drawAch();
+    toast(a.icon, '成就解锁 · ' + a.name, a.desc);
+    sndTada();
+  }
+
+  /* ================= Toast ================= */
+  const toasts = $('#toasts');
+  function toast(emoji, title, sub) {
+    if (toasts.children.length >= 3) toasts.firstChild.remove();
+    const d = document.createElement('div');
+    d.className = 'toast';
+    const te = document.createElement('span'); te.className = 'te'; te.textContent = emoji;
+    const tw = document.createElement('div');
+    const b = document.createElement('b'); b.textContent = title;
+    tw.appendChild(b);
+    if (sub) { const s = document.createElement('small'); s.textContent = sub; tw.appendChild(s); }
+    d.appendChild(te); d.appendChild(tw);
+    toasts.appendChild(d);
+    setTimeout(() => { d.style.transition = 'opacity .4s'; d.style.opacity = '0'; setTimeout(() => d.remove(), 420); }, 3000);
+  }
+
+  /* ================= 弹窗 ================= */
+  const modal = $('#modal'), mbody = $('#mbody');
+  function openModal(html) { mbody.innerHTML = html; modal.classList.add('open'); }
+  function closeModal(){ modal.classList.remove('open'); }
+  $('#mclose').addEventListener('click', closeModal);
+  modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+  $('#achBtn').addEventListener('click', (e) => {
+    e.stopPropagation();
+    const rows = ACH.map((a) => {
+      const got = unlocked.has(a.id);
+      return `<div class="ach-row${got ? '' : ' locked'}">
+        <span class="ai">${a.icon}</span>
+        <span class="at"><b>${got ? a.name : '？？？'}</b><p>${got ? a.desc : '尚未解锁'}</p></span>
+      </div>`;
+    }).join('');
+    openModal(`<div class="grade" style="font-size:26px">成就墙</div>
+      <p class="fno">已解锁 ${unlocked.size} / ${ACH.length} · 继续乐</p>
+      <div class="divider"></div>${rows}`);
+  });
+
+  /* ================= 含乐量 & 粒子 ================= */
+  const hero = $('#hero');
+  const meterEl = $('#meter');
+  let meter = parseInt(store.get('yxd_meter', '0'), 10) || 0;
+  meterEl.textContent = meter;
+  if (meter >= 1) unlock('first');
+  if (meter >= 50) unlock('c50');
+  if (meter >= 100) unlock('c100');
+  const EMOJI = ['🐟', '🫘', '😀', '✨', '🎵', '💧', '🌀'];
+  function addMeter(n) {
+    meter += n;
+    meterEl.textContent = meter;
+    store.set('yxd_meter', String(meter));
+    if (meter >= 1) unlock('first');
+    if (meter >= 50) unlock('c50');
+    if (meter >= 100) unlock('c100');
+    if (meter === 50 && !reduced) fishRain();
+  }
+  hero.addEventListener('pointerdown', (e) => {
+    if (e.target.closest('#danmakuBar, .hud, #modal')) return;
+    addMeter(1);
+    sndPop();
+    el.classList.remove('wobble');
+    void el.offsetWidth;
+    el.classList.add('wobble');
+    const rect = hero.getBoundingClientRect();
+    const x = e.clientX - rect.left, y = e.clientY - rect.top;
+    const p1 = document.createElement('span');
+    p1.className = 'plus1'; p1.textContent = '+1 乐';
+    p1.style.left = x + 'px'; p1.style.top = (y - 14) + 'px';
+    hero.appendChild(p1);
+    p1.animate([
+      { transform: 'translateY(0)', opacity: 1 },
+      { transform: 'translateY(-56px)', opacity: 0 },
+    ], { duration: 800, easing: 'ease-out' }).onfinish = () => p1.remove();
+    if (reduced) return;
+    for (let i = 0; i < 10; i++) {
+      const s = document.createElement('span');
+      s.className = 'burst';
+      s.textContent = EMOJI[Math.floor(Math.random() * EMOJI.length)];
+      s.style.left = x + 'px'; s.style.top = y + 'px';
+      hero.appendChild(s);
+      const a = Math.random() * Math.PI * 2;
+      const d = 70 + Math.random() * 90;
+      s.animate([
+        { transform: 'translate(0,0) scale(.5) rotate(0deg)', opacity: 1 },
+        { transform: `translate(${Math.cos(a) * d}px,${Math.sin(a) * d - 30}px) scale(1.15) rotate(${(Math.random() * 240 - 120).toFixed(0)}deg)`, opacity: 0 },
+      ], { duration: 850 + Math.random() * 450, easing: 'cubic-bezier(.2,.7,.3,1)' }).onfinish = () => s.remove();
+    }
+  });
+
+  /* ================= 鱼雨 ================= */
+  function fishRain() {
+    if (reduced) return;
+    const E = ['🐟', '🐠', '🫘', '✨'];
+    for (let i = 0; i < 36; i++) {
+      const s = document.createElement('span');
+      s.className = 'rain';
+      s.textContent = E[Math.floor(Math.random() * E.length)];
+      s.style.left = Math.random() * 100 + 'vw';
+      s.style.fontSize = (16 + Math.random() * 22) + 'px';
+      document.body.appendChild(s);
+      s.animate([
+        { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+        { transform: `translateY(${innerHeight + 120}px) rotate(${(Math.random() * 360 - 180).toFixed(0)}deg)`, opacity: .85 },
+      ], { duration: 1900 + Math.random() * 1500, delay: Math.random() * 600, easing: 'cubic-bezier(.4,.1,.6,.9)' })
+        .onfinish = () => s.remove();
+    }
+    unlock('rain');
+  }
+
+  /* ================= 弹幕 ================= */
+  const layer = $('#danmakuLayer');
+  const DAN_PRESET = [
+    '鱼小豆我错了', '今天也是乐的一天', '前方高能', '谁在弹琴', '据说是本人',
+    '乐！', '🐟路过', '馆长快看', '别卷了，乐吧', '缸里有点挤',
+    '今日宜发呆', '捞一下', '这条弹幕很乐', '🐟×乐乐=❤',
+  ];
+  function spawnDan(txt, mine) {
+    if (!mine && layer.children.length > 8) return;
+    const d = document.createElement('span');
+    d.className = 'dan' + (mine ? ' mine' : '');
+    d.textContent = txt;
+    d.style.top = (8 + Math.random() * 34) + '%';
+    d.style.fontSize = (13 + Math.random() * 4) + 'px';
+    layer.appendChild(d);
+    const dist = innerWidth + 460;
+    const dur = 7000 + Math.random() * 4000;
+    d.animate(
+      [{ transform: 'translateX(0)' }, { transform: `translateX(-${dist}px)` }],
+      { duration: dur, easing: 'linear' }
+    ).onfinish = () => d.remove();
+  }
+  if (!reduced) {
+    setInterval(() => {
+      if (document.hidden) return;
+      spawnDan(DAN_PRESET[Math.floor(Math.random() * DAN_PRESET.length)], false);
+    }, 2800);
+    setTimeout(() => spawnDan('欢迎来到鱼小豆地盘', false), 1200);
+  }
+  $('#danmakuBar').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const input = $('#danInput');
+    const v = input.value.trim();
+    if (!v) return;
+    spawnDan(v, true);
+    sndPop();
+    input.value = '';
+    input.blur();
+  });
+
+  /* ================= 鱼言鱼语 ================= */
+  const QUOTES = [
+    '鱼小豆不是鱼，也不是豆，它是乐乐的精神状态在三维世界的投影。',
+    '当你凝视鱼小豆，鱼小豆也在你心里游了一圈。',
+    '乐乐今天乐了吗？乐了，但只乐了一点点，属于小鱼干级别的乐。',
+    '世界是一个巨大的鱼小豆，我们都是里面咕嘟咕嘟的气泡。',
+    '鱼小豆乐乐守恒定律：快乐不会消失，只会从鱼小豆转移到乐乐。',
+    '有人问鱼小豆是谁。鱼小豆说：我是乐乐没做完的梦。',
+    '鱼小豆 0% 鱼，0% 豆，100% 乐乐。',
+    '深夜的鱼小豆会发光，那是乐乐白天没乐完的余额。',
+    '如果你梦到鱼小豆，恭喜，你的含乐量超过全国 99% 的人。',
+    '鱼小豆不吃鱼食，它只吃没乐完的乐。',
+    '科学家把鱼小豆放进水缸，水缸乐了。',
+    '鱼小豆的体重，等于乐乐今天的心情减去昨天的心情，约等于一条鱼的微笑。',
+    '别问，问就是鱼小豆。',
+    '鱼小豆游得越快，乐乐就离宇宙真理越近。这是观测结果，不是比喻。',
+    '鱼小豆交易所今日开盘：乐涨，鱼停，豆横盘。',
+    '遇到困难睡大觉，遇到鱼小豆笑一笑，这是同一个原理。',
+    '鱼小豆从不内耗，它只外乐。',
+    '深海没有光，于是鱼小豆自己当。',
+    '鱼小豆游泳不用学，它管这叫回家。',
+    '据不完全统计，每个笑出声的人都见过鱼小豆至少一次。',
+    '鱼小豆的待办清单：一、当鱼；二、当豆；三、乐（长期任务）。',
+    '减肥中的鱼小豆宣布只当豆不当鱼，三分钟后饿了，宣布放弃。',
+    '鱼小豆拒绝出周边，因为它自己就是限量款。',
+    '有鱼问鱼小豆累不累。它说：都乐了，问这么多干嘛。',
+    '鱼小豆睡觉睁着眼，它不想错过任何一秒的乐。',
+    '天气预报：明天多云，局部有鱼小豆，出没概率 100%。',
+    '鱼小豆的生日是每一天，礼物统一只收「乐」。',
+    '隔壁的猫盯着鱼小豆看了三天，最后决定叫它老师。',
+    '鱼小豆语录出版那天，纸也跟着乐了。',
+    '如果你现在笑了，说明鱼小豆刚好游过你附近。',
+  ];
+  const grid = $('#quoteGrid');
+  let shuffleCount = parseInt(store.get('yxd_shuffle', '0'), 10) || 0;
+  function renderQuotes() {
+    const picked = [...QUOTES].sort(() => Math.random() - 0.5).slice(0, 6);
+    grid.innerHTML = picked.map((q, i) => `
+      <article class="qcard${i === 0 ? ' featured' : ''}">
+        <span class="no">语录 No.${String(Math.floor(Math.random() * 900) + 100)}</span>
+        <span class="mark">「</span>
+        <p>${q}</p>
+        <button class="save" type="button">⬇ 保存卡片</button>
+      </article>`).join('');
+    [...grid.children].forEach((c, i) => {
+      c.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }],
+        { duration: 450, delay: i * 70, easing: 'ease-out', fill: 'backwards' });
+    });
+  }
+  renderQuotes();
+  $('#shuffleBtn').addEventListener('click', () => {
+    renderQuotes();
+    shuffleCount += 1;
+    store.set('yxd_shuffle', String(shuffleCount));
+    if (shuffleCount >= 5) unlock('shuffle5');
+  });
+
+  /* 语录卡片 → 保存为图片 */
+  function wrapText(ctx, t, maxW) {
+    const lines = []; let cur = '';
+    for (const ch of t) {
+      if (ctx.measureText(cur + ch).width > maxW && cur) { lines.push(cur); cur = ch; }
+      else cur += ch;
+    }
+    if (cur) lines.push(cur);
+    return lines;
+  }
+  grid.addEventListener('click', (e) => {
+    const btn = e.target.closest('.save');
+    if (!btn) return;
+    const card = btn.closest('.qcard');
+    const q = card.querySelector('p').textContent;
+    const no = card.querySelector('.no').textContent;
+    const c = document.createElement('canvas');
+    c.width = 750; c.height = 1000;
+    const ctx = c.getContext('2d');
+    ctx.fillStyle = '#faf7f2'; ctx.fillRect(0, 0, 750, 1000);
+    ctx.strokeStyle = '#141414'; ctx.lineWidth = 5; ctx.strokeRect(26, 26, 698, 948);
+    ctx.fillStyle = '#e34234';
+    ctx.font = "900 96px 'PingFang SC','Microsoft YaHei',sans-serif";
+    ctx.fillText('「', 62, 190);
+    ctx.fillStyle = '#141414';
+    const size = q.length > 40 ? 36 : 42;
+    ctx.font = `600 ${size}px 'PingFang SC','Microsoft YaHei',sans-serif`;
+    const lines = wrapText(ctx, q, 600);
+    const lh = Math.round(size * 1.7);
+    let y = 300;
+    for (const ln of lines) { ctx.fillText(ln, 75, y); y += lh; }
+    ctx.font = "900 22px 'PingFang SC','Microsoft YaHei',sans-serif";
+    ctx.fillStyle = '#6b6459';
+    ctx.fillText('鱼小豆你个乐乐 · 乐学研究院', 75, 900);
+    ctx.save();
+    ctx.translate(640, 880); ctx.rotate(8 * Math.PI / 180);
+    ctx.fillStyle = '#e34234';
+    ctx.fillRect(-45, -45, 90, 90);
+    ctx.fillStyle = '#fff';
+    ctx.font = "900 52px 'PingFang SC','Microsoft YaHei',sans-serif";
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('乐', 0, 2);
+    ctx.restore();
+    ctx.save();
+    ctx.translate(600, 120); ctx.rotate(3 * Math.PI / 180);
+    ctx.fillStyle = '#ffd23f'; ctx.fillRect(-70, -22, 190, 44);
+    ctx.fillStyle = '#141414';
+    ctx.font = "900 20px 'PingFang SC','Microsoft YaHei',sans-serif";
+    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    ctx.fillText(no, -58, 8);
+    ctx.restore();
+    const a = document.createElement('a');
+    a.download = '鱼小豆语录.png';
+    a.href = c.toDataURL('image/png');
+    a.click();
+    toast('📥', '卡片已保存', '快去相册看看');
+  });
+
+  /* ================= 鱼塘 ================= */
+  const tank = $('#tank'), fishEl = $('#pondFish');
+  let feedCount = parseInt(store.get('yxd_feed', '0'), 10) || 0;
+  const feedEl = $('#feedCount'), weightEl = $('#fishWeight');
+  function drawFeed(){ feedEl.textContent = feedCount; weightEl.textContent = 1 + Math.floor(feedCount / 5); }
+  drawFeed();
+  let lastBeanAt = 0;
+  function moveFishTo(x) {
+    const w = tank.clientWidth;
+    const px = clamp(x - 46, 8, w - 100);
+    fishEl.style.left = px + 'px';
+    const cur = parseFloat(fishEl.dataset.x || px);
+    fishEl.style.transform = px > cur ? 'scaleX(-1)' : 'none';
+    fishEl.dataset.x = px;
+  }
+  function dropBean(x, fromTop) {
+    const rect = tank.getBoundingClientRect();
+    const b = document.createElement('span');
+    b.className = 'bean'; b.textContent = '🫘';
+    b.style.left = clamp(x - rect.left, 14, rect.width - 14) + 'px';
+    b.style.top = (fromTop ? 10 : 20) + 'px';
+    tank.appendChild(b);
+    sndSplash();
+    const targetY = rect.height - 40;
+    const anim = b.animate([
+      { transform: 'translateY(0)', opacity: 1 },
+      { transform: `translateY(${targetY - 10}px)`, opacity: 1 },
+    ], { duration: reduced ? 60 : 950, easing: 'cubic-bezier(.4,.1,.7,1)' });
+    anim.onfinish = () => {
+      b.style.transform = `translateY(${targetY - 10}px)`;
+      lastBeanAt = Date.now();
+      moveFishTo(parseFloat(b.style.left) + 46);
+      setTimeout(() => {
+        if (!b.isConnected) return;
+        const fx = parseFloat(fishEl.style.left) + 46;
+        const h = document.createElement('span');
+        h.className = 'heart'; h.textContent = '💗';
+        h.style.left = fx + 'px'; h.style.top = (rect.height - 80) + 'px';
+        tank.appendChild(h);
+        h.animate([
+          { transform: 'translateY(0)', opacity: 1 },
+          { transform: 'translateY(-40px)', opacity: 0 },
+        ], { duration: 800, easing: 'ease-out' }).onfinish = () => h.remove();
+        b.remove();
+        sndPop();
+        feedCount += 1;
+        store.set('yxd_feed', String(feedCount));
+        drawFeed();
+        if (feedCount >= 10) unlock('feed10');
+        if (feedCount >= 50) unlock('feed50');
+      }, 850);
+    };
+  }
+  tank.addEventListener('pointerdown', (e) => {
+    dropBean(e.clientX, false);
+  });
+  $('#feedBtn').addEventListener('click', () => {
+    dropBean(tank.getBoundingClientRect().left + 30 + Math.random() * (tank.clientWidth - 60), true);
+  });
+  if (!reduced) {
+    setInterval(() => {
+      if (document.hidden || Date.now() - lastBeanAt < 3600) return;
+      moveFishTo(60 + Math.random() * (tank.clientWidth - 140));
+    }, 4300);
+  }
+
+  /* ================= 乐乐签 ================= */
+  const GRADES = ['上上乐签', '上上乐签', '上乐签', '上乐签', '中乐签', '中乐签', '乐签', '深海隐签'];
+  const YI = ['发呆', '翻白眼', '假装是豆', '突然乐一下', '在水里打滚', '给乐乐充电', '大声说「乐」', '原地漂浮', '偷偷发光', '请自己喝水'];
+  const JI = ['解释自己', '思考存在', '当一条正经的鱼', '扫兴', '追问鱼小豆是谁', '醒着', '严肃', '数自己的鳞片', '和别人比乐'];
+  const LUCK = ['一颗豆', '半块鱼豆腐', '空气泡', '消失的周一', '别人家的猫', '满格 WiFi', '一场不打伞的雨', '顺手牵来的风'];
+  const BLESS = ['鱼小豆保佑', '乐乐已阅', '缸已批准', '签筒亲发'];
+  let fortuneCount = parseInt(store.get('yxd_fortune', '0'), 10) || 0;
+  const cup = $('#cup');
+  const rnd = (arr) => arr[Math.floor(Math.random() * arr.length)];
+  function drawFortune() {
+    sndShake();
+    cup.classList.remove('shaking');
+    void cup.offsetWidth;
+    cup.classList.add('shaking');
+    setTimeout(() => {
+      fortuneCount += 1;
+      store.set('yxd_fortune', String(fortuneCount));
+      unlock('fortune1');
+      if (fortuneCount >= 10) unlock('fortune10');
+      openModal(`
+        <div class="grade">${rnd(GRADES)}</div>
+        <p class="fno">第 ${String(Math.floor(Math.random() * 9000) + 1000)} 乐 · 鱼小豆亲签</p>
+        <div class="divider"></div>
+        <div class="yj">
+          <div class="yi"><h4>宜</h4><p>${rnd(YI)}<br>${rnd(YI)}</p></div>
+          <div class="ji"><h4>忌</h4><p>${rnd(JI)}<br>${rnd(JI)}</p></div>
+        </div>
+        <p class="luck">幸运物：${rnd(LUCK)}<br>幸运数字：${Math.floor(Math.random() * 100)}</p>
+        <p class="bless">—— ${rnd(BLESS)} ——</p>`);
+    }, 580);
+  }
+  $('#fortuneBtn').addEventListener('click', drawFortune);
+  cup.addEventListener('click', drawFortune);
+  cup.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); drawFortune(); } });
+
+  /* ================= 打豆豆 ================= */
+  const grid9 = $('#grid9');
+  for (let i = 0; i < 9; i++) {
+    const h = document.createElement('div');
+    h.className = 'hole';
+    const b = document.createElement('span');
+    b.className = 'wbean'; b.textContent = '🫘';
+    h.appendChild(b);
+    grid9.appendChild(h);
+  }
+  const holes = [...grid9.children];
+  const wScoreEl = $('#wScore'), wTimeEl = $('#wTime'), wBestEl = $('#wBest');
+  let wBest = parseInt(store.get('yxd_whack_best', '0'), 10) || 0;
+  wBestEl.textContent = wBest;
+  let wScore = 0, wTime = 30, gTimer = null, gSpawn = null, playing = false;
+  function spawnBean() {
+    if (document.hidden) return;
+    const free = holes.filter((h) => !h.querySelector('.wbean.up'));
+    if (!free.length) return;
+    const h = free[Math.floor(Math.random() * free.length)];
+    const b = h.querySelector('.wbean');
+    b.classList.remove('smash');
+    b.classList.add('up');
+    setTimeout(() => b.classList.remove('up'), 820 - (30 - wTime) * 8);
+  }
+  holes.forEach((h) => {
+    h.addEventListener('pointerdown', () => {
+      const b = h.querySelector('.wbean');
+      if (!b.classList.contains('up') || b.classList.contains('smash')) return;
+      b.classList.add('smash');
+      setTimeout(() => b.classList.remove('up', 'smash'), 130);
+      wScore += 1;
+      wScoreEl.textContent = wScore;
+      tone(500 + wScore * 8, 900, 0.08, 0.12);
+    });
+  });
+  function endGame() {
+    playing = false;
+    clearInterval(gTimer); clearInterval(gSpawn);
+    holes.forEach((h) => h.querySelector('.wbean').classList.remove('up', 'smash'));
+    let rank = '豆都没打着，但态度很乐';
+    if (wScore >= 30) rank = '豆王！豆见你都绕道';
+    else if (wScore >= 20) rank = '打豆高手，手速惊人';
+    else if (wScore >= 10) rank = '略乐，还有上升空间';
+    if (wScore > wBest) { wBest = wScore; store.set('yxd_whack_best', String(wBest)); wBestEl.textContent = wBest; }
+    if (wScore >= 20) unlock('whack20');
+    openModal(`
+      <div class="grade">${wScore} 分</div>
+      <p class="fno">${rank}</p>
+      <div class="divider"></div>
+      <p class="luck">最高纪录：${wBest} 分<br>${wScore >= wBest && wScore > 0 ? '新纪录诞生，鱼小豆鼓掌' : '鱼小豆表示它能让一只手'}</p>
+      <div style="margin-top:18px"><button class="btn red" id="againBtn" type="button">🔁 再来一局</button></div>`);
+    document.getElementById('againBtn').addEventListener('click', () => { closeModal(); startGame(); });
+    sndTada();
+  }
+  function startGame() {
+    if (playing) return;
+    playing = true; wScore = 0; wTime = 30;
+    wScoreEl.textContent = '0'; wTimeEl.textContent = '30';
+    gTimer = setInterval(() => {
+      wTime -= 1;
+      wTimeEl.textContent = wTime;
+      if (wTime <= 0) endGame();
+    }, 1000);
+    gSpawn = setInterval(spawnBean, 700);
+    spawnBean();
+  }
+  $('#whackStart').addEventListener('click', startGame);
+
+  /* ================= 亚种测试 ================= */
+  const SPECIES = {
+    normal:   { emoji:'🐟', name:'普通鱼小豆', line:'你就是鱼小豆本豆。朴实、能装、偶尔装成另一种东西，深藏功与名。' },
+    lux:      { emoji:'💡', name:'发光鱼小豆', line:'你走到哪儿亮到哪儿，路灯见你都自愧不如。继续保持，别把别人晃晕。' },
+    philo:    { emoji:'🤔', name:'哲学鱼小豆', line:'你的一天 = 三分生活 + 七分「这是为什么」。答案不重要，问就很乐。' },
+    charge:   { emoji:'🔋', name:'充电鱼小豆', line:'你是行走的充电宝，谁靠近谁满电。记得也给自己留点电。' },
+    spectrum: { emoji:'🌈', name:'彩虹鱼小豆', line:'你的心情一天换七轮，朋友看你像看天气预报，但每一种都很好看。' },
+    latte:    { emoji:'☕', name:'咖啡鱼小豆', line:'没喝上前你是豆，喝上后你是鱼。这种变形能力，全院仅此一位。' },
+    cosmic:   { emoji:'🚀', name:'宇航鱼小豆', line:'你的脑洞比鱼缸大，比宇宙略小。第一个想到的办法往往是游出去。' },
+    cat:      { emoji:'🐱', name:'猫猫鱼小豆', line:'你会八种叫声，唯独不会好好当鱼。前卫，非常前卫。' },
+  };
+  const QUIZ = [
+    { q:'周末的理想状态是？', opts:[
+      { t:'一动不动，躺成一颗豆', s:'normal' },
+      { t:'浑身发光地出门', s:'lux' },
+      { t:'躺着，思考宇宙', s:'philo' },
+    ]},
+    { q:'你的快乐来源主要是？', opts:[
+      { t:'插上电源的那一刻', s:'charge' },
+      { t:'雨后的彩虹', s:'spectrum' },
+      { t:'早上一杯热拿铁', s:'latte' },
+    ]},
+    { q:'遇到鱼生难题时，你会？', opts:[
+      { t:'直接出发去外太空', s:'cosmic' },
+      { t:'喵一声，装傻', s:'cat' },
+      { t:'原地变回一颗豆', s:'normal' },
+    ]},
+    { q:'朋友眼里的你是？', opts:[
+      { t:'深夜里的小灯泡', s:'lux' },
+      { t:'行走的十万个为什么', s:'philo' },
+      { t:'行走的充电宝', s:'charge' },
+    ]},
+  ];
+  const quizBox = $('#quizBox');
+  let qi = 0, tally = {};
+  function renderQuiz() {
+    if (qi >= QUIZ.length) return renderQuizResult();
+    const item = QUIZ[qi];
+    quizBox.innerHTML = `
+      <p class="qstep">Q${qi + 1} / ${QUIZ.length}</p>
+      <h3>${item.q}</h3>
+      <div class="opts">
+        ${item.opts.map((o, i) => `<button class="opt" type="button" data-i="${i}">${o.t}</button>`).join('')}
+      </div>`;
+    quizBox.querySelectorAll('.opt').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const o = item.opts[parseInt(btn.dataset.i, 10)];
+        tally[o.s] = (tally[o.s] || 0) + 1;
+        qi += 1;
+        sndPop();
+        renderQuiz();
+      });
+    });
+  }
+  function renderQuizResult() {
+    let top = 'normal', topN = -1;
+    Object.entries(tally).forEach(([k, n]) => { if (n > topN) { topN = n; top = k; } });
+    const sp = SPECIES[top];
+    unlock('quiz1');
+    sndTada();
+    quizBox.innerHTML = `
+      <p class="qstep">鉴定结果</p>
+      <div class="qemoji">${sp.emoji}</div>
+      <h3>${sp.name}</h3>
+      <p class="qline">${sp.line}</p>
+      <div class="opts">
+        <button class="opt" id="quizShare" type="button">📤 复制结果去考别人</button>
+        <button class="opt" id="quizRetry" type="button">🔁 再测一次</button>
+      </div>`;
+    $('#quizRetry').addEventListener('click', () => { qi = 0; tally = {}; renderQuiz(); });
+    $('#quizShare').addEventListener('click', async () => {
+      const txt = `我是「${sp.name}」！来测你是哪种鱼小豆 → https://lele.railvision.cloud/`;
+      try {
+        if (navigator.share) { await navigator.share({ title: '鱼小豆你个乐乐', text: txt, url: 'https://lele.railvision.cloud/' }); }
+        else { await navigator.clipboard.writeText(txt); toast('📋', '结果已复制', '快去发给朋友'); }
+        unlock('share1');
+      } catch (e) {}
+    });
+  }
+  renderQuiz();
+
+  /* ================= 留言墙（全球共享） ================= */
+  const WALL_PRESET = [
+    { e:'🐟', n:'路过的鱼', t:'我见过它！就在乐乐说乐的时候！' },
+    { e:'🥝', n:'水果摊常客', t:'排队合影，轮到我了吗' },
+    { e:'🐻', n:'隔壁熊', t:'建议直接申遗' },
+    { e:'🌾', n:'一颗豆', t:'我们不一样，但我们都很乐' },
+    { e:'🌙', n:'值夜班的月亮', t:'凌晨三点它真的会发光' },
+    { e:'🎈', n:'飞过的气球', t:'这面墙风水很好' },
+  ];
+  const AVATARS = ['🐟','🫘','😀','🌙','🎈','🥝','🐻','🌾','🦆','🍰','⚡','🐚','🧊','🎲'];
+  function avatarOf(name) {
+    let h = 0;
+    for (const ch of name) h = (h * 31 + ch.codePointAt(0)) >>> 0;
+    return AVATARS[h % AVATARS.length];
+  }
+  const ANON_NAMES = ['神秘乐子人', '匿名小鱼干', '不愿透露姓名的豆', '隔壁的乐乐', '一条低调的鱼'];
+  const wallBox = $('#wallBox');
+  let wallGlobal = [];   // 全球共享留言
+  let wallLocal = [];    // 断网兜底：仅本机可见
+  try {
+    wallLocal = JSON.parse(store.get('yxd_wall', '[]'))
+      .map((m) => (typeof m === 'string' ? { t: m, n: '我' } : m));
+  } catch (e) { wallLocal = []; }
+  const nickInput = $('#wallNick');
+  nickInput.value = store.get('yxd_nick', '');
+  const wallStatus = $('#wallStatus');
+  function renderWall() {
+    // 置顶：鱼小豆本人的留言，永久展示，不随滚动冲掉
+    const PINNED = [{ e:'💖', n:'本人（鱼小豆）', t:'喜欢你', src:'📌 置顶 · 全人类可见' }];
+    const g = wallGlobal.map((m) => ({ e: avatarOf(m.nick), n: m.nick, t: m.text, src: '🌍 全球' }));
+    const l = wallLocal.map((m) => ({ e: avatarOf(m.n), n: m.n, t: m.t, src: '📴 仅本机' }));
+    const all = [...PINNED, ...g, ...l, ...WALL_PRESET].slice(0, 30);
+    wallBox.innerHTML = all.map((m, i) => `
+      <div class="msg${i === 0 ? ' pinned' : ''}">
+        <span class="av">${m.e}</span>
+        <span class="mt">${m.t}<small>—— ${m.n} · ${m.src}</small></span>
+      </div>`).join('');
+    [...wallBox.children].forEach((c, i) => {
+      c.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }],
+        { duration: 400, delay: Math.min(i, 8) * 60, easing: 'ease-out', fill: 'backwards' });
+    });
+  }
+  async function loadWall() {
+    try {
+      const r = await fetch('/api/wall', { cache: 'no-store' });
+      const data = await r.json();
+      wallGlobal = (data.messages || []).map((m) => ({ nick: m.nick, text: m.text }));
+      wallStatus.textContent = wallGlobal.length
+        ? `已同步 ${wallGlobal.length} 条全球留言 · 每 30 秒自动刷新`
+        : '墙上还很空，来盖第一句';
+    } catch (e) {
+      wallStatus.textContent = '全球同步暂时不可用，留言先存在本机';
+    }
+    renderWall();
+  }
+  loadWall();
+  setInterval(() => { if (!document.hidden) loadWall(); }, 30000);
+  $('#wallBox').closest('section').querySelector('.wall-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const input = $('#wallInput');
+    const v = input.value.trim();
+    if (!v) return;
+    const nickRaw = nickInput.value.trim();
+    const nick = nickRaw || ANON_NAMES[Math.floor(Math.random() * ANON_NAMES.length)];
+    store.set('yxd_nick', nickRaw);
+    input.value = '';
+    try {
+      const r = await fetch('/api/wall', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ nick, text: v }),
+      });
+      const data = await r.json();
+      if (data.ok) {
+        unlock('msg1');
+        sndPop();
+        toast('🌍', '留言已上墙', '全世界都能看到了');
+        await loadWall();
+      } else if (data.error === 'too fast') {
+        input.value = v;
+        toast('🐢', '手速太快啦', '歇两秒再发');
+      } else {
+        input.value = v;
+        toast('🚫', '这条被拦下了', '换个说法试试');
+      }
+    } catch (err) {
+      wallLocal.unshift({ t: v, n: nick });
+      wallLocal = wallLocal.slice(0, 12);
+      store.set('yxd_wall', JSON.stringify(wallLocal));
+      renderWall();
+      unlock('msg1');
+      sndPop();
+      toast('📴', '网络开小差', '留言先存在本机');
+    }
+  });
+
+  /* ================= 页脚：见证编号 / 彩蛋 / 分享 ================= */
+  if (!store.get('yxd_witness', '')) store.set('yxd_witness', '1');
+  $('#witness').textContent = '本机见证编号 #0001 —— 这个数字永远不会变，就像鱼小豆的乐';
+  let eggTaps = 0, lastEgg = 0;
+  function tryEgg() {
+    const now = Date.now();
+    if (now - lastEgg < 4000) return;
+    eggTaps += 1;
+    if (eggTaps >= 5) { eggTaps = 0; lastEgg = now; fishRain(); }
+  }
+  $('#footSeal').addEventListener('click', tryEgg);
+  $('#footSeal').addEventListener('keydown', (e) => { if (e.key === 'Enter') tryEgg(); });
+  $('#noEgg').addEventListener('click', () => { lastEgg = 0; eggTaps = 4; tryEgg(); });
+  $('#shareBtn').addEventListener('click', async () => {
+    const data = { title: '鱼小豆你个乐乐', text: '点开这页面的人都乐了', url: 'https://lele.railvision.cloud/' };
+    try {
+      if (navigator.share) await navigator.share(data);
+      else { await navigator.clipboard.writeText('鱼小豆你个乐乐 → https://lele.railvision.cloud/'); toast('📋', '链接已复制', '发给该乐的人'); }
+      unlock('share1');
+    } catch (e) {}
+  });
+
+  /* ================= 神秘口令 lele ================= */
+  let keyBuf = '';
+  document.addEventListener('keydown', (e) => {
+    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+    if (e.key && e.key.length === 1) {
+      keyBuf = (keyBuf + e.key.toLowerCase()).slice(-4);
+      if (keyBuf === 'lele') {
+        keyBuf = '';
+        const wrap = $('#pageWrap');
+        if (!reduced) {
+          wrap.classList.remove('rainbow');
+          void wrap.offsetWidth;
+          wrap.classList.add('rainbow');
+        }
+        fishRain();
+        unlock('rainbow');
+      }
+    }
+  });
+
+  /* ================= 星星拖尾 ================= */
+  if (!reduced && matchMedia('(pointer: fine)').matches) {
+    const trailLayer = $('#trailLayer');
+    const TR = ['✦', '✧', '·'];
+    let lastTrail = 0;
+    document.addEventListener('pointermove', (e) => {
+      const now = Date.now();
+      if (now - lastTrail < 70 || trailLayer.children.length > 22) return;
+      lastTrail = now;
+      const s = document.createElement('span');
+      s.className = 'trail';
+      s.textContent = TR[Math.floor(Math.random() * TR.length)];
+      s.style.left = e.clientX + 'px';
+      s.style.top = e.clientY + 'px';
+      s.style.color = Math.random() > 0.5 ? '#e34234' : '#2b50c8';
+      trailLayer.appendChild(s);
+      s.animate([
+        { transform: 'translate(-50%,-50%) scale(1)', opacity: .8 },
+        { transform: `translate(-50%,-160%) scale(.4)`, opacity: 0 },
+      ], { duration: 620, easing: 'ease-out' }).onfinish = () => s.remove();
+    });
+  }
+
+  /* ================= 进度条 & 回顶 ================= */
+  const prog = $('#progress'), toTop = $('#toTop');
+  let ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      prog.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+      toTop.classList.toggle('show', h.scrollTop > innerHeight * 0.8);
+      ticking = false;
+    });
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+  toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }));
+
+  /* ================= 首屏视差 ================= */
+  if (!reduced && matchMedia('(pointer: fine)').matches) {
+    const blobs = document.querySelectorAll('.blob');
+    hero.addEventListener('pointermove', (e) => {
+      const cx = innerWidth / 2, cy = innerHeight / 2;
+      blobs.forEach((b) => {
+        const k = b.classList.contains('b1') ? 18 : 12;
+        b.style.translate = `${((e.clientX - cx) / cx) * k}px ${((e.clientY - cy) / cy) * k}px`;
+      });
+    });
+  }
+
+  /* ================= 滚动浮现 ================= */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('on'); io.unobserve(en.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((r) => io.observe(r));
+})();
+</script>
+</body>
+</html>
