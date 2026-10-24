@@ -1,0 +1,19 @@
+{
+  "name": "yuxiaodou-lele",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-09-15",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lele-wall",
+      "database_id": "8059236c-5f22-4327-b4c2-985885ae06d2"
+    }
+  ],
+  "routes": [
+    { "pattern": "lele.railvision.cloud", "custom_domain": true }
+  ]
+}

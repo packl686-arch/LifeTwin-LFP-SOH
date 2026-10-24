@@ -320,6 +320,59 @@
 		font-style:normal;letter-spacing:.08em
 	}
 
+	/* ============ 前世转盘 ============ */
+	.evolution-pastlife{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:28px 24px;margin-bottom:32px;text-align:center}
+	.evolution-pastlife h3{font-size:clamp(20px,3.8vw,26px);font-weight:900;margin-bottom:10px;color:#e88a00}
+	.evolution-pastlife>p{font-size:15px;color:#6b6459;margin-bottom:18px}
+	.pastlife-stage{min-height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#faf7f2;border:2px dashed #d8d2c8;border-radius:14px;padding:18px;margin-bottom:18px}
+	.pastlife-icon{font-size:52px;line-height:1;display:inline-block}
+	.pastlife-icon.spin{animation:plspin .12s linear infinite}
+	@keyframes plspin{from{transform:scale(1)}to{transform:scale(1.12)}}
+	.pastlife-text{font-size:14.5px;color:#4c463f;margin:0;max-width:430px;line-height:1.8}
+
+	/* ============ 灵魂进化测试 ============ */
+	.evolution-test{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:28px 24px;margin-bottom:32px}
+	.evolution-test h3{font-size:clamp(20px,3.8vw,26px);font-weight:900;margin-bottom:16px;color:#9b59b6}
+	.evolution-test p{font-size:16px;color:#6b6459;margin-bottom:24px}
+	.test-container{max-width:600px;margin:0 auto}
+	.test-question{margin-bottom:24px}
+	.test-question h4{font-size:16px;font-weight:900;margin-bottom:12px;color:#141414}
+	.test-options{display:flex;flex-direction:column;gap:10px}
+	.test-option{display:flex;align-items:center;gap:12px;padding:12px 16px;background:#faf7f2;border:2px solid #e0d5c7;border-radius:12px;cursor:pointer;transition:all .2s ease}
+	.test-option:hover{background:#f3efe7;border-color:#2b50c8;transform:translateX(4px)}
+	.test-option input[type="radio"]{width:18px;height:18px;border:2px solid #141414;border-radius:50%;accent-color:#2b50c8}
+	.test-option input[type="radio"]:checked{background:#2b50c8}
+	.test-option span{font-size:15px;color:#4c463f;font-weight:600}
+	.test-actions{text-align:center;margin-top:24px}
+	.test-result{margin-top:24px}
+	.result-card{background:linear-gradient(135deg,#f8f9ff,#fff);border:2px solid #9b59b6;border-radius:16px;padding:24px;text-align:center}
+	.result-stage{margin-bottom:20px}
+	.stage-icon-large{font-size:48px;margin-bottom:12px;display:block;animation:float 3s ease-in-out infinite}
+	.result-stage h4{font-size:20px;font-weight:900;margin-bottom:8px;color:#9b59b6}
+	.result-stage p{font-size:15px;color:#4c463f;line-height:1.6}
+	.result-tips{text-align:left;background:#fff;border:1px solid #e0d5c7;border-radius:12px;padding:16px}
+	.result-tips h4{font-size:16px;font-weight:900;margin-bottom:12px;color:#141414}
+	.result-tips ul{list-style:none;padding:0}
+	.result-tips li{font-size:14px;color:#6b6459;margin-bottom:8px;padding-left:20px;position:relative}
+	.result-tips li:before{content:"✨";position:absolute;left:0}
+	
+	/* ============ 灵魂冥想 ============ */
+	.evolution-meditation{background:linear-gradient(135deg,#fff5f5,#fff);border:2px solid #e74c3c;border-radius:16px;padding:28px 24px;margin-bottom:32px}
+	.evolution-meditation h3{font-size:clamp(20px,3.8vw,26px);font-weight:900;margin-bottom:16px;color:#e74c3c}
+	.evolution-meditation p{font-size:16px;color:#6b6459;margin-bottom:24px}
+	.meditation-container{max-width:500px;margin:0 auto}
+	.meditation-step{text-align:center;padding:20px;background:#fff;border:2px solid #ffe5e5;border-radius:16px;margin-bottom:20px;transition:all .3s ease}
+	.meditation-step.active{border-color:#e74c3c;background:#fff5f5;transform:scale(1.02)}
+	.step-icon{font-size:36px;margin-bottom:12px;display:block}
+	.meditation-step h4{font-size:18px;font-weight:900;margin-bottom:8px;color:#141414}
+	.meditation-step p{font-size:15px;color:#6b6459;margin-bottom:16px;line-height:1.6}
+	.meditation-complete{text-align:center;padding:30px;background:linear-gradient(135deg,#ffe5e5,#fff);border:2px solid #e74c3c;border-radius:16px}
+	.complete-icon{font-size:48px;margin-bottom:16px;display:block;animation:glow 2s ease-in-out infinite}
+	@keyframes glow{0%,100%{transform:scale(1);filter:brightness(1)}50%{transform:scale(1.1);filter:brightness(1.2)}}
+	.meditation-complete h4{font-size:20px;font-weight:900;margin-bottom:12px;color:#e74c3c}
+	.meditation-complete p{font-size:15px;color:#6b6459;margin-bottom:16px}
+	.meditation-quote{font-style:italic;color:#e74c3c;font-weight:600;font-size:16px;border-left:4px solid #e74c3c;padding-left:16px}
+
 	/* ============ 小剧场 ============ */
   .comic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:40px}
   .panel{background:#fff;border:2px solid var(--ink);box-shadow:var(--shadow);border-radius:12px;overflow:hidden}
@@ -884,6 +937,7 @@
       <div class="titem reveal"><span class="year">2021</span><h3>第一次发光</h3><p>多名目击者称，发光瞬间空气中正好有人说了一个「乐」字。</p></div>
       <div class="titem reveal"><span class="year">2024</span><h3>潜水纪录</h3><p>连续憋气三天刷新纪录，出水后接受采访只说了一个字：「不乐。」</p></div>
       <div class="titem reveal"><span class="year">2026</span><h3>建院</h3><p>乐学研究院正式挂牌，含乐量成为院内法定计量单位，永不复现。</p></div>
+      <div class="titem reveal"><span class="year">2026.10</span><h3>灵魂进化论发表</h3><p>鱼小豆提出灵魂进化论，主张灵魂是一场从病毒到灵魂体的修行。学界表示看不懂，但大受震撼。</p></div>
     </div>
   </div>
 </section>
@@ -993,7 +1047,152 @@
             <cite>—— 鱼小豆 · 灵魂进化论创始人</cite>
           </blockquote>
         </div>
+
+        <div class="evolution-pastlife reveal">
+          <h3>🎡 前世转盘</h3>
+          <p>灵魂进化论认为，万物都在轮回里修行。转一转，查查你上辈子在哪个阶段打卡。</p>
+          <div class="pastlife-stage">
+            <span class="pastlife-icon" id="pastlifeIcon">🦠</span>
+            <p class="pastlife-text" id="pastlifeText">档案未查询 · 点击下方按钮开启前世查询</p>
+          </div>
+          <button class="btn red" id="pastlifeBtn" type="button">🎡 查询我的前世</button>
+        </div>
+        
+        <div class="evolution-test reveal">
+          <h3>🔮 灵魂进化测试</h3>
+          <p>测测你目前处于哪个进化阶段？回答3个简单问题</p>
+          <div class="test-container" id="soulTest">
+            <div class="test-question">
+              <h4>问题 1：面对美食时，你的第一反应是？</h4>
+              <div class="test-options">
+                <label class="test-option">
+                  <input type="radio" name="q1" value="primitive">
+                  <span>🦠 立刻吃掉，不考虑后果</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q1" value="basic">
+                  <span>🐛 先看看有没有人抢</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q1" value="advanced">
+                  <span>🐕 考虑一下健康因素</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q1" value="human">
+                  <span>🧑 理性分析是否真的需要</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q1" value="spiritual">
+                  <span>✨ 超越物质，追求精神满足</span>
+                </label>
+              </div>
+            </div>
+            
+            <div class="test-question">
+              <h4>问题 2：遇到困难时，你通常会？</h4>
+              <div class="test-options">
+                <label class="test-option">
+                  <input type="radio" name="q2" value="primitive">
+                  <span>🦠 放弃，或者硬冲</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q2" value="basic">
+                  <span>🐛 试几次就放弃</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q2" value="advanced">
+                  <span>🐕 找朋友帮忙解决</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q2" value="human">
+                  <span>🧑 分析问题，寻找解决方案</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q2" value="spiritual">
+                  <span>✨ 从困难中寻找成长机会</span>
+                </label>
+              </div>
+            </div>
+            
+            <div class="test-question">
+              <h4>问题 3：对金钱的态度是？</h4>
+              <div class="test-options">
+                <label class="test-option">
+                  <input type="radio" name="q3" value="primitive">
+                  <span>🦠 花光，或者囤积</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q3" value="basic">
+                  <span>🐛 看心情决定怎么用</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q3" value="advanced">
+                  <span>🐕 为了安全感而储蓄</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q3" value="human">
+                  <span>🧑 理性规划，平衡消费和投资</span>
+                </label>
+                <label class="test-option">
+                  <input type="radio" name="q3" value="spiritual">
+                  <span>✨ 金钱只是工具，不是目的</span>
+                </label>
+              </div>
+            </div>
+            
+            <div class="test-actions">
+              <button class="btn red" id="testSubmit">🔮 测测我的进化阶段</button>
+            </div>
+            
+            <div class="test-result" id="testResult" style="display: none;">
+              <div class="result-card">
+                <h3>你的进化阶段</h3>
+                <div class="result-stage">
+                  <span class="stage-icon-large" id="resultIcon"></span>
+                  <h4 id="resultName"></h4>
+                  <p id="resultDesc"></p>
+                </div>
+                <div class="result-tips">
+                  <h4>修行建议</h4>
+                  <ul id="resultTips"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="evolution-meditation reveal">
+          <h3>🧘‍♀️ 灵魂冥想</h3>
+          <p>跟随鱼小豆进行简短的灵魂修行</p>
+          <div class="meditation-container">
+            <div class="meditation-step" id="meditationStep1">
+              <div class="step-icon">👁️</div>
+              <h4>第一步：觉察</h4>
+              <p>闭上眼睛，深呼吸三次，感受自己此刻的存在</p>
+              <button class="btn" id="step1Btn">开始觉察</button>
+            </div>
+            <div class="meditation-step" id="meditationStep2" style="display: none;">
+              <div class="step-icon">💭</div>
+              <h4>第二步：观察欲望</h4>
+              <p>观察内心浮现的念头和欲望，不评判，只是看着它们</p>
+              <button class="btn" id="step2Btn">继续观察</button>
+            </div>
+            <div class="meditation-step" id="meditationStep3" style="display: none;">
+              <div class="step-icon">✨</div>
+              <h4>第三步：回归平静</h4>
+              <p>让所有念头自然消散，回归内心的平静与安宁</p>
+              <button class="btn" id="step3Btn">完成修行</button>
+            </div>
+            <div class="meditation-complete" id="meditationComplete" style="display: none;">
+              <div class="complete-icon">🌟</div>
+              <h4>修行完成</h4>
+              <p>恭喜你完成了一次灵魂修行，记住这种平静的感觉</p>
+              <p class="meditation-quote">"心若平静，灵魂就会进化" —— 鱼小豆</p>
+            </div>
+          </div>
+        </div>
       </div>
+	  </div>
 	  </div>
 	</section>
 
@@ -1158,6 +1357,9 @@
     { id:'share1',     icon:'📤', name:'乐善好施',   desc:'把这份乐发给了朋友' },
     { id:'msg1',       icon:'✍️', name:'一言为定',   desc:'在留言墙留下脚印' },
     { id:'rain',       icon:'🌧️', name:'彩蛋猎人',  desc:'见证了一场鱼雨' },
+    { id:'soultest',   icon:'🔮', name:'灵魂鉴定', desc:'完成灵魂进化测试' },
+    { id:'pastlife',   icon:'🎡', name:'前世档案', desc:'查询了一次前世' },
+    { id:'meditation', icon:'🧘‍♀️', name:'灵魂修行', desc:'完成一次灵魂冥想' },
   ];
   let unlocked = new Set(JSON.parse(store.get('yxd_ach', '[]')));
   const achCount = $('#achCount');
@@ -1288,7 +1490,7 @@
   const DAN_PRESET = [
     '鱼小豆我错了', '今天也是乐的一天', '前方高能', '谁在弹琴', '据说是本人',
     '乐！', '🐟路过', '馆长快看', '别卷了，乐吧', '缸里有点挤',
-    '今日宜发呆', '捞一下', '这条弹幕很乐', '🐟×乐乐=❤',
+    '今日宜发呆', '捞一下', '这条弹幕很乐', '🐟×乐乐=❤', '灵魂余额不足', '今天也在修行', '欲望管理大师',
   ];
   function spawnDan(txt, mine) {
     if (!mine && layer.children.length > 8) return;
@@ -1355,6 +1557,10 @@
     '隔壁的猫盯着鱼小豆看了三天，最后决定叫它老师。',
     '鱼小豆语录出版那天，纸也跟着乐了。',
     '如果你现在笑了，说明鱼小豆刚好游过你附近。',
+    '灵魂进化论第一课：今天的你，比昨天的病毒多了三分自觉。',
+    '欲望不是敌人，它是还没长大的灵魂在敲门。',
+    '别急着进化成灵魂体，先把今天过得乐一点。',
+    '鱼小豆说它前世是一颗病毒，难怪一见人就上头。',
   ];
   const grid = $('#quoteGrid');
   let shuffleCount = parseInt(store.get('yxd_shuffle', '0'), 10) || 0;
@@ -1883,7 +2089,126 @@
   const io = new IntersectionObserver((entries) => {
     entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('on'); io.unobserve(en.target); } });
   }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach((r) => io.observe(r));
+	  document.querySelectorAll('.reveal').forEach((r) => io.observe(r));
+
+	  /* ================= 灵魂进化测试 ================= */
+	  const SOUL_STAGES = {
+	    primitive: { emoji:'🦠', name:'原始阶段', desc:'你正处于最本能的生存状态，被基本欲望驱动', tips:['练习延迟满足', '观察自己的冲动', '学习基本的自我控制'] },
+	    basic:     { emoji:'🐛', name:'初级阶段', desc:'你开始有简单的意识，但仍受本能影响较大', tips:['培养观察习惯', '练习理性思考', '学习情绪管理'] },
+	    advanced:  { emoji:'🐕', name:'中级阶段', desc:'你拥有情感和社会意识，但仍在与欲望斗争', tips:['深化自我认知', '培养同理心', '建立价值观体系'] },
+	    human:     { emoji:'🧑', name:'高级阶段', desc:'你拥有理性和自我意识，能够控制自己的欲望', tips:['保持觉知状态', '帮助他人进化', '追求精神成长'] },
+	    spiritual: { emoji:'✨', name:'终极阶段', desc:'你已经超越了物质束缚，达到纯粹的精神境界', tips:['分享你的智慧', '引导他人进化', '保持内心的平静'] }
+	  };
+
+	  $('#testSubmit').addEventListener('click', () => {
+	    const q1 = document.querySelector('input[name="q1"]:checked');
+	    const q2 = document.querySelector('input[name="q2"]:checked');
+	    const q3 = document.querySelector('input[name="q3"]:checked');
+	    
+	    if (!q1 || !q2 || !q3) {
+      toast('🧠', '请完成所有问题', '才能测出你的进化阶段');
+      return;
+    }
+    
+    // 计算得分
+    const scores = { primitive: 0, basic: 0, advanced: 0, human: 0, spiritual: 0 };
+    [q1.value, q2.value, q3.value].forEach(val => scores[val]++);
+    
+    // 找出最高分
+    let maxStage = 'primitive';
+    let maxScore = 0;
+    Object.entries(scores).forEach(([stage, score]) => {
+      if (score > maxScore) {
+        maxScore = score;
+        maxStage = stage;
+      }
+    });
+    
+    const result = SOUL_STAGES[maxStage];
+    
+    // 显示结果
+    $('#resultIcon').textContent = result.emoji;
+    $('#resultName').textContent = result.name;
+    $('#resultDesc').textContent = result.desc;
+    
+    const tipsList = $('#resultTips');
+    tipsList.innerHTML = result.tips.map(tip => `<li>${tip}</li>`).join('');
+    
+    $('#testResult').style.display = 'block';
+    $('#testResult').scrollIntoView({ behavior: 'smooth' });
+
+    unlock('soultest');
+    sndTada();
+  });
+
+  /* ================= 灵魂冥想 ================= */
+  let meditationStep = 1;
+  
+  $('#step1Btn').addEventListener('click', () => {
+    meditationStep = 2;
+    $('#meditationStep1').style.display = 'none';
+    $('#meditationStep2').style.display = 'block';
+    $('#meditationStep2').classList.add('active');
+    setTimeout(() => {
+      $('#meditationStep2').classList.remove('active');
+      $('#meditationStep2').style.display = 'none';
+      $('#meditationStep3').style.display = 'block';
+      $('#meditationStep3').classList.add('active');
+    }, 5000);
+  });
+  
+  $('#step2Btn').addEventListener('click', () => {
+    meditationStep = 3;
+    $('#meditationStep2').classList.remove('active');
+    $('#meditationStep2').style.display = 'none';
+    $('#meditationStep3').style.display = 'block';
+    $('#meditationStep3').classList.add('active');
+    setTimeout(() => {
+      $('#meditationStep3').classList.remove('active');
+      $('#meditationStep3').style.display = 'none';
+      $('#meditationComplete').style.display = 'block';
+      unlock('meditation');
+    }, 5000);
+  });
+  
+  $('#step3Btn').addEventListener('click', () => {
+    $('#meditationStep3').classList.remove('active');
+    $('#meditationStep3').style.display = 'none';
+    $('#meditationComplete').style.display = 'block';
+    unlock('meditation');
+  });
+
+  /* ================= 前世转盘 ================= */
+  const PASTLIFE = [
+    { e:'🦠', t:'你上辈子是一颗病毒。别灰心，万物修行皆从微小起，你已经赢了开局。' },
+    { e:'🐛', t:'你上辈子是一只毛毛虫。吃三顿睡两觉，为化茧成蝶攒够了学分。' },
+    { e:'🐟', t:'你上辈子是一条鱼。难怪第一次见鱼小豆就觉得眼熟，原来是旧识。' },
+    { e:'🐕', t:'你上辈子是一只狗。忠诚值拉满，这辈子的朋友运都是那时候存下的。' },
+    { e:'🐒', t:'你上辈子是一只猴子。上蹿下跳惯了，这辈子坐地铁总觉得少根扶手。' },
+    { e:'🧑', t:'你上辈子已经是人了，但修行未满。这辈子回来补课，重点科目叫「乐」。' },
+    { e:'✨', t:'你上辈子是灵魂体，自愿降级重来。因为听说人间的乐，灵魂界没货。' },
+  ];
+  const plIcon = $('#pastlifeIcon'), plText = $('#pastlifeText'), plBtn = $('#pastlifeBtn');
+  let plSpinning = false;
+  plBtn.addEventListener('click', () => {
+    if (plSpinning) return;
+    plSpinning = true;
+    sndShake();
+    plIcon.classList.add('spin');
+    const pool = PASTLIFE.map((x) => x.e);
+    let n = 0;
+    const flick = setInterval(() => { plIcon.textContent = pool[n % pool.length]; n += 1; }, 90);
+    setTimeout(() => {
+      clearInterval(flick);
+      plIcon.classList.remove('spin');
+      const pick = PASTLIFE[Math.floor(Math.random() * PASTLIFE.length)];
+      plIcon.textContent = pick.e;
+      plText.textContent = pick.t;
+      plSpinning = false;
+      sndTada();
+      unlock('pastlife');
+    }, 1400);
+  });
 })();
 </script>
 </body>
